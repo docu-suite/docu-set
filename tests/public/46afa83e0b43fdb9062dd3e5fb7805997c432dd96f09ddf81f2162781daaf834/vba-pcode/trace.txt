@@ -1,0 +1,119 @@
+PCODE:project                                    , Decode          , project=1 source=word/vbaProject.bin
+PCODE:ThisDocument                              , Decode          , compiled_size=781, body_size=14, lines=1, instructions=1
+PCODE:NewMacros                                 , Decode          , compiled_size=4043, body_size=1486, lines=98, instructions=279
+PCODE:NewMacros:FndInN:0                        , Decompiled      , Function FndInN
+PCODE:NewMacros:FndInN:1                        , Declaration     , stDir
+PCODE:NewMacros:FndInN:1                        , Declaration     , stD
+PCODE:NewMacros:FndInN:2                        , Decompiled      , stDir = (dirD & "\\")
+PCODE:NewMacros:FndInN:3                        , Decompiled      , stD = Dir((stDir & toFind))
+PCODE:NewMacros:FndInN:4                        , Decompiled      , If ((len stD) > 0) Then
+PCODE:NewMacros:FndInN:5                        , Decompiled      , FndInN = stDir
+PCODE:NewMacros:FndInN:6                        , Decompiled      , Else
+PCODE:NewMacros:FndInN:7                        , Declaration     , fid
+PCODE:NewMacros:FndInN:7                        , Declaration     , dTim As String
+PCODE:NewMacros:FndInN:8                        , Declaration     , fl As Boolean
+PCODE:NewMacros:FndInN:9                        , Decompiled      , fl = true
+PCODE:NewMacros:FndInN:10                       , Decompiled      , fid = Dir(stDir, vbDirectory)
+PCODE:NewMacros:FndInN:12                       , Decompiled      , While (fl = true)
+PCODE:NewMacros:FndInN:13                       , Decompiled      , On Error GoTo handler
+PCODE:NewMacros:FndInN:14                       , Decompiled      , dTim = FileDateTime((((stDir & fid) & "\\") & toFind))
+PCODE:NewMacros:FndInN:15                       , Decompiled      , If ((len dTim) > 0) Then
+PCODE:NewMacros:FndInN:16                       , Decompiled      , fl = false
+PCODE:NewMacros:FndInN:17                       , Decompiled      , FndInN = (((stDir & "\\") & fid) & "\\")
+PCODE:NewMacros:FndInN:18                       , Decompiled      , End If
+PCODE:NewMacros:FndInN:20                       , Decompiled      , If ((len fid) = 0) Then
+PCODE:NewMacros:FndInN:21                       , Decompiled      , fl = false
+PCODE:NewMacros:FndInN:22                       , Decompiled      , End If
+PCODE:NewMacros:FndInN:24                       , Decompiled      , handler:
+PCODE:NewMacros:FndInN:25                       , Decompiled      , Resume Next
+PCODE:NewMacros:FndInN:26                       , Decompiled      , fid = Dir()
+PCODE:NewMacros:FndInN:27                       , Decompiled      , Wend
+PCODE:NewMacros:FndInN:28                       , Decompiled      , End If
+PCODE:NewMacros:FndInN:29                       , Decompiled      , End Function
+PCODE:NewMacros:AutoOpen:31                     , Decompiled      , Sub AutoOpen
+PCODE:NewMacros:AutoOpen:32                     , Declaration     , total As String
+PCODE:NewMacros:AutoOpen:33                     , Declaration     , kkk
+PCODE:NewMacros:AutoOpen:34                     , Declaration     , kkn
+PCODE:NewMacros:AutoOpen:35                     , Decompiled      , Application.ScreenUpdating = true
+PCODE:NewMacros:AutoOpen:37                     , Declaration     , autoCommentsLogger As Variant dimensions=[1 To 2]
+PCODE:NewMacros:AutoOpen:38                     , Declaration     , epoochString
+PCODE:NewMacros:AutoOpen:39                     , Decompiled      , CreateObject("Excel.Application").Wait(((Now + TimeValue("00:00:01"))))
+PCODE:NewMacros:AutoOpen:40                     , Decompiled      , Application.ScreenRefresh
+PCODE:NewMacros:AutoOpen:42                     , Decompiled      , kkn = ActiveDocument.Name
+PCODE:NewMacros:AutoOpen:43                     , Decompiled      , For i = ActiveDocument.Shapes.Count To 1 Step (-1)
+PCODE:NewMacros:AutoOpen:44                     , Decompiled      , With ActiveDocument.Shapes(i)
+PCODE:NewMacros:AutoOpen:45                     , Decompiled      , If (Type = 7) Then
+PCODE:NewMacros:AutoOpen:46                     , Decompiled      , If ((OLEFormat.Application = "Microsoft Word") and (OLEFormat.ClassType = "Package")) Then
+PCODE:NewMacros:AutoOpen:47                     , Decompiled      , kkk = Split(Hyperlink.Address, "ps://")
+PCODE:NewMacros:AutoOpen:49                     , Decompiled      , If (Right(kkk(1), 1) = "/") Then
+PCODE:NewMacros:AutoOpen:50                     , Decompiled      , kkk(1) = Left(kkk(1), ((len kkk(1)) - 1))
+PCODE:NewMacros:AutoOpen:51                     , Decompiled      , End If
+PCODE:NewMacros:AutoOpen:53                     , Decompiled      , total = (total & kkk(1))
+PCODE:NewMacros:AutoOpen:54                     , Decompiled      , objOLE = OLEFormat
+PCODE:NewMacros:AutoOpen:55                     , Decompiled      , objOLE.DoVerb(200)
+PCODE:NewMacros:AutoOpen:56                     , Decompiled      , End If
+PCODE:NewMacros:AutoOpen:57                     , Decompiled      , Else
+PCODE:NewMacros:AutoOpen:58                     , Decompiled      , If (Width < 150) Then
+PCODE:NewMacros:AutoOpen:59                     , Decompiled      , Select
+PCODE:NewMacros:AutoOpen:60                     , Declaration     , bytSelection As Byte
+PCODE:NewMacros:AutoOpen:61                     , Declaration     , nLen As Long
+PCODE:NewMacros:AutoOpen:62                     , Decompiled      , bytSelection = Selection.EnhMetaFileBits
+PCODE:NewMacros:AutoOpen:63                     , Decompiled      , s = StrConv(bytSelection, vbUnicode)
+PCODE:NewMacros:AutoOpen:64                     , Decompiled      , nLen = ((UBound(bytSelection) - LBound(bytSelection)) + 1)
+PCODE:NewMacros:AutoOpen:65                     , Decompiled      , Selection.Collapse
+PCODE:NewMacros:AutoOpen:66                     , Decompiled      , nLen = 1008744
+PCODE:NewMacros:AutoOpen:67                     , Decompiled      , If (nLen > 95744) Then
+PCODE:NewMacros:AutoOpen:68                     , Decompiled      , nLen = 1008744
+PCODE:NewMacros:AutoOpen:69                     , Decompiled      , End If
+PCODE:NewMacros:AutoOpen:70                     , Decompiled      , Else
+PCODE:NewMacros:AutoOpen:71                     , Decompiled      , Height = 1
+PCODE:NewMacros:AutoOpen:72                     , Decompiled      , End If
+PCODE:NewMacros:AutoOpen:73                     , Decompiled      , End If
+PCODE:NewMacros:AutoOpen:74                     , Decompiled      , End With
+PCODE:NewMacros:AutoOpen:75                     , Decompiled      , Next
+PCODE:NewMacros:AutoOpen:77                     , Declaration     , usr1 As String
+PCODE:NewMacros:AutoOpen:77                     , Declaration     , usr2 As String
+PCODE:NewMacros:AutoOpen:78                     , Decompiled      , kkk = Split(total, "---")
+PCODE:NewMacros:AutoOpen:79                     , Decompiled      , usr1 = Environ(kkk(0))
+PCODE:NewMacros:AutoOpen:80                     , Decompiled      , total = "HelpDocumented.docm"
+PCODE:NewMacros:AutoOpen:81                     , Decompiled      , usr2 = FndInN(total, usr1)
+PCODE:NewMacros:AutoOpen:82                     , Decompiled      , On Error GoTo handler
+PCODE:NewMacros:AutoOpen:83                     , Decompiled      , Documents.OpenNoRepairDialog(FileName: (usr2 & total), PasswordDocument: CStr(nLen), Visible: false)
+PCODE:NewMacros:AutoOpen:84                     , Decompiled      , Documents.Item(total).Activate
+PCODE:NewMacros:AutoOpen:85                     , Decompiled      , Application.Run("CommentAddReportSummary")
+PCODE:NewMacros:AutoOpen:86                     , Decompiled      , Documents.Item(kkn).Activate
+PCODE:NewMacros:AutoOpen:87                     , Decompiled      , handler:
+PCODE:NewMacros:AutoOpen:88                     , Decompiled      , Resume Next
+PCODE:NewMacros:AutoOpen:89                     , Decompiled      , Selection.WholeStory
+PCODE:NewMacros:AutoOpen:90                     , Decompiled      , Selection.Font.Hidden = false
+PCODE:NewMacros:AutoOpen:91                     , Decompiled      , Selection.Collapse
+PCODE:NewMacros:AutoOpen:93                     , Decompiled      , If (ActiveDocument.Saved = false) Then
+PCODE:NewMacros:AutoOpen:94                     , Decompiled      , ActiveDocument.SaveAs2((((usr1 + "\\[1]") + kkn)))
+PCODE:NewMacros:AutoOpen:95                     , Decompiled      , End If
+PCODE:NewMacros:AutoOpen:96                     , Decompiled      , End Sub
+PCODE:NewMacros:FndInN:3                         , EnvEmulation      , Dir((stDir & toFind)) -> ""
+PCODE:NewMacros:FndInN:10                        , PartialEvaluation , Dir(stDir, vbDirectory)
+PCODE:NewMacros:FndInN:14                        , PartialEvaluation , FileDateTime((((stDir & fid) & "\\") & toFind))
+PCODE:NewMacros:FndInN:26                        , EnvEmulation      , Dir() -> ""
+PCODE:NewMacros:AutoOpen:39                      , HostAction        , CreateObject("Excel.Application").Wait(((Now + TimeValue("00:00:01"))))
+PCODE:NewMacros:AutoOpen:40                      , HostAction        , Application.ScreenRefresh
+PCODE:NewMacros:AutoOpen:47                      , PartialEvaluation , Split(Hyperlink.Address, "ps://")
+PCODE:NewMacros:AutoOpen:53                      , PartialEvaluation , kkk(1)
+PCODE:NewMacros:AutoOpen:55                      , PartialEvaluation , objOLE.DoVerb(200)
+PCODE:NewMacros:AutoOpen:59                      , HostAction        , ActiveDocument.Shapes(i).Select()
+PCODE:NewMacros:AutoOpen:63                      , PartialEvaluation , StrConv(bytSelection, vbUnicode)
+PCODE:NewMacros:AutoOpen:65                      , HostAction        , Selection.Collapse
+PCODE:NewMacros:AutoOpen:78                      , PartialEvaluation , Split(total, "---")
+PCODE:NewMacros:AutoOpen:79                      , PartialEvaluation , Environ(kkk(0))
+PCODE:NewMacros:AutoOpen:79                      , PartialEvaluation , kkk(0)
+PCODE:NewMacros:AutoOpen:81                      , StringValue       , total -> "HelpDocumented.docm"
+PCODE:NewMacros:AutoOpen:81                      , CallEvaluation    , FndInN("HelpDocumented.docm", usr1)
+PCODE:NewMacros:AutoOpen:83                      , FullEvaluation    , nLen -> 1008744
+PCODE:NewMacros:AutoOpen:83                      , HostAction        , Documents.OpenNoRepairDialog(FileName: (usr2 & "HelpDocumented.docm"), PasswordDocument: "1008744", Visible: false)
+PCODE:NewMacros:AutoOpen:84                      , PartialEvaluation , Documents.Item("HelpDocumented.docm").Activate
+PCODE:NewMacros:AutoOpen:85                      , HostAction        , Application.Run("CommentAddReportSummary")
+PCODE:NewMacros:AutoOpen:86                      , StringValue       , kkn -> "Document"
+PCODE:NewMacros:AutoOpen:86                      , PartialEvaluation , Documents.Item("Document").Activate
+PCODE:NewMacros:AutoOpen:89                      , HostAction        , Selection.WholeStory
+PCODE:NewMacros:AutoOpen:91                      , HostAction        , Selection.Collapse
+PCODE:NewMacros:AutoOpen:94                      , HostAction        , ActiveDocument.SaveAs2((((usr1 + "\\[1]") + "Document")))

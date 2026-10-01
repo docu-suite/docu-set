@@ -1,0 +1,5 @@
+sha256: "da9186dd6d8e9e9ff8c9347517f08eebcd0f00da544377a758ffa25d30d77b83"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/issues/30"
+description: "VBA project with malformed dir stream and non-ASCII module names; PROJECT text requires document codepage fallback."

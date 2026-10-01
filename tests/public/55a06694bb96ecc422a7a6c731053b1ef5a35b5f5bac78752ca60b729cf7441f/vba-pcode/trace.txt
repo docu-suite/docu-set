@@ -1,0 +1,10 @@
+PCODE:project                                    , Decode          , project=1 source=55a06694bb96ecc422a7a6c731053b1ef5a35b5f5bac78752ca60b729cf7441f
+PCODE:ThisWorkbook                              , Decode          , compiled_size=813, body_size=14, lines=1, instructions=1
+PCODE:Sheet1                                    , Decode          , compiled_size=813, body_size=14, lines=1, instructions=1
+PCODE:Module1                                   , Decode          , compiled_size=1601, body_size=118, lines=7, instructions=17
+PCODE:Module1:Auto_Open:0                       , Decompiled      , Function Auto_Open
+PCODE:Module1:Auto_Open:1                       , Declaration     , a New
+PCODE:Module1:Auto_Open:2                       , Decompiled      , a.Language = ActiveWorkbook.BuiltinDocumentProperties("Subject").Value
+PCODE:Module1:Auto_Open:3                       , Decompiled      , a.AddCode((ActiveWorkbook.BuiltinDocumentProperties("Comments").Value))
+PCODE:Module1:Auto_Open:4                       , Decompiled      , End Function
+PCODE:Module1:Auto_Open:3                        , PartialEvaluation , a.AddCode((ActiveWorkbook.BuiltinDocumentProperties("Comments").Value))

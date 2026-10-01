@@ -1,0 +1,184 @@
+file:
+  name: 35733630b962758efb6fa9665592bac54f3e7af215655291781b0222fbabec22
+  sha256: 35733630b962758efb6fa9665592bac54f3e7af215655291781b0222fbabec22
+  size: 46221
+  container: ooxml_zip
+  format: xlsm
+  office_family: excel
+  metadata:
+    author: TNTITALY
+    application: Microsoft Excel
+    created: 2022-04-28T08:45:14Z
+    modified: 2022-04-28T08:45:21Z
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 54202080ab0072ec9a9c2aee385113b2b3620120d73a848a7eb4d964eb6f029a
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 19367eb75f598615b2851ad1c155324f7c077dc8a6f578f67b8aac38b7765627
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 900e1e4e52d463d510e4d3cdf7f8238b878eab014266dd7dce452effc1dc2de1
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: 152a228d6da956fa315b3415bc61ec9ec62f4aae1e1fabf0fdefc635b72e7579
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/drawing1.xml.rels
+    sha256: 15a140b2ab9e3d49a7b49f824413744cc4959bc34c427cf50f7d6016697293c0
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/drawing1.xml
+    sha256: 48cc7b9e0434181b5d6a0140ba40d9b63ed957a5154601c3b1b341ec799f0977
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image1.png
+  - path: xl/media/image1.png
+    sha256: 9db3e3f6e2ef2679e32e449961de5db70673d211c781538b30abaffadb691b11
+    content_type: image/png
+    part_kind: image
+  - path: xl/printerSettings/printerSettings1.bin
+    sha256: f631996bce3e8e9b921ee84b1a5bbf8300af10943771fe8b799d20b66ffd27e4
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.printerSettings
+    part_kind: printer_settings
+  - path: xl/sharedStrings.xml
+    sha256: 9ecac08dcdbca4aa2036c90cf18f1eed4766b1b0c1e06387fb0ce7de6525eb31
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+    part_kind: shared_strings
+  - path: xl/styles.xml
+    sha256: f1314677b5400efd20e80bef32a2c419d2d7b2908c0688976d3c5cec9ec3590e
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: 58a685b688cc26f5459963d630666fed7533bef03a10c37486300b0a97d13bdd
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/vbaProject.bin
+    sha256: 753b2f3014c087fd0a71596323c36fc6c3d86f4bd2e0675a677c708ec2234162
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+  - path: xl/workbook.xml
+    sha256: a15a9e57c3ff077e0a5160b99e71d262299ee789676aff32ef091c65d81b2e21
+    content_type: application/vnd.ms-excel.sheet.macroEnabled.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+    - id: rId2
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId3
+      type: styles
+      target: xl/styles.xml
+    - id: rId4
+      type: sharedStrings
+      target: xl/sharedStrings.xml
+    - id: rId5
+      type: vbaProject
+      target: xl/vbaProject.bin
+  - path: xl/worksheets/_rels/sheet1.xml.rels
+    sha256: 046f319d2b01bf9529da901ae33cb1cf8c7c7d06395167875fa0c4add6bf34c3
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/sheet1.xml
+    sha256: 406267cb59c62f542b586aa09facd7023396ffe7da2b9c74ce37cfcd863e39ab
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+    relationships:
+    - id: rId1
+      type: printerSettings
+      target: xl/printerSettings/printerSettings1.bin
+    - id: rId2
+      type: drawing
+      target: xl/drawings/drawing1.xml
+  vba_projects:
+  - source: xl/vbaProject.bin
+    source_sha256: 753b2f3014c087fd0a71596323c36fc6c3d86f4bd2e0675a677c708ec2234162
+    codepage: 1252
+    name: VBAProject
+    id: '{00000000-0000-0000-0000-000000000000}'
+    protected: true
+    protection:
+      cmg_len: 24
+      dpb_len: 74
+      gc_len: 20
+    entries:
+    - kind: document
+      name: Questa_cartella_di_lavoro
+      raw_value: Questa_cartella_di_lavoro/&H00000000
+    - kind: document
+      name: Foglio1
+      raw_value: Foglio1/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\System32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\System32\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    modules:
+    - name: Questa_cartella_di_lavoro
+      kind: document_or_class
+      stream: Questa_cartella_di_lavoro
+      sha256: 3e9d774d2c143d2525f5254c434318807dfbd9ec9d76c0fcf7f2dc46c8d7e805
+      stream_size: 1014
+      stream_sha256: ea0ab79beba923ea0635f59ce2bca98bfc7e7cc39fb5bdf43422892fd11045b8
+      source_offset: 819
+      pcode:
+        compiled_sha256: f45ac73472a71b1c2bd83818dff0ee286ac82e75c36487a5b21f27e099eee671
+        version: 181
+        vba_version: 7
+        is_64bit: true
+        line_count: 0
+        line_table_offset: 789
+        pcode_start: 805
+    - name: Foglio1
+      kind: document_or_class
+      stream: Foglio1
+      sha256: 0745aea8543207f7cc23a13d3b7be93613c516ad6ebdc92a7f6cc86c8711cb6c
+      stream_size: 20088
+      stream_sha256: e9b9786ddeead376119b2ea947b002c29766dce77fe19cb59e6b8ddacddced2d
+      source_offset: 15676
+      pcode:
+        compiled_sha256: 60dc00df91a85502895c3dc25348058ecc3229692618838029fbbd3d53664c2b
+        version: 181
+        vba_version: 7
+        is_64bit: true
+        line_count: 256
+        line_table_offset: 7502
+        pcode_start: 10590

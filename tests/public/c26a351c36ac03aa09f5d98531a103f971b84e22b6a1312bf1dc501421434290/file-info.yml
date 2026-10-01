@@ -1,0 +1,143 @@
+file:
+  name: c26a351c36ac03aa09f5d98531a103f971b84e22b6a1312bf1dc501421434290
+  sha256: c26a351c36ac03aa09f5d98531a103f971b84e22b6a1312bf1dc501421434290
+  size: 1834496
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1251
+    title: Important Changes to Form 10-K
+    author: Alberto Ornaghi
+    last_saved_by: Windows User
+    application: Microsoft Office Word
+    created: 21.02.2017 17:47:00 UTC
+    modified: 21.02.2017 18:54:00 UTC
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 28
+    first_directory_sector: 17
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 9
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 1795206
+      sha256: d1490cb3bab23572aad3d55735df1a6bf76b349498250ba155f9be749397a9e0
+    - path: /1Table
+      type: stream
+      size: 7402
+      sha256: e2711e090fbc4e02dbcf205d3c83b8d5194b1251294c24ad87b83e8cf1ebf9fe
+      embedded_documents:
+      - offset: 2124
+        sha256: d79cb381057295ce60ad6320d095d115e1b64d8a4776263ce4f525327fbcb86c
+        size: 3134
+        file:
+          sha256: d79cb381057295ce60ad6320d095d115e1b64d8a4776263ce4f525327fbcb86c
+          size: 3134
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: 95e9db2278364c40d924d624dc9865105d277c22ddee7b3f459b069338b8c56a
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: f70fe384c672865fff4bb8ab60d73098bc751e8f2aa915b8aff2e2085648b428
+    - path: /ObjectPool
+      type: storage
+    - path: /ObjectPool/_1549162656
+      type: storage
+    - path: "/ObjectPool/_1549162656/\x01CompObj"
+      type: stream
+      size: 76
+      sha256: d577d58b8f8ce1931079a4317f443fab52d260270896208ecee22cd16dfcd6ff
+    - path: "/ObjectPool/_1549162656/\x03ObjInfo"
+      type: stream
+      size: 6
+      sha256: 95b696148e88b97cc95d8bec1177cba7c0e599817a6f328b40ed673ed2754b98
+    - path: "/ObjectPool/_1549162656/\x01Ole10Native"
+      type: stream
+      size: 8353
+      sha256: 6b823ecc156eea97081a63e37889e2b84a69e4659addba782f4ff424c5c1a8e4
+    - path: /WordDocument
+      type: stream
+      size: 4096
+      sha256: 30a39db641ca9050ca70ddf4d1395bf4295e4ebf89f81195f4ac037f6220065a
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 456
+      sha256: 06a98b905be242beb51547f7888107f0bceffd8b97a4617aa1ef2282175f68fc
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 312
+      sha256: 14a0614b9a09bce40a3dd1ea60d8b76cf2fb32864956d30f2f40206cc888fc6c
+    package:
+      stream: "/ObjectPool/_1549162656/\x01Ole10Native"
+      native_data_size: 8349
+      filename: page1.vbs
+      source_path: X:\work\2017\SCAM\sec_mega\page1.vbs
+      temp_path: C:\Users\ADMINI~1\AppData\Local\Temp\2\page1.vbs
+      sha256: 1b3db6faffc74b0f14d9cbac8c397f4437b1b1f22f664f788d5ba351822cc15c
+      size: 8041
+    ole_objects:
+    - storage: /ObjectPool/_1549162656
+      clsid: 0003000C-0000-0000-C000-000000000046
+      clsid_info:
+        name: OLE Package Object
+        references:
+        - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+        notes:
+        - may contain and run an embedded file
+      native_streams:
+      - stream: "/ObjectPool/_1549162656/\x01Ole10Native"
+        size: 8353
+        sha256: 6b823ecc156eea97081a63e37889e2b84a69e4659addba782f4ff424c5c1a8e4
+        package:
+          stream: "/ObjectPool/_1549162656/\x01Ole10Native"
+          native_data_size: 8349
+          filename: page1.vbs
+          source_path: X:\work\2017\SCAM\sec_mega\page1.vbs
+          temp_path: C:\Users\ADMINI~1\AppData\Local\Temp\2\page1.vbs
+          sha256: 1b3db6faffc74b0f14d9cbac8c397f4437b1b1f22f664f788d5ba351822cc15c
+          size: 8041

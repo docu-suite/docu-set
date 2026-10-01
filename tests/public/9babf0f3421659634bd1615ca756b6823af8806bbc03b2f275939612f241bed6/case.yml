@@ -1,0 +1,7 @@
+sha256: "9babf0f3421659634bd1615ca756b6823af8806bbc03b2f275939612f241bed6"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/autostart-encrypt-standardpassword.xlsb"
+passwords:
+  9babf0f3421659634bd1615ca756b6823af8806bbc03b2f275939612f241bed6: "VelvetSweatshop"
+description: "Encrypted XLSB package using the transparent Excel password; covers OOXML wrapper decryption and VBA autostart extraction."

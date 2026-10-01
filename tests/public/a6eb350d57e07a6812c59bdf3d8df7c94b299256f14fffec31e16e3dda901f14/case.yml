@@ -1,0 +1,7 @@
+sha256: "a6eb350d57e07a6812c59bdf3d8df7c94b299256f14fffec31e16e3dda901f14"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/56"
+passwords:
+  a6eb350d57e07a6812c59bdf3d8df7c94b299256f14fffec31e16e3dda901f14: "agenzia"
+description: "Password-protected BIFF sample for non-standard BoundSheet bytes, column conversion past Z, User(cell) subroutine calls, and SET.NAME destination references."

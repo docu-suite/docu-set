@@ -1,0 +1,205 @@
+file:
+  name: 02bf5fdb11eee6ede01cc061206fe98f60a6b5c90ffead31e8f0a87ccfa414ef
+  sha256: 02bf5fdb11eee6ede01cc061206fe98f60a6b5c90ffead31e8f0a87ccfa414ef
+  size: 797872
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 3
+    objdata_groups: 3
+    objects:
+    - id: 0
+      index: 00003B89h
+      sha256: 7d17c47e34db159ea08c6f48034f3422c239f5a989f30b32c6b11fa77b961af4
+      size: 357634
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 357594
+        data_sha256: 54a95978411cac227d649d03b4194b1310697b859e8065ae81c09fd70078ea73
+        package:
+          filename: setup.bin
+          source_path: C:\setup.bin
+          temp_path: C:\Users\John\AppData\Local\Temp\setup.bin
+          sha256: d5c38ea22a4caad56490c6fae7605117dcbea771caef55a4d8072640be1727c5
+          size: 357376
+    - id: 1
+      index: 000B9234h
+      sha256: da4c6ed0567628c85fec958ceb97aab189387ce47b65c5668b4a25c2da10e9d3
+      size: 3627
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Equation.3
+        class_clsid: 0002CE02-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        data_size: 3584
+        data_sha256: b1bf44d97c628ab30acc0f75b07dd991c88fe8fdfedab58bdc4cf9122049cf18
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0002CE02-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        stream_count: 4
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+        - path: "/\x01CompObj"
+          type: stream
+          size: 102
+          sha256: 5263a92fb446185787c179263934f9bb37e4205c4b8067d3c147620916aea7a0
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: c76d13c663d06a97039cc7f187cdd40ef626e4dd7c9e2b10f0ee104e9473c515
+        - path: /Equation Native
+          type: stream
+          size: 557
+          sha256: 1563ea31b7787a826a842dabe43ad15bc467146c40f5d3659c37c9a628db5ad0
+      file:
+        sha256: b1bf44d97c628ab30acc0f75b07dd991c88fe8fdfedab58bdc4cf9122049cf18
+        size: 3584
+        container: cfb
+        format: unknown
+        office_family: unknown
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 0002CE02-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Equation 3.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+          stream_count: 4
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+          - path: "/\x01CompObj"
+            type: stream
+            size: 102
+            sha256: 5263a92fb446185787c179263934f9bb37e4205c4b8067d3c147620916aea7a0
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: c76d13c663d06a97039cc7f187cdd40ef626e4dd7c9e2b10f0ee104e9473c515
+          - path: /Equation Native
+            type: stream
+            size: 557
+            sha256: 1563ea31b7787a826a842dabe43ad15bc467146c40f5d3659c37c9a628db5ad0
+    - id: 2
+      index: 000BB7CDh
+      sha256: 9542279b2408f99c65bb28c670e8c06335c92baaaa058e71e94524634c6ef0a4
+      size: 3627
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Equation.3
+        class_clsid: 0002CE02-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        data_size: 3584
+        data_sha256: f6ae139505f81df05029bbbad5286220bdacc777e5eb96639e2cdab98e30a54c
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0002CE02-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        stream_count: 4
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+        - path: "/\x01CompObj"
+          type: stream
+          size: 102
+          sha256: 5263a92fb446185787c179263934f9bb37e4205c4b8067d3c147620916aea7a0
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: c76d13c663d06a97039cc7f187cdd40ef626e4dd7c9e2b10f0ee104e9473c515
+        - path: /Equation Native
+          type: stream
+          size: 557
+          sha256: dcb10f4fb3345ba43e3cbfa47fbc2ee5fc660564cb691c997b50a37349848566
+      file:
+        sha256: f6ae139505f81df05029bbbad5286220bdacc777e5eb96639e2cdab98e30a54c
+        size: 3584
+        container: cfb
+        format: unknown
+        office_family: unknown
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 0002CE02-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Equation 3.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+          stream_count: 4
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+          - path: "/\x01CompObj"
+            type: stream
+            size: 102
+            sha256: 5263a92fb446185787c179263934f9bb37e4205c4b8067d3c147620916aea7a0
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: c76d13c663d06a97039cc7f187cdd40ef626e4dd7c9e2b10f0ee104e9473c515
+          - path: /Equation Native
+            type: stream
+            size: 557
+            sha256: dcb10f4fb3345ba43e3cbfa47fbc2ee5fc660564cb691c997b50a37349848566

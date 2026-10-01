@@ -1,0 +1,7 @@
+sha256: "e4311174a7942c5b4372488a036bddd494bee025c46bbab67f6ee2cf93985133"
+format: "lnk"
+references:
+  - "https://www.rapid7.com/db/modules/exploit/windows/browser/ms10_046_shortcut_icon_dllloader/"
+  - "https://www.exploit-db.com/exploits/16574"
+  - "https://vulners.com/metasploit/MSF:EXPLOIT-WINDOWS-FILEFORMAT-MS15_020_SHORTCUT_ICON_DLLLOADER-"
+description: "Generated CVE-2010-2568/CVE-2015-0096 Windows Shell Link sample based on the public shortcut icon-loading primitive, with IconLocation pointing to a remote DLL over UNC."

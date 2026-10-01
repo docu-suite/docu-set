@@ -1,0 +1,18 @@
+file:
+  name: 15f08453e56b1685db8ab3376e70c46684824918dc15c20eb3e2cbb692478249
+  sha256: 15f08453e56b1685db8ab3376e70c46684824918dc15c20eb3e2cbb692478249
+  size: 262
+  container: text
+  format: internet_shortcut
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2025-33053
+    location: internet-shortcut
+    evidence:
+    - Internet Shortcut launches iediagcmd.exe with a remote WebDAV working directory
+    - 'url target: C:\Program Files\Internet Explorer\iediagcmd.exe'
+    - 'working directory: \\summerartcamp.net@ssl@443/DavWWWRoot\OSYxaOjr'

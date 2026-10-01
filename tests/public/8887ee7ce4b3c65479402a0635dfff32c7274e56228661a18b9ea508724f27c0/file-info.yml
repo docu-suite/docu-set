@@ -1,0 +1,73 @@
+file:
+  name: 8887ee7ce4b3c65479402a0635dfff32c7274e56228661a18b9ea508724f27c0
+  sha256: 8887ee7ce4b3c65479402a0635dfff32c7274e56228661a18b9ea508724f27c0
+  size: 24576
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1252
+    title: This is a dde test file
+    author: user
+    last_saved_by: user
+    application: Microsoft Office Word
+    created: 20.10.2017 08:37:00 UTC
+    modified: 25.10.2017 09:19:00 UTC
+  features:
+    dde_indicators: true
+  inherited_features:
+    dde_indicators: true
+  dde:
+  - format: cfb
+    location: /WordDocument#field@49
+    kind: field
+    expression: DDEAUTO c:\\windows\\system32\\cmd.exe "/k calc.exe"
+    application: c:\\windows\\system32\\cmd.exe
+    topic: /k calc.exe
+    auto: true
+  - format: cfb
+    location: /WordDocument#field@165
+    kind: field
+    expression: DDE c:\\windows\\system32\\cmd.exe "/k calc.exe"
+    application: c:\\windows\\system32\\cmd.exe
+    topic: /k calc.exe
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 43
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 6
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7
+    - path: /1Table
+      type: stream
+      size: 4096
+      sha256: f12e44cc14e89403528a1e46e6a8dabed7bf6b4a8cdc9c4cb1c56c2aa5c90f8f
+    - path: "/\x01CompObj"
+      type: stream
+      size: 113
+      sha256: f61364e4d759683048678b9958bdab6dc12bb020a82579359273e4fbe257a9b4
+    - path: /WordDocument
+      type: stream
+      size: 4654
+      sha256: 153192fd0cbc0278e08dc1dbcad9d5a9f38ad2aa87c49e86f11a2751828523a8
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 70d7409840f7b29d890331eab1e6681b1bbfe4509a557f25b481b88231565b04
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 5ffe8d7837e178f82c0d2e0f2d8c2e444b44e12fadb159db40f7cd4a2487350b

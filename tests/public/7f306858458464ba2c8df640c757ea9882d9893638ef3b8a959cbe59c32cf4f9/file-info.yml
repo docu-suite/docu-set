@@ -1,0 +1,144 @@
+file:
+  name: 7f306858458464ba2c8df640c757ea9882d9893638ef3b8a959cbe59c32cf4f9
+  sha256: 7f306858458464ba2c8df640c757ea9882d9893638ef3b8a959cbe59c32cf4f9
+  size: 217934
+  container: ooxml_zip
+  format: xps
+  office_family: unknown
+  metadata:
+    title: Präsentation
+    author: schulung
+    created: 2016-03-11T13:42:15Z
+    modified: 2016-03-11T13:42:15Z
+  relationships:
+  - id: rId1
+    type: fixedrepresentation
+    role: xps_resource
+    target: FixedDocSeq.fdseq
+  - id: rId2
+    type: thumbnail
+    target: docProps/thumbnail.jpeg
+  - id: rId3
+    type: core-properties
+    target: docProps/core.xml
+  struct:
+  - path: Documents/1/FixedDoc.fdoc
+    sha256: 040a89b94cd619c241a50a39b2a71467e5ec5e47b9aeec712aa95e843837e625
+    content_type: application/vnd.ms-package.xps-fixeddocument+xml
+    part_kind: xps
+    relationships:
+    - id: rId1
+      type: documentstructure
+      role: xps_resource
+      target: Documents/1/Structure/DocStructure.struct
+  - path: Documents/1/Pages/1.fpage
+    sha256: c4f4dc7650c8ea6459f9d7ed0b716dd4ee935a15c6dfe12205b9fa453c6af901
+    content_type: application/vnd.ms-package.xps-fixedpage+xml
+    part_kind: xps
+    relationships:
+    - id: rId1
+      type: required-resource
+      role: xps_resource
+      target: Resources/48230029-18BE-6784-E14A-6C3DD62CAE72.odttf
+    - id: rId2
+      type: storyfragments
+      role: xps_resource
+      target: Documents/1/Structure/Fragments/1.frag
+  - path: Documents/1/Pages/2.fpage
+    sha256: 899f1953a8c3833c5f5b88058473150a89bf4906a6e6b331b9fdde9c75c70fd1
+    content_type: application/vnd.ms-package.xps-fixedpage+xml
+    part_kind: xps
+    relationships:
+    - id: rId1
+      type: required-resource
+      role: xps_resource
+      target: Resources/48230029-18BE-6784-E14A-6C3DD62CAE72.odttf
+    - id: rId2
+      type: required-resource
+      role: xps_resource
+      target: Resources/5F906952-1649-6DF1-F15A-BB41E926EB01.odttf
+    - id: rId3
+      type: storyfragments
+      role: xps_resource
+      target: Documents/1/Structure/Fragments/2.frag
+  - path: Documents/1/Pages/3.fpage
+    sha256: ac62e67f386ccf763073b0d705d10ace61d8a91bf2a17bca90a059034436427b
+    content_type: application/vnd.ms-package.xps-fixedpage+xml
+    part_kind: xps
+    relationships:
+    - id: rId1
+      type: required-resource
+      role: xps_resource
+      target: Resources/2EA60BB3-12DB-153C-877E-0C393E0F9900.odttf
+    - id: rId2
+      type: required-resource
+      role: xps_resource
+      target: Resources/48230029-18BE-6784-E14A-6C3DD62CAE72.odttf
+    - id: rId3
+      type: storyfragments
+      role: xps_resource
+      target: Documents/1/Structure/Fragments/3.frag
+  - path: Documents/1/Pages/_rels/1.fpage.rels
+    sha256: e3970dcc0e74ecc8c79a6426562661a1dae4274f7a37c7059f67f2273446f7ee
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: Documents/1/Pages/_rels/2.fpage.rels
+    sha256: a6a629651a1d7c6d72f3cda582435b016b8e941165bf5e184faf44bd1d89e3bf
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: Documents/1/Pages/_rels/3.fpage.rels
+    sha256: b1a772a233c724fc4ab09873bc965496c701d697d764608971c769e7438bf586
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: Documents/1/Structure/DocStructure.struct
+    sha256: c01607915d27065519e5859a0e596cb1bbc3c8a3c1ece1fc14550334bbed5304
+    content_type: application/vnd.ms-package.xps-documentstructure+xml
+    part_kind: xps
+  - path: Documents/1/Structure/Fragments/1.frag
+    sha256: c292851b9719baff413630c639aac22542ea88673598d749258a084dc0d4b1e5
+    content_type: application/vnd.ms-package.xps-storyfragments+xml
+    part_kind: xps
+  - path: Documents/1/Structure/Fragments/2.frag
+    sha256: 0cecdfe97ff79252c37835d46e340354f4d14038d7353551e3ecbf98a9a9ae5a
+    content_type: application/vnd.ms-package.xps-storyfragments+xml
+    part_kind: xps
+  - path: Documents/1/Structure/Fragments/3.frag
+    sha256: 6b6f1f8bbbbcdf05013c1c36a1eb686c8b3785f7e3329e01e9c3c4b3e676691f
+    content_type: application/vnd.ms-package.xps-storyfragments+xml
+    part_kind: xps
+  - path: Documents/1/_rels/FixedDoc.fdoc.rels
+    sha256: fc5e71a6e386da42b856a7010768344d5ef078a2c146eb224a9cc59fdaeb45ef
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: FixedDocSeq.fdseq
+    sha256: 2cb2aaa3b03cec7c1d40b2296f1ef29ffb17f6cadf27a28c1047fd45d08393fc
+    content_type: application/vnd.ms-package.xps-fixeddocumentsequence+xml
+    part_kind: xps
+  - path: Resources/2EA60BB3-12DB-153C-877E-0C393E0F9900.odttf
+    sha256: 8bf7ad83f6b702acf4c99d161edfd0a12d48f3139cda5f570a81365c4579e79b
+    content_type: application/vnd.ms-package.obfuscated-opentype
+    part_kind: xps
+  - path: Resources/48230029-18BE-6784-E14A-6C3DD62CAE72.odttf
+    sha256: 84c7d1d8f7d10106241364f41080e4fc35e3289164ea4ce12c437e8ea04925f9
+    content_type: application/vnd.ms-package.obfuscated-opentype
+    part_kind: xps
+  - path: Resources/5F906952-1649-6DF1-F15A-BB41E926EB01.odttf
+    sha256: 69a311fa640da4b47a03f559de438f1ae62d1807b841600f0329a35335c20d52
+    content_type: application/vnd.ms-package.obfuscated-opentype
+    part_kind: xps
+  - path: '[Content_Types].xml'
+    sha256: 3dadcddf0f2ffb8df1e43cc1ee86c1d8d2ad96a8d1f802f894584add7c8bb012
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 101b7fc6bca17959848bbb87f3327a94e6ad34f973711ae545ab741176197013
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/core.xml
+    sha256: 8bb9f9eebc9c6a8987bb0ef305fe670939cde7266754729919f8c606ff2ef4d6
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: docProps/thumbnail.jpeg
+    sha256: 668eb031de51a23c30e665d375e7b196a92a47215f631a370ed104c574c5e50e
+    content_type: image/jpeg
+    part_kind: image

@@ -1,0 +1,5 @@
+sha256: "f54c760aee14a3a904af230dabe3c69e7c9c0e7040d9594a393c054587c21505"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/52"
+description: "Unexpected token regression for a malformed empty-call pattern like '())'."

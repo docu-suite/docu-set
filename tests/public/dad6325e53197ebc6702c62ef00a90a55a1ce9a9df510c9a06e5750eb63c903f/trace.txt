@@ -1,0 +1,145 @@
+DOC:document                                     , Load              , opened unknown; container: CFB compound file
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , EmulationFlow     , VBA P-code flow: callgraph; entrypoints: Application::InitCooridorApp, ReportForm_CorridorSlopeStake::AddButton_Click, ReportForm_CorridorSlopeStake::CancelButton_Click, ReportForm_CorridorSlopeStake::Combo_Align_Change, ReportForm_CorridorSlopeStake::Combo_Corridor_Change, ReportForm_CorridorSlopeStake::Combo_LineGroup_Change, ReportForm_CorridorSlopeStake::Frame3_Exit, ReportForm_CorridorSlopeStake::UserForm_Initialize, ReportWriter::AppendReport, ReportWriter::WriteReportFooter, ReportWriter::WriteReportHeader, ThisDrawing::corridorSlopeStake_RunReport
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; running callgraph-inferred entrypoints: Application::InitCooridorApp, ReportForm_CorridorSlopeStake::AddButton_Click, ReportForm_CorridorSlopeStake::CancelButton_Click, ReportForm_CorridorSlopeStake::Combo_Align_Change, ReportForm_CorridorSlopeStake::Combo_Corridor_Change, ReportForm_CorridorSlopeStake::Combo_LineGroup_Change, ReportForm_CorridorSlopeStake::Frame3_Exit, ReportForm_CorridorSlopeStake::UserForm_Initialize, ReportWriter::AppendReport, ReportWriter::WriteReportFooter, ReportWriter::WriteReportHeader, ThisDrawing::corridorSlopeStake_RunReport
+VBA-PCode:Application:42::InitCooridorApp        , PartialEvaluation , oApp.GetInterfaceObject(sRoadwayAppName)
+VBA-PCode:Application:44::InitCooridorApp        , HostAction        , MsgBox((("Error creating " & sRoadwayAppName) & ", exit."))
+VBA-PCode:ReportForm_CorridorSlopeStake:93::AddButton_Click , CallEvaluation    , FindSampleLineGroupInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_LineGroup.SelText)
+VBA-PCode:ReportForm_CorridorSlopeStake:633::FindSampleLineGroupInfo , PartialEvaluation , g_Corridors.item(sCorridor)
+VBA-PCode:ReportForm_CorridorSlopeStake:634::FindSampleLineGroupInfo , PartialEvaluation , oCorridorInfo.mBaselines.item(sAlignment)
+VBA-PCode:ReportForm_CorridorSlopeStake:635::FindSampleLineGroupInfo , PartialEvaluation , oBaselineInfo.mSampleLineGroups.item(sSampleLineGroupName)
+VBA-PCode:ReportForm_CorridorSlopeStake:98::AddButton_Click , CallEvaluation    , FindLinkCodesInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_Link.SelText)
+VBA-PCode:ReportForm_CorridorSlopeStake:647::FindLinkCodesInfo , PartialEvaluation , g_Corridors.item(sCorridor)
+VBA-PCode:ReportForm_CorridorSlopeStake:648::FindLinkCodesInfo , PartialEvaluation , oCorridorInfo.mBaselines.item(sAlignment)
+VBA-PCode:ReportForm_CorridorSlopeStake:649::FindLinkCodesInfo , PartialEvaluation , oBaselineInfo.mLinkCodesGroups.item(sCodeName)
+VBA-PCode:ReportForm_CorridorSlopeStake:104::AddButton_Click , CallEvaluation    , StartStationOfSampleLineGroup(oSampleLineGroup, dStartStation, dEndStation)
+VBA-PCode:ReportForm_CorridorSlopeStake:546::StartStationOfSampleLineGroup , PartialEvaluation , oSampleLineGroup.SampleLines(0)
+VBA-PCode:ReportForm_CorridorSlopeStake:106::AddButton_Click , PartialEvaluation , ListView.ListItems.Add(<omitted>, <omitted>, Combo_Corridor.SelText)
+VBA-PCode:ReportForm_CorridorSlopeStake:114::AddButton_Click , HostAction        , MsgBox("The component has already been to be reported.")
+VBA-PCode:ReportForm_CorridorSlopeStake:346::CancelButton_Click , HostAction        , Unload(Me)
+VBA-PCode:ReportForm_CorridorSlopeStake:146::Combo_Align_Change , PartialEvaluation , g_Corridors.item(Combo_Corridor.SelText)
+VBA-PCode:ReportForm_CorridorSlopeStake:147::Combo_Align_Change , PartialEvaluation , oCorridorInfo.mBaselines.item(Combo_Align.SelText)
+VBA-PCode:ReportForm_CorridorSlopeStake:149::Combo_Align_Change , PartialEvaluation , Combo_LineGroup.Clear
+VBA-PCode:ReportForm_CorridorSlopeStake:151::Combo_Align_Change , PartialEvaluation , Combo_LineGroup.AddItem(sSampleLineGroupName)
+VBA-PCode:ReportForm_CorridorSlopeStake:154::Combo_Align_Change , PartialEvaluation , Combo_Link.Clear
+VBA-PCode:ReportForm_CorridorSlopeStake:156::Combo_Align_Change , PartialEvaluation , Combo_Link.AddItem(sLinkCodeName)
+VBA-PCode:ReportForm_CorridorSlopeStake:163::Combo_Align_Change , HostAction        , MsgBox("No Sample Line Group available in select alignment.")
+VBA-PCode:ReportForm_CorridorSlopeStake:170::Combo_Align_Change , HostAction        , MsgBox("No Link available in select alignment.")
+VBA-PCode:ReportForm_CorridorSlopeStake:182::Combo_Corridor_Change , PartialEvaluation , g_Corridors.item(Combo_Corridor.SelText)
+VBA-PCode:ReportForm_CorridorSlopeStake:183::Combo_Corridor_Change , PartialEvaluation , Combo_Align.Clear
+VBA-PCode:ReportForm_CorridorSlopeStake:185::Combo_Corridor_Change , PartialEvaluation , Combo_Align.AddItem(sAlignmentName)
+VBA-PCode:ReportForm_CorridorSlopeStake:192::Combo_Corridor_Change , HostAction        , MsgBox("No Alignment available.")
+VBA-PCode:ReportForm_CorridorSlopeStake:124::Combo_LineGroup_Change , CallEvaluation    , FindSampleLineGroupInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_LineGroup.SelText)
+VBA-PCode:ReportForm_CorridorSlopeStake:633::FindSampleLineGroupInfo , PartialEvaluation , g_Corridors.item(sCorridor)
+VBA-PCode:ReportForm_CorridorSlopeStake:634::FindSampleLineGroupInfo , PartialEvaluation , oCorridorInfo.mBaselines.item(sAlignment)
+VBA-PCode:ReportForm_CorridorSlopeStake:635::FindSampleLineGroupInfo , PartialEvaluation , oBaselineInfo.mSampleLineGroups.item(sSampleLineGroupName)
+VBA-PCode:ReportForm_CorridorSlopeStake:127::Combo_LineGroup_Change , HostAction        , MsgBox("The Selected Sample Line Group has no Sample line.")
+VBA-PCode:ReportForm_CorridorSlopeStake:483::Frame3_Exit , CallEvaluation    , StartStaEdit_Exit(Cancel)
+VBA-PCode:ReportForm_CorridorSlopeStake:455::StartStaEdit_Exit , PartialEvaluation , Err.Clear
+VBA-PCode:ReportForm_CorridorSlopeStake:456::StartStaEdit_Exit , PartialEvaluation , GetRawStation(StartStaEdit.Value)
+VBA-PCode:ReportForm_CorridorSlopeStake:458::StartStaEdit_Exit , HostAction        , MsgBox("Please input right format for station.")
+VBA-PCode:ReportForm_CorridorSlopeStake:465::StartStaEdit_Exit , HostAction        , MsgBox("The StartStation Value is out of range")
+VBA-PCode:ReportForm_CorridorSlopeStake:485::Frame3_Exit , CallEvaluation    , EndStaEdit_Exit(Cancel)
+VBA-PCode:ReportForm_CorridorSlopeStake:407::EndStaEdit_Exit , PartialEvaluation , Err.Clear
+VBA-PCode:ReportForm_CorridorSlopeStake:408::EndStaEdit_Exit , PartialEvaluation , GetRawStation(EndStaEdit.Value)
+VBA-PCode:ReportForm_CorridorSlopeStake:410::EndStaEdit_Exit , HostAction        , MsgBox("Please input right format for station.")
+VBA-PCode:ReportForm_CorridorSlopeStake:417::EndStaEdit_Exit , HostAction        , MsgBox("The EndStation Value is out of range")
+VBA-PCode:ReportForm_CorridorSlopeStake:224::UserForm_Initialize , EnvEmulation      , Environ("temp") -> "C:\\Users\\Public\\Temp"
+VBA-PCode:ReportForm_CorridorSlopeStake:232::UserForm_Initialize , PartialEvaluation , g_Corridors.removeAll
+VBA-PCode:ReportForm_CorridorSlopeStake:238::UserForm_Initialize , FullEvaluation    , oCorridorInfo[CCorridor] -> new CCorridor
+VBA-PCode:ReportForm_CorridorSlopeStake:239::UserForm_Initialize , CallEvaluation    , BuildCorridorInfo(oCorridor, oCorridorInfo)
+VBA-PCode:ReportForm_CorridorSlopeStake:239::BuildCorridorInfo , FullEvaluation    , oCorridorInfo[CCorridor] -> new CCorridor
+VBA-PCode:ReportForm_CorridorSlopeStake:570::BuildCorridorInfo , PartialEvaluation , dicBaselines.removeAll
+VBA-PCode:ReportForm_CorridorSlopeStake:574::BuildCorridorInfo , FullEvaluation    , oBaselineInfo[CBaseline] -> new CBaseline
+VBA-PCode:ReportForm_CorridorSlopeStake:575::BuildCorridorInfo , CallEvaluation    , BuildBaselineInfo(oCorridor, oBaseline, oBaselineInfo)
+VBA-PCode:ReportForm_CorridorSlopeStake:575::BuildBaselineInfo , FullEvaluation    , oBaselineInfo[CBaseline] -> new CBaseline
+VBA-PCode:ReportForm_CorridorSlopeStake:589::BuildBaselineInfo , PartialEvaluation , dicSampleLineGroups.removeAll
+VBA-PCode:ReportForm_CorridorSlopeStake:595::BuildBaselineInfo , PartialEvaluation , dicLinkCodesGroups.removeAll
+VBA-PCode:ReportForm_CorridorSlopeStake:600::BuildBaselineInfo , FullEvaluation    , oSampleLineGroupInfo[CSampleLineGroup] -> new CSampleLineGroup
+VBA-PCode:ReportForm_CorridorSlopeStake:602::BuildBaselineInfo , PartialEvaluation , dicSampleLineGroups.Add(oSampleLineGroup.Name, oSampleLineGroupInfo)
+VBA-PCode:ReportForm_CorridorSlopeStake:613::BuildBaselineInfo , FullEvaluation    , iIndex -> 0
+VBA-PCode:ReportForm_CorridorSlopeStake:615::BuildBaselineInfo , PartialEvaluation , oRoadwayLink.RoadwayCodes.item(0)
+VBA-PCode:ReportForm_CorridorSlopeStake:617::BuildBaselineInfo , FullEvaluation    , oLinkCodesInfo[CLinkCodes] -> new CLinkCodes
+VBA-PCode:ReportForm_CorridorSlopeStake:619::BuildBaselineInfo , PartialEvaluation , dicLinkCodesGroups.Add(sCodeName, oLinkCodesInfo)
+VBA-PCode:ReportForm_CorridorSlopeStake:576::BuildCorridorInfo , PartialEvaluation , dicBaselines.Add(oBaseline.Alignment.Name, oBaselineInfo)
+VBA-PCode:ReportForm_CorridorSlopeStake:240::UserForm_Initialize , PartialEvaluation , g_Corridors.Add(oCorridor.Name, oCorridorInfo)
+VBA-PCode:ReportForm_CorridorSlopeStake:241::UserForm_Initialize , PartialEvaluation , Combo_Corridor.AddItem(oCorridor.Name)
+VBA-PCode:ReportForm_CorridorSlopeStake:260::UserForm_Initialize , CallEvaluation    , GetCaptions()
+VBA-PCode:ReportForm_CorridorSlopeStake:265::UserForm_Initialize , FullEvaluation    , nNameIndex -> 0
+VBA-PCode:ReportForm_CorridorSlopeStake:265::UserForm_Initialize , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 1, sCaptionArr(0, <omitted>), 100, lvwColumnLeft)
+VBA-PCode:ReportForm_CorridorSlopeStake:266::UserForm_Initialize , FullEvaluation    , nAlignmentIndex -> 1
+VBA-PCode:ReportForm_CorridorSlopeStake:266::UserForm_Initialize , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 2, sCaptionArr(1, <omitted>), 80, lvwColumnLeft)
+VBA-PCode:ReportForm_CorridorSlopeStake:267::UserForm_Initialize , FullEvaluation    , nSampleLineGroup -> 2
+VBA-PCode:ReportForm_CorridorSlopeStake:267::UserForm_Initialize , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 3, sCaptionArr(2, <omitted>), 100, lvwColumnLeft)
+VBA-PCode:ReportForm_CorridorSlopeStake:268::UserForm_Initialize , FullEvaluation    , nLinkCodes -> 3
+VBA-PCode:ReportForm_CorridorSlopeStake:268::UserForm_Initialize , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 4, sCaptionArr(3, <omitted>), 80, lvwColumnLeft)
+VBA-PCode:ReportForm_CorridorSlopeStake:269::UserForm_Initialize , FullEvaluation    , nStationStartIndex -> 4
+VBA-PCode:ReportForm_CorridorSlopeStake:269::UserForm_Initialize , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 5, sCaptionArr(4, <omitted>), 80, lvwColumnLeft)
+VBA-PCode:ReportForm_CorridorSlopeStake:270::UserForm_Initialize , FullEvaluation    , nStationEndIndex -> 5
+VBA-PCode:ReportForm_CorridorSlopeStake:270::UserForm_Initialize , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 6, sCaptionArr(5, <omitted>), 80, lvwColumnLeft)
+VBA-PCode:ReportForm_CorridorSlopeStake:276::UserForm_Initialize , HostAction        , MsgBox((("No corridors in " & ThisDrawing.Name) & " exist."))
+VBA-PCode:ReportWriter:100::AppendReport         , FullEvaluation    , fs -> CreateObject("Scripting.FileSystemObject")
+VBA-PCode:ReportWriter:102::AppendReport         , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].OpenTextFile(rptName, ForAppending)
+VBA-PCode:ReportWriter:104::AppendReport         , PartialEvaluation , oCorridor.Baselines(0)
+VBA-PCode:ReportWriter:111::AppendReport         , PartialEvaluation , oBaseAlignment.GetStationStringWithEquations(stationStart)
+VBA-PCode:ReportWriter:111::AppendReport         , PartialEvaluation , oBaseAlignment.GetStationStringWithEquations(stationEnd)
+VBA-PCode:ReportWriter:113::AppendReport         , HostAction        , ts[Scripting.TextStream].WriteLine((str))
+VBA-PCode:ReportWriter:117::AppendReport         , CallEvaluation    , ExtractData(oCorridor, oBaseline, oSampleLineGroup, stationStart, stationEnd, sCodeName)
+VBA-PCode:ReportWriter:120::AppendReport         , FullEvaluation    , i -> 0
+VBA-PCode:ReportWriter:121::AppendReport         , PartialEvaluation , Stations(0)
+VBA-PCode:ReportWriter:122::AppendReport         , CallEvaluation    , AppendSingleTable(oCorridor, curStation, ts)
+VBA-PCode:ReportWriter:122::AppendSingleTable    , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].OpenTextFile(rptName, ForAppending)
+VBA-PCode:ReportWriter:148::AppendSingleTable    , PartialEvaluation , g_oSlopeStakeData.item(dStation)
+VBA-PCode:ReportWriter:149::AppendSingleTable    , PartialEvaluation , arrDataBySta(nLeftIndex)
+VBA-PCode:ReportWriter:150::AppendSingleTable    , PartialEvaluation , arrDataBySta(nRightIndex)
+VBA-PCode:ReportWriter:151::AppendSingleTable    , PartialEvaluation , arrDataBySta(nLeftEndIndex)
+VBA-PCode:ReportWriter:152::AppendSingleTable    , PartialEvaluation , arrDataBySta(nRightEndIndex)
+VBA-PCode:ReportWriter:154::AppendSingleTable    , HostAction        , ts[Scripting.TextStream].WriteLine("<center>")
+VBA-PCode:ReportWriter:155::AppendSingleTable    , PartialEvaluation , oCorridor.Baselines(0)
+VBA-PCode:ReportWriter:156::AppendSingleTable    , PartialEvaluation , oCorridor.Baselines(0).Alignment.GetStationStringWithEquations(dStation)
+VBA-PCode:ReportWriter:156::AppendSingleTable    , PartialEvaluation , oCorridor.Baselines(0)
+VBA-PCode:ReportWriter:157::AppendSingleTable    , HostAction        , ts[Scripting.TextStream].WriteLine((str))
+VBA-PCode:ReportWriter:159::AppendSingleTable    , HostAction        , ts[Scripting.TextStream].WriteLine("</center>")
+VBA-PCode:ReportWriter:161::AppendSingleTable    , StringValue       , str -> "<br><table border=\'1\' width=\'100%\' id=\'table1\'>"
+VBA-PCode:ReportWriter:161::AppendSingleTable    , HostAction        , ts[Scripting.TextStream].WriteLine("<br><table border=\'1\' width=\'100%\' id=\'table1\'>")
+VBA-PCode:ReportWriter:167::AppendSingleTable    , FullEvaluation    , iRow -> 1
+VBA-PCode:ReportWriter:178::AppendSingleTable    , FullEvaluation    , iColum -> 1
+VBA-PCode:ReportWriter:186::AppendSingleTable    , FullEvaluation    , nCurColIndex -> 1
+VBA-PCode:ReportWriter:186::AppendSingleTable    , PartialEvaluation , cLeftDatas.Items(0)
+VBA-PCode:ReportWriter:192::AppendSingleTable    , PartialEvaluation , cRightDatas.Items(0)
+VBA-PCode:ReportWriter:198::AppendSingleTable    , CallEvaluation    , WriteOneTableRow(arrRowData, ts)
+VBA-PCode:ReportWriter:198::WriteOneTableRow     , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].OpenTextFile(rptName, ForAppending)
+VBA-PCode:ReportWriter:218::WriteOneTableRow     , PartialEvaluation , arrData(i)
+VBA-PCode:ReportWriter:222::WriteOneTableRow     , HostAction        , ts[Scripting.TextStream].WriteLine("<br><table border=\'1\' width=\'100%\' id=\'table1\'>")
+VBA-PCode:ReportWriter:202::AppendSingleTable    , CallEvaluation    , WriteOneTableRow(arrBlank, ts)
+VBA-PCode:ReportWriter:202::WriteOneTableRow     , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].OpenTextFile(rptName, ForAppending)
+VBA-PCode:ReportWriter:218::WriteOneTableRow     , PartialEvaluation , arrData(i)
+VBA-PCode:ReportWriter:222::WriteOneTableRow     , HostAction        , ts[Scripting.TextStream].WriteLine("<br><table border=\'1\' width=\'100%\' id=\'table1\'>")
+VBA-PCode:ReportWriter:206::AppendSingleTable    , HostAction        , ts[Scripting.TextStream].WriteLine("</Table>")
+VBA-PCode:ReportWriter:125::AppendReport         , HostAction        , ts[Scripting.TextStream].WriteLine("<HR/>")
+VBA-PCode:ReportWriter:126::AppendReport         , HostAction        , ts[Scripting.TextStream].Close
+VBA-PCode:ReportWriter:74::WriteReportFooter     , FullEvaluation    , fs -> CreateObject("Scripting.FileSystemObject")
+VBA-PCode:ReportWriter:76::WriteReportFooter     , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].OpenTextFile(rptName, ForAppending)
+VBA-PCode:ReportWriter:80::WriteReportFooter     , StringValue       , str -> "</Body></HTML>"
+VBA-PCode:ReportWriter:80::WriteReportFooter     , HostAction        , ts[Scripting.TextStream].WriteLine("</Body></HTML>")
+VBA-PCode:ReportWriter:81::WriteReportFooter     , HostAction        , ts[Scripting.TextStream].Close
+VBA-PCode:ReportWriter:35::WriteReportHeader     , FullEvaluation    , fs -> CreateObject("Scripting.FileSystemObject")
+VBA-PCode:ReportWriter:36::WriteReportHeader     , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].CreateTextFile(rptName, true)
+VBA-PCode:ReportWriter:40::WriteReportHeader     , StringValue       , str -> "<HTML title=\'Corridor Slope Stake Report\'><Body>"
+VBA-PCode:ReportWriter:40::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].WriteLine("<HTML title=\'Corridor Slope Stake Report\'><Body>")
+VBA-PCode:ReportWriter:41::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].WriteLine("<Body>")
+VBA-PCode:ReportWriter:42::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].WriteLine("<center>")
+VBA-PCode:ReportWriter:45::WriteReportHeader     , StringValue       , str -> "<H1>Corridor Slope Stake Report</H1>"
+VBA-PCode:ReportWriter:45::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].WriteLine("<H1>Corridor Slope Stake Report</H1>")
+VBA-PCode:ReportWriter:46::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].WriteLine("</center>")
+VBA-PCode:ReportWriter:51::WriteReportHeader     , PartialEvaluation , WriteUserSetting(ts)
+VBA-PCode:ReportWriter:54::WriteReportHeader     , PartialEvaluation , DateTime.Month(DateTime.Date)
+VBA-PCode:ReportWriter:54::WriteReportHeader     , PartialEvaluation , DateTime.Day(DateTime.Date)
+VBA-PCode:ReportWriter:54::WriteReportHeader     , PartialEvaluation , DateTime.Year(DateTime.Date)
+VBA-PCode:ReportWriter:55::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].WriteLine("<H1>Corridor Slope Stake Report</H1>")
+VBA-PCode:ReportWriter:57::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].WriteLine("<HR/>")
+VBA-PCode:ReportWriter:58::WriteReportHeader     , HostAction        , ts[Scripting.TextStream].Close
+VBA-PCode:ThisDrawing:35::corridorSlopeStake_RunReport , HostAction        , MsgBox("Error: Unable to initialize Civil 3D Object Model", vbOKOnly, "Civil 3D Reports")
+VBA-PCode:ThisDrawing:40::corridorSlopeStake_RunReport , PartialEvaluation , Err.Clear
+VBA-PCode:ThisDrawing:42::corridorSlopeStake_RunReport , FullEvaluation    , rptDlg[ReportForm_CorridorSlopeStake] -> new ReportForm_CorridorSlopeStake
+VBA-PCode:ThisDrawing:46::corridorSlopeStake_RunReport , PartialEvaluation , rptDlg[ReportForm_CorridorSlopeStake].Show

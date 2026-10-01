@@ -1,0 +1,253 @@
+file:
+  name: 68d232aa98730e131a35bedfb8c01f478372498439a135959cfbe295f40339e4
+  sha256: 68d232aa98730e131a35bedfb8c01f478372498439a135959cfbe295f40339e4
+  size: 41984
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1252
+    author: bill
+    last_saved_by: bill
+    application: Microsoft Office Word
+    created: 25.01.2020 10:53:00 UTC
+    modified: 25.01.2020 18:15:00 UTC
+  features:
+    vba_project: true
+    embedded_objects: true
+  inherited_features:
+    vba_project: true
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 17
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 23
+    storage_count: 5
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: b32728fd1292e6133e9b2239dc487a3ecf92b0a84c4c361e7d48899c95b3fcf2
+    - path: /1Table
+      type: stream
+      size: 7252
+      sha256: e8f9c8d0e2129da9cc70a34bcc84dcd9b39c2945404af8207962fb76a36fada3
+      embedded_documents:
+      - offset: 1862
+        sha256: 1e8ff8429def3f9438c18ea6741a760b8ccbe2f9b0387ed8e2504032a12b27e9
+        size: 3160
+        file:
+          sha256: 1e8ff8429def3f9438c18ea6741a760b8ccbe2f9b0387ed8e2504032a12b27e9
+          size: 3160
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: 938ef462261cb6bdbfc3255d222c3de5bda8632043244a14fb986871990b4e8b
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: /Macros
+      type: storage
+    - path: /Macros/VBA
+      type: storage
+    - path: /Macros/VBA/dir
+      type: stream
+      size: 835
+      sha256: 837e5dd2ac0046f64b4ea6b8064dfc259940560b2aff78dcaf8fe2ba47782541
+    - path: /Macros/VBA/__SRP_0
+      type: stream
+      size: 2213
+      sha256: cd4ce3d47534cf4b143ef00c8396e816903e53d6329fbed6a6193a63670e56ba
+    - path: /Macros/VBA/__SRP_1
+      type: stream
+      size: 270
+      sha256: 1c3c357447e3c3e3312c9bb453a900f1807b2753f5318c153da7ae161c33209e
+    - path: /Macros/VBA/__SRP_2
+      type: stream
+      size: 900
+      sha256: 7fabab638a76f0ea10a1fd2e0258c28c3067ee0bb9bb3ceb71edeb17be4bea6a
+    - path: /Macros/VBA/__SRP_3
+      type: stream
+      size: 178
+      sha256: 1471d86f4a8e8bb627fc1e29917e1867fa689b2c9b10a0a561dba031b86f8f58
+    - path: /Macros/VBA/__SRP_4
+      type: stream
+      size: 74
+      sha256: b400407e2e9cb70db4daecc33ba7003f7a8157a6dfdf52ef04c180344eda50a7
+    - path: /Macros/VBA/__SRP_5
+      type: stream
+      size: 68
+      sha256: e66dd58dcaf36b83e7ffe15a77c48324212654c14447f4bcc6c4959baba2489b
+    - path: /Macros/VBA/NewMacros
+      type: stream
+      size: 2131
+      sha256: 7a7e897138a445a4981219282e83d50f167ef1ef1b94fe7b65464104f7370c50
+    - path: /Macros/VBA/ThisDocument
+      type: stream
+      size: 3887
+      sha256: ebb249e2f090476acb8badf20e1a119860da9ba4d93c0af8796236ccb74c087b
+    - path: /Macros/VBA/_VBA_PROJECT
+      type: stream
+      size: 6928
+      sha256: e7c6b7dc2f4f31a810d7e2aac56d6b9f8364d5b93b07c67b7053e809b061072b
+    - path: /Macros/PROJECT
+      type: stream
+      size: 489
+      sha256: eec79105c12038cc9ede3505fc8769bb0eaaa23a4149564a2bb724f0429638f6
+    - path: /Macros/PROJECTwm
+      type: stream
+      size: 71
+      sha256: 059d1717b2c64a07f38292a4aae2a4139fb69a3699b2ca49a31f7a6de5e2e1dc
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: f70fe384c672865fff4bb8ab60d73098bc751e8f2aa915b8aff2e2085648b428
+    - path: /ObjectPool
+      type: storage
+    - path: /ObjectPool/_1641484980
+      type: storage
+    - path: "/ObjectPool/_1641484980/\x03PRINT"
+      type: stream
+      size: 238
+      sha256: 34351b53161b8dbc22023fc9d1ea9385c6484ac9b0c7a7c0f9c80ca1c49b56fd
+    - path: "/ObjectPool/_1641484980/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 5944e89509c14ac1ec2428a633a2dfecb06e77e6a79d12edf2c0d0ef4514f923
+    - path: "/ObjectPool/_1641484980/\x03ObjInfo"
+      type: stream
+      size: 6
+      sha256: 95d21a983e1c7a0b1bc45eeb220e3689309947592dbc0928d9b020d7706c9295
+    - path: "/ObjectPool/_1641484980/\x03OCXNAME"
+      type: stream
+      size: 90
+      sha256: 84c85a6197afe939ce2fd05045e5c1ff334c731649e16ce62e9d509b832f28f1
+    - path: /ObjectPool/_1641484980/contents
+      type: stream
+      size: 72
+      sha256: 3f85be404e89dff68d2f4fdf2f44a567e500e8b6fce417e359138dbac3e22562
+    - path: /WordDocument
+      type: stream
+      size: 4096
+      sha256: e2003ea44269e1dfd23b257994909a947349ea00376920709c09b3e585189b0c
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 412
+      sha256: ce66a754233a3ee5d024ee3c4ec0594191af973db90081e607849de4ef0534f1
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 280
+      sha256: 0dc2bf8cd89e325d108d16a8f8df8813379fc0fcccfcb7011d4d9ccefc59fd63
+  vba_projects:
+  - source: 68d232aa98730e131a35bedfb8c01f478372498439a135959cfbe295f40339e4
+    source_sha256: 68d232aa98730e131a35bedfb8c01f478372498439a135959cfbe295f40339e4
+    codepage: 0
+    name: Project
+    id: '{1A2051F2-5BC7-4252-9387-FF4AD8A00CE7}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 18
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: module
+      name: NewMacros
+      raw_value: NewMacros
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1611923636.4'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\WINDOWS\SysWOW64\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '2'
+      path: C:\WINDOWS\SysWOW64\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 706c3b8758638fbbccb9a3efbb5165375e2eed0c33317e93a479bb4610009e19
+      stream_size: 3887
+      stream_sha256: ebb249e2f090476acb8badf20e1a119860da9ba4d93c0af8796236ccb74c087b
+      source_offset: 3086
+      pcode:
+        compiled_sha256: d52015d4a2d948de35e48ca0af247957a666e4d1054799a5e27a39ef40afe44c
+        version: 175
+        vba_version: 7
+        line_count: 11
+        line_table_offset: 2452
+        pcode_start: 2600
+    - name: NewMacros
+      kind: procedural
+      stream: NewMacros
+      sha256: c9c5caae5eca7b7ff2f602c1df2ae933f09ab5c266c7da2fdf90c975afd2606d
+      stream_size: 2131
+      stream_sha256: 7a7e897138a445a4981219282e83d50f167ef1ef1b94fe7b65464104f7370c50
+      source_offset: 2040
+      pcode:
+        compiled_sha256: 90c35901844ee82b6c58e299e5b470a8e01c0cb66171792422e777d1a50b3e87
+        version: 175
+        vba_version: 7
+        line_count: 9
+        line_table_offset: 1774
+        pcode_start: 1898

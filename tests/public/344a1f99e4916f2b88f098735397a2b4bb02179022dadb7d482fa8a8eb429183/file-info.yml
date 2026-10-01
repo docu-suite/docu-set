@@ -1,0 +1,200 @@
+file:
+  name: 344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183
+  sha256: 344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183
+  size: 330752
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1251
+    application: Microsoft Excel
+    created: 16.09.2006 00:00:00 UTC
+    modified: 10.12.2020 23:39:31 UTC
+  features:
+    vba_project: true
+    xlm_macros: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 6
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 16
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 102
+      sha256: 324b868a93eddb577c4d49a9cdea3ff6e34858a667cbe4ba717a4d79793442dc
+    - path: /Workbook
+      type: stream
+      size: 310274
+      sha256: abf04ad0872e61ca0b06855796c44be3c563e53ace5e3cf429b3d34a2171d1ea
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 550
+      sha256: c816739453434362f5112e0a34e57e2dcc2c5c8b1453919921aed86aa31312b8
+    - path: /_VBA_PROJECT_CUR/VBA/Лист1
+      type: stream
+      size: 976
+      sha256: abddbe9e774858eab0bf595336f4a662ad74bd94c9cdf37c877e75caa2fd943a
+    - path: /_VBA_PROJECT_CUR/VBA/Лист2
+      type: stream
+      size: 976
+      sha256: 92367a6ce1787ab17ab1417e906f081d00dddd91f5b7b44597369032109349cc
+    - path: /_VBA_PROJECT_CUR/VBA/Лист3
+      type: stream
+      size: 976
+      sha256: 560bc31f39aface5a660a47b1dd25966f87a29635e3ccde3e220d77e36a051c9
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 1359
+      sha256: 780d7aa1bacf38357f4a4a870b248fb91520cae3185c64c31c085fad0747eaa6
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 192
+      sha256: 730f9406d01fe75f5d1ee668f479d75c9715506acc1bbf676848a0204113402d
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 360
+      sha256: 62f0f67681c6e2f60630aedf41c3ccbac779fdd81f1d066f96bdf73d95342d9e
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 190
+      sha256: 0b888cf47c0687f30504f5aebc56adb633a69e964d8a6a676f6c3d61489878c9
+    - path: /_VBA_PROJECT_CUR/VBA/ЭтаКнига
+      type: stream
+      size: 2630
+      sha256: 42592130d9deb1c024b81a17627e7a393152161800899c62155c4e973e265d7e
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 2779
+      sha256: d6976c2969c67a0179448e4884eb20c948264fdb2bfb918e11f1c8d249b3bab7
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 578
+      sha256: 926a4ef5d7450b94ed9ae6a32f455eb0480f0789ddcae20fee1a7303960aa9c5
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 83
+      sha256: b8f0d3a860e093973f39808ba634fae177bdfc295add42dae83c5abc0c0ed1f5
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 200
+      sha256: a7c958399bc07ebeda390d6d1e9e75dd68d22d4850543e20ffcdf495ccfe00bc
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 284
+      sha256: 9b4ddb8de425b50fb5cc2e84fc73115bd50feaf5039f16d8dbc750f10686f79c
+  vba_projects:
+  - source: 344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183
+    source_sha256: 344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183
+    codepage: 1251
+    name: VBAProject
+    id: '{00000000-0000-0000-0000-000000000000}'
+    protected: true
+    protection:
+      cmg_len: 24
+      dpb_len: 76
+      gc_len: 16
+    entries:
+    - kind: document
+      name: ЭтаКнига
+      raw_value: ЭтаКнига/&H00000000
+    - kind: document
+      name: Лист1
+      raw_value: Лист1/&H00000000
+    - kind: document
+      name: Лист2
+      raw_value: Лист2/&H00000000
+    - kind: document
+      name: Лист3
+      raw_value: Лист3/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL#Microsoft Office 14.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL
+      description: Microsoft Office 14.0 Object Library
+    modules:
+    - name: ЭтаКнига
+      kind: document_or_class
+      stream: ЭтаКнига
+      sha256: ca60ab2ff646c0456ed8dee227904a9128989bdcbc73d9b1cc42267b7590bf1b
+      stream_size: 2630
+      stream_sha256: 42592130d9deb1c024b81a17627e7a393152161800899c62155c4e973e265d7e
+      source_offset: 2094
+      pcode:
+        compiled_sha256: 0846be071520c84bd1f0a1a2666ca1611da1105d856fcf179d4221601e46d547
+        version: 151
+        vba_version: 7
+        line_count: 19
+        line_table_offset: 1588
+        pcode_start: 1832
+    - name: Лист1
+      kind: document_or_class
+      stream: Лист1
+      sha256: ca62d52766855fcfad81fb8d7d0d790b9825c3951d38f97ecad536d4c901a11a
+      stream_size: 976
+      stream_sha256: abddbe9e774858eab0bf595336f4a662ad74bd94c9cdf37c877e75caa2fd943a
+      source_offset: 805
+      pcode:
+        compiled_sha256: 368a67a2e33f24d211ef57227214277affbdbabf6c6699b33c62aa7fad21b4f3
+        version: 151
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 775
+        pcode_start: 791
+    - name: Лист2
+      kind: document_or_class
+      stream: Лист2
+      sha256: eac44b3e2b6ceedf00916f2a1644f6519c22f25bc82b00cae2b401ea504cd116
+      stream_size: 976
+      stream_sha256: 92367a6ce1787ab17ab1417e906f081d00dddd91f5b7b44597369032109349cc
+      source_offset: 805
+      pcode:
+        compiled_sha256: 6d9fa9510b3a85f19862999bd8e9e93be83fb05f8aca74b0c15ecd4ef052e62e
+        version: 151
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 775
+        pcode_start: 791
+    - name: Лист3
+      kind: document_or_class
+      stream: Лист3
+      sha256: e95df07800eb08e36d685d9c1b44ebd2c7c5012d062fc4a308e7191563834ebe
+      stream_size: 976
+      stream_sha256: 560bc31f39aface5a660a47b1dd25966f87a29635e3ccde3e220d77e36a051c9
+      source_offset: 805
+      pcode:
+        compiled_sha256: 80e17a0cc5dd2b45335bd868a668bdce0dfb270ef049957f71c1b35c7bd5bcdd
+        version: 151
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 775
+        pcode_start: 791

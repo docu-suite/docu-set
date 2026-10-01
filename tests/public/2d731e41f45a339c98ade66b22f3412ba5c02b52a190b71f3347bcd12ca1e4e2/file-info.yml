@@ -1,0 +1,242 @@
+file:
+  name: 2d731e41f45a339c98ade66b22f3412ba5c02b52a190b71f3347bcd12ca1e4e2
+  sha256: 2d731e41f45a339c98ade66b22f3412ba5c02b52a190b71f3347bcd12ca1e4e2
+  size: 51200
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 10000
+    author: Cioccia, Davide
+    last_saved_by: Microsoft Office User
+    company: Underwriters Laboratories (UL)
+    application: Microsoft Macintosh Excel
+    created: 28.04.2016 08:25:00 UTC
+    modified: 21.06.2016 10:04:56 UTC
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 16
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 5cbb2e2d844ef9f195435903f5f2753fea11cde745c7c5a7517b7c12d70d69b6
+    - path: /Workbook
+      type: stream
+      size: 17286
+      sha256: 760d1ad04dba0891a6304444b0efa1eda234d1b9676222d03afe1388fd4c2a52
+      embedded_documents:
+      - offset: 12416
+        sha256: a35b69749f0236420aff3c0d96d6e7288b86cca7e7c4630c88386bbf75c795d2
+        size: 3101
+        file:
+          sha256: a35b69749f0236420aff3c0d96d6e7288b86cca7e7c4630c88386bbf75c795d2
+          size: 3101
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: f0b5ced81dfa098dc9f68dcc1ce3d4fcb46fbea5fb199811dace6169d8139d66
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: b8cc320eba49f142f338c2179a83d09dfab5621ad34852468a977d8113ac9a1d
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 571
+      sha256: af7f5aa37d4aac8540941582483814c556a00c97c7ea655f4de4685bc4d68c41
+    - path: /_VBA_PROJECT_CUR/VBA/Sheet1
+      type: stream
+      size: 1134
+      sha256: bfe9bdf1a061bb64f04832d230435b464b7147da323a95ed9503be05dfb36212
+    - path: /_VBA_PROJECT_CUR/VBA/Module1
+      type: stream
+      size: 12615
+      sha256: 364a4fa2c6068d40714f6ac276f777d3dc63bc104e38508610e9da86ff00d278
+    - path: /_VBA_PROJECT_CUR/VBA/Module2
+      type: stream
+      size: 832
+      sha256: 19a83ae12187300b9e10764b1ca09ebbfde927084c4b720078bfe156e0ecfa86
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 4254
+      sha256: 2cd75ed64865bcb747210faa554cc96df053d1bcbeb3c8918ad27a5eb248e083
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 78
+      sha256: 8539085f9eda8d7d497cf6821653cc9cc36e1b70412ce5820780676b6e8c31c6
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 1800
+      sha256: 0227f457575c130137fdec1b83cf00bb03852e44a37f7ffc96c6376ffde39526
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 251
+      sha256: 361912c67a7483d5cd2b30553b051a265ca3f94bc9920fa4abe5fc8e7dcf4f55
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 1142
+      sha256: 744b347d62f506fd8350d77ad88f0cae1cbe7a3e75a050ea26ad8e27319fef48
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 3697
+      sha256: 4dbaaf5fbb0ebb41652675576ea5ce7f78a6e7f044e2e7dfa0886d7feacab5e2
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 479
+      sha256: 0192d67e453851acfeaa4d851cf5cd84ba84a9944bf53b47f2bc3189081ce83a
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 110
+      sha256: 876de31ba86620674c680bee75bcc0d3a92c1267296a309d3f66ef0a6f74a724
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 244
+      sha256: 540b702e148b8723d2e9d1f48a110e8b5c395bbcf35b7d328bc5fcb9e466c5f8
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 272
+      sha256: 6ca9500412604004c9aad1ddc82d0a602d0efce27205c4ba2ecebc9b89724a7a
+  vba_projects:
+  - source: 2d731e41f45a339c98ade66b22f3412ba5c02b52a190b71f3347bcd12ca1e4e2
+    source_sha256: 2d731e41f45a339c98ade66b22f3412ba5c02b52a190b71f3347bcd12ca1e4e2
+    codepage: 10000
+    name: VBAProject
+    id: '{34679D99-83A1-4237-984D-10EAEBC421E0}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 18
+      gc_len: 22
+    entries:
+    - kind: module
+      name: Module1
+      raw_value: Module1
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    - kind: module
+      name: Module2
+      raw_value: Module2
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\H{00020430-0000-0000-C000-000000000046}#2.0#0#/Applications/Microsoft Excel.app/Contents/Frameworks/OLEAutomation.framework/Resources/stdole2.tlb#OLE Automation#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: /Applications/Microsoft Excel.app/Contents/Frameworks/OLEAutomation.framework/Resources/stdole2.tlb
+      description: OLE Automation#OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\H{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#/Applications/Microsoft Excel.app/Contents/Frameworks/MicrosoftOffice.framework/Resources/MicrosoftOffice.tlb#Microsoft Office 15.0 Object Library#Microsoft Office 15.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: /Applications/Microsoft Excel.app/Contents/Frameworks/MicrosoftOffice.framework/Resources/MicrosoftOffice.tlb
+      description: Microsoft Office 15.0 Object Library#Microsoft Office 15.0 Object Library
+    modules:
+    - name: Module1
+      kind: procedural
+      stream: Module1
+      sha256: b286d75bacd02f49ffe1dc60c75b936c6213e536f09e29ba63bd6ef475ff05c3
+      stream_size: 12615
+      stream_sha256: 364a4fa2c6068d40714f6ac276f777d3dc63bc104e38508610e9da86ff00d278
+      source_offset: 9361
+      pcode:
+        compiled_sha256: 46ddf27ec28d4795bc44295ab74026db8efc09e35337d851c2c03f900289629b
+        version: 214
+        vba_version: 7
+        line_count: 141
+        line_table_offset: 2205
+        pcode_start: 3913
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 8a5667e084aed31e60335399794671ac247108d5e5a3192726f5973252ee6cc0
+      stream_size: 1142
+      stream_sha256: 744b347d62f506fd8350d77ad88f0cae1cbe7a3e75a050ea26ad8e27319fef48
+      source_offset: 963
+      pcode:
+        compiled_sha256: d54188f3eeeab95ae4862e9db50656956d9cb8c797a3f0473b8215eb4582c5c3
+        version: 214
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 787
+        pcode_start: 803
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: 893bcf21001ed9567945a82e262e42a78c19968b6d6bd018e33db439318bc549
+      stream_size: 1134
+      stream_sha256: bfe9bdf1a061bb64f04832d230435b464b7147da323a95ed9503be05dfb36212
+      source_offset: 963
+      pcode:
+        compiled_sha256: 1abf2f80834934bacd55a7c91fe8c52f5011d47dd495c03c2e2f7d01dcba7f2f
+        version: 214
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 787
+        pcode_start: 803
+    - name: Module2
+      kind: procedural
+      stream: Module2
+      sha256: 9ff04d7b52ca19cf25b9329a881da73d4d8bb874d83dc953b4f1fbb0e95dd2de
+      stream_size: 832
+      stream_sha256: 19a83ae12187300b9e10764b1ca09ebbfde927084c4b720078bfe156e0ecfa86
+      source_offset: 795
+      pcode:
+        compiled_sha256: b7af94d5b1d412e52ee9566e820de86438e6fd8bb0b19125c83774935c78fc87
+        version: 214
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 619
+        pcode_start: 635
+    warnings:
+    - VBA dir reference name has no Unicode companion; used codepage 10000 text

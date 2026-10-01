@@ -1,0 +1,97 @@
+file:
+  name: d265dcf02f7d552486229b8c67a627ef3752fe6802b02fd2d2d485fcfbbac5de
+  sha256: d265dcf02f7d552486229b8c67a627ef3752fe6802b02fd2d2d485fcfbbac5de
+  size: 7168
+  container: ooxml_encrypted_package
+  format: ooxml_encrypted
+  office_family: unknown
+  encryption:
+    encrypted: true
+    scheme: OOXML encrypted package
+    password_provided: true
+  decrypted_package:
+    password: Password1234_
+    file:
+      name: d265dcf02f7d552486229b8c67a627ef3752fe6802b02fd2d2d485fcfbbac5de.docx
+      sha256: ca1c0ebb465553361b9034e696d4081df0a2d41918f820060325b3ca634eb69b
+      size: 3939
+      container: ooxml_zip
+      format: docx
+      office_family: word
+      metadata:
+        application: LibreOffice/6.0.3.2$MacOSX_X86_64 LibreOffice_project/8f48d515416608e3a835360314dac7e47fd0b821
+        created: 2018-06-16T21:44:47Z
+      relationships:
+      - id: rId1
+        type: core-properties
+        target: docProps/core.xml
+      - id: rId2
+        type: extended-properties
+        target: docProps/app.xml
+      - id: rId3
+        type: officeDocument
+        target: word/document.xml
+      struct:
+      - path: '[Content_Types].xml'
+        sha256: 6130946a2117308ad9869e8357d5caf6396b12bd3922c40b237d71b92992fe5a
+        content_type: application/vnd.openxmlformats-package.content-types+xml
+        part_kind: content_types
+      - path: _rels/.rels
+        sha256: 3bbb0ec7bcb9b27df1c2300b883c5a63fe80fb27f00f2abee6b911de6f767c26
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: docProps/app.xml
+        sha256: 88ece81c9b16e1c3edd136af5831b45b41ef3d54ba76b770c62230013338ec0e
+        content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+        part_kind: extended_properties
+      - path: docProps/core.xml
+        sha256: 5e93cdf3022036fefb1b6e4fbc4495c2bad7b0b4fd33fd1a1cd9ed457bbd84bb
+        content_type: application/vnd.openxmlformats-package.core-properties+xml
+        part_kind: core_properties
+      - path: word/_rels/document.xml.rels
+        sha256: b1bc7263aa310ff9bed571b41765ce11f747e9de278d3dcef51148a13887a9c9
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: word/document.xml
+        sha256: 17c9baf08c6db47a20955af19e15313d510a2de043387f6ea159885b23db88ee
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+        part_kind: main_document
+        relationships:
+        - id: rId1
+          type: styles
+          target: word/styles.xml
+        - id: rId2
+          type: fontTable
+          target: word/fontTable.xml
+        - id: rId3
+          type: settings
+          target: word/settings.xml
+      - path: word/fontTable.xml
+        sha256: 6da31e903635c219d2811c0b2291367a8e6c0f175fc479d3f658b6931abf5ad9
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+        part_kind: font_table
+      - path: word/settings.xml
+        sha256: 8bf591779afc22706ef0c74e91e612b0dddd9f4d7143201924f60213dca9792b
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+        part_kind: settings
+      - path: word/styles.xml
+        sha256: f7e11acb56b191a46838c6092f0b6fd3777225d140a51a8cfdbd886d7e8ffc82
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+        part_kind: styles
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 12
+    stream_count: 2
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /EncryptionInfo
+      type: stream
+      size: 224
+      sha256: 28b30129347887bfa7c2cadc2ed786e3286edac3e9ecd2c54f6cc5b3c7aa7587
+    - path: /EncryptedPackage
+      type: stream
+      size: 3960
+      sha256: 5b5b59c7795e8886e6c6a6554b43bcddd688691b002072420a094cbc66679356

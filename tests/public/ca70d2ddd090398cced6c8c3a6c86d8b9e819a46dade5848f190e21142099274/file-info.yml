@@ -1,0 +1,21 @@
+file:
+  name: ca70d2ddd090398cced6c8c3a6c86d8b9e819a46dade5848f190e21142099274
+  sha256: ca70d2ddd090398cced6c8c3a6c86d8b9e819a46dade5848f190e21142099274
+  size: 1118
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2014-1761
+    location: rtf
+    evidence:
+    - RTF listoverride group starts at offset 0x1a
+    - listoverridecount is 25, exceeding legal 0/1/9 values
+    - 34 lfolevel controls exceed the allocated listoverridecount
+  rtf:
+    object_groups: 0
+    objdata_groups: 0

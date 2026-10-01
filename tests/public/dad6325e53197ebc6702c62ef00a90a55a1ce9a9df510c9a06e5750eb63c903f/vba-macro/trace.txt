@@ -1,0 +1,51 @@
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:297::ExecuteButton_Click , FullEvaluation    , ExecuteButton_Click()
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:309::ExecuteButton_Click , PartialEvaluation , IF ListView.ListItems.count = 0 -> ListView.ListItems.count = 0
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:313::ExecuteButton_Click , PartialEvaluation , FOR bounds unresolved
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:320::ExecuteButton_Click , FullEvaluation    , ProgressBar.Value = 0
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:322::ExecuteButton_Click , FullEvaluation    , progressBarLabel.Enabled = false
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:323::ExecuteButton_Click , FullEvaluation    , progressBarLabel.Enabled = true
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:325::ExecuteButton_Click , FullEvaluation    , progressBarLabel.Visible = true
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:326::ExecuteButton_Click , FullEvaluation    , ProgressBar.Visible = true
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:29::WriteReportHeader , FullEvaluation    , WriteReportHeader()
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:37::WriteReportHeader , EnvEmulation      , CreateObject("Scripting.FileSystemObject")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:37::WriteReportHeader , FullEvaluation    , Set fs = Object(Scripting.FileSystemObject)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:38::WriteReportHeader , PartialEvaluation , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:38::WriteReportHeader , PartialEvaluation , Set ts = Object(Scripting.FileSystemObject).CreateTextFile(rptName, true)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:41::WriteReportHeader , FullEvaluation    , str = "<HTML title=\'Corridor Slope Stake Report\'><Body>"
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:42::WriteReportHeader , HostAction        , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).WriteLine("<HTML title=\'Corridor Slope Stake Report\'><Body>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:43::WriteReportHeader , HostAction        , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).WriteLine("<Body>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:44::WriteReportHeader , HostAction        , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).WriteLine("<center>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:46::WriteReportHeader , FullEvaluation    , str = "<H1>Corridor Slope Stake Report</H1>"
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:47::WriteReportHeader , HostAction        , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).WriteLine("<H1>Corridor Slope Stake Report</H1>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:48::WriteReportHeader , HostAction        , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).WriteLine("</center>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:53::WriteReportHeader , PartialEvaluation , WriteUserSetting(Object(Scripting.FileSystemObject).CreateTextFile(rptName, true))
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:56::WriteReportHeader , PartialEvaluation , DateTime.Month(DateTime.Date)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:56::WriteReportHeader , PartialEvaluation , DateTime.Day(DateTime.Date)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:56::WriteReportHeader , PartialEvaluation , DateTime.Year(DateTime.Date)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:56::WriteReportHeader , PartialEvaluation , str = "Date: " & DateTime.Month(DateTime.Date) & "-" & DateTime.Day(DateTime.Date) & "-" & DateTime.Year(DateTime.Date) & "<br/>"
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:57::WriteReportHeader , HostAction        , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).WriteLine("Date: " & DateTime.Month(DateTime.Date) & "-" & DateTime.Day(DateTime.Date) & "-" & DateTime.Year(DateTime.Date) & "<br/>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:59::WriteReportHeader , HostAction        , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).WriteLine("<HR/>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:60::WriteReportHeader , FullEvaluation    , Object(Scripting.FileSystemObject).CreateTextFile(rptName, true).Close()
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:63::WriteReportHeader , FullEvaluation    , Set fs = Empty
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:64::WriteReportHeader , FullEvaluation    , Set ts = Empty
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:67::WriteReportHeader , FullEvaluation    , WriteReportHeader = true
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:331::ExecuteButton_Click , FullEvaluation    , ProgressBar.Value = 10
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:333::ExecuteButton_Click , PartialEvaluation , FOR bounds unresolved
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:347::ExecuteButton_Click , FullEvaluation    , ProgressBar.Value = 100
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:349::ExecuteButton_Click , FullEvaluation    , ProgressBar.Visible = false
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:350::ExecuteButton_Click , FullEvaluation    , progressBarLabel.Visible = false
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:71::WriteReportFooter , FullEvaluation    , WriteReportFooter()
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:76::WriteReportFooter , EnvEmulation      , CreateObject("Scripting.FileSystemObject")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:76::WriteReportFooter , FullEvaluation    , Set fs = Object(Scripting.FileSystemObject)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:78::WriteReportFooter , PartialEvaluation , Object(Scripting.FileSystemObject).OpenTextFile(rptName, ForAppending)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:78::WriteReportFooter , PartialEvaluation , Set ts = Object(Scripting.FileSystemObject).OpenTextFile(rptName, ForAppending)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:80::WriteReportFooter , FullEvaluation    , str = "</Body></HTML>"
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:82::WriteReportFooter , HostAction        , Object(Scripting.FileSystemObject).OpenTextFile(rptName, ForAppending).WriteLine("</Body></HTML>")
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:83::WriteReportFooter , FullEvaluation    , Object(Scripting.FileSystemObject).OpenTextFile(rptName, ForAppending).Close()
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:85::WriteReportFooter , FullEvaluation    , Set ts = Empty
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:86::WriteReportFooter , FullEvaluation    , Set fs = Empty
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportWriter.bas:89::WriteReportFooter , FullEvaluation    , WriteReportFooter = true
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:355::ExecuteButton_Click , PartialEvaluation , OpenFileByDefaultBrowser(g_reportFileName)
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:359::CancelButton_Click , FullEvaluation    , CancelButton_Click()
+VBA:dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls:361::CancelButton_Click , FullEvaluation    , Unload Object(Me)
+warning: entry point unknown; running callgraph-inferred entrypoints: dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls::ExecuteButton_Click, dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f/ReportForm_CorridorSlopeStake.cls::CancelButton_Click

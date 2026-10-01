@@ -1,0 +1,246 @@
+file:
+  name: 42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8
+  sha256: 42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8
+  size: 47616
+  container: cfb
+  format: pub
+  office_family: publisher
+  metadata:
+    codepage: 1251
+    author: Microsoft Office
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00021201-0000-0000-00C0-000000000046
+    root_clsid_info:
+      name: Microsoft Publisher 97-2013 Document
+      references:
+      - https://windowsir.blogspot.com/2018/12/pub-file.html
+      - https://filext.com/file-extension/PUB
+      notes:
+      - Publisher CFB root CLSID
+    stream_count: 23
+    storage_count: 9
+    entries:
+    - path: /
+      type: storage
+    - path: /VBA
+      type: storage
+    - path: /VBA/VBA
+      type: storage
+    - path: /VBA/VBA/dir
+      type: stream
+      size: 780
+      sha256: cfcfc44f6e670fe2f744f47fbb7140eb38e838296aab300c5cda03fffbc2afb7
+    - path: /VBA/VBA/UserForm1
+      type: stream
+      size: 1159
+      sha256: 46b5f0174eab3c422cbd79e6439323bbc844f9240e4543a22ec997b8466d320a
+    - path: /VBA/VBA/ThisDocument
+      type: stream
+      size: 2443
+      sha256: 8df066923e243c45cc65876f7349b783e3d12cb0b3ccd93d4a3413c81b5f902a
+    - path: /VBA/VBA/_VBA_PROJECT
+      type: stream
+      size: 3221
+      sha256: 4dc352d9a63c1ab4bd73dee4537b2fb7e527640aac38fce5615f37827afd8fcc
+    - path: /VBA/PROJECT
+      type: stream
+      size: 489
+      sha256: 6dfe4033180c8bb339297f7895b879ee57643c89b2509c2bb4d4a9194794e2f3
+    - path: /VBA/PROJECTwm
+      type: stream
+      size: 71
+      sha256: 1ad6d2cc74a84a1884ca2e7550fdc72759a39069a509e056c27cf03f188c0689
+    - path: /VBA/UserForm1
+      type: storage
+    - path: /VBA/UserForm1/f
+      type: stream
+      size: 290
+      sha256: dfbfd7fc428ab9273a3d27812c04c308ae44f46eb920baaa7320643855328d1e
+    - path: /VBA/UserForm1/o
+      type: stream
+      size: 232
+      sha256: fb6fb2e30242c1d4138aee10948362a05f955d31bf30f41fdb604cafb28278ae
+    - path: /VBA/UserForm1/i02
+      type: storage
+    - path: /VBA/UserForm1/i02/f
+      type: stream
+      size: 93
+      sha256: a83aadca1803d6e7265447f7d12aa4accc853aa15b351f0dcd7bc6314c4f9f62
+    - path: /VBA/UserForm1/i02/o
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: "/VBA/UserForm1/i02/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: "/VBA/UserForm1/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/VBA/UserForm1/\x03VBFrame"
+      type: stream
+      size: 335
+      sha256: 8aa3e2f22974d7f96ce26168830a373461e6dfc0678cf08c00e01a5bdd0a2826
+    - path: /Quill
+      type: storage
+    - path: /Quill/QuillSub
+      type: storage
+    - path: "/Quill/QuillSub/\x01CompObj"
+      type: stream
+      size: 86
+      sha256: 2bd190bf62d09e5acd9219988b169055a4b4eba03968512b4474c8a4400e13b8
+    - path: /Quill/QuillSub/CONTENTS
+      type: stream
+      size: 3584
+      sha256: ebae5eb35e9437824076616167886149293536128e6f02543dea148de1a80f8a
+    - path: /Escher
+      type: storage
+    - path: /Escher/EscherStm
+      type: stream
+      size: 1438
+      sha256: 2417b7edd2315313580a8b082ea49c8cb57378c13847a1b448aa0741eccc559b
+    - path: /Escher/EscherDelayStm
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: /Objects
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 94
+      sha256: d0ecd76a1c07288350a963a5da01953ab57c2a974823d5c386025d78a3a56e98
+    - path: /Contents
+      type: stream
+      size: 9460
+      sha256: eca29495896378bd4bbca35953cb57d193f14b9c7010d5bd23cd244b2b321e8a
+    - path: /Envelope
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: "/\x03Internal"
+      type: stream
+      size: 12
+      sha256: 17b837bf4383456d726bdee2c757903686c77451951319d6cdbcb0f52826e95e
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 16384
+      sha256: b47e55baf277f769c8378e20851a86c4943455c50696218c28b769753eb78b5a
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 152
+      sha256: 10a4e5e52658468abc96e0c8f98ba100bebde7e6f30953c469ea04e25d683baf
+  vba_projects:
+  - source: 42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8
+    source_sha256: 42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8
+    codepage: 1251
+    name: Project
+    id: '{83E08330-22CC-4ACA-BBAC-2C68BE14A60D}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 22
+      gc_len: 16
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: package
+      name: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+      raw_value: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+    - kind: base_class
+      name: UserForm1
+      raw_value: UserForm1
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.3#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE11\MSO.DLL#Microsoft Office 11.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.3'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE11\MSO.DLL
+      description: Microsoft Office 11.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\Windows\SysWOW64\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\Windows\SysWOW64\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 9bfdf7404da4e5105593f8a5c2d806ff0a56bc0c331652d3d50658dd0e51932c
+      stream_size: 2443
+      stream_sha256: 8df066923e243c45cc65876f7349b783e3d12cb0b3ccd93d4a3413c81b5f902a
+      source_offset: 1825
+      pcode:
+        compiled_sha256: 55a6b5e8bb79dbe508d5b46c5aaab7b536a908907b24a3c0505513e7c1e156de
+        version: 109
+        vba_version: 6
+        line_count: 31
+        line_table_offset: 991
+        pcode_start: 1379
+    - name: UserForm1
+      kind: document_or_class
+      stream: UserForm1
+      sha256: aacdb7106c98c414fade7fde08505d965ddbf608916059f9c46efc2345bd062f
+      stream_size: 1159
+      stream_sha256: 46b5f0174eab3c422cbd79e6439323bbc844f9240e4543a22ec997b8466d320a
+      source_offset: 929
+      pcode:
+        compiled_sha256: a40c80c9141a60a4028b69011947a9f8099b6e532eb2d90da3d668d707c3f285
+        version: 109
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 899
+        pcode_start: 915
+    form_properties:
+    - form: UserForm1
+      property: Caption
+      value: UserForm1
+    - form: UserForm1
+      property: Tag
+      value: Microsoft.XMLHTTP
+    form_controls:
+    - form: UserForm1
+      index: 0
+      name: Frame1
+      property: Tag
+      value: http://main365office.com/base
+    - form: UserForm1
+      index: 3
+      name: Label3
+      property: Value
+      value: mo1.exe
+    form_strings:
+    - form: VBA/UserForm1
+      index: 0
+      value: ToggleButton1
+    - form: VBA/UserForm1
+      index: 1
+      value: ToggleButton2
+    - form: VBA/UserForm1
+      index: 2
+      value: mo1.exe
+    - form: VBA/UserForm1
+      index: 3
+      value: Tahomae

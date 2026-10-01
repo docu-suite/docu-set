@@ -1,0 +1,97 @@
+file:
+  name: 10ceb5916cd90e75f8789881af40287c655831c5086ae1575b327556b63cdb24
+  sha256: 10ceb5916cd90e75f8789881af40287c655831c5086ae1575b327556b63cdb24
+  size: 85584
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 1
+    objdata_groups: 1
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 00010B96h
+      sha256: 05b038cb79bd2fb9f2173b45d67ba85a3d6a4e02309154a065edcca091b05a86
+      size: 2601
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: oLe2LInk
+        class_clsid: 00000300-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        data_size: 2560
+        data_sha256: 2595da2a9fe9e8c317e0c08f07cd1b46fdeb8a8c3c2ac7edd39ee20c206e2f6c
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00000300-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        stream_count: 3
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 240
+          sha256: 5901a34ad9f3dafeb2243a56d3592559c2f1b51d92b313b19f59f04af41d033c
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: b47c3ca5d03020d9122bd51ce899a1e382af81e29f5e8e4bce9466e47bba5728
+        - path: "/\x03LinkInfo"
+          type: stream
+          size: 183
+          sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba
+      file:
+        sha256: 2595da2a9fe9e8c317e0c08f07cd1b46fdeb8a8c3c2ac7edd39ee20c206e2f6c
+        size: 2560
+        container: cfb
+        format: unknown
+        office_family: unknown
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 00000300-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: StdOleLink
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+            notes:
+            - embedded OLE object
+          stream_count: 3
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 240
+            sha256: 5901a34ad9f3dafeb2243a56d3592559c2f1b51d92b313b19f59f04af41d033c
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: b47c3ca5d03020d9122bd51ce899a1e382af81e29f5e8e4bce9466e47bba5728
+          - path: "/\x03LinkInfo"
+            type: stream
+            size: 183
+            sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba

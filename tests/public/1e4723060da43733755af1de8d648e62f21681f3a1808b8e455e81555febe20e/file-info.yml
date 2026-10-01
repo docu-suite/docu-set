@@ -1,0 +1,17 @@
+file:
+  name: 1e4723060da43733755af1de8d648e62f21681f3a1808b8e455e81555febe20e
+  sha256: 1e4723060da43733755af1de8d648e62f21681f3a1808b8e455e81555febe20e
+  size: 1193
+  container: xml
+  format: unknown
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2017-8759
+    location: xml
+    evidence:
+    - WSDL SOAP address CRLF code injection starts at text offset 0x323
+    - secondary soap:address injects C# Process.Start code into PrintClientProxy output

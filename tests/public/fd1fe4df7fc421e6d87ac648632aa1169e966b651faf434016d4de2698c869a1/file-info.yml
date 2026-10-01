@@ -1,0 +1,312 @@
+file:
+  name: fd1fe4df7fc421e6d87ac648632aa1169e966b651faf434016d4de2698c869a1
+  sha256: fd1fe4df7fc421e6d87ac648632aa1169e966b651faf434016d4de2698c869a1
+  size: 1162095
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2017-8570
+    location: rtf/objdata[4]
+    evidence:
+    - "OLE2Link embedded CFB; Composite Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+    - File Moniker GUID at offset 0x30; New Moniker GUID at offset 0xb4
+    - 'scriptlet target path: %temp%\trbatehtqevyay.ScT'
+  - cve: CVE-2017-11882
+    location: rtf/objdata[5]
+    evidence:
+    - OLE byte stream; malformed Equation CFB raw body; MTEF version 3 at payload offset 0xc77
+    - FONT record at payload offset 0xca1 has tface=0x00, style=0x00
+    - 40-byte font-name buffer at payload offset 0xca4 is not NUL-terminated and contains process-launch payload text
+  rtf:
+    object_groups: 8
+    objdata_groups: 7
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 0000002Fh
+      sha256: 63c0c8928d7dba416d73c39a7f0eaf44893fd70add55efa5088566e0f4599c0d
+      size: 887
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 847
+        data_sha256: 98d7bab9b4ebdd2a41f21fb490b0385cf82f26b84ad97aaa6c15cf9fabafa14f
+        package:
+          filename: trbatehtqevyay.ScT
+          source_path: C:\Intel\trbatehtqevyay.ScT
+          temp_path: C:\Intel\trbatehtqevyay.ScT
+          sha256: 837abedae742a95f84c28733eb8a0c7b440636546a2c9edb70c63e542e5b651b
+          size: 602
+          file:
+            name: trbatehtqevyay.ScT
+            sha256: 837abedae742a95f84c28733eb8a0c7b440636546a2c9edb70c63e542e5b651b
+            size: 602
+            container: xml
+            format: unknown
+            office_family: unknown
+    - id: 1
+      index: 00018D7Eh
+      sha256: 7bc9ec1f0f651f44d55c29c2418a62c6073ac32e2c7b9aaefcfd115ed3f57211
+      size: 32665
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 32625
+        data_sha256: 282b93610040bbabfb7afd5c55c474f63cd73e799ae1bd98099df962525d2f75
+        package:
+          filename: gondi.doc
+          source_path: C:\Intel\gondi.doc
+          temp_path: C:\Intel\gondi.doc
+          sha256: a52fad09e1fb5e5c5532b8a9130c4f99ddbebbfb15ba416e67069866e1b5b3da
+          size: 32461
+          file:
+            name: gondi.doc
+            sha256: a52fad09e1fb5e5c5532b8a9130c4f99ddbebbfb15ba416e67069866e1b5b3da
+            size: 32461
+            container: rtf
+            format: rtf
+            office_family: word
+            rtf:
+              object_groups: 0
+              objdata_groups: 0
+    - id: 2
+      index: 00028CE8h
+      sha256: 5335740b0cd34b41db1162eb5c2c304105d851714fd2d00522c05285a960dc0e
+      size: 482
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 442
+        data_sha256: c525ede9bbb0db43737bede9ce2014e4713c340dac17fa334896f7000c6269c0
+        package:
+          filename: dqfm.cmd
+          source_path: C:\Intel\dqfm.cmd
+          temp_path: C:\Intel\dqfm.cmd
+          sha256: dd1ee99640497629222b69e417929147aae9eb738d97c0386edd8b035ab7513d
+          size: 287
+    - id: 3
+      index: 000290E8h
+      sha256: 715448127c85e8696ae7bc145be5f7c9fd53c9299e296ab30d9a6e529b53c2f9
+      size: 815
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 775
+        data_sha256: d298325d205fe87dbddd91a43c5e7addcab719f0aa7d419d4fd701d187a8eeab
+        package:
+          filename: hondi.cmd
+          source_path: C:\Intel\hondi.cmd
+          temp_path: C:\Intel\hondi.cmd
+          sha256: e378af97437936f96ef8d30480025482febcfd58ff21715846c5692357c680a9
+          size: 611
+    - id: 4
+      index: 000297B7h
+      sha256: 1feb5f150bb35566d1a01fc59a357dc0ea34bc7498e0ec99bd939f6f848044b0
+      size: 2633
+      ole:
+        ole_version: 0
+        format_id: 2
+        format: embedded
+        class_name: OLE2Link
+        class_clsid: 00000300-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        warnings:
+        - unexpected OLEVersion 0x00000000
+        data_size: 2560
+        data_sha256: bbe5be66ebae44ad1435326d409b99b8ac11c6ec7fde90e69f64634be7b6da35
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00000300-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        stream_count: 3
+        storage_count: 1
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: failed to fill whole buffer'
+        entries:
+        - path: /Root Entry
+          type: root_storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 272
+          sha256: 197bd7b2fe388ab89944e9a296eadebffb01f1d772b3c69147240535ae2c0621
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 433ce8677e1a77ab1eb4f88d1c12ad8fe8e011aa0d239e0ba203fbf12f70e5d8
+        - path: "/\x03LinkInfo"
+          type: stream
+          size: 183
+          sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba
+      file:
+        sha256: bbe5be66ebae44ad1435326d409b99b8ac11c6ec7fde90e69f64634be7b6da35
+        size: 2560
+        container: cfb
+        format: unknown
+        office_family: unknown
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2017-8570
+          location: cfb
+          evidence:
+          - "StdOleLink CFB byte stream; Composite Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+          - File Moniker GUID at offset 0x30; New Moniker GUID at offset 0xb4
+          - 'scriptlet target path: %temp%\trbatehtqevyay.ScT'
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 00000300-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: StdOleLink
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+            notes:
+            - embedded OLE object
+          stream_count: 3
+          storage_count: 1
+          warnings:
+          - 'CFB strict reader rejected input; using tolerant directory recovery: failed to fill whole buffer'
+          entries:
+          - path: /Root Entry
+            type: root_storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 272
+            sha256: 197bd7b2fe388ab89944e9a296eadebffb01f1d772b3c69147240535ae2c0621
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 433ce8677e1a77ab1eb4f88d1c12ad8fe8e011aa0d239e0ba203fbf12f70e5d8
+          - path: "/\x03LinkInfo"
+            type: stream
+            size: 183
+            sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba
+    - id: 5
+      index: 0002ACC4h
+      sha256: c4bb3f784feda536c3c8a254c5e4985ff95fb94510d6c6900c5e6ad04d5ce6fc
+      size: 4681
+      ole:
+        ole_version: 2980098361
+        format_id: 2
+        format: embedded
+        class_name: EquATion.2
+        class_clsid: 0002CE02-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        warnings:
+        - unexpected OLEVersion 0xb1a0b139
+        data_size: 3584
+        data_sha256: 57fc3e68cb5b4b4db69ba2e4566cd5137f1de48a78c546badb47108a9d13d719
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        stream_count: 0
+        storage_count: 0
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 3920)'
+        - skipped 8 malformed CFB directory entries
+      file:
+        sha256: 57fc3e68cb5b4b4db69ba2e4566cd5137f1de48a78c546badb47108a9d13d719
+        size: 3584
+        container: cfb
+        format: unknown
+        office_family: unknown
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 3920)'
+        - skipped 8 malformed CFB directory entries
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          stream_count: 0
+          storage_count: 0
+          warnings:
+          - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 3920)'
+          - skipped 8 malformed CFB directory entries
+    - id: 6
+      index: 0002D5BBh
+      sha256: a6a1c90c7a2f627c42b5d711b2e98f32ca46256550b07bef88219cffddb9a552
+      size: 488140
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 488100
+        data_sha256: 6cdf6f829368b20d5dea8962855ac9165d6267df1bc7e4e8b2347eada1690ad0
+        package:
+          filename: mondi.exe
+          source_path: C:\Intel\mondi.exe
+          temp_path: C:\Intel\mondi.exe
+          sha256: 9d1b9c4e58886341b23e0a30a24575b11446097c8ddcd7f6fb9fca3887ac7f1c
+          size: 487936

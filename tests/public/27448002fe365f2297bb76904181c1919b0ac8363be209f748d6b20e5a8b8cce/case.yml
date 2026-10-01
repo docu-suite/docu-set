@@ -1,0 +1,7 @@
+sha256: "27448002fe365f2297bb76904181c1919b0ac8363be209f748d6b20e5a8b8cce"
+format: "doc"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.doc"
+passwords:
+  27448002fe365f2297bb76904181c1919b0ac8363be209f748d6b20e5a8b8cce: "encrypted"
+description: "Encrypted binary Word document; verifies MS-DOC FIB encryption flag is detected and strict runtime does not parse encrypted Word text as plain CLX data."

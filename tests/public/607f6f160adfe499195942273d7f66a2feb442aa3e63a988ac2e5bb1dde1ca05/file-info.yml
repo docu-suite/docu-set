@@ -1,0 +1,183 @@
+file:
+  name: 607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05
+  sha256: 607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05
+  size: 29184
+  container: cfb
+  format: xls
+  office_family: excel
+  encryption:
+    encrypted: true
+    scheme: XLS BIFF8 RC4
+    password_provided: true
+  metadata:
+    codepage: 1252
+    author: schulung
+    last_saved_by: schulung
+    application: Microsoft Excel
+    created: 11.03.2016 09:35:45 UTC
+    modified: 21.03.2019 14:07:50 UTC
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 15
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 110
+      sha256: 0c98faddc0eaef44e1f0224cd4c2d22731df91177a01dc3cc105c064ef123db7
+    - path: /Workbook
+      type: stream
+      size: 14079
+      sha256: 96f20797393923badb89b8354f6c90b53f5dca91ac598c89d3d197bb8d4a11f0
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 583
+      sha256: 84e0f745fa93ab44f3ee658cf781f02ae798eaa7d36dd4e05a0e5464121939d7
+    - path: /_VBA_PROJECT_CUR/VBA/Modul1
+      type: stream
+      size: 1477
+      sha256: 28732c2de13d4530777bae6fa5097bb45e28b458932b8ed9440c78afd6f42a6e
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 1217
+      sha256: d28d98db02cb321ef4f2230a3cc95d16e3d1eea99be87daf0c83fc2b0bb4edcd
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 74
+      sha256: 2cea2420a3e02ee41f1c030d1454ff797f26e235647f525c4f46d1276a098068
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 216
+      sha256: c00dfff4a462323e27c3f8cd6b2c038e3da7f3ac7c2943cf0150e0f1a0eddd9e
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 103
+      sha256: ff3f715166deae66067402dcd802765a4bbf91d70947236c79cc4767b5d95199
+    - path: /_VBA_PROJECT_CUR/VBA/Tabelle1
+      type: stream
+      size: 995
+      sha256: 2cd8d2f8b098bd739154ec2ae0a7af2bb0b2c6afca950135f17744215573e9c6
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 2654
+      sha256: bb218ba91de79ed78e099e7c1d3d63f3f8054adcc25889ddc1df785fd7c1e9f5
+    - path: /_VBA_PROJECT_CUR/VBA/DieseArbeitsmappe
+      type: stream
+      size: 1007
+      sha256: 3bc6063ba7a256773e0a2b92fa61dfcc54d1837b278495e603458ea30cef391a
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 520
+      sha256: b0376ee58321465cb02c6563922fb7f45bad7e58789eb5ed14ec3e2d99709eb9
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 104
+      sha256: 3974d22dc25ef23de44cb1cbeb735c6f07b146e083cf034a86336f48ac423864
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 216
+      sha256: 5cf2aac0693ff786bf2008e2204fa6a41da00a43e737279cf6fbf8935f5871b6
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 228
+      sha256: 24ebaf34da39803cba9c4943dc824b366e3fdcc9ecd3b0972cbf97b328b78a47
+  vba_projects:
+  - source: 607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05
+    source_sha256: 607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05
+    codepage: 1252
+    name: VBAProject
+    id: '{7E3C2B25-AB3D-4EB2-AA0F-D092DA4ED483}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 16
+      gc_len: 22
+    entries:
+    - kind: module
+      name: Modul1
+      raw_value: Modul1
+    - kind: document
+      name: DieseArbeitsmappe
+      raw_value: DieseArbeitsmappe/&H00000000
+    - kind: document
+      name: Tabelle1
+      raw_value: Tabelle1/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL#Microsoft Office 14.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL
+      description: Microsoft Office 14.0 Object Library
+    modules:
+    - name: Modul1
+      kind: procedural
+      stream: Modul1
+      sha256: 4cf5ca4f36dfb0ea83ea9323070fe5ee5fa0a39604f48faa016a56a468136126
+      stream_size: 1477
+      stream_sha256: 28732c2de13d4530777bae6fa5097bb45e28b458932b8ed9440c78afd6f42a6e
+      source_offset: 1387
+      pcode:
+        compiled_sha256: 53b6d3555821281d5d54a7b28bb41c414633a6dcb864de1cad038febeb0211c3
+        version: 151
+        vba_version: 7
+        line_count: 3
+        line_table_offset: 1281
+        pcode_start: 1333
+    - name: DieseArbeitsmappe
+      kind: document_or_class
+      stream: DieseArbeitsmappe
+      sha256: 045258d4c8562c9b517381cf2d96181f55b1263e17db1d970a4ed6eb85c9c5e5
+      stream_size: 1007
+      stream_sha256: 3bc6063ba7a256773e0a2b92fa61dfcc54d1837b278495e603458ea30cef391a
+      source_offset: 821
+      pcode:
+        compiled_sha256: 8b63a2ca38becd54d750aa0b0a628cfb2a175bfa6496ed97a17002a7b229b6e1
+        version: 151
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 791
+        pcode_start: 807
+    - name: Tabelle1
+      kind: document_or_class
+      stream: Tabelle1
+      sha256: 52869e879087e68ac49653a8d9f982cde581ee59ddf2ab4630ce6f29c51f5d73
+      stream_size: 995
+      stream_sha256: 2cd8d2f8b098bd739154ec2ae0a7af2bb0b2c6afca950135f17744215573e9c6
+      source_offset: 821
+      pcode:
+        compiled_sha256: a30a8632c65ef2c858764ec288d8ad4987220322184742cca0fca5cfb0e691af
+        version: 151
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 791
+        pcode_start: 807

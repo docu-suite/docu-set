@@ -1,0 +1,52 @@
+file:
+  name: afaebb8055559ea6bf88cedcd6fc7b93f02cde31a560876bcc4860fd0686739d
+  sha256: afaebb8055559ea6bf88cedcd6fc7b93f02cde31a560876bcc4860fd0686739d
+  size: 559616
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 936
+    last_saved_by: qq
+    application: Microsoft Excel
+    created: 17.12.1996 01:32:42 UTC
+    modified: 26.11.2009 03:35:15 UTC
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2009-3129
+    location: cfb/Workbook
+    evidence:
+    - BIFF FeatHdr record 0x0867 at offset 0x0006c7 has invalid cbHdrData 0x00000004
+    - BIFF FeatHdr.frtHeader.rt is 0x0869; [MS-XLS] requires 0x0867
+    - '[MS-XLS] allows only 0x00000000 or 0xffffffff for FeatHdr.cbHdrData'
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 49
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 16373
+      sha256: fbfdf628a60eb5abbbd2877cac576d6688c75c18b75f1c4af9c503ec1de6fb8a
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 695ca263301a2f5f3113318aa6ec6882d84b3f1776ee5c8fa20add549a983f47
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: b5743d6874c04bc7350ae0870209ab5a175939eca50a58ca3f93ba12aae8432b

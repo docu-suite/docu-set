@@ -1,0 +1,3297 @@
+case: d2eb1057cb6dead508ff1d1e890fac4a7bf2265ca1c7a83654e3140e87cd662c
+modules:
+- path: scripts/oletools/DocVarDump.bas
+  ast:
+    items:
+    - type: procedure
+      procedure:
+        line: 32
+        end_line: 44
+        name: DocVarDump
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 33
+          kind:
+            type: assignment
+            target:
+              source: intFileNum
+              kind:
+                type: identifier
+                name: intFileNum
+            value:
+              source: FreeFile
+              kind:
+                type: identifier
+                name: FreeFile
+            set: false
+            explicit_let: false
+        - line: 34
+          kind:
+            type: assignment
+            target:
+              source: FName
+              kind:
+                type: identifier
+                name: FName
+            value:
+              source: Environ("TEMP") & "\docvardump.txt"
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: Environ("TEMP")
+                  kind:
+                    type: call
+                    callee:
+                      source: Environ
+                      kind:
+                        type: identifier
+                        name: Environ
+                    args:
+                    - name: null
+                      value:
+                        source: '"TEMP"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: TEMP
+                right:
+                  source: '"\docvardump.txt"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: \docvardump.txt
+            set: false
+            explicit_let: false
+        - line: 35
+          kind:
+            type: file_open
+            path:
+              source: FName
+              kind:
+                type: identifier
+                name: FName
+            mode:
+              type: output
+            access: null
+            lock: null
+            file_number:
+              source: intFileNum
+              kind:
+                type: identifier
+                name: intFileNum
+            record_length: null
+        - line: 36
+          kind:
+            type: for_block
+            control:
+              type: each
+              variable: myvar
+              collection:
+                source: ActiveDocument.Variables
+                kind:
+                  type: member
+                  target:
+                    source: ActiveDocument
+                    kind:
+                      type: identifier
+                      name: ActiveDocument
+                  member: Variables
+            body:
+            - line: 37
+              kind:
+                type: file_statement
+                kind: write
+                file_number:
+                  source: intFileNum
+                  kind:
+                    type: identifier
+                    name: intFileNum
+                args:
+                - source: '"Name = " & myvar.Name'
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: '"Name = "'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: 'Name = '
+                    right:
+                      source: myvar.Name
+                      kind:
+                        type: member
+                        target:
+                          source: myvar
+                          kind:
+                            type: identifier
+                            name: myvar
+                        member: Name
+            - line: 39
+              kind:
+                type: file_statement
+                kind: write
+                file_number:
+                  source: intFileNum
+                  kind:
+                    type: identifier
+                    name: intFileNum
+                args:
+                - source: '"Value = " & HexDump(myvar.value)'
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: '"Value = "'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: 'Value = '
+                    right:
+                      source: HexDump(myvar.value)
+                      kind:
+                        type: call
+                        callee:
+                          source: HexDump
+                          kind:
+                            type: identifier
+                            name: HexDump
+                        args:
+                        - name: null
+                          value:
+                            source: myvar.value
+                            kind:
+                              type: member
+                              target:
+                                source: myvar
+                                kind:
+                                  type: identifier
+                                  name: myvar
+                              member: value
+            - line: 40
+              kind:
+                type: file_statement
+                kind: write
+                file_number:
+                  source: intFileNum
+                  kind:
+                    type: identifier
+                    name: intFileNum
+                args: []
+        - line: 42
+          kind:
+            type: file_statement
+            kind: close
+            file_number:
+              source: intFileNum
+              kind:
+                type: identifier
+                name: intFileNum
+            args: []
+        - line: 43
+          kind:
+            type: call
+            callee:
+              source: Documents.Open
+              kind:
+                type: member
+                target:
+                  source: Documents
+                  kind:
+                    type: identifier
+                    name: Documents
+                member: Open
+            args:
+            - source: FName
+              kind:
+                type: identifier
+                name: FName
+            explicit_call: false
+    - type: procedure
+      procedure:
+        line: 46
+        end_line: 52
+        name: Hex2
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: value
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Integer
+          default: null
+        return_type: null
+        body:
+        - line: 47
+          kind:
+            type: assignment
+            target:
+              source: h
+              kind:
+                type: identifier
+                name: h
+            value:
+              source: Hex(value)
+              kind:
+                type: call
+                callee:
+                  source: Hex
+                  kind:
+                    type: identifier
+                    name: Hex
+                args:
+                - name: null
+                  value:
+                    source: value
+                    kind:
+                      type: identifier
+                      name: value
+            set: false
+            explicit_let: false
+        - line: 48
+          kind:
+            type: if_block
+            condition:
+              source: Len(h) < 2
+              kind:
+                type: binary
+                operator: <
+                left:
+                  source: Len(h)
+                  kind:
+                    type: call
+                    callee:
+                      source: Len
+                      kind:
+                        type: identifier
+                        name: Len
+                    args:
+                    - name: null
+                      value:
+                        source: h
+                        kind:
+                          type: identifier
+                          name: h
+                right:
+                  source: '2'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '2'
+            then_branch:
+            - line: 49
+              kind:
+                type: assignment
+                target:
+                  source: h
+                  kind:
+                    type: identifier
+                    name: h
+                value:
+                  source: '"0" & h'
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: '"0"'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: '0'
+                    right:
+                      source: h
+                      kind:
+                        type: identifier
+                        name: h
+                set: false
+                explicit_let: false
+            else_if_branches: []
+            else_branch: []
+        - line: 51
+          kind:
+            type: assignment
+            target:
+              source: Hex2
+              kind:
+                type: identifier
+                name: Hex2
+            value:
+              source: h
+              kind:
+                type: identifier
+                name: h
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 54
+        end_line: 60
+        name: HexN
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: value
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Integer
+          default: null
+        - name: nchars
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Integer
+          default: null
+        return_type: null
+        body:
+        - line: 55
+          kind:
+            type: assignment
+            target:
+              source: h
+              kind:
+                type: identifier
+                name: h
+            value:
+              source: Hex(value)
+              kind:
+                type: call
+                callee:
+                  source: Hex
+                  kind:
+                    type: identifier
+                    name: Hex
+                args:
+                - name: null
+                  value:
+                    source: value
+                    kind:
+                      type: identifier
+                      name: value
+            set: false
+            explicit_let: false
+        - line: 56
+          kind:
+            type: do_loop_block
+            start:
+              type: while
+              condition:
+                source: Len(h) < nchars
+                kind:
+                  type: binary
+                  operator: <
+                  left:
+                    source: Len(h)
+                    kind:
+                      type: call
+                      callee:
+                        source: Len
+                        kind:
+                          type: identifier
+                          name: Len
+                      args:
+                      - name: null
+                        value:
+                          source: h
+                          kind:
+                            type: identifier
+                            name: h
+                  right:
+                    source: nchars
+                    kind:
+                      type: identifier
+                      name: nchars
+            end: null
+            body:
+            - line: 57
+              kind:
+                type: assignment
+                target:
+                  source: h
+                  kind:
+                    type: identifier
+                    name: h
+                value:
+                  source: '"0" & h'
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: '"0"'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: '0'
+                    right:
+                      source: h
+                      kind:
+                        type: identifier
+                        name: h
+                set: false
+                explicit_let: false
+        - line: 59
+          kind:
+            type: assignment
+            target:
+              source: HexN
+              kind:
+                type: identifier
+                name: HexN
+            value:
+              source: h
+              kind:
+                type: identifier
+                name: h
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 62
+        end_line: 76
+        name: ReplaceClean1
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: sText
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: null
+        body:
+        - line: 63
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: J
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 64
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: vAddText
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 66
+          kind:
+            type: assignment
+            target:
+              source: vAddText
+              kind:
+                type: identifier
+                name: vAddText
+            value:
+              source: Array(Chr(129), Chr(141), Chr(143), Chr(144), Chr(157))
+              kind:
+                type: call
+                callee:
+                  source: Array
+                  kind:
+                    type: identifier
+                    name: Array
+                args:
+                - name: null
+                  value:
+                    source: Chr(129)
+                    kind:
+                      type: call
+                      callee:
+                        source: Chr
+                        kind:
+                          type: identifier
+                          name: Chr
+                      args:
+                      - name: null
+                        value:
+                          source: '129'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '129'
+                - name: null
+                  value:
+                    source: Chr(141)
+                    kind:
+                      type: call
+                      callee:
+                        source: Chr
+                        kind:
+                          type: identifier
+                          name: Chr
+                      args:
+                      - name: null
+                        value:
+                          source: '141'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '141'
+                - name: null
+                  value:
+                    source: Chr(143)
+                    kind:
+                      type: call
+                      callee:
+                        source: Chr
+                        kind:
+                          type: identifier
+                          name: Chr
+                      args:
+                      - name: null
+                        value:
+                          source: '143'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '143'
+                - name: null
+                  value:
+                    source: Chr(144)
+                    kind:
+                      type: call
+                      callee:
+                        source: Chr
+                        kind:
+                          type: identifier
+                          name: Chr
+                      args:
+                      - name: null
+                        value:
+                          source: '144'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '144'
+                - name: null
+                  value:
+                    source: Chr(157)
+                    kind:
+                      type: call
+                      callee:
+                        source: Chr
+                        kind:
+                          type: identifier
+                          name: Chr
+                      args:
+                      - name: null
+                        value:
+                          source: '157'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '157'
+            set: false
+            explicit_let: false
+        - line: 67
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: J
+              start:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+              end:
+                source: '31'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '31'
+              step: null
+            body:
+            - line: 68
+              kind:
+                type: assignment
+                target:
+                  source: sText
+                  kind:
+                    type: identifier
+                    name: sText
+                value:
+                  source: Replace(sText, Chr(J), "\x" & Hex2(J))
+                  kind:
+                    type: call
+                    callee:
+                      source: Replace
+                      kind:
+                        type: identifier
+                        name: Replace
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                    - name: null
+                      value:
+                        source: Chr(J)
+                        kind:
+                          type: call
+                          callee:
+                            source: Chr
+                            kind:
+                              type: identifier
+                              name: Chr
+                          args:
+                          - name: null
+                            value:
+                              source: J
+                              kind:
+                                type: identifier
+                                name: J
+                    - name: null
+                      value:
+                        source: '"\x" & Hex2(J)'
+                        kind:
+                          type: binary
+                          operator: '&'
+                          left:
+                            source: '"\x"'
+                            kind:
+                              type: literal
+                              literal: string
+                              value: \x
+                          right:
+                            source: Hex2(J)
+                            kind:
+                              type: call
+                              callee:
+                                source: Hex2
+                                kind:
+                                  type: identifier
+                                  name: Hex2
+                              args:
+                              - name: null
+                                value:
+                                  source: J
+                                  kind:
+                                    type: identifier
+                                    name: J
+                set: false
+                explicit_let: false
+        - line: 70
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: J
+              start:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+              end:
+                source: UBound(vAddText)
+                kind:
+                  type: call
+                  callee:
+                    source: UBound
+                    kind:
+                      type: identifier
+                      name: UBound
+                  args:
+                  - name: null
+                    value:
+                      source: vAddText
+                      kind:
+                        type: identifier
+                        name: vAddText
+              step: null
+            body:
+            - line: 71
+              kind:
+                type: assignment
+                target:
+                  source: c
+                  kind:
+                    type: identifier
+                    name: c
+                value:
+                  source: vAddText(J)
+                  kind:
+                    type: call
+                    callee:
+                      source: vAddText
+                      kind:
+                        type: identifier
+                        name: vAddText
+                    args:
+                    - name: null
+                      value:
+                        source: J
+                        kind:
+                          type: identifier
+                          name: J
+                set: false
+                explicit_let: false
+            - line: 72
+              kind:
+                type: assignment
+                target:
+                  source: a
+                  kind:
+                    type: identifier
+                    name: a
+                value:
+                  source: Asc(c)
+                  kind:
+                    type: call
+                    callee:
+                      source: Asc
+                      kind:
+                        type: identifier
+                        name: Asc
+                    args:
+                    - name: null
+                      value:
+                        source: c
+                        kind:
+                          type: identifier
+                          name: c
+                set: false
+                explicit_let: false
+            - line: 73
+              kind:
+                type: assignment
+                target:
+                  source: sText
+                  kind:
+                    type: identifier
+                    name: sText
+                value:
+                  source: Replace(sText, c, "\x" & Hex2(a))
+                  kind:
+                    type: call
+                    callee:
+                      source: Replace
+                      kind:
+                        type: identifier
+                        name: Replace
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                    - name: null
+                      value:
+                        source: c
+                        kind:
+                          type: identifier
+                          name: c
+                    - name: null
+                      value:
+                        source: '"\x" & Hex2(a)'
+                        kind:
+                          type: binary
+                          operator: '&'
+                          left:
+                            source: '"\x"'
+                            kind:
+                              type: literal
+                              literal: string
+                              value: \x
+                          right:
+                            source: Hex2(a)
+                            kind:
+                              type: call
+                              callee:
+                                source: Hex2
+                                kind:
+                                  type: identifier
+                                  name: Hex2
+                              args:
+                              - name: null
+                                value:
+                                  source: a
+                                  kind:
+                                    type: identifier
+                                    name: a
+                set: false
+                explicit_let: false
+        - line: 75
+          kind:
+            type: assignment
+            target:
+              source: ReplaceClean1
+              kind:
+                type: identifier
+                name: ReplaceClean1
+            value:
+              source: sText
+              kind:
+                type: identifier
+                name: sText
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 78
+        end_line: 87
+        name: ReplaceClean3
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: sText
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: null
+        body:
+        - line: 79
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: J
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 80
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: J
+              start:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+              end:
+                source: '31'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '31'
+              step: null
+            body:
+            - line: 81
+              kind:
+                type: assignment
+                target:
+                  source: sText
+                  kind:
+                    type: identifier
+                    name: sText
+                value:
+                  source: Replace(sText, Chr(J), ".")
+                  kind:
+                    type: call
+                    callee:
+                      source: Replace
+                      kind:
+                        type: identifier
+                        name: Replace
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                    - name: null
+                      value:
+                        source: Chr(J)
+                        kind:
+                          type: call
+                          callee:
+                            source: Chr
+                            kind:
+                              type: identifier
+                              name: Chr
+                          args:
+                          - name: null
+                            value:
+                              source: J
+                              kind:
+                                type: identifier
+                                name: J
+                    - name: null
+                      value:
+                        source: '"."'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: .
+                set: false
+                explicit_let: false
+        - line: 83
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: J
+              start:
+                source: '127'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '127'
+              end:
+                source: '255'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '255'
+              step: null
+            body:
+            - line: 84
+              kind:
+                type: assignment
+                target:
+                  source: sText
+                  kind:
+                    type: identifier
+                    name: sText
+                value:
+                  source: Replace(sText, Chr(J), ".")
+                  kind:
+                    type: call
+                    callee:
+                      source: Replace
+                      kind:
+                        type: identifier
+                        name: Replace
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                    - name: null
+                      value:
+                        source: Chr(J)
+                        kind:
+                          type: call
+                          callee:
+                            source: Chr
+                            kind:
+                              type: identifier
+                              name: Chr
+                          args:
+                          - name: null
+                            value:
+                              source: J
+                              kind:
+                                type: identifier
+                                name: J
+                    - name: null
+                      value:
+                        source: '"."'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: .
+                set: false
+                explicit_let: false
+        - line: 86
+          kind:
+            type: assignment
+            target:
+              source: ReplaceClean3
+              kind:
+                type: identifier
+                name: ReplaceClean3
+            value:
+              source: sText
+              kind:
+                type: identifier
+                name: sText
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 89
+        end_line: 95
+        name: HexBytes
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: sText
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: null
+        body:
+        - line: 90
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: i
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 91
+          kind:
+            type: assignment
+            target:
+              source: HexBytes
+              kind:
+                type: identifier
+                name: HexBytes
+            value:
+              source: '""'
+              kind:
+                type: literal
+                literal: string
+                value: ''
+            set: false
+            explicit_let: false
+        - line: 92
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: i
+              start:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+              end:
+                source: Len(sText)
+                kind:
+                  type: call
+                  callee:
+                    source: Len
+                    kind:
+                      type: identifier
+                      name: Len
+                  args:
+                  - name: null
+                    value:
+                      source: sText
+                      kind:
+                        type: identifier
+                        name: sText
+              step: null
+            body:
+            - line: 93
+              kind:
+                type: assignment
+                target:
+                  source: HexBytes
+                  kind:
+                    type: identifier
+                    name: HexBytes
+                value:
+                  source: HexBytes & Hex2(Asc(Mid(sText, i))) & " "
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: HexBytes & Hex2(Asc(Mid(sText, i)))
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: HexBytes
+                          kind:
+                            type: identifier
+                            name: HexBytes
+                        right:
+                          source: Hex2(Asc(Mid(sText, i)))
+                          kind:
+                            type: call
+                            callee:
+                              source: Hex2
+                              kind:
+                                type: identifier
+                                name: Hex2
+                            args:
+                            - name: null
+                              value:
+                                source: Asc(Mid(sText, i))
+                                kind:
+                                  type: call
+                                  callee:
+                                    source: Asc
+                                    kind:
+                                      type: identifier
+                                      name: Asc
+                                  args:
+                                  - name: null
+                                    value:
+                                      source: Mid(sText, i)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Mid
+                                          kind:
+                                            type: identifier
+                                            name: Mid
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: sText
+                                            kind:
+                                              type: identifier
+                                              name: sText
+                                        - name: null
+                                          value:
+                                            source: i
+                                            kind:
+                                              type: identifier
+                                              name: i
+                    right:
+                      source: '" "'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: ' '
+                set: false
+                explicit_let: false
+    - type: procedure
+      procedure:
+        line: 98
+        end_line: 117
+        name: HexDump
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: sText
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: null
+        body:
+        - line: 99
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: chunk
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+        - line: 100
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: i
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Long
+              value: null
+        - line: 102
+          kind:
+            type: assignment
+            target:
+              source: nbytes
+              kind:
+                type: identifier
+                name: nbytes
+            value:
+              source: '8'
+              kind:
+                type: literal
+                literal: number
+                value: '8'
+            set: false
+            explicit_let: false
+        - line: 103
+          kind:
+            type: assignment
+            target:
+              source: nchunks
+              kind:
+                type: identifier
+                name: nchunks
+            value:
+              source: Len(sText) \ nbytes
+              kind:
+                type: binary
+                operator: \
+                left:
+                  source: Len(sText)
+                  kind:
+                    type: call
+                    callee:
+                      source: Len
+                      kind:
+                        type: identifier
+                        name: Len
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                right:
+                  source: nbytes
+                  kind:
+                    type: identifier
+                    name: nbytes
+            set: false
+            explicit_let: false
+        - line: 104
+          kind:
+            type: assignment
+            target:
+              source: lastchunk
+              kind:
+                type: identifier
+                name: lastchunk
+            value:
+              source: Len(sText) Mod nbytes
+              kind:
+                type: binary
+                operator: Mod
+                left:
+                  source: Len(sText)
+                  kind:
+                    type: call
+                    callee:
+                      source: Len
+                      kind:
+                        type: identifier
+                        name: Len
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                right:
+                  source: nbytes
+                  kind:
+                    type: identifier
+                    name: nbytes
+            set: false
+            explicit_let: false
+        - line: 105
+          kind:
+            type: assignment
+            target:
+              source: HexDump
+              kind:
+                type: identifier
+                name: HexDump
+            value:
+              source: '""'
+              kind:
+                type: literal
+                literal: string
+                value: ''
+            set: false
+            explicit_let: false
+        - line: 106
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: i
+              start:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+              end:
+                source: nchunks - 1
+                kind:
+                  type: binary
+                  operator: '-'
+                  left:
+                    source: nchunks
+                    kind:
+                      type: identifier
+                      name: nchunks
+                  right:
+                    source: '1'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '1'
+              step: null
+            body:
+            - line: 107
+              kind:
+                type: assignment
+                target:
+                  source: Offset
+                  kind:
+                    type: identifier
+                    name: Offset
+                value:
+                  source: HexN(i * nbytes, 8)
+                  kind:
+                    type: call
+                    callee:
+                      source: HexN
+                      kind:
+                        type: identifier
+                        name: HexN
+                    args:
+                    - name: null
+                      value:
+                        source: i * nbytes
+                        kind:
+                          type: binary
+                          operator: '*'
+                          left:
+                            source: i
+                            kind:
+                              type: identifier
+                              name: i
+                          right:
+                            source: nbytes
+                            kind:
+                              type: identifier
+                              name: nbytes
+                    - name: null
+                      value:
+                        source: '8'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '8'
+                set: false
+                explicit_let: false
+            - line: 108
+              kind:
+                type: assignment
+                target:
+                  source: chunk
+                  kind:
+                    type: identifier
+                    name: chunk
+                value:
+                  source: Mid(sText, i * nbytes + 1, nbytes)
+                  kind:
+                    type: call
+                    callee:
+                      source: Mid
+                      kind:
+                        type: identifier
+                        name: Mid
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                    - name: null
+                      value:
+                        source: i * nbytes + 1
+                        kind:
+                          type: binary
+                          operator: +
+                          left:
+                            source: i * nbytes
+                            kind:
+                              type: binary
+                              operator: '*'
+                              left:
+                                source: i
+                                kind:
+                                  type: identifier
+                                  name: i
+                              right:
+                                source: nbytes
+                                kind:
+                                  type: identifier
+                                  name: nbytes
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                    - name: null
+                      value:
+                        source: nbytes
+                        kind:
+                          type: identifier
+                          name: nbytes
+                set: false
+                explicit_let: false
+            - line: 109
+              kind:
+                type: assignment
+                target:
+                  source: HexDump
+                  kind:
+                    type: identifier
+                    name: HexDump
+                value:
+                  source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk) & vbCrLf
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk)
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: HexDump & Offset & "  " & HexBytes(chunk) & " "
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: HexDump & Offset & "  " & HexBytes(chunk)
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: HexDump & Offset & "  "
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: HexDump & Offset
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: HexDump
+                                          kind:
+                                            type: identifier
+                                            name: HexDump
+                                        right:
+                                          source: Offset
+                                          kind:
+                                            type: identifier
+                                            name: Offset
+                                    right:
+                                      source: '"  "'
+                                      kind:
+                                        type: literal
+                                        literal: string
+                                        value: '  '
+                                right:
+                                  source: HexBytes(chunk)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: HexBytes
+                                      kind:
+                                        type: identifier
+                                        name: HexBytes
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: chunk
+                                        kind:
+                                          type: identifier
+                                          name: chunk
+                            right:
+                              source: '" "'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: ' '
+                        right:
+                          source: ReplaceClean3(chunk)
+                          kind:
+                            type: call
+                            callee:
+                              source: ReplaceClean3
+                              kind:
+                                type: identifier
+                                name: ReplaceClean3
+                            args:
+                            - name: null
+                              value:
+                                source: chunk
+                                kind:
+                                  type: identifier
+                                  name: chunk
+                    right:
+                      source: vbCrLf
+                      kind:
+                        type: identifier
+                        name: vbCrLf
+                set: false
+                explicit_let: false
+        - line: 112
+          kind:
+            type: if_block
+            condition:
+              source: lastchunk > 0
+              kind:
+                type: binary
+                operator: '>'
+                left:
+                  source: lastchunk
+                  kind:
+                    type: identifier
+                    name: lastchunk
+                right:
+                  source: '0'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '0'
+            then_branch:
+            - line: 113
+              kind:
+                type: assignment
+                target:
+                  source: Offset
+                  kind:
+                    type: identifier
+                    name: Offset
+                value:
+                  source: HexN(nchunks * nbytes, 8)
+                  kind:
+                    type: call
+                    callee:
+                      source: HexN
+                      kind:
+                        type: identifier
+                        name: HexN
+                    args:
+                    - name: null
+                      value:
+                        source: nchunks * nbytes
+                        kind:
+                          type: binary
+                          operator: '*'
+                          left:
+                            source: nchunks
+                            kind:
+                              type: identifier
+                              name: nchunks
+                          right:
+                            source: nbytes
+                            kind:
+                              type: identifier
+                              name: nbytes
+                    - name: null
+                      value:
+                        source: '8'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '8'
+                set: false
+                explicit_let: false
+            - line: 114
+              kind:
+                type: assignment
+                target:
+                  source: chunk
+                  kind:
+                    type: identifier
+                    name: chunk
+                value:
+                  source: Mid(sText, nchunks * nbytes + 1, lastchunk)
+                  kind:
+                    type: call
+                    callee:
+                      source: Mid
+                      kind:
+                        type: identifier
+                        name: Mid
+                    args:
+                    - name: null
+                      value:
+                        source: sText
+                        kind:
+                          type: identifier
+                          name: sText
+                    - name: null
+                      value:
+                        source: nchunks * nbytes + 1
+                        kind:
+                          type: binary
+                          operator: +
+                          left:
+                            source: nchunks * nbytes
+                            kind:
+                              type: binary
+                              operator: '*'
+                              left:
+                                source: nchunks
+                                kind:
+                                  type: identifier
+                                  name: nchunks
+                              right:
+                                source: nbytes
+                                kind:
+                                  type: identifier
+                                  name: nbytes
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                    - name: null
+                      value:
+                        source: lastchunk
+                        kind:
+                          type: identifier
+                          name: lastchunk
+                set: false
+                explicit_let: false
+            - line: 115
+              kind:
+                type: assignment
+                target:
+                  source: HexDump
+                  kind:
+                    type: identifier
+                    name: HexDump
+                value:
+                  source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk) & vbCrLf
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk)
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: HexDump & Offset & "  " & HexBytes(chunk) & " "
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: HexDump & Offset & "  " & HexBytes(chunk)
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: HexDump & Offset & "  "
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: HexDump & Offset
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: HexDump
+                                          kind:
+                                            type: identifier
+                                            name: HexDump
+                                        right:
+                                          source: Offset
+                                          kind:
+                                            type: identifier
+                                            name: Offset
+                                    right:
+                                      source: '"  "'
+                                      kind:
+                                        type: literal
+                                        literal: string
+                                        value: '  '
+                                right:
+                                  source: HexBytes(chunk)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: HexBytes
+                                      kind:
+                                        type: identifier
+                                        name: HexBytes
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: chunk
+                                        kind:
+                                          type: identifier
+                                          name: chunk
+                            right:
+                              source: '" "'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: ' '
+                        right:
+                          source: ReplaceClean3(chunk)
+                          kind:
+                            type: call
+                            callee:
+                              source: ReplaceClean3
+                              kind:
+                                type: identifier
+                                name: ReplaceClean3
+                            args:
+                            - name: null
+                              value:
+                                source: chunk
+                                kind:
+                                  type: identifier
+                                  name: chunk
+                    right:
+                      source: vbCrLf
+                      kind:
+                        type: identifier
+                        name: vbCrLf
+                set: false
+                explicit_let: false
+            else_if_branches: []
+            else_branch: []
+    diagnostics: []
+  expressions:
+  - line: 33
+    context: assignment.target
+    expression:
+      source: intFileNum
+      kind:
+        type: identifier
+        name: intFileNum
+  - line: 33
+    context: assignment.value
+    expression:
+      source: FreeFile
+      kind:
+        type: identifier
+        name: FreeFile
+  - line: 34
+    context: assignment.target
+    expression:
+      source: FName
+      kind:
+        type: identifier
+        name: FName
+  - line: 34
+    context: assignment.value
+    expression:
+      source: Environ("TEMP") & "\docvardump.txt"
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Environ("TEMP")
+          kind:
+            type: call
+            callee:
+              source: Environ
+              kind:
+                type: identifier
+                name: Environ
+            args:
+            - name: null
+              value:
+                source: '"TEMP"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: TEMP
+        right:
+          source: '"\docvardump.txt"'
+          kind:
+            type: literal
+            literal: string
+            value: \docvardump.txt
+  - line: 35
+    context: file_open.path
+    expression:
+      source: FName
+      kind:
+        type: identifier
+        name: FName
+  - line: 36
+    context: for_each.collection
+    expression:
+      source: ActiveDocument.Variables
+      kind:
+        type: member
+        target:
+          source: ActiveDocument
+          kind:
+            type: identifier
+            name: ActiveDocument
+        member: Variables
+  - line: 37
+    context: file_statement.file_number
+    expression:
+      source: intFileNum
+      kind:
+        type: identifier
+        name: intFileNum
+  - line: 37
+    context: file_statement.arg
+    expression:
+      source: '"Name = " & myvar.Name'
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: '"Name = "'
+          kind:
+            type: literal
+            literal: string
+            value: 'Name = '
+        right:
+          source: myvar.Name
+          kind:
+            type: member
+            target:
+              source: myvar
+              kind:
+                type: identifier
+                name: myvar
+            member: Name
+  - line: 39
+    context: file_statement.file_number
+    expression:
+      source: intFileNum
+      kind:
+        type: identifier
+        name: intFileNum
+  - line: 39
+    context: file_statement.arg
+    expression:
+      source: '"Value = " & HexDump(myvar.value)'
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: '"Value = "'
+          kind:
+            type: literal
+            literal: string
+            value: 'Value = '
+        right:
+          source: HexDump(myvar.value)
+          kind:
+            type: call
+            callee:
+              source: HexDump
+              kind:
+                type: identifier
+                name: HexDump
+            args:
+            - name: null
+              value:
+                source: myvar.value
+                kind:
+                  type: member
+                  target:
+                    source: myvar
+                    kind:
+                      type: identifier
+                      name: myvar
+                  member: value
+  - line: 40
+    context: file_statement.file_number
+    expression:
+      source: intFileNum
+      kind:
+        type: identifier
+        name: intFileNum
+  - line: 42
+    context: file_statement.file_number
+    expression:
+      source: intFileNum
+      kind:
+        type: identifier
+        name: intFileNum
+  - line: 43
+    context: call.callee
+    expression:
+      source: Documents.Open
+      kind:
+        type: member
+        target:
+          source: Documents
+          kind:
+            type: identifier
+            name: Documents
+        member: Open
+  - line: 43
+    context: call.arg
+    expression:
+      source: FName
+      kind:
+        type: identifier
+        name: FName
+  - line: 47
+    context: assignment.target
+    expression:
+      source: h
+      kind:
+        type: identifier
+        name: h
+  - line: 47
+    context: assignment.value
+    expression:
+      source: Hex(value)
+      kind:
+        type: call
+        callee:
+          source: Hex
+          kind:
+            type: identifier
+            name: Hex
+        args:
+        - name: null
+          value:
+            source: value
+            kind:
+              type: identifier
+              name: value
+  - line: 48
+    context: if.condition
+    expression:
+      source: Len(h) < 2
+      kind:
+        type: binary
+        operator: <
+        left:
+          source: Len(h)
+          kind:
+            type: call
+            callee:
+              source: Len
+              kind:
+                type: identifier
+                name: Len
+            args:
+            - name: null
+              value:
+                source: h
+                kind:
+                  type: identifier
+                  name: h
+        right:
+          source: '2'
+          kind:
+            type: literal
+            literal: number
+            value: '2'
+  - line: 49
+    context: assignment.target
+    expression:
+      source: h
+      kind:
+        type: identifier
+        name: h
+  - line: 49
+    context: assignment.value
+    expression:
+      source: '"0" & h'
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: '"0"'
+          kind:
+            type: literal
+            literal: string
+            value: '0'
+        right:
+          source: h
+          kind:
+            type: identifier
+            name: h
+  - line: 51
+    context: assignment.target
+    expression:
+      source: Hex2
+      kind:
+        type: identifier
+        name: Hex2
+  - line: 51
+    context: assignment.value
+    expression:
+      source: h
+      kind:
+        type: identifier
+        name: h
+  - line: 55
+    context: assignment.target
+    expression:
+      source: h
+      kind:
+        type: identifier
+        name: h
+  - line: 55
+    context: assignment.value
+    expression:
+      source: Hex(value)
+      kind:
+        type: call
+        callee:
+          source: Hex
+          kind:
+            type: identifier
+            name: Hex
+        args:
+        - name: null
+          value:
+            source: value
+            kind:
+              type: identifier
+              name: value
+  - line: 56
+    context: do.start
+    expression:
+      source: Len(h) < nchars
+      kind:
+        type: binary
+        operator: <
+        left:
+          source: Len(h)
+          kind:
+            type: call
+            callee:
+              source: Len
+              kind:
+                type: identifier
+                name: Len
+            args:
+            - name: null
+              value:
+                source: h
+                kind:
+                  type: identifier
+                  name: h
+        right:
+          source: nchars
+          kind:
+            type: identifier
+            name: nchars
+  - line: 57
+    context: assignment.target
+    expression:
+      source: h
+      kind:
+        type: identifier
+        name: h
+  - line: 57
+    context: assignment.value
+    expression:
+      source: '"0" & h'
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: '"0"'
+          kind:
+            type: literal
+            literal: string
+            value: '0'
+        right:
+          source: h
+          kind:
+            type: identifier
+            name: h
+  - line: 59
+    context: assignment.target
+    expression:
+      source: HexN
+      kind:
+        type: identifier
+        name: HexN
+  - line: 59
+    context: assignment.value
+    expression:
+      source: h
+      kind:
+        type: identifier
+        name: h
+  - line: 66
+    context: assignment.target
+    expression:
+      source: vAddText
+      kind:
+        type: identifier
+        name: vAddText
+  - line: 66
+    context: assignment.value
+    expression:
+      source: Array(Chr(129), Chr(141), Chr(143), Chr(144), Chr(157))
+      kind:
+        type: call
+        callee:
+          source: Array
+          kind:
+            type: identifier
+            name: Array
+        args:
+        - name: null
+          value:
+            source: Chr(129)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: '129'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '129'
+        - name: null
+          value:
+            source: Chr(141)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: '141'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '141'
+        - name: null
+          value:
+            source: Chr(143)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: '143'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '143'
+        - name: null
+          value:
+            source: Chr(144)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: '144'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '144'
+        - name: null
+          value:
+            source: Chr(157)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: '157'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '157'
+  - line: 67
+    context: for.start
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 67
+    context: for.end
+    expression:
+      source: '31'
+      kind:
+        type: literal
+        literal: number
+        value: '31'
+  - line: 68
+    context: assignment.target
+    expression:
+      source: sText
+      kind:
+        type: identifier
+        name: sText
+  - line: 68
+    context: assignment.value
+    expression:
+      source: Replace(sText, Chr(J), "\x" & Hex2(J))
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: sText
+            kind:
+              type: identifier
+              name: sText
+        - name: null
+          value:
+            source: Chr(J)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: J
+                  kind:
+                    type: identifier
+                    name: J
+        - name: null
+          value:
+            source: '"\x" & Hex2(J)'
+            kind:
+              type: binary
+              operator: '&'
+              left:
+                source: '"\x"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: \x
+              right:
+                source: Hex2(J)
+                kind:
+                  type: call
+                  callee:
+                    source: Hex2
+                    kind:
+                      type: identifier
+                      name: Hex2
+                  args:
+                  - name: null
+                    value:
+                      source: J
+                      kind:
+                        type: identifier
+                        name: J
+  - line: 70
+    context: for.start
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 70
+    context: for.end
+    expression:
+      source: UBound(vAddText)
+      kind:
+        type: call
+        callee:
+          source: UBound
+          kind:
+            type: identifier
+            name: UBound
+        args:
+        - name: null
+          value:
+            source: vAddText
+            kind:
+              type: identifier
+              name: vAddText
+  - line: 71
+    context: assignment.target
+    expression:
+      source: c
+      kind:
+        type: identifier
+        name: c
+  - line: 71
+    context: assignment.value
+    expression:
+      source: vAddText(J)
+      kind:
+        type: call
+        callee:
+          source: vAddText
+          kind:
+            type: identifier
+            name: vAddText
+        args:
+        - name: null
+          value:
+            source: J
+            kind:
+              type: identifier
+              name: J
+  - line: 72
+    context: assignment.target
+    expression:
+      source: a
+      kind:
+        type: identifier
+        name: a
+  - line: 72
+    context: assignment.value
+    expression:
+      source: Asc(c)
+      kind:
+        type: call
+        callee:
+          source: Asc
+          kind:
+            type: identifier
+            name: Asc
+        args:
+        - name: null
+          value:
+            source: c
+            kind:
+              type: identifier
+              name: c
+  - line: 73
+    context: assignment.target
+    expression:
+      source: sText
+      kind:
+        type: identifier
+        name: sText
+  - line: 73
+    context: assignment.value
+    expression:
+      source: Replace(sText, c, "\x" & Hex2(a))
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: sText
+            kind:
+              type: identifier
+              name: sText
+        - name: null
+          value:
+            source: c
+            kind:
+              type: identifier
+              name: c
+        - name: null
+          value:
+            source: '"\x" & Hex2(a)'
+            kind:
+              type: binary
+              operator: '&'
+              left:
+                source: '"\x"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: \x
+              right:
+                source: Hex2(a)
+                kind:
+                  type: call
+                  callee:
+                    source: Hex2
+                    kind:
+                      type: identifier
+                      name: Hex2
+                  args:
+                  - name: null
+                    value:
+                      source: a
+                      kind:
+                        type: identifier
+                        name: a
+  - line: 75
+    context: assignment.target
+    expression:
+      source: ReplaceClean1
+      kind:
+        type: identifier
+        name: ReplaceClean1
+  - line: 75
+    context: assignment.value
+    expression:
+      source: sText
+      kind:
+        type: identifier
+        name: sText
+  - line: 80
+    context: for.start
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 80
+    context: for.end
+    expression:
+      source: '31'
+      kind:
+        type: literal
+        literal: number
+        value: '31'
+  - line: 81
+    context: assignment.target
+    expression:
+      source: sText
+      kind:
+        type: identifier
+        name: sText
+  - line: 81
+    context: assignment.value
+    expression:
+      source: Replace(sText, Chr(J), ".")
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: sText
+            kind:
+              type: identifier
+              name: sText
+        - name: null
+          value:
+            source: Chr(J)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: J
+                  kind:
+                    type: identifier
+                    name: J
+        - name: null
+          value:
+            source: '"."'
+            kind:
+              type: literal
+              literal: string
+              value: .
+  - line: 83
+    context: for.start
+    expression:
+      source: '127'
+      kind:
+        type: literal
+        literal: number
+        value: '127'
+  - line: 83
+    context: for.end
+    expression:
+      source: '255'
+      kind:
+        type: literal
+        literal: number
+        value: '255'
+  - line: 84
+    context: assignment.target
+    expression:
+      source: sText
+      kind:
+        type: identifier
+        name: sText
+  - line: 84
+    context: assignment.value
+    expression:
+      source: Replace(sText, Chr(J), ".")
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: sText
+            kind:
+              type: identifier
+              name: sText
+        - name: null
+          value:
+            source: Chr(J)
+            kind:
+              type: call
+              callee:
+                source: Chr
+                kind:
+                  type: identifier
+                  name: Chr
+              args:
+              - name: null
+                value:
+                  source: J
+                  kind:
+                    type: identifier
+                    name: J
+        - name: null
+          value:
+            source: '"."'
+            kind:
+              type: literal
+              literal: string
+              value: .
+  - line: 86
+    context: assignment.target
+    expression:
+      source: ReplaceClean3
+      kind:
+        type: identifier
+        name: ReplaceClean3
+  - line: 86
+    context: assignment.value
+    expression:
+      source: sText
+      kind:
+        type: identifier
+        name: sText
+  - line: 91
+    context: assignment.target
+    expression:
+      source: HexBytes
+      kind:
+        type: identifier
+        name: HexBytes
+  - line: 91
+    context: assignment.value
+    expression:
+      source: '""'
+      kind:
+        type: literal
+        literal: string
+        value: ''
+  - line: 92
+    context: for.start
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 92
+    context: for.end
+    expression:
+      source: Len(sText)
+      kind:
+        type: call
+        callee:
+          source: Len
+          kind:
+            type: identifier
+            name: Len
+        args:
+        - name: null
+          value:
+            source: sText
+            kind:
+              type: identifier
+              name: sText
+  - line: 93
+    context: assignment.target
+    expression:
+      source: HexBytes
+      kind:
+        type: identifier
+        name: HexBytes
+  - line: 93
+    context: assignment.value
+    expression:
+      source: HexBytes & Hex2(Asc(Mid(sText, i))) & " "
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: HexBytes & Hex2(Asc(Mid(sText, i)))
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: HexBytes
+              kind:
+                type: identifier
+                name: HexBytes
+            right:
+              source: Hex2(Asc(Mid(sText, i)))
+              kind:
+                type: call
+                callee:
+                  source: Hex2
+                  kind:
+                    type: identifier
+                    name: Hex2
+                args:
+                - name: null
+                  value:
+                    source: Asc(Mid(sText, i))
+                    kind:
+                      type: call
+                      callee:
+                        source: Asc
+                        kind:
+                          type: identifier
+                          name: Asc
+                      args:
+                      - name: null
+                        value:
+                          source: Mid(sText, i)
+                          kind:
+                            type: call
+                            callee:
+                              source: Mid
+                              kind:
+                                type: identifier
+                                name: Mid
+                            args:
+                            - name: null
+                              value:
+                                source: sText
+                                kind:
+                                  type: identifier
+                                  name: sText
+                            - name: null
+                              value:
+                                source: i
+                                kind:
+                                  type: identifier
+                                  name: i
+        right:
+          source: '" "'
+          kind:
+            type: literal
+            literal: string
+            value: ' '
+  - line: 102
+    context: assignment.target
+    expression:
+      source: nbytes
+      kind:
+        type: identifier
+        name: nbytes
+  - line: 102
+    context: assignment.value
+    expression:
+      source: '8'
+      kind:
+        type: literal
+        literal: number
+        value: '8'
+  - line: 103
+    context: assignment.target
+    expression:
+      source: nchunks
+      kind:
+        type: identifier
+        name: nchunks
+  - line: 103
+    context: assignment.value
+    expression:
+      source: Len(sText) \ nbytes
+      kind:
+        type: binary
+        operator: \
+        left:
+          source: Len(sText)
+          kind:
+            type: call
+            callee:
+              source: Len
+              kind:
+                type: identifier
+                name: Len
+            args:
+            - name: null
+              value:
+                source: sText
+                kind:
+                  type: identifier
+                  name: sText
+        right:
+          source: nbytes
+          kind:
+            type: identifier
+            name: nbytes
+  - line: 104
+    context: assignment.target
+    expression:
+      source: lastchunk
+      kind:
+        type: identifier
+        name: lastchunk
+  - line: 104
+    context: assignment.value
+    expression:
+      source: Len(sText) Mod nbytes
+      kind:
+        type: binary
+        operator: Mod
+        left:
+          source: Len(sText)
+          kind:
+            type: call
+            callee:
+              source: Len
+              kind:
+                type: identifier
+                name: Len
+            args:
+            - name: null
+              value:
+                source: sText
+                kind:
+                  type: identifier
+                  name: sText
+        right:
+          source: nbytes
+          kind:
+            type: identifier
+            name: nbytes
+  - line: 105
+    context: assignment.target
+    expression:
+      source: HexDump
+      kind:
+        type: identifier
+        name: HexDump
+  - line: 105
+    context: assignment.value
+    expression:
+      source: '""'
+      kind:
+        type: literal
+        literal: string
+        value: ''
+  - line: 106
+    context: for.start
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 106
+    context: for.end
+    expression:
+      source: nchunks - 1
+      kind:
+        type: binary
+        operator: '-'
+        left:
+          source: nchunks
+          kind:
+            type: identifier
+            name: nchunks
+        right:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 107
+    context: assignment.target
+    expression:
+      source: Offset
+      kind:
+        type: identifier
+        name: Offset
+  - line: 107
+    context: assignment.value
+    expression:
+      source: HexN(i * nbytes, 8)
+      kind:
+        type: call
+        callee:
+          source: HexN
+          kind:
+            type: identifier
+            name: HexN
+        args:
+        - name: null
+          value:
+            source: i * nbytes
+            kind:
+              type: binary
+              operator: '*'
+              left:
+                source: i
+                kind:
+                  type: identifier
+                  name: i
+              right:
+                source: nbytes
+                kind:
+                  type: identifier
+                  name: nbytes
+        - name: null
+          value:
+            source: '8'
+            kind:
+              type: literal
+              literal: number
+              value: '8'
+  - line: 108
+    context: assignment.target
+    expression:
+      source: chunk
+      kind:
+        type: identifier
+        name: chunk
+  - line: 108
+    context: assignment.value
+    expression:
+      source: Mid(sText, i * nbytes + 1, nbytes)
+      kind:
+        type: call
+        callee:
+          source: Mid
+          kind:
+            type: identifier
+            name: Mid
+        args:
+        - name: null
+          value:
+            source: sText
+            kind:
+              type: identifier
+              name: sText
+        - name: null
+          value:
+            source: i * nbytes + 1
+            kind:
+              type: binary
+              operator: +
+              left:
+                source: i * nbytes
+                kind:
+                  type: binary
+                  operator: '*'
+                  left:
+                    source: i
+                    kind:
+                      type: identifier
+                      name: i
+                  right:
+                    source: nbytes
+                    kind:
+                      type: identifier
+                      name: nbytes
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        - name: null
+          value:
+            source: nbytes
+            kind:
+              type: identifier
+              name: nbytes
+  - line: 109
+    context: assignment.target
+    expression:
+      source: HexDump
+      kind:
+        type: identifier
+        name: HexDump
+  - line: 109
+    context: assignment.value
+    expression:
+      source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk) & vbCrLf
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk)
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: HexDump & Offset & "  " & HexBytes(chunk) & " "
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: HexDump & Offset & "  " & HexBytes(chunk)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: HexDump & Offset & "  "
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: HexDump & Offset
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: HexDump
+                              kind:
+                                type: identifier
+                                name: HexDump
+                            right:
+                              source: Offset
+                              kind:
+                                type: identifier
+                                name: Offset
+                        right:
+                          source: '"  "'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: '  '
+                    right:
+                      source: HexBytes(chunk)
+                      kind:
+                        type: call
+                        callee:
+                          source: HexBytes
+                          kind:
+                            type: identifier
+                            name: HexBytes
+                        args:
+                        - name: null
+                          value:
+                            source: chunk
+                            kind:
+                              type: identifier
+                              name: chunk
+                right:
+                  source: '" "'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: ' '
+            right:
+              source: ReplaceClean3(chunk)
+              kind:
+                type: call
+                callee:
+                  source: ReplaceClean3
+                  kind:
+                    type: identifier
+                    name: ReplaceClean3
+                args:
+                - name: null
+                  value:
+                    source: chunk
+                    kind:
+                      type: identifier
+                      name: chunk
+        right:
+          source: vbCrLf
+          kind:
+            type: identifier
+            name: vbCrLf
+  - line: 112
+    context: if.condition
+    expression:
+      source: lastchunk > 0
+      kind:
+        type: binary
+        operator: '>'
+        left:
+          source: lastchunk
+          kind:
+            type: identifier
+            name: lastchunk
+        right:
+          source: '0'
+          kind:
+            type: literal
+            literal: number
+            value: '0'
+  - line: 113
+    context: assignment.target
+    expression:
+      source: Offset
+      kind:
+        type: identifier
+        name: Offset
+  - line: 113
+    context: assignment.value
+    expression:
+      source: HexN(nchunks * nbytes, 8)
+      kind:
+        type: call
+        callee:
+          source: HexN
+          kind:
+            type: identifier
+            name: HexN
+        args:
+        - name: null
+          value:
+            source: nchunks * nbytes
+            kind:
+              type: binary
+              operator: '*'
+              left:
+                source: nchunks
+                kind:
+                  type: identifier
+                  name: nchunks
+              right:
+                source: nbytes
+                kind:
+                  type: identifier
+                  name: nbytes
+        - name: null
+          value:
+            source: '8'
+            kind:
+              type: literal
+              literal: number
+              value: '8'
+  - line: 114
+    context: assignment.target
+    expression:
+      source: chunk
+      kind:
+        type: identifier
+        name: chunk
+  - line: 114
+    context: assignment.value
+    expression:
+      source: Mid(sText, nchunks * nbytes + 1, lastchunk)
+      kind:
+        type: call
+        callee:
+          source: Mid
+          kind:
+            type: identifier
+            name: Mid
+        args:
+        - name: null
+          value:
+            source: sText
+            kind:
+              type: identifier
+              name: sText
+        - name: null
+          value:
+            source: nchunks * nbytes + 1
+            kind:
+              type: binary
+              operator: +
+              left:
+                source: nchunks * nbytes
+                kind:
+                  type: binary
+                  operator: '*'
+                  left:
+                    source: nchunks
+                    kind:
+                      type: identifier
+                      name: nchunks
+                  right:
+                    source: nbytes
+                    kind:
+                      type: identifier
+                      name: nbytes
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        - name: null
+          value:
+            source: lastchunk
+            kind:
+              type: identifier
+              name: lastchunk
+  - line: 115
+    context: assignment.target
+    expression:
+      source: HexDump
+      kind:
+        type: identifier
+        name: HexDump
+  - line: 115
+    context: assignment.value
+    expression:
+      source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk) & vbCrLf
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: HexDump & Offset & "  " & HexBytes(chunk) & " " & ReplaceClean3(chunk)
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: HexDump & Offset & "  " & HexBytes(chunk) & " "
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: HexDump & Offset & "  " & HexBytes(chunk)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: HexDump & Offset & "  "
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: HexDump & Offset
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: HexDump
+                              kind:
+                                type: identifier
+                                name: HexDump
+                            right:
+                              source: Offset
+                              kind:
+                                type: identifier
+                                name: Offset
+                        right:
+                          source: '"  "'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: '  '
+                    right:
+                      source: HexBytes(chunk)
+                      kind:
+                        type: call
+                        callee:
+                          source: HexBytes
+                          kind:
+                            type: identifier
+                            name: HexBytes
+                        args:
+                        - name: null
+                          value:
+                            source: chunk
+                            kind:
+                              type: identifier
+                              name: chunk
+                right:
+                  source: '" "'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: ' '
+            right:
+              source: ReplaceClean3(chunk)
+              kind:
+                type: call
+                callee:
+                  source: ReplaceClean3
+                  kind:
+                    type: identifier
+                    name: ReplaceClean3
+                args:
+                - name: null
+                  value:
+                    source: chunk
+                    kind:
+                      type: identifier
+                      name: chunk
+        right:
+          source: vbCrLf
+          kind:
+            type: identifier
+            name: vbCrLf

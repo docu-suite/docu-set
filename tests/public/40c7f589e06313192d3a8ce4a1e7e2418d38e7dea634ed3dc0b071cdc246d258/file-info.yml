@@ -1,0 +1,89 @@
+file:
+  name: 40c7f589e06313192d3a8ce4a1e7e2418d38e7dea634ed3dc0b071cdc246d258
+  sha256: 40c7f589e06313192d3a8ce4a1e7e2418d38e7dea634ed3dc0b071cdc246d258
+  size: 1526
+  container: ooxml_zip
+  format: pptx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2016-3235
+    location: embedded OLE objects
+    evidence:
+    - embedded OLE object ppt/embeddings/oleObject1.bin uses vulnerable Microsoft Visio COM component CLSID 6C92B806-B900-4392-89F7-2ED4B4C23211
+    - embedded Package payload ppt/embeddings/oleObject2.bin carries side-loaded DLL name msoutls.dll
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 0eea8a4b9f348382ae5d45d098c9f94f08f0998cdb6a2c363f4fa384095d31cf
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 8b42f92c6731d3af946843a1ee6f37ec2615985a268233ad763740cdc0c83344
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: 7bc914c441c556fe66ef25709a4ed1273c9afab01d6cce7213e0b4319203e6d2
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: 7bc914c441c556fe66ef25709a4ed1273c9afab01d6cce7213e0b4319203e6d2
+      size: 1536
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 6C92B806-B900-4392-89F7-2ED4B4C23211
+        stream_count: 0
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: d6433f8014fc0fabe3b411aeb5c862dbb29005392cb9d33190b6ee72c6aa7216
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: d6433f8014fc0fabe3b411aeb5c862dbb29005392cb9d33190b6ee72c6aa7216
+      size: 6144
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 4188
+          sha256: e1f9bf303cd1c2d0c14ec2b1634658070650d1b5f6ffc6d5f2b1446d55ae66e3
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 4184
+          filename: msoutls.dll
+          source_path: C:\\Users\\Public\\msoutls.dll
+          temp_path: C:\\Users\\Public\\msoutls.dll
+          sha256: 8eb228f903843fb8700913e07803f3870c8a7a56b25ad6fceb24eb65c4c4ca77
+          size: 4096
+  - path: ppt/presentation.xml
+    sha256: d18738a0f3f044d2f10f75266646da9fc9490ccdbefe7a5fc69234db3139563c
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+    part_kind: main_document

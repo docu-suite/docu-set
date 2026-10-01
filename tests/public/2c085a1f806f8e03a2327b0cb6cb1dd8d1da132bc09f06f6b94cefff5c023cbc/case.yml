@@ -1,0 +1,8 @@
+sha256: "2c085a1f806f8e03a2327b0cb6cb1dd8d1da132bc09f06f6b94cefff5c023cbc"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/zurmokeeper/officecrypto-tool/blob/a9c18b89c58b95439d40a531fae6fcc0d5c77e4f/tests/ecma376_agile/decrypt.test.js"
+  - "https://github.com/zurmokeeper/test_files/blob/6c0f52251f2a29da6e01df455835f0640547556b/decrypt/agile_pass_64_buffer.pptx"
+passwords:
+  2c085a1f806f8e03a2327b0cb6cb1dd8d1da132bc09f06f6b94cefff5c023cbc: "1234567"
+description: "Public Agile encrypted PPTX fixture with malformed CFB FAT; covers tolerant recovery of EncryptionInfo and EncryptedPackage streams."

@@ -1,0 +1,15 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: handling!C84
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: handling!C84
+XLM:C84                                          , FullEvaluation    , SET.NAME(activated,0)
+XLM:C86                                          , FullEvaluation    , -1496
+XLM:C88                                          , FullEvaluation    , WHILE(activated<32) -> [true]
+XLM:C91                                          , FullEvaluation    , 	SET.NAME(cottages,-1)
+XLM:C92                                          , FullEvaluation    , 	SET.NAME(activated,1)
+XLM:C94                                          , FullEvaluation    , 	SET.NAME(qualities,)
+XLM:C95                                          , FullEvaluation    , 	WHILE(cottages<225) -> [true]
+XLM:C98                                          , FullEvaluation    , 		SET.NAME(cottages,0)
+XLM:C99                                          , FullEvaluation    , 		=GOT
+XLM:C100                                         , FullEvaluation    , 		0
+XLM:C102                                         , Branching         , 		IF(C99="OfgbYaxTWhK",SET.NAME("cottages",225),SET.NAME("qualities",qualities&C99))
+XLM:C102                                         , FullEvaluation    , 		[FALSE] SET.NAME(qualities,GOT)

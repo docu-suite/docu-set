@@ -1,0 +1,6 @@
+sha256: "d70c2493bbf6cf4ee41b67a8b06f0c1dfe02be3815aad9804ccab15bf3bf78bb"
+format: "doc"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/msodde/dde-test-from-office2013-utf_16le-korean.doc.zip"
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/msodde/test_basic.py"
+description: "Word 97-2003 binary document with Korean metadata and a DDEAUTO field recovered from structured Word field boundaries."

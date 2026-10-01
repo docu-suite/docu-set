@@ -1,0 +1,18 @@
+file:
+  name: da28e722cb7a206206064ebd8abc1c003fe12c2d554d7264b57a7cae891dc641
+  sha256: da28e722cb7a206206064ebd8abc1c003fe12c2d554d7264b57a7cae891dc641
+  size: 637
+  container: unknown
+  format: shell_link
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2025-9491
+    location: shell-link
+    evidence:
+    - Shell Link COMMAND_LINE_ARGUMENTS begins with long whitespace padding before a hidden payload, matching CVE-2025-9491/ZDI-CAN-25373
+    - 'leading whitespace padding characters: 132'
+    - 'argument payload prefix: -NoProfile -Command Get-ChildItem'

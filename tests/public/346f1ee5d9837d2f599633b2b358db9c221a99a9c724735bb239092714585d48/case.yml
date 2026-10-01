@@ -1,0 +1,7 @@
+sha256: "346f1ee5d9837d2f599633b2b358db9c221a99a9c724735bb239092714585d48"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/dde-test-encrypt-standardpassword.xls"
+passwords:
+  346f1ee5d9837d2f599633b2b358db9c221a99a9c724735bb239092714585d48: "VelvetSweatshop"
+description: "Encrypted legacy Excel workbook using the transparent Excel password; covers RC4 FilePass decryption and DDE indicator extraction."

@@ -1,0 +1,298 @@
+file:
+  name: 0ff427596f6dd368c22a36acbe5add4f97ffe792f9c6a9ef2ab44dd4a25979ce
+  sha256: 0ff427596f6dd368c22a36acbe5add4f97ffe792f9c6a9ef2ab44dd4a25979ce
+  size: 330393
+  container: ooxml_zip
+  format: xlsb
+  office_family: excel
+  metadata:
+    author: user
+    last_saved_by: user
+    application: Microsoft Excel
+    created: 2021-08-09T10:17:00Z
+    modified: 2021-08-09T12:30:26Z
+  features:
+    vba_project: true
+    xlm_macros: true
+    external_relationships: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+    external_relationships: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.bin
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  - id: rId4
+    type: custom-properties
+    target: docProps/custom.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: d8ca6f8054a9e3f3dedaef3b620ab744693939229199f983f3149da2ca774e56
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: b82176b9b52fd2185a1412be955aa0b93253ca31f12e6720126fc62b66c6b35b
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 1d63942dfc28f8dbbd4feed9b5b08c05f8577b666e8dc7129439247c21c91f57
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 05c6de5b58dae31537ec77c195b005761edc561c40175ae2bfded38b53336e2f
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: docProps/custom.xml
+    sha256: b59fe81bf4220b6645591ea343be5b5793822b4230d7176c95b4adedfa49d11f
+    content_type: application/vnd.openxmlformats-officedocument.custom-properties+xml
+    part_kind: custom_properties
+  - path: xl/_rels/workbook.bin.rels
+    sha256: 24ea18c61240985f7258313f6fa3d428e4ffab52d3465f9c16d7ea7532d9263b
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/drawing1.xml.rels
+    sha256: 16fd72dfeeeeada5321238f89bb0333d2c6b6bea2578e9324f9b5a3fe9783204
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/drawing2.xml.rels
+    sha256: d14c6bc3fe9f67d8dc5dbed1c0cdc0a18fd32601eebcbf45b8903d0ab1c55465
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/drawing1.xml
+    sha256: faec11fd70b73758bacba34731aad00ea63fecc8ca5b8c7725003ac56e38497e
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image1.jpeg
+    - id: rId2
+      type: image
+      target: xl/media/image2.jpeg
+  - path: xl/drawings/drawing2.xml
+    sha256: c893bca05b82273b51f001b723936fbd398830cdc9eaa6480a8e1fd9915082b6
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image3.jpeg
+    - id: rId2
+      type: image
+      target: xl/media/image4.jpeg
+  - path: xl/macrosheets/_rels/sheet1.bin.rels
+    sha256: b3549aed1db89c155318a37e20c90a7c28421a592fa788722627f95085c30cbc
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/macrosheets/binaryIndex1.bin
+    sha256: cce3d99cffab3939421cd326af0ece705b91c110713d7ca12ecfc18de2fc6d82
+    content_type: application/vnd.ms-excel.binIndexMs
+    part_kind: binary_index
+  - path: xl/macrosheets/sheet1.bin
+    sha256: 66ac4ae1eddd1b9604b138bbf6081e93e278dcba80ae96ae572bf34e36489216
+    content_type: application/vnd.ms-excel.macrosheet
+    part_kind: macro_sheet
+    relationships:
+    - id: rId1
+      type: xlBinaryIndex
+      target: xl/macrosheets/binaryIndex1.bin
+  - path: xl/media/image1.jpeg
+    sha256: a298987d00c7aabb21d75710841d9f85e72ae6a407772fe60c9f832cf092ae19
+    content_type: image/jpeg
+    part_kind: image
+  - path: xl/media/image2.jpeg
+    sha256: e085ceb744aa806ce19d900f9ea3f9aaf449fe4c98cd96865af21e34de044c78
+    content_type: image/jpeg
+    part_kind: image
+  - path: xl/media/image3.jpeg
+    sha256: 9543fbbb921060c48e3c2a7a8ec18e38d0c3129decfef42a74fbaea11b54f168
+    content_type: image/jpeg
+    part_kind: image
+  - path: xl/media/image4.jpeg
+    sha256: 853b06a46225fbb297baef3654287555e8cfc3ee4ac62d927756d170523cf3f0
+    content_type: image/jpeg
+    part_kind: image
+  - path: xl/printerSettings/printerSettings1.bin
+    sha256: e04699c90cb762210e5cba732cd7343cc07e54d73d813558b79a0e1d5fd7d3e6
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.printerSettings
+    part_kind: printer_settings
+  - path: xl/sharedStrings.bin
+    sha256: 601d414ba398b8de2bee45e06bb08363414e6ec1f19f49f44101a90aed676943
+    content_type: application/vnd.ms-excel.sharedStrings
+    part_kind: shared_strings
+  - path: xl/styles.bin
+    sha256: 3c9788181de9a9befacc5eab3c9f8488faa45f3298ac549d202bed816d8ab8e6
+    content_type: application/vnd.ms-excel.styles
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: 156137ac2d7fae74e0286df47c4d1c75e65d5ef1455ff74c4d46176aef06fe56
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/vbaProject.bin
+    sha256: dcb5d2c287d3314d3a28e1a0602bb972f73943d3c21b26ea59f07f14ef5c3dbf
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+  - path: xl/workbook.bin
+    sha256: 2e5fcd8cd48e94336ccf7f11154a559caad760360a2b79685aa3ef9a5d1888c9
+    content_type: application/vnd.ms-excel.sheet.binary.macroEnabled.main
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: worksheet
+      target: xl/worksheets/sheet1.bin
+    - id: rId2
+      type: xlMacrosheet
+      role: macro_sheet
+      target: xl/macrosheets/sheet1.bin
+    - id: rId3
+      type: worksheet
+      target: xl/worksheets/sheet2.bin
+    - id: rId4
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId5
+      type: styles
+      target: xl/styles.bin
+    - id: rId6
+      type: sharedStrings
+      target: xl/sharedStrings.bin
+    - id: rId7
+      type: vbaProject
+      target: xl/vbaProject.bin
+  - path: xl/worksheets/_rels/sheet1.bin.rels
+    sha256: c6862de52126b30f1a9a0ab60130dfcf584f67ce9d0a268c49568c8ab3760621
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/_rels/sheet2.bin.rels
+    sha256: deab9f819f5d3defdcb6178e327ce2a9ac539f147f77c877b581719dc7546a3e
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/binaryIndex1.bin
+    sha256: ca7ddc1c7046e586679db739c997c9f702d94ad61ece7a065a70f395d86923bf
+    content_type: application/vnd.ms-excel.binIndexWs
+    part_kind: binary_index
+  - path: xl/worksheets/binaryIndex2.bin
+    sha256: 8bcf8636cc936ce28fc33b717d40d3679984f8884aa60d3714201c3d56c6672a
+    content_type: application/vnd.ms-excel.binIndexWs
+    part_kind: binary_index
+  - path: xl/worksheets/sheet1.bin
+    sha256: 7ccb79142b68da1cf46cfb30ca7bc4c478e0d08b47677ea96afb89a64f9a5657
+    content_type: application/vnd.ms-excel.worksheet
+    part_kind: worksheet
+    relationships:
+    - id: rId1
+      type: xlBinaryIndex
+      target: xl/worksheets/binaryIndex1.bin
+    - id: rId2
+      type: hyperlink
+      target: http://www.shipco.com/
+      target_mode: External
+    - id: rId3
+      type: hyperlink
+      target: http://www.shipco.com/
+      target_mode: External
+    - id: rId4
+      type: drawing
+      target: xl/drawings/drawing1.xml
+  - path: xl/worksheets/sheet2.bin
+    sha256: 6b2e89b0afdf1b60429a77b7aa791ab8b25d2493de0b7678e6fde195050c0d8b
+    content_type: application/vnd.ms-excel.worksheet
+    part_kind: worksheet
+    relationships:
+    - id: rId1
+      type: xlBinaryIndex
+      target: xl/worksheets/binaryIndex2.bin
+    - id: rId2
+      type: printerSettings
+      target: xl/printerSettings/printerSettings1.bin
+    - id: rId3
+      type: drawing
+      target: xl/drawings/drawing2.xml
+  vba_projects:
+  - source: xl/vbaProject.bin
+    source_sha256: dcb5d2c287d3314d3a28e1a0602bb972f73943d3c21b26ea59f07f14ef5c3dbf
+    codepage: 1252
+    name: VBAProject
+    id: '{C9DCC3D9-AB6C-4D26-B7B0-057226F90ECA}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 18
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    - kind: document
+      name: Sheet2
+      raw_value: Sheet2/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\system32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\system32\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE12\MSO.DLL#Microsoft Office 12.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE12\MSO.DLL
+      description: Microsoft Office 12.0 Object Library
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: d1f4cbbe013acd6b74ccc2f1f53885a97df5eae0df1e793bd03b7b21fbfe5fcd
+      stream_size: 2113
+      stream_sha256: d80572aa8267b8c7d2a5a6b9d7c4baefd2d3082cf7ba1f7d0bb66166fc363d95
+      source_offset: 1808
+      pcode:
+        compiled_sha256: 571fa9cc8ac77b47bdefdf1f96d659dacaf6c1075f4a2f4ca82cbc88b8a35e8e
+        version: 133
+        vba_version: 6
+        line_count: 3
+        line_table_offset: 1638
+        pcode_start: 1690
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: 8e442a8e542ca01c7d87af7e9ad015863e0a19232a647712a6e31b3911beb372
+      stream_size: 993
+      stream_sha256: e19ddd44a5e97779c7287f487046883c7863f54a34f7c7e2e89be25d2c2cb774
+      source_offset: 821
+      pcode:
+        compiled_sha256: fd391abaab83cbc13dd69178d903ca8dfe39c5cb67f5c3fd0ddaf54ec1e5886c
+        version: 133
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 791
+        pcode_start: 807
+    - name: Sheet2
+      kind: document_or_class
+      stream: Sheet2
+      sha256: 8105e1362a2256083c87650bf3f402ea18553abb1bdab2f08f7649859dd02312
+      stream_size: 993
+      stream_sha256: b799b68fed2a84ee1829831ac58a6629a06fcf943b84ec895bdfe1ef866761c6
+      source_offset: 821
+      pcode:
+        compiled_sha256: c5b126541433b67bdfc0275a468beac96408c32dcd52baec5edcc1fc61af0ca3
+        version: 133
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 791
+        pcode_start: 807

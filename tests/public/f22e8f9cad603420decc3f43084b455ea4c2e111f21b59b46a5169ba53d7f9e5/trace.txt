@@ -1,0 +1,20 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: 'XF.TjorO#2'!A38
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: 'XF.TjorO#2'!A38
+XLM:A38                                          , PartialEvaluation , ECHO(false)
+XLM:A39                                          , FullEvaluation    , SET.VALUE(B8,"f22e8f9cad603420decc3f43084b455ea4c2e111f21b59b46a5169ba53d7f9e5")
+XLM:A40                                          , Branching         , IF(ISNA(FILES(B4)="xl5glry."),GOTO(A41),GOTO(A55))
+XLM:A40                                          , FullEvaluation    , [FALSE] GOTO('XF.TjorO#2'!A55)
+XLM:A55                                          , Branching         , IF(DAY(NOW())=24,ALERT("CRAZH CRAZH CRAZH You're CRAZHED by [XF.CrAzH] aka tjoro#2, CrazyMan of NoMercyVirusTeam was return!, oct 1998.",2),GOTO(A57))
+XLM:A55                                          , FullEvaluation    , [FALSE] GOTO('XF.TjorO#2'!A57)
+XLM:A57                                          , FullEvaluation    , RUN('XF.TjorO#2'!B21)
+XLM:B21                                          , PartialEvaluation , ECHO(false)
+XLM:B22                                          , Branching         , IF(ISNA(B8),GOTO(B23),GOTO(B26))
+XLM:A58                                          , FullEvaluation    , RETURN()
+XLM:B22                                          , FullEvaluation    , [FALSE] GOTO('XF.TjorO#2'!B26)
+XLM:B26                                          , FullEvaluation    , RUN('XF.TjorO#2'!A7)
+XLM:A7                                           , PartialEvaluation , ON.SHEET(,"crazh",true)
+XLM:A8                                           , FullEvaluation    , RETURN()
+XLM:B27                                          , PartialEvaluation , ACTIVATE("f22e8f9cad603420decc3f43084b455ea4c2e111f21b59b46a5169ba53d7f9e5")
+XLM:B28                                          , FullEvaluation    , RETURN()
+XLM:A58                                          , FullEvaluation    , RETURN()

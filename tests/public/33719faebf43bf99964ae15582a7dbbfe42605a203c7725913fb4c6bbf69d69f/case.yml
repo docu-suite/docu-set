@@ -1,0 +1,5 @@
+sha256: "33719faebf43bf99964ae15582a7dbbfe42605a203c7725913fb4c6bbf69d69f"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/35"
+description: "GET.CELL formatting fixture for BIFF row/style metadata, including row height, style-backed values, staged URLDownloadToFileA reconstruction, and loop-marker review after payload recovery."

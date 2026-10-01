@@ -1,0 +1,60 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Formulas!B13
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Formulas!B13
+XLM:B13                                          , FullEvaluation    , 220
+XLM:B14                                          , FullEvaluation    , IF(ISERROR(mp100c.Months.)) -> [false]
+XLM:B16                                          , FullEvaluation    , ELSE.IF(mp100c.Months.<3) -> [false]
+XLM:B19                                          , PartialEvaluation , PROTECT.DOCUMENT(false)
+XLM:B20                                          , FullEvaluation    , SET.NAME(mp100m.currsel.,true)
+XLM:B21                                          , FullEvaluation    , SELECT("MONTHLY_DATA")
+XLM:B22                                          , PartialEvaluation , EDIT.DELETE(2)
+XLM:B23                                          , UnresolvedValue   , defined-name: OFFSET(Corner,3,-1):OFFSET(Corner,B13,,,255) is not defined; using symbolic name (further undefined names in this cell are suppressed)
+XLM:B23                                          , FullEvaluation    , SELECT(OFFSET(Corner,3,-1):OFFSET(Corner,B13,,,255))
+XLM:B24                                          , PartialEvaluation , PRECISION(true)
+XLM:B25                                          , FullEvaluation    , DEFINE.NAME(monthly_data,B25)
+XLM:B26                                          , UnresolvedValue   , defined-name: OFFSET(Corner,2,0):OFFSET(Corner,B13,8) is not defined; using symbolic name (further undefined names in this cell are suppressed)
+XLM:B26                                          , FullEvaluation    , SELECT(OFFSET(Corner,2,0):OFFSET(Corner,B13,8))
+XLM:B27                                          , PartialEvaluation , FILL.DOWN()
+XLM:B28                                          , UnresolvedValue   , defined-name: OFFSET(Corner,1,0):OFFSET(Corner,B13,8) is not defined; using symbolic name (further undefined names in this cell are suppressed)
+XLM:B28                                          , FullEvaluation    , SELECT(OFFSET(Corner,1,0):OFFSET(Corner,B13,8))
+XLM:B29                                          , PartialEvaluation , BORDER(true,true,true,false,false)
+XLM:B30                                          , UnresolvedValue   , defined-name: OFFSET(Corner,-18,0):OFFSET(Corner,B13,8) is not defined; using symbolic name (further undefined names in this cell are suppressed)
+XLM:B30                                          , FullEvaluation    , SELECT(OFFSET(Corner,-18,0):OFFSET(Corner,B13,8))
+XLM:B31                                          , PartialEvaluation , SET.PRINT.AREA()
+XLM:B32                                          , PartialEvaluation , PROTECT.DOCUMENT(false)
+XLM:B33                                          , PartialEvaluation , CALCULATE.NOW()
+XLM:B34                                          , FullEvaluation    , END.IF
+XLM:B35                                          , FullEvaluation    , RETURN()
+XLM:B39                                          , FullEvaluation    , C:\LANDLORD
+XLM:B40                                          , Branching         , IF(RIGHT(mp101c.HomePath.,1)<>"\",mp101c.HomePath.&"\",mp101c.HomePath.)
+XLM:B40                                          , FullEvaluation    , [TRUE] "C:\LANDLORD\"
+XLM:B39                                          , FullEvaluation    , C:\LANDLORD
+XLM:B40                                          , Branching         , IF(RIGHT(mp101c.HomePath.,1)<>"\",mp101c.HomePath.&"\",mp101c.HomePath.)
+XLM:B40                                          , FullEvaluation    , [TRUE] "C:\LANDLORD\"
+XLM:B40                                          , Branching         , IF(RIGHT(mp101c.HomePath.,1)<>"\",mp101c.HomePath.&"\",mp101c.HomePath.)
+XLM:B40                                          , FullEvaluation    , [TRUE] "C:\LANDLORD\"
+XLM:B11                                          , PartialEvaluation , ECHO(false)
+XLM:B12                                          , PartialEvaluation , CALCULATE.NOW()
+XLM:B13                                          , FullEvaluation    , 220
+XLM:B14                                          , FullEvaluation    , IF(ISERROR(mp100c.Months.)) -> [false]
+XLM:B16                                          , FullEvaluation    , ELSE.IF(mp100c.Months.<3) -> [false]
+XLM:B19                                          , PartialEvaluation , PROTECT.DOCUMENT(false)
+XLM:B20                                          , FullEvaluation    , SET.NAME(mp100m.currsel.,true)
+XLM:B21                                          , FullEvaluation    , SELECT("MONTHLY_DATA")
+XLM:B22                                          , PartialEvaluation , EDIT.DELETE(2)
+XLM:B23                                          , FullEvaluation    , SELECT(OFFSET(Corner,3,-1):OFFSET(Corner,B13,,,255))
+XLM:B24                                          , PartialEvaluation , PRECISION(true)
+XLM:B25                                          , FullEvaluation    , DEFINE.NAME(monthly_data,B25)
+XLM:B26                                          , FullEvaluation    , SELECT(OFFSET(Corner,2,0):OFFSET(Corner,B13,8))
+XLM:B27                                          , PartialEvaluation , FILL.DOWN()
+XLM:B28                                          , FullEvaluation    , SELECT(OFFSET(Corner,1,0):OFFSET(Corner,B13,8))
+XLM:B29                                          , PartialEvaluation , BORDER(true,true,true,false,false)
+XLM:B30                                          , FullEvaluation    , SELECT(OFFSET(Corner,-18,0):OFFSET(Corner,B13,8))
+XLM:B31                                          , PartialEvaluation , SET.PRINT.AREA()
+XLM:B32                                          , PartialEvaluation , PROTECT.DOCUMENT(false)
+XLM:B33                                          , PartialEvaluation , CALCULATE.NOW()
+XLM:B34                                          , FullEvaluation    , END.IF
+XLM:B35                                          , FullEvaluation    , RETURN()
+XLM:B39                                          , FullEvaluation    , C:\LANDLORD
+XLM:B40                                          , Branching         , IF(RIGHT(mp101c.HomePath.,1)<>"\",mp101c.HomePath.&"\",mp101c.HomePath.)
+XLM:B40                                          , FullEvaluation    , [TRUE] "C:\LANDLORD\"

@@ -1,0 +1,5 @@
+sha256: "05219f8c047f1dff861634c4b50d4f6978c87c35f4c14d21ee9d757cac9280cf"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/oletools/thirdparty/oledump/plugin_biff.py#L32"
+description: "Legacy XLM workbook referenced by oletools BIFF tooling with compact URLDownloadToFileA and ShellExecuteA payload flow."

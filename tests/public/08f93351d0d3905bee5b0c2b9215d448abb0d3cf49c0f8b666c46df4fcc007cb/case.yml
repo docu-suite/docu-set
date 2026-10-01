@@ -1,0 +1,5 @@
+sha256: "08f93351d0d3905bee5b0c2b9215d448abb0d3cf49c0f8b666c46df4fcc007cb"
+format: "rtf"
+references:
+  - "https://blog.google/threat-analysis-group/internet-explorer-0-day-exploited-by-north-korean-actor-apt37/"
+description: "Remote RTF template from the APT37 CVE-2022-41128 chain. Covers the OLE2Link/URL Moniker delivery stage without falsely identifying the absent remote JScript exploit."

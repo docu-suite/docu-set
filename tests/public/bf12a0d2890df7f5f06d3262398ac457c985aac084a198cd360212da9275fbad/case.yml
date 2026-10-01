@@ -1,0 +1,5 @@
+sha256: "bf12a0d2890df7f5f06d3262398ac457c985aac084a198cd360212da9275fbad"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/32"
+description: "Issue #32 generated-string XLM sample: FORMULA.FILL builds CALL/URL-like fragments that still contain unresolved CHAR(...) operands; useful for researching Excel runtime behavior beyond upstream Python."

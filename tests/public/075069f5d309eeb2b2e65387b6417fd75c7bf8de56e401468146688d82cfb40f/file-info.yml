@@ -1,0 +1,300 @@
+file:
+  name: 075069f5d309eeb2b2e65387b6417fd75c7bf8de56e401468146688d82cfb40f
+  sha256: 075069f5d309eeb2b2e65387b6417fd75c7bf8de56e401468146688d82cfb40f
+  size: 21339
+  container: ooxml_zip
+  format: docm
+  office_family: word
+  metadata:
+    author: Vincent Brillault
+    last_saved_by: Vincent Brillault
+    application: Microsoft Office Word
+    created: 2018-05-23T16:12:00Z
+    modified: 2018-05-23T19:32:00Z
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: ff5a5ba3730a8d2ec0cbad39e5edf4ad502107bd0ef8a5347f29262b3dfe8a43
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 9364325623fba333d1a66d2512cf7b4941d99187112637f933e815604c67d37d
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: cd08444ef1a0d04f5d8891b0701dab644de4a306860dfc3bd056d99d1b90bc80
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: word/_rels/document.xml.rels
+    sha256: 49d2bc305daf1fcca84d6a282e52d1dfd2d79e9ca9f96a3a435d058ae2d8f755
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/vbaProject.bin.rels
+    sha256: c97833e6456aa2bfe9be614f9c3ae41a8ef764b1cc3af92c6a6f273c62309122
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: 52bebb9dba80c1e7fb6cc5e3b5e558f199223ef94e5dea154aab4facf47ecdd1
+    content_type: application/vnd.ms-word.document.macroEnabled.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: vbaProject
+      target: word/vbaProject.bin
+    - id: rId2
+      type: styles
+      target: word/styles.xml
+    - id: rId3
+      type: settings
+      target: word/settings.xml
+    - id: rId4
+      type: webSettings
+      role: settings
+      target: word/webSettings.xml
+    - id: rId5
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId6
+      type: theme
+      target: word/theme/theme1.xml
+  - path: word/fontTable.xml
+    sha256: 22ad5079cccaf7a9861f60a5181e71176d15c9ad9c9cbf8b678f608f231b7859
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+    part_kind: font_table
+  - path: word/settings.xml
+    sha256: bb3c6bdd5d75b6329ebfaab91d79797ce37ea58c786cbae1b57b5f4b29a2052d
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+  - path: word/styles.xml
+    sha256: e16f84c5fd1df6af1a1f2049f7862f4ea460765863476afb17e78edee772d35b
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+    part_kind: styles
+  - path: word/theme/theme1.xml
+    sha256: 2fc1eb21b61950e440496e896ec96386689edad2ca3bd95df0c134b32afe6431
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: word/vbaData.xml
+    sha256: 2d45657985716ddc4c80534dc30fe1151f0743b324c853dcf0e2f996e521713e
+    content_type: application/vnd.ms-word.vbaData+xml
+    part_kind: vba_data
+  - path: word/vbaProject.bin
+    sha256: f561676e52a302b6354e0dc9259581f304f334f8994984e09e4283ffc175c5de
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+    relationships:
+    - id: rId1
+      type: wordVbaData
+      target: word/vbaData.xml
+  - path: word/webSettings.xml
+    sha256: f096acb67339b77d0e2dd9afd8fc8f34e7b563101773f433d0ed540859d6cb13
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+    part_kind: settings
+  vba_projects:
+  - source: word/vbaProject.bin
+    source_sha256: f561676e52a302b6354e0dc9259581f304f334f8994984e09e4283ffc175c5de
+    codepage: 1252
+    name: Project
+    id: '{9C293C51-EECF-41EF-AB5E-B5F515179A31}'
+    protected: true
+    protection:
+      cmg_len: 28
+      dpb_len: 20
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: base_class
+      name: UserFormTEST1
+      raw_value: UserFormTEST1
+    - kind: base_class
+      name: UserFormTest2
+      raw_value: UserFormTest2
+    - kind: module
+      name: NewMacros
+      raw_value: NewMacros
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1558202913.27'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\Windows\SysWOW64\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\Windows\SysWOW64\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 76f615001478cc8d4cce6fe76f75b2ca62880736645e205dfce15fc20f92e650
+      stream_size: 1105
+      stream_sha256: 2414434086ac2954fb7fc33515dc683df0ecde3159d3e689226030f7eda3656e
+      source_offset: 948
+      pcode:
+        compiled_sha256: 8fafa884152eaa8f68ca629906424626bbc7f0a24ee5ce65c116df1cf5ffaab4
+        version: 175
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 918
+        pcode_start: 934
+    - name: UserFormTEST1
+      kind: document_or_class
+      stream: UserFormTEST1
+      sha256: 2d727f3622fba94fee1c1220913367347f8f06c739279f3f6dd60dd854319030
+      stream_size: 2035
+      stream_sha256: f62b43474683da82153bd624293ea9b983d4bf7903a51d882dbad0e30ff2d0e6
+      source_offset: 1721
+      pcode:
+        compiled_sha256: 315616890aa79bb9c0cc77dce6b8d671a3837a4e636c66b506621f0a6b0b407b
+        version: 175
+        vba_version: 7
+        line_count: 16
+        line_table_offset: 1427
+        pcode_start: 1635
+    - name: UserFormTest2
+      kind: document_or_class
+      stream: UserFormTest2
+      sha256: d2b241431b427ad56454b39554bef305ee3c2c852c344cb988a266f6c93e1ebf
+      stream_size: 1585
+      stream_sha256: 66da96c0cba12c39824f32b3b1d842981489c3ef678dfea14b889ef537926f26
+      source_offset: 1314
+      pcode:
+        compiled_sha256: 07d242e41ba1ab337f323fb73b6a93aac446ed90d082b7d96d057590314a995a
+        version: 175
+        vba_version: 7
+        line_count: 4
+        line_table_offset: 1220
+        pcode_start: 1284
+    - name: NewMacros
+      kind: procedural
+      stream: NewMacros
+      sha256: 99b72b0ada0e9b9a97f0eee630753e6bd9caea64478dc448135032b0c4b2daec
+      stream_size: 1051
+      stream_sha256: 9f1402fdee2d85f5532bf101459d1ea621bf8229753146104e6184e5c7654c44
+      source_offset: 976
+      pcode:
+        compiled_sha256: 23dde3b5226c5feeef99d0c7b19c561212ba2e382150d956042a8feb4642a403
+        version: 175
+        vba_version: 7
+        line_count: 7
+        line_table_offset: 806
+        pcode_start: 906
+    form_properties:
+    - form: UserFormTEST1
+      property: Caption
+      value: UserForm1_capt
+    - form: UserFormTest2
+      property: Caption
+      value: UserForm1
+    form_strings:
+    - form: UserFormTEST1
+      index: 0
+      value: Label1-test
+    - form: UserFormTEST1
+      index: 1
+      value: heyhey
+    - form: UserFormTEST1
+      index: 2
+      value: A!E
+    - form: UserFormTEST1
+      index: 3
+      value: none dd
+    - form: UserFormTEST1
+      index: 4
+      value: Tahomad
+    - form: UserFormTEST1
+      index: 5
+      value: mouahaha
+    - form: UserFormTEST1
+      index: 6
+      value: OptionButton1
+    - form: UserFormTEST1
+      index: 7
+      value: ToggleButton1
+    - form: UserFormTEST1
+      index: 8
+      value: Tab1
+    - form: UserFormTEST1
+      index: 9
+      value: Tab2
+    - form: UserFormTEST1
+      index: 10
+      value: Tab1
+    - form: UserFormTEST1
+      index: 11
+      value: Tab2
+    - form: UserFormTEST1
+      index: 12
+      value: CommandButton1
+    - form: UserFormTEST1
+      index: 13
+      value: Tahomaha
+    - form: UserFormTEST1/i08
+      index: 0
+      value: abcd
+    - form: UserFormTEST1/i12
+      index: 0
+      value: Page1
+    - form: UserFormTEST1/i12
+      index: 1
+      value: Page2
+    - form: UserFormTEST1/i12
+      index: 2
+      value: Tab3
+    - form: UserFormTEST1/i12
+      index: 3
+      value: Tab4
+    - form: UserFormTEST1/i12/i14
+      index: 0
+      value: last one
+    - form: UserFormTest2
+      index: 0
+      value: Label1x1
+    - form: UserFormTest2
+      index: 1
+      value: Label2ha
+    - form: UserFormTest2
+      index: 2
+      value: Tahomaha
+    - form: UserFormTest2
+      index: 3
+      value: Tahomal

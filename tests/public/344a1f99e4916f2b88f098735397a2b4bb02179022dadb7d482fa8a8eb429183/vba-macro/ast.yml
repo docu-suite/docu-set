@@ -1,0 +1,562 @@
+case: 344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183
+modules:
+- path: scripts/344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183/____1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Лист1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183/____2.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Лист2"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183/____3.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Лист3"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/344a1f99e4916f2b88f098735397a2b4bb02179022dadb7d482fa8a8eb429183/________.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ЭтаКнига"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020819-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: statement
+      line: 9
+      kind:
+        type: conditional_compilation_block
+        condition:
+          source: VBA7
+          kind:
+            type: identifier
+            name: VBA7
+        then_branch:
+        - line: 10
+          kind:
+            type: conditional_compilation_block
+            condition:
+              source: Win64
+              kind:
+                type: identifier
+                name: Win64
+            then_branch: []
+            else_if_branches: []
+            else_branch: []
+        else_if_branches: []
+        else_branch: []
+    - type: statement
+      line: 16
+      kind:
+        type: conditional_compilation_block
+        condition:
+          source: VBA7
+          kind:
+            type: identifier
+            name: VBA7
+        then_branch:
+        - line: 17
+          kind:
+            type: declare
+            visibility: private
+            ptr_safe: true
+            kind: function
+            name: URLDownloadToFile
+            lib: urlmon
+            alias: URLDownloadToFileA
+            parameters:
+            - name: pCaller
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: Long
+              default: null
+            - name: szURL
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: String
+              default: null
+            - name: szFileName
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: String
+              default: null
+            - name: dwReserved
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: Long
+              default: null
+            - name: lpfnCB
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: Long
+              default: null
+            return_type: Long
+        else_if_branches: []
+        else_branch:
+        - line: 22
+          kind:
+            type: declare
+            visibility: private
+            ptr_safe: false
+            kind: function
+            name: URLDownloadToFile
+            lib: urlmon
+            alias: URLDownloadToFileA
+            parameters:
+            - name: pCaller
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: Long
+              default: null
+            - name: szURL
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: String
+              default: null
+            - name: szFileName
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: String
+              default: null
+            - name: dwReserved
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: Long
+              default: null
+            - name: lpfnCB
+              dimensions: null
+              mode: by_val
+              optional: false
+              param_array: false
+              typ: Long
+              default: null
+            return_type: Long
+    - type: procedure
+      procedure:
+        line: 27
+        end_line: 31
+        name: Dasert
+        kind: function
+        visibility: public
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 28
+          kind:
+            type: assignment
+            target:
+              source: imgsrc
+              kind:
+                type: identifier
+                name: imgsrc
+            value:
+              source: '"http://" & Sheets("Docs").Range("A35")'
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: '"http://"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: http://
+                right:
+                  source: Sheets("Docs").Range("A35")
+                  kind:
+                    type: call
+                    callee:
+                      source: Sheets("Docs").Range
+                      kind:
+                        type: member
+                        target:
+                          source: Sheets("Docs")
+                          kind:
+                            type: call
+                            callee:
+                              source: Sheets
+                              kind:
+                                type: identifier
+                                name: Sheets
+                            args:
+                            - name: null
+                              value:
+                                source: '"Docs"'
+                                kind:
+                                  type: literal
+                                  literal: string
+                                  value: Docs
+                        member: Range
+                    args:
+                    - name: null
+                      value:
+                        source: '"A35"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: A35
+            set: false
+            explicit_let: false
+        - line: 29
+          kind:
+            type: assignment
+            target:
+              source: dlpath
+              kind:
+                type: identifier
+                name: dlpath
+            value:
+              source: Sheets("Docs").Range("R2")
+              kind:
+                type: call
+                callee:
+                  source: Sheets("Docs").Range
+                  kind:
+                    type: member
+                    target:
+                      source: Sheets("Docs")
+                      kind:
+                        type: call
+                        callee:
+                          source: Sheets
+                          kind:
+                            type: identifier
+                            name: Sheets
+                        args:
+                        - name: null
+                          value:
+                            source: '"Docs"'
+                            kind:
+                              type: literal
+                              literal: string
+                              value: Docs
+                    member: Range
+                args:
+                - name: null
+                  value:
+                    source: '"R2"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: R2
+            set: false
+            explicit_let: false
+        - line: 30
+          kind:
+            type: call
+            callee:
+              source: URLDownloadToFile
+              kind:
+                type: identifier
+                name: URLDownloadToFile
+            args:
+            - source: '0'
+              kind:
+                type: literal
+                literal: number
+                value: '0'
+            - source: imgsrc
+              kind:
+                type: identifier
+                name: imgsrc
+            - source: dlpath
+              kind:
+                type: identifier
+                name: dlpath
+            - source: '0'
+              kind:
+                type: literal
+                literal: number
+                value: '0'
+            - source: '0'
+              kind:
+                type: literal
+                literal: number
+                value: '0'
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 28
+    context: assignment.target
+    expression:
+      source: imgsrc
+      kind:
+        type: identifier
+        name: imgsrc
+  - line: 28
+    context: assignment.value
+    expression:
+      source: '"http://" & Sheets("Docs").Range("A35")'
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: '"http://"'
+          kind:
+            type: literal
+            literal: string
+            value: http://
+        right:
+          source: Sheets("Docs").Range("A35")
+          kind:
+            type: call
+            callee:
+              source: Sheets("Docs").Range
+              kind:
+                type: member
+                target:
+                  source: Sheets("Docs")
+                  kind:
+                    type: call
+                    callee:
+                      source: Sheets
+                      kind:
+                        type: identifier
+                        name: Sheets
+                    args:
+                    - name: null
+                      value:
+                        source: '"Docs"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: Docs
+                member: Range
+            args:
+            - name: null
+              value:
+                source: '"A35"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: A35
+  - line: 29
+    context: assignment.target
+    expression:
+      source: dlpath
+      kind:
+        type: identifier
+        name: dlpath
+  - line: 29
+    context: assignment.value
+    expression:
+      source: Sheets("Docs").Range("R2")
+      kind:
+        type: call
+        callee:
+          source: Sheets("Docs").Range
+          kind:
+            type: member
+            target:
+              source: Sheets("Docs")
+              kind:
+                type: call
+                callee:
+                  source: Sheets
+                  kind:
+                    type: identifier
+                    name: Sheets
+                args:
+                - name: null
+                  value:
+                    source: '"Docs"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: Docs
+            member: Range
+        args:
+        - name: null
+          value:
+            source: '"R2"'
+            kind:
+              type: literal
+              literal: string
+              value: R2
+  - line: 30
+    context: call.callee
+    expression:
+      source: URLDownloadToFile
+      kind:
+        type: identifier
+        name: URLDownloadToFile
+  - line: 30
+    context: call.arg
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 30
+    context: call.arg
+    expression:
+      source: imgsrc
+      kind:
+        type: identifier
+        name: imgsrc
+  - line: 30
+    context: call.arg
+    expression:
+      source: dlpath
+      kind:
+        type: identifier
+        name: dlpath
+  - line: 30
+    context: call.arg
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 30
+    context: call.arg
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'

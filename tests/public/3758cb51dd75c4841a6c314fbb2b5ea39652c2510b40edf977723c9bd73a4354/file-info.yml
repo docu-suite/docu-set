@@ -1,0 +1,18 @@
+file:
+  name: 3758cb51dd75c4841a6c314fbb2b5ea39652c2510b40edf977723c9bd73a4354
+  sha256: 3758cb51dd75c4841a6c314fbb2b5ea39652c2510b40edf977723c9bd73a4354
+  size: 76
+  container: text
+  format: internet_shortcut
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2023-36025
+    location: internet-shortcut
+    evidence:
+    - Internet Shortcut URL points to an executable/script member inside a remote ZIP archive
+    - 'zip target: file://MALICIOUS_SERVER/test.zip'
+    - 'archive member: test.vbs'

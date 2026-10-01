@@ -1,0 +1,153 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , RuntimeWarning    , VBA project warning: module "NT Reg Code" recovered from PROJECT entry without dir MODULEOFFSET using orphan compressed source at offset 8815
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , RuntimeWarning    , VBA P-code module NT Reg Code warning: module recovered from PROJECT entry without dir MODULEOFFSET; recovered orphan compressed source at offset 8815
+DOC:document                                     , EmulationFlow     , VBA P-code flow: preview
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; emitting full project preview
+VBA-PCode:NT Reg Code:31                         , StringValue       , SZREGPATH -> "Software\\Microsoft\\Office\\8.0\\Excel\\"
+VBA-PCode:NT Reg Code:31                         , FullEvaluation    , HKEY_CURRENT_USER -> 2147483649
+VBA-PCode:NT Reg Code:31                         , PartialEvaluation , D893SD93V(2147483649, ("Software\\Microsoft\\Office\\8.0\\Excel\\" & szSection), hkeyXL5)
+VBA-PCode:NT Reg Code:36                         , PartialEvaluation , M38b3325Bz(hkeyXL5, szKey, 0, lType, 0, lcbValue)
+VBA-PCode:NT Reg Code:42                         , PartialEvaluation , Space(lcbValue, " ")
+VBA-PCode:NT Reg Code:43                         , PartialEvaluation , CI38X3jb(hkeyXL5, szKey, 0, lType, szValue, lcbValue)
+VBA-PCode:NT Reg Code:48                         , PartialEvaluation , Left(szValue, (lcbValue - 1))
+VBA-PCode:NT Reg Code:51                         , FullEvaluation    , lValue -> 0
+VBA-PCode:NT Reg Code:51                         , PartialEvaluation , R329BXX2(hkeyXL5, szKey, 0, lType, 0, lcbValue)
+VBA-PCode:NT Reg Code:58                         , PartialEvaluation , XX348HJKL(hkeyXL5)
+VBA-PCode:NT Reg Code:72                         , FullEvaluation    , HKEY_CURRENT_USER -> 2147483649
+VBA-PCode:NT Reg Code:72                         , PartialEvaluation , Z38B15G(2147483649, ("Software\\Microsoft\\Office\\8.0\\Excel\\" & szSection), hkeyXL5)
+VBA-PCode:NT Reg Code:82                         , FullEvaluation    , lType -> 1
+VBA-PCode:NT Reg Code:82                         , PartialEvaluation , VC839NBmC(hkeyXL5, szKey, 0, 1, CStr(Value), lcbValue)
+VBA-PCode:NT Reg Code:88                         , FullEvaluation    , lType -> 4
+VBA-PCode:NT Reg Code:88                         , FullEvaluation    , lcbValue -> 4
+VBA-PCode:NT Reg Code:88                         , PartialEvaluation , B3139Jsx2(hkeyXL5, szKey, 0, 4, lValue, 4)
+VBA-PCode:NT Reg Code:94                         , FullEvaluation    , lType -> 1
+VBA-PCode:NT Reg Code:94                         , PartialEvaluation , VC839NBmC(hkeyXL5, szKey, 0, 1, CStr(Value), lcbValue)
+VBA-PCode:NT Reg Code:103                        , PartialEvaluation , XX348HJKL(hkeyXL5)
+VBA-PCode:NT Reg Code:112                        , CallEvaluation    , X39f0392vv(szSection, szKey, vDefaultValue)
+DOC:document                                     , Load              , XLM workbook loaded; entry point: AutoSave!B4
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: AutoSave!B4
+XLM:B5                                           , FullEvaluation    , [get.cell.xls]Macro1
+XLM:B6                                           , FullEvaluation    , false
+XLM:B7                                           , FullEvaluation    , "Autoguardar"
+XLM:B8                                           , FullEvaluation    , C:\Users\user\Documents
+XLM:B9                                           , FullEvaluation    , false
+XLM:B10                                          , Branching         , IF(LEFT(GET.WORKSPACE(1),3)="Win","","'")
+XLM:B10                                          , FullEvaluation    , [TRUE] ""
+XLM:B75                                          , FullEvaluation    , mcs04.DeleteCommand()
+XLM:B106                                         , FullEvaluation    , IF(NOT(ISERROR(GET.BAR(10,mco00s.MenuNew,OFFSET(um01.AutoSave,0,0,1,1))))) -> [true]
+XLM:B107                                         , PartialEvaluation , 	DELETE.COMMAND(10,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B108                                         , PartialEvaluation , 	DELETE.COMMAND(11,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B109                                         , PartialEvaluation , 	DELETE.COMMAND(12,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B110                                         , FullEvaluation    , END.IF
+XLM:B111                                         , FullEvaluation    , true
+XLM:B76                                          , FullEvaluation    , mcs05.ClearOnTime()
+XLM:B115                                         , FullEvaluation    , ERROR(FALSE)
+XLM:B116                                         , PartialEvaluation , ON.TIME(45000+10*"0:01:00","'[get.cell.xls]Macro1'!mcs02.OnTime",,false)
+XLM:B117                                         , FullEvaluation    , ERROR(TRUE)
+XLM:B118                                         , FullEvaluation    , true
+XLM:B77                                          , FullEvaluation    , mcs11.Write.Settings()
+XLM:B212                                         , FullEvaluation    , IF(Win) -> [true]
+XLM:B213                                         , FullEvaluation    , 	IF(NT) -> [true]
+XLM:B214                                         , FullEvaluation    , 		ERROR(FALSE)
+XLM:B215                                         , ExternalFunction  , 		external-function: REGSETXLVALUE(args=3) is declared by workbook external-name metadata; using generic argument-list evaluation
+XLM:B215                                         , PartialEvaluation , 		RegSetXLValue("AutoSave","Frequency",10)
+XLM:B216                                         , Branching         , 		IF(Do_Save,RegSetXLValue("AutoSave","Save",1),RegSetXLValue("AutoSave","Save",2))
+XLM:B78                                          , FullEvaluation    , 		IF(NOT(Win),UNREGISTER(regProfile))
+XLM:B79                                          , PartialEvaluation , 		ERROR(TRUE)+MESSAGE(false)
+XLM:B80                                          , FullEvaluation    , 		true
+XLM:B83                                          , PartialEvaluation , 		CHECK.COMMAND(10,"Tools",OFFSET(um01.AutoSave,0,0,1,1),true)
+XLM:B84                                          , PartialEvaluation , 		CHECK.COMMAND(11,"Tools",OFFSET(um01.AutoSave,0,0,1,1),true)
+XLM:B85                                          , PartialEvaluation , 		CHECK.COMMAND(12,"Tools",OFFSET(um01.AutoSave,0,0,1,1),true)
+XLM:B87                                          , FullEvaluation    , 		true
+XLM:B91                                          , PartialEvaluation , 		CANCEL.KEY(false)+CUSTOM.REPEAT("mcs12.NoOp",)
+XLM:B92                                          , FullEvaluation    , 		IF(NOT(GET.WORKSPACE(71))) -> [true]
+XLM:B93                                          , Branching         , 			IF(Save.Option=2,mcs07.SaveAll(),mcs06.SaveSheet(GET.DOCUMENT(88)))
+XLM:B93                                          , FullEvaluation    , 			[FALSE] mcs06.SaveSheet(GET.DOCUMENT(88))
+XLM:B123                                         , PartialEvaluation , 			ARGUMENT(,2,mcs06c.Window)
+XLM:B125                                         , FullEvaluation    , 			IF(ISNA(mcs06c.Window),RETURN(TRUE))
+XLM:B126                                         , FullEvaluation    , 			"AUTOSAVE.XLS"
+XLM:B127                                         , FullEvaluation    , 			IF(GET.DOCUMENT(3,mcs06s.Sheet)=2,GOTO(mcs07c.Activate))
+XLM:B128                                         , FullEvaluation    , 			IF(ISERROR(GET.NAME(mco00s.Quote&mcs06s.Sheet&mco00s.Quote&"!__SkipSave")),,RETURN(TRUE))
+XLM:B129                                         , FullEvaluation    , 			ERROR(2)
+XLM:B130                                         , FullEvaluation    , 			mcs13.InsituCheck()
+XLM:B239                                         , FullEvaluation    , 			en
+XLM:B240                                         , FullEvaluation    , 			IF(FIND(STR_OLEWorksheet&" "&Str_in,mcs06s.Sheet,1),SET.NAME("Insitu",TRUE))
+XLM:B241                                         , FullEvaluation    , 			IF(FIND(STR_OLEChart&" "&Str_in,mcs06s.Sheet,1),SET.NAME("Insitu",TRUE))
+XLM:B242                                         , FullEvaluation    , 			IF(AND(ISERROR(B240),ISERROR(B241)),SET.NAME("Insitu",FALSE))
+XLM:B243                                         , FullEvaluation    , 			true
+XLM:B131                                         , FullEvaluation    , 			IF(Insitu,RETURN(TRUE))
+XLM:B132                                         , Branching         , 			IF(NOT(GET.WORKBOOK(24,mcs06s.Sheet)),RETURN(ERROR(TRUE)),ACTIVATE(mcs06s.Sheet))
+XLM:B94                                          , FullEvaluation    , 		END.IF
+XLM:B95                                          , FullEvaluation    , 		mcs03.SetOnTime()
+XLM:B99                                          , FullEvaluation    , 		IF(NOT(Do_Save),RETURN(FALSE))
+XLM:B100                                         , FullEvaluation    , 		45000.0000231481+10*"0:01:00"
+XLM:B101                                         , PartialEvaluation , 		ON.TIME("45000.0000231481+10*""0:01:00""","'[get.cell.xls]Macro1'!mcs02.OnTime")
+XLM:B102                                         , FullEvaluation    , 		true
+XLM:B96                                          , FullEvaluation    , 		true
+XLM:B99                                          , FullEvaluation    , 		IF(NOT(Do_Save),RETURN(FALSE))
+XLM:B100                                         , FullEvaluation    , 		45000.0000462963+10*"0:01:00"
+XLM:B101                                         , PartialEvaluation , 		ON.TIME("45000.0000462963+10*""0:01:00""","'[get.cell.xls]Macro1'!mcs02.OnTime")
+XLM:B102                                         , FullEvaluation    , 		true
+XLM:B106                                         , FullEvaluation    , 		IF(NOT(ISERROR(GET.BAR(10,mco00s.MenuNew,OFFSET(um01.AutoSave,0,0,1,1))))) -> [true]
+XLM:B107                                         , PartialEvaluation , 			DELETE.COMMAND(10,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B108                                         , PartialEvaluation , 			DELETE.COMMAND(11,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B109                                         , PartialEvaluation , 			DELETE.COMMAND(12,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B110                                         , FullEvaluation    , 		END.IF
+XLM:B111                                         , FullEvaluation    , 		true
+XLM:B115                                         , FullEvaluation    , 		ERROR(FALSE)
+XLM:B116                                         , PartialEvaluation , 		ON.TIME("45000.0000462963+10*""0:01:00""","'[get.cell.xls]Macro1'!mcs02.OnTime",,false)
+XLM:B117                                         , FullEvaluation    , 		ERROR(TRUE)
+XLM:B118                                         , FullEvaluation    , 		true
+XLM:B123                                         , PartialEvaluation , 		ARGUMENT(,2,mcs06c.Window)
+XLM:B125                                         , FullEvaluation    , 		IF(ISNA(mcs06c.Window),RETURN(TRUE))
+XLM:B126                                         , FullEvaluation    , 		"AUTOSAVE.XLS"
+XLM:B127                                         , FullEvaluation    , 		IF(GET.DOCUMENT(3,mcs06s.Sheet)=2,GOTO(mcs07c.Activate))
+XLM:B128                                         , FullEvaluation    , 		IF(ISERROR(GET.NAME(mco00s.Quote&mcs06s.Sheet&mco00s.Quote&"!__SkipSave")),,RETURN(TRUE))
+XLM:B129                                         , FullEvaluation    , 		ERROR(2)
+XLM:B130                                         , FullEvaluation    , 		mcs13.InsituCheck()
+XLM:B239                                         , FullEvaluation    , 		en
+XLM:B240                                         , FullEvaluation    , 		IF(FIND(STR_OLEWorksheet&" "&Str_in,mcs06s.Sheet,1),SET.NAME("Insitu",TRUE))
+XLM:B241                                         , FullEvaluation    , 		IF(FIND(STR_OLEChart&" "&Str_in,mcs06s.Sheet,1),SET.NAME("Insitu",TRUE))
+XLM:B242                                         , FullEvaluation    , 		IF(AND(ISERROR(B240),ISERROR(B241)),SET.NAME("Insitu",FALSE))
+XLM:B243                                         , FullEvaluation    , 		true
+XLM:B131                                         , FullEvaluation    , 		IF(Insitu,RETURN(TRUE))
+XLM:B132                                         , End               , 		[[LOOP]]: IF(NOT(GET.WORKBOOK(24,mcs06s.Sheet)),RETURN(ERROR(TRUE)),ACTIVATE(mcs06s.Sheet))
+XLM:B132                                         , FullEvaluation    , 			[TRUE] ERROR(TRUE)
+XLM:B94                                          , FullEvaluation    , 		END.IF
+XLM:B95                                          , FullEvaluation    , 		mcs03.SetOnTime()
+XLM:B99                                          , FullEvaluation    , 		IF(NOT(Do_Save),RETURN(FALSE))
+XLM:B100                                         , FullEvaluation    , 		45000.0000694444+10*"0:01:00"
+XLM:B101                                         , PartialEvaluation , 		ON.TIME("45000.0000694444+10*""0:01:00""","'[get.cell.xls]Macro1'!mcs02.OnTime")
+XLM:B102                                         , FullEvaluation    , 		true
+XLM:B96                                          , FullEvaluation    , 		true
+XLM:B99                                          , FullEvaluation    , 		IF(NOT(Do_Save),RETURN(FALSE))
+XLM:B100                                         , FullEvaluation    , 		45000.0000925926+10*"0:01:00"
+XLM:B101                                         , PartialEvaluation , 		ON.TIME("45000.0000925926+10*""0:01:00""","'[get.cell.xls]Macro1'!mcs02.OnTime")
+XLM:B102                                         , FullEvaluation    , 		true
+XLM:B106                                         , FullEvaluation    , 		IF(NOT(ISERROR(GET.BAR(10,mco00s.MenuNew,OFFSET(um01.AutoSave,0,0,1,1))))) -> [true]
+XLM:B107                                         , PartialEvaluation , 			DELETE.COMMAND(10,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B108                                         , PartialEvaluation , 			DELETE.COMMAND(11,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B109                                         , PartialEvaluation , 			DELETE.COMMAND(12,"Tools",OFFSET(um01.AutoSave,0,0,1,1))
+XLM:B110                                         , FullEvaluation    , 		END.IF
+XLM:B111                                         , FullEvaluation    , 		true
+XLM:B115                                         , FullEvaluation    , 		ERROR(FALSE)
+XLM:B116                                         , PartialEvaluation , 		ON.TIME("45000.0000925926+10*""0:01:00""","'[get.cell.xls]Macro1'!mcs02.OnTime",,false)
+XLM:B117                                         , FullEvaluation    , 		ERROR(TRUE)
+XLM:B118                                         , FullEvaluation    , 		true
+XLM:B123                                         , PartialEvaluation , 		ARGUMENT(,2,mcs06c.Window)
+XLM:B125                                         , FullEvaluation    , 		IF(ISNA(mcs06c.Window),RETURN(TRUE))
+XLM:B126                                         , FullEvaluation    , 		"AUTOSAVE.XLS"
+XLM:B127                                         , FullEvaluation    , 		IF(GET.DOCUMENT(3,mcs06s.Sheet)=2,GOTO(mcs07c.Activate))
+XLM:B128                                         , FullEvaluation    , 		IF(ISERROR(GET.NAME(mco00s.Quote&mcs06s.Sheet&mco00s.Quote&"!__SkipSave")),,RETURN(TRUE))
+XLM:B129                                         , FullEvaluation    , 		ERROR(2)
+XLM:B130                                         , FullEvaluation    , 		mcs13.InsituCheck()
+XLM:B239                                         , FullEvaluation    , 		en
+XLM:B240                                         , FullEvaluation    , 		IF(FIND(STR_OLEWorksheet&" "&Str_in,mcs06s.Sheet,1),SET.NAME("Insitu",TRUE))
+XLM:B241                                         , FullEvaluation    , 		IF(FIND(STR_OLEChart&" "&Str_in,mcs06s.Sheet,1),SET.NAME("Insitu",TRUE))
+XLM:B242                                         , FullEvaluation    , 		IF(AND(ISERROR(B240),ISERROR(B241)),SET.NAME("Insitu",FALSE))
+XLM:B243                                         , FullEvaluation    , 		true
+XLM:B131                                         , FullEvaluation    , 		IF(Insitu,RETURN(TRUE))
+XLM:B132                                         , Branching         , 		IF(NOT(GET.WORKBOOK(24,mcs06s.Sheet)),RETURN(ERROR(TRUE)),ACTIVATE(mcs06s.Sheet))
+XLM:B132                                         , FullEvaluation    , 		[TRUE] ERROR(TRUE)
+XLM:B216                                         , PartialEvaluation , 		[TRUE] RegSetXLValue("AutoSave","Save",1)

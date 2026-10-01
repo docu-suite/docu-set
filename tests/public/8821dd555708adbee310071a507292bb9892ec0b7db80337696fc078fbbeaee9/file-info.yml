@@ -1,0 +1,110 @@
+file:
+  name: 8821dd555708adbee310071a507292bb9892ec0b7db80337696fc078fbbeaee9
+  sha256: 8821dd555708adbee310071a507292bb9892ec0b7db80337696fc078fbbeaee9
+  size: 23552
+  container: cfb
+  format: unknown
+  office_family: unknown
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    stream_count: 9
+    storage_count: 2
+    entries:
+    - path: /
+      type: storage
+    - path: /VBA
+      type: storage
+    - path: /VBA/dir
+      type: stream
+      size: 522
+      sha256: d62c4de5fbf9c6288b0c40b0706c529f992bd1cb54046a6e3f477d8af990c1e2
+    - path: /VBA/__SRP_0
+      type: stream
+      size: 2051
+      sha256: 6c07199fe25fe0047267c31b9c88ed10a29ec82de5c48dca055fbe475cf36a6b
+    - path: /VBA/__SRP_1
+      type: stream
+      size: 387
+      sha256: b8f510e18672a8b3e135d92df99b59a08a890655360989c8b070e94dbd122d94
+    - path: /VBA/__SRP_2
+      type: stream
+      size: 510
+      sha256: a21703e8671c549b27a986efdbff95491f28770436efd07568b8ab6ff1d35d95
+    - path: /VBA/__SRP_3
+      type: stream
+      size: 711
+      sha256: 4b0bd071432c4f2238f7bca4bc33e2c2978a830051c78bd68dacd9b821ecae05
+    - path: /VBA/ThisDocument
+      type: stream
+      size: 10937
+      sha256: 2ca98048b3e22d02607d8f2b12f17b1dbe1fb03423a82e73c03dbbe3d4b1e383
+    - path: /VBA/_VBA_PROJECT
+      type: stream
+      size: 3700
+      sha256: bfbc79a6749722653d834126a076266bf712600acf83436ad8ea88776eda41ce
+    - path: /PROJECT
+      type: stream
+      size: 434
+      sha256: 76b8f9f27e89b1ce0de2e257dde79dcd60b8351b26524cf061fe693e6ff1590d
+    - path: /PROJECTwm
+      type: stream
+      size: 41
+      sha256: ce49436dec0282ca0c2acb2966441b42d2620cd614f363ac0b43420dfdd687ed
+  vba_projects:
+  - source: 8821dd555708adbee310071a507292bb9892ec0b7db80337696fc078fbbeaee9
+    source_sha256: 8821dd555708adbee310071a507292bb9892ec0b7db80337696fc078fbbeaee9
+    codepage: 1252
+    name: Project
+    id: '{00000000-0000-0000-0000-000000000000}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 72
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1463420793.1'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL#Microsoft Office 14.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL
+      description: Microsoft Office 14.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 93641fdf83cd2ffb8a3612d39afc6709cd854006f1e09b10bedc91c80a312fe1
+      stream_size: 10937
+      stream_sha256: 2ca98048b3e22d02607d8f2b12f17b1dbe1fb03423a82e73c03dbbe3d4b1e383
+      source_offset: 7704
+      pcode:
+        compiled_sha256: 162a75836515e3e02aab9aae85bf1d540309745e2f354868fa0aadb0fffa1cf1
+        version: 151
+        vba_version: 7
+        line_count: 117
+        line_table_offset: 3318
+        pcode_start: 4738

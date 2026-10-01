@@ -1,0 +1,5 @@
+sha256: "d6b8ce8397d06d649bca003ded54e751fb35fa1b531c95cc603a8d8f22ffe845"
+format: "doc"
+references:
+  - "https://github.com/google/maldoca/blob/dc14ae0a5452a2f47a1c28e0aecd691639c097cf/maldoca/ole/testdata/ole/testcase-6493403182268416"
+description: "Malformed legacy Word CFB with damaged FAT/directory metadata; covers tolerant VBA stream recovery and emulation of the recovered downloader macro."

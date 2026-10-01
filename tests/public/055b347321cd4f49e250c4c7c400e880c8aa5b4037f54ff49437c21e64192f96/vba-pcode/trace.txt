@@ -1,0 +1,674 @@
+PCODE:project                                    , Decode          , project=1 source=word/vbaProject.bin
+PCODE:ThisDocument                              , Decode          , compiled_size=1656, body_size=190, lines=21, instructions=24
+PCODE:ThisDocument:autoopen:2                   , Decompiled      , Sub autoopen
+PCODE:ThisDocument:autoopen:3                   , Decompiled      , CheckFoReplacementStringPA_AlphaNumDashUnder("c")
+PCODE:ThisDocument:autoopen:4                   , Decompiled      , FoReplacementStringPA_Word("ddd")
+PCODE:ThisDocument:autoopen:5                   , Decompiled      , FoReplacementStringPA_Email("d@d")
+PCODE:ThisDocument:autoopen:6                   , Decompiled      , FoReplacementStringPA_Name("dAd")
+PCODE:ThisDocument:autoopen:7                   , Decompiled      , CheckDriveSpecError(1, "DDA", 1)
+PCODE:ThisDocument:autoopen:8                   , Decompiled      , End Sub
+PCODE:ThisDocument:CheckDriveSpecError:10       , Decompiled      , Function CheckDriveSpecError
+PCODE:ThisDocument:CheckDriveSpecError:11       , Declaration     , jsonStr As String
+PCODE:ThisDocument:CheckDriveSpecError:13       , Decompiled      , FoReplacementStringPA_Alpha("ddAAd")
+PCODE:ThisDocument:CheckDriveSpecError:14       , Decompiled      , FoReplacementStringPA_Paragraph("DwDDw")
+PCODE:ThisDocument:CheckDriveSpecError:15       , Decompiled      , CheckFoReplacementStringPA_AlphaNum("d22dd")
+PCODE:ThisDocument:CheckDriveSpecError:18       , Decompiled      , End Function
+PCODE:ThisDocument:autoopen:3                    , PartialEvaluation , CheckFoReplacementStringPA_AlphaNumDashUnder("c")
+PCODE:ThisDocument:autoopen:4                    , PartialEvaluation , FoReplacementStringPA_Word("ddd")
+PCODE:ThisDocument:autoopen:5                    , PartialEvaluation , FoReplacementStringPA_Email("d@d")
+PCODE:ThisDocument:autoopen:6                    , PartialEvaluation , FoReplacementStringPA_Name("dAd")
+PCODE:ThisDocument:autoopen:7                    , CallEvaluation    , CheckDriveSpecError(1, "DDA", 1)
+PCODE:ThisDocument:CheckDriveSpecError:13        , PartialEvaluation , FoReplacementStringPA_Alpha("ddAAd")
+PCODE:ThisDocument:CheckDriveSpecError:14        , PartialEvaluation , FoReplacementStringPA_Paragraph("DwDDw")
+PCODE:ThisDocument:CheckDriveSpecError:15        , PartialEvaluation , CheckFoReplacementStringPA_AlphaNum("d22dd")
+PCODE:UserForm1                                 , Decode          , compiled_size=929, body_size=14, lines=1, instructions=1
+PCODE:Module4                                   , Decode          , compiled_size=8034, body_size=2478, lines=279, instructions=459
+PCODE:Module4:getMonthFromString:1              , Decompiled      , Function getMonthFromString
+PCODE:Module4:getMonthFromString:4              , Decompiled      , If (source_format = "dd/mm/yyyy") Then
+PCODE:Module4:getMonthFromString:5              , Decompiled      , getMonthFromString = Mid(stringDate, 4, 2)
+PCODE:Module4:getMonthFromString:6              , Decompiled      , ElseIf (source_format = "mm/dd/yyyy") Then
+PCODE:Module4:getMonthFromString:7              , Decompiled      , getMonthFromString = Left(stringDate, 2)
+PCODE:Module4:getMonthFromString:8              , Decompiled      , End If
+PCODE:Module4:getMonthFromString:10             , Decompiled      , End Function
+PCODE:Module4:getYearFromString:12              , Decompiled      , Function getYearFromString
+PCODE:Module4:getYearFromString:15              , Decompiled      , getYearFromString = Right(stringDate, 4)
+PCODE:Module4:getYearFromString:16              , Decompiled      , End Function
+PCODE:Module4:getDayFromString:18               , Decompiled      , Function getDayFromString
+PCODE:Module4:getDayFromString:20               , Decompiled      , If (source_format = "dd/mm/yyyy") Then
+PCODE:Module4:getDayFromString:21               , Decompiled      , getDayFromString = Left(stringDate, 2)
+PCODE:Module4:getDayFromString:22               , Decompiled      , ElseIf (source_format = "mm/dd/yyyy") Then
+PCODE:Module4:getDayFromString:23               , Decompiled      , getDayFromString = Mid(stringDate, 4, 2)
+PCODE:Module4:getDayFromString:24               , Decompiled      , End If
+PCODE:Module4:getDayFromString:25               , Decompiled      , End Function
+PCODE:Module4:calculate_yearly_rainfall:27      , Decompiled      , Sub calculate_yearly_rainfall
+PCODE:Module4:calculate_yearly_rainfall:29      , Declaration     , dataStartCell
+PCODE:Module4:calculate_yearly_rainfall:30      , Declaration     , outputStartCell
+PCODE:Module4:calculate_yearly_rainfall:31      , Declaration     , currentCell
+PCODE:Module4:calculate_yearly_rainfall:32      , Declaration     , currentDate As String
+PCODE:Module4:calculate_yearly_rainfall:33      , Declaration     , currentMonth As String
+PCODE:Module4:calculate_yearly_rainfall:34      , Declaration     , currentYear As String
+PCODE:Module4:calculate_yearly_rainfall:35      , Declaration     , dataRange
+PCODE:Module4:calculate_yearly_rainfall:36      , Declaration     , yearlySum As Double
+PCODE:Module4:calculate_yearly_rainfall:37      , Declaration     , previousMonth As String
+PCODE:Module4:calculate_yearly_rainfall:38      , Declaration     , previousYear As String
+PCODE:Module4:calculate_yearly_rainfall:39      , Declaration     , yearNum As Integer
+PCODE:Module4:calculate_yearly_rainfall:40      , Declaration     , monthList As String
+PCODE:Module4:calculate_yearly_rainfall:41      , Declaration     , outMonth As Byte
+PCODE:Module4:calculate_yearly_rainfall:42      , Declaration     , cell
+PCODE:Module4:calculate_yearly_rainfall:44      , Declaration     , dateNum As Double
+PCODE:Module4:calculate_yearly_rainfall:45      , Declaration     , inputRangeSize As Integer
+PCODE:Module4:calculate_yearly_rainfall:49      , Decompiled      , Application.ScreenUpdating = false
+PCODE:Module4:calculate_yearly_rainfall:51      , Decompiled      , ClearYearlyResults()
+PCODE:Module4:calculate_yearly_rainfall:54      , Decompiled      , dataStartCell = Worksheets("Given Data Format").Range("A1")
+PCODE:Module4:calculate_yearly_rainfall:57      , Decompiled      , outputStartCell = Worksheets("Yearly Rainfall").Range("A1")
+PCODE:Module4:calculate_yearly_rainfall:60      , Decompiled      , With dataStartCell
+PCODE:Module4:calculate_yearly_rainfall:61      , Decompiled      , Range(Offset(1, 0), End(xlDown)).Name = "dataRange"
+PCODE:Module4:calculate_yearly_rainfall:62      , Decompiled      , End With
+PCODE:Module4:calculate_yearly_rainfall:65      , Decompiled      , dataRange = Range("dataRange")
+PCODE:Module4:calculate_yearly_rainfall:68      , Decompiled      , yearNum = 1
+PCODE:Module4:calculate_yearly_rainfall:71      , Decompiled      , dateNum = 0
+PCODE:Module4:calculate_yearly_rainfall:72      , Decompiled      , yearlySum = 0
+PCODE:Module4:calculate_yearly_rainfall:73      , Decompiled      , currentMonth = getMonthFromString(dataStartCell.Offset(1, 0).Value, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:74      , Decompiled      , previousMonth = getMonthFromString(dataStartCell.Offset(1, 0).Value, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:75      , Decompiled      , previousYear = getYearFromString(dataStartCell.Offset(1, 0).Value, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:78      , Decompiled      , With dataStartCell
+PCODE:Module4:calculate_yearly_rainfall:80      , Decompiled      , For Each cell In dataRange
+PCODE:Module4:calculate_yearly_rainfall:82      , Decompiled      , dateNum = (dateNum + 1)
+PCODE:Module4:calculate_yearly_rainfall:83      , Decompiled      , currentDate = cell.Value
+PCODE:Module4:calculate_yearly_rainfall:85      , Decompiled      , currentYear = getYearFromString(currentDate, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:86      , Decompiled      , currentMonth = getMonthFromString(currentDate, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:88      , Decompiled      , If (currentYear = previousYear) Then
+PCODE:Module4:calculate_yearly_rainfall:90      , Decompiled      , yearlySum = (yearlySum + Offset(dateNum, 1).Value)
+PCODE:Module4:calculate_yearly_rainfall:91      , Decompiled      , Else
+PCODE:Module4:calculate_yearly_rainfall:94      , Decompiled      , outputStartCell.Offset(yearNum, 0).Value = previousYear
+PCODE:Module4:calculate_yearly_rainfall:95      , Decompiled      , outputStartCell.Offset(yearNum, 1).Value = yearlySum
+PCODE:Module4:calculate_yearly_rainfall:96      , Decompiled      , yearNum = (yearNum + 1)
+PCODE:Module4:calculate_yearly_rainfall:97      , Decompiled      , yearlySum = 0
+PCODE:Module4:calculate_yearly_rainfall:98      , Decompiled      , previousYear = currentYear
+PCODE:Module4:calculate_yearly_rainfall:100     , Decompiled      , End If
+PCODE:Module4:calculate_yearly_rainfall:101     , Decompiled      , Next
+PCODE:Module4:calculate_yearly_rainfall:103     , Decompiled      , outputStartCell.Offset(yearNum, 0).Value = currentYear
+PCODE:Module4:calculate_yearly_rainfall:104     , Decompiled      , outputStartCell.Offset(yearNum, 1).Value = yearlySum
+PCODE:Module4:calculate_yearly_rainfall:106     , Decompiled      , End With
+PCODE:Module4:calculate_yearly_rainfall:109     , Decompiled      , Application.ScreenUpdating = true
+PCODE:Module4:calculate_yearly_rainfall:110     , Decompiled      , End Sub
+PCODE:Module4:calculate_rainfall_by_month:112   , Decompiled      , Sub calculate_rainfall_by_month
+PCODE:Module4:calculate_rainfall_by_month:114   , Declaration     , dataStartCell
+PCODE:Module4:calculate_rainfall_by_month:115   , Declaration     , outputStartCell
+PCODE:Module4:calculate_rainfall_by_month:116   , Declaration     , currentCell
+PCODE:Module4:calculate_rainfall_by_month:117   , Declaration     , currentDate As String
+PCODE:Module4:calculate_rainfall_by_month:118   , Declaration     , currentDay As String
+PCODE:Module4:calculate_rainfall_by_month:119   , Declaration     , currentMonth As String
+PCODE:Module4:calculate_rainfall_by_month:120   , Declaration     , currentYear As String
+PCODE:Module4:calculate_rainfall_by_month:121   , Declaration     , currentRainfall As Double
+PCODE:Module4:calculate_rainfall_by_month:122   , Declaration     , dataRange
+PCODE:Module4:calculate_rainfall_by_month:123   , Declaration     , yearlySum As Double
+PCODE:Module4:calculate_rainfall_by_month:124   , Declaration     , monthlySum As Double
+PCODE:Module4:calculate_rainfall_by_month:125   , Declaration     , previousMonth As String
+PCODE:Module4:calculate_rainfall_by_month:126   , Declaration     , previousYear As String
+PCODE:Module4:calculate_rainfall_by_month:127   , Declaration     , monthList As String
+PCODE:Module4:calculate_rainfall_by_month:128   , Declaration     , monthNum As Byte
+PCODE:Module4:calculate_rainfall_by_month:129   , Declaration     , yearNum As Byte
+PCODE:Module4:calculate_rainfall_by_month:131   , Declaration     , cell
+PCODE:Module4:calculate_rainfall_by_month:135   , Decompiled      , Application.ScreenUpdating = false
+PCODE:Module4:calculate_rainfall_by_month:139   , Decompiled      , ClearMonthlyResults()
+PCODE:Module4:calculate_rainfall_by_month:142   , Decompiled      , dataStartCell = Worksheets("Given Data Format").Range("A1")
+PCODE:Module4:calculate_rainfall_by_month:145   , Decompiled      , outputStartCell = Worksheets("Required Format").Range("A1")
+PCODE:Module4:calculate_rainfall_by_month:148   , Decompiled      , With dataStartCell
+PCODE:Module4:calculate_rainfall_by_month:149   , Decompiled      , Range(Offset(1, 0), End(xlDown)).Name = "dataRange"
+PCODE:Module4:calculate_rainfall_by_month:150   , Decompiled      , End With
+PCODE:Module4:calculate_rainfall_by_month:153   , Decompiled      , dataRange = Range("dataRange")
+PCODE:Module4:calculate_rainfall_by_month:156   , Decompiled      , yearNum = 1
+PCODE:Module4:calculate_rainfall_by_month:159   , Decompiled      , yearlySum = 0
+PCODE:Module4:calculate_rainfall_by_month:160   , Decompiled      , monthlySum = 0
+PCODE:Module4:calculate_rainfall_by_month:161   , Decompiled      , monthNum = 1
+PCODE:Module4:calculate_rainfall_by_month:164   , Decompiled      , previousMonth = Month(dataStartCell.Offset(1, 0).Value)
+PCODE:Module4:calculate_rainfall_by_month:165   , Decompiled      , previousYear = Year(dataStartCell.Offset(1, 0).Value)
+PCODE:Module4:calculate_rainfall_by_month:168   , Decompiled      , With dataStartCell
+PCODE:Module4:calculate_rainfall_by_month:170   , Decompiled      , For Each cell In dataRange
+PCODE:Module4:calculate_rainfall_by_month:172   , Decompiled      , currentDate = cell.Value
+PCODE:Module4:calculate_rainfall_by_month:175   , Decompiled      , currentDay = Day(currentDate)
+PCODE:Module4:calculate_rainfall_by_month:176   , Decompiled      , currentYear = Year(currentDate)
+PCODE:Module4:calculate_rainfall_by_month:177   , Decompiled      , currentMonth = Month(currentDate)
+PCODE:Module4:calculate_rainfall_by_month:180   , Decompiled      , currentRainfall = cell.Offset(0, 1).Value
+PCODE:Module4:calculate_rainfall_by_month:182   , Decompiled      , If (currentMonth = previousMonth) Then
+PCODE:Module4:calculate_rainfall_by_month:184   , Decompiled      , monthlySum = (monthlySum + currentRainfall)
+PCODE:Module4:calculate_rainfall_by_month:187   , Decompiled      , Else
+PCODE:Module4:calculate_rainfall_by_month:192   , Decompiled      , outputStartCell.Offset(yearNum, monthNum).Value = monthlySum
+PCODE:Module4:calculate_rainfall_by_month:195   , Decompiled      , monthlySum = (0 + currentRainfall)
+PCODE:Module4:calculate_rainfall_by_month:198   , Decompiled      , monthNum = (monthNum + 1)
+PCODE:Module4:calculate_rainfall_by_month:200   , Decompiled      , End If
+PCODE:Module4:calculate_rainfall_by_month:202   , Decompiled      , If (currentYear <> previousYear) Then
+PCODE:Module4:calculate_rainfall_by_month:206   , Decompiled      , monthlySum = (monthlySum + currentRainfall)
+PCODE:Module4:calculate_rainfall_by_month:209   , Decompiled      , If (previousMonth = "12") Then
+PCODE:Module4:calculate_rainfall_by_month:210   , Decompiled      , outputStartCell.Offset(yearNum, 0).Value = previousYear
+PCODE:Module4:calculate_rainfall_by_month:211   , Decompiled      , End If
+PCODE:Module4:calculate_rainfall_by_month:220   , Decompiled      , previousMonth = currentMonth
+PCODE:Module4:calculate_rainfall_by_month:222   , Decompiled      , yearlySum = 0
+PCODE:Module4:calculate_rainfall_by_month:223   , Decompiled      , yearNum = (yearNum + 1)
+PCODE:Module4:calculate_rainfall_by_month:226   , Decompiled      , monthlySum = (0 + currentRainfall)
+PCODE:Module4:calculate_rainfall_by_month:227   , Decompiled      , monthNum = 1
+PCODE:Module4:calculate_rainfall_by_month:228   , Decompiled      , previousYear = currentYear
+PCODE:Module4:calculate_rainfall_by_month:231   , Decompiled      , End If
+PCODE:Module4:calculate_rainfall_by_month:235   , Decompiled      , previousMonth = currentMonth
+PCODE:Module4:calculate_rainfall_by_month:236   , Decompiled      , previousYear = currentYear
+PCODE:Module4:calculate_rainfall_by_month:238   , Decompiled      , Next
+PCODE:Module4:calculate_rainfall_by_month:241   , Decompiled      , outputStartCell.Offset(yearNum, monthNum) = monthlySum
+PCODE:Module4:calculate_rainfall_by_month:242   , Decompiled      , outputStartCell.Offset(yearNum, 0).Value = currentYear
+PCODE:Module4:calculate_rainfall_by_month:244   , Decompiled      , End With
+PCODE:Module4:calculate_rainfall_by_month:247   , Decompiled      , Application.ScreenUpdating = true
+PCODE:Module4:calculate_rainfall_by_month:248   , Decompiled      , End Sub
+PCODE:Module4:ClearYearlyResults:250            , Decompiled      , Sub ClearYearlyResults
+PCODE:Module4:ClearYearlyResults:256            , Decompiled      , Sheets("Yearly Rainfall").Select
+PCODE:Module4:ClearYearlyResults:257            , Decompiled      , Range("A2:B2").Select
+PCODE:Module4:ClearYearlyResults:258            , Decompiled      , Range(Selection, Selection.End(xlDown)).Select
+PCODE:Module4:ClearYearlyResults:259            , Decompiled      , Range("A2:B57").Select
+PCODE:Module4:ClearYearlyResults:260            , Decompiled      , Selection.ClearContents
+PCODE:Module4:ClearYearlyResults:261            , Decompiled      , Range("A1").Select
+PCODE:Module4:ClearYearlyResults:262            , Decompiled      , End Sub
+PCODE:Module4:ClearMonthlyResults:264           , Decompiled      , Sub ClearMonthlyResults
+PCODE:Module4:ClearMonthlyResults:270           , Declaration     , cell
+PCODE:Module4:ClearMonthlyResults:272           , Decompiled      , Range("A3:C3").Select
+PCODE:Module4:ClearMonthlyResults:273           , Decompiled      , Range(Selection, Selection.End(xlToRight)).Select
+PCODE:Module4:ClearMonthlyResults:274           , Decompiled      , Range(Selection, Selection.End(xlDown)).Select
+PCODE:Module4:ClearMonthlyResults:275           , Decompiled      , Selection.ClearContents
+PCODE:Module4:ClearMonthlyResults:276           , Decompiled      , Range("A3").Select
+PCODE:Module4:ClearMonthlyResults:278           , Decompiled      , End Sub
+PCODE:Module4:getMonthFromString:5               , PartialEvaluation , Mid(stringDate, 4, 2)
+PCODE:Module4:getMonthFromString:7               , PartialEvaluation , Left(stringDate, 2)
+PCODE:Module4:getYearFromString:15               , PartialEvaluation , Right(stringDate, 4)
+PCODE:Module4:getDayFromString:21                , PartialEvaluation , Left(stringDate, 2)
+PCODE:Module4:getDayFromString:23                , PartialEvaluation , Mid(stringDate, 4, 2)
+PCODE:Module4:calculate_yearly_rainfall:51       , CallEvaluation    , ClearYearlyResults()
+PCODE:Module4:calculate_yearly_rainfall:54       , FullEvaluation    , dataStartCell[Excel.Range] -> Worksheets("Given Data Format").Range("A1")
+PCODE:Module4:calculate_yearly_rainfall:57       , FullEvaluation    , outputStartCell[Excel.Range] -> Worksheets("Yearly Rainfall").Range("A1")
+PCODE:Module4:calculate_yearly_rainfall:65       , FullEvaluation    , dataRange[Excel.Range] -> Range("dataRange")
+PCODE:Module4:calculate_yearly_rainfall:73       , CallEvaluation    , getMonthFromString(dataStartCell.Offset(1, 0).Value, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:73       , PartialEvaluation , dataStartCell[Excel.Range].Offset(1, 0)
+PCODE:Module4:calculate_yearly_rainfall:74       , CallEvaluation    , getMonthFromString(dataStartCell.Offset(1, 0).Value, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:74       , PartialEvaluation , dataStartCell[Excel.Range].Offset(1, 0)
+PCODE:Module4:calculate_yearly_rainfall:75       , CallEvaluation    , getYearFromString(dataStartCell.Offset(1, 0).Value, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:75       , PartialEvaluation , dataStartCell[Excel.Range].Offset(1, 0)
+PCODE:Module4:calculate_yearly_rainfall:85       , CallEvaluation    , getYearFromString(currentDate, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:86       , CallEvaluation    , getMonthFromString(currentDate, "dd/mm/yyyy")
+PCODE:Module4:calculate_yearly_rainfall:90       , FullEvaluation    , dateNum -> 1
+PCODE:Module4:calculate_yearly_rainfall:90       , PartialEvaluation , Offset(dateNum, 1)
+PCODE:Module4:calculate_rainfall_by_month:139    , CallEvaluation    , ClearMonthlyResults()
+PCODE:Module4:calculate_rainfall_by_month:142    , FullEvaluation    , dataStartCell[Excel.Range] -> Worksheets("Given Data Format").Range("A1")
+PCODE:Module4:calculate_rainfall_by_month:145    , FullEvaluation    , outputStartCell[Excel.Range] -> Worksheets("Required Format").Range("A1")
+PCODE:Module4:calculate_rainfall_by_month:153    , FullEvaluation    , dataRange[Excel.Range] -> Range("dataRange")
+PCODE:Module4:calculate_rainfall_by_month:164    , PartialEvaluation , Month(dataStartCell.Offset(1, 0).Value)
+PCODE:Module4:calculate_rainfall_by_month:164    , PartialEvaluation , dataStartCell[Excel.Range].Offset(1, 0)
+PCODE:Module4:calculate_rainfall_by_month:165    , PartialEvaluation , Year(dataStartCell.Offset(1, 0).Value)
+PCODE:Module4:calculate_rainfall_by_month:165    , PartialEvaluation , dataStartCell[Excel.Range].Offset(1, 0)
+PCODE:Module4:calculate_rainfall_by_month:175    , PartialEvaluation , Day(currentDate)
+PCODE:Module4:calculate_rainfall_by_month:176    , PartialEvaluation , Year(currentDate)
+PCODE:Module4:calculate_rainfall_by_month:177    , PartialEvaluation , Month(currentDate)
+PCODE:Module4:calculate_rainfall_by_month:180    , PartialEvaluation , cell.Offset(0, 1)
+PCODE:Module4:ClearYearlyResults:256             , HostAction        , Sheets("Yearly Rainfall").Select
+PCODE:Module4:ClearYearlyResults:257             , HostAction        , Range("A2:B2").Select
+PCODE:Module4:ClearYearlyResults:258             , HostAction        , Range(Selection, Selection.End(xlDown)).Select
+PCODE:Module4:ClearYearlyResults:259             , HostAction        , Range("A2:B57").Select
+PCODE:Module4:ClearYearlyResults:260             , HostAction        , Selection.ClearContents
+PCODE:Module4:ClearYearlyResults:261             , HostAction        , Range("A1").Select
+PCODE:Module4:ClearMonthlyResults:272            , HostAction        , Range("A3:C3").Select
+PCODE:Module4:ClearMonthlyResults:273            , HostAction        , Range(Selection, Selection.End(xlToRight)).Select
+PCODE:Module4:ClearMonthlyResults:274            , HostAction        , Range(Selection, Selection.End(xlDown)).Select
+PCODE:Module4:ClearMonthlyResults:275            , HostAction        , Selection.ClearContents
+PCODE:Module4:ClearMonthlyResults:276            , HostAction        , Range("A3").Select
+PCODE:Module1                                   , Decode          , compiled_size=7610, body_size=3358, lines=199, instructions=596
+PCODE:Module1:2                                 , Declaration     , CommDialog_Sadig As String
+PCODE:Module1:4                                 , Declaration     , Data1
+PCODE:Module1:5                                 , Declaration     , Data2
+PCODE:Module1:7                                 , Declaration     , Sadig_CNPJ_Distribuidor As String
+PCODE:Module1:8                                 , Declaration     , Sadig_Nome_Empresa As String
+PCODE:Module1:9                                 , Declaration     , Sadig_CNPJ_Cliente As String
+PCODE:Module1:10                                , Declaration     , Sadig_Nome_Cliente As String
+PCODE:Module1:11                                , Declaration     , Sadig_Endereco_Cliente As String
+PCODE:Module1:12                                , Declaration     , Sadig_Cidade_Cliente As String
+PCODE:Module1:13                                , Declaration     , Sadig_CEP_Cliente As String
+PCODE:Module1:14                                , Declaration     , Sadig_Estado_Cliente As String
+PCODE:Module1:15                                , Declaration     , Sadig_Telefone_Cliente As String
+PCODE:Module1:16                                , Declaration     , Sadig_Tipo_Cliente As String
+PCODE:Module1:17                                , Declaration     , Sadig_Tipo_Saida As String
+PCODE:Module1:18                                , Declaration     , Sadig_Codigo_Produto_Royal As String
+PCODE:Module1:19                                , Declaration     , Sadig_Descricao_Produto_Royal As String
+PCODE:Module1:20                                , Declaration     , Sadig_Quant_Saida As String
+PCODE:Module1:21                                , Declaration     , Sadig_Data_Movimento As String
+PCODE:Module1:22                                , Declaration     , Sadig_Codigo_Vendedor As String
+PCODE:Module1:23                                , Declaration     , Sadig_Nome_Vendedor As String
+PCODE:Module1:26                                , Declaration     , ISLANDIA_pe__1 As Object
+PCODE:Module1:27                                , Declaration     , GERMAJOR As Object
+PCODE:Module1:28                                , Declaration     , ISLANDIA_pe__3 As Object
+PCODE:Module1:29                                , Declaration     , nsGadget As String
+PCODE:Module1:30                                , Declaration     , ISLANDIA_pe__4 As String
+PCODE:Module1:31                                , Declaration     , ISLANDIA_peNaStole As String
+PCODE:Module1:32                                , Declaration     , ISLANDIA_pe_fiddle As Object
+PCODE:Module1:33                                , Declaration     , Djeremy As String
+PCODE:Module1:34                                , Declaration     , somebodyBloody As String
+PCODE:Module1:pirognoe:36                       , Decompiled      , Function pirognoe
+PCODE:Module1:pirognoe:37                       , Decompiled      , pirognoe = Replace(A1, A2, A3)
+PCODE:Module1:pirognoe:38                       , Decompiled      , End Function
+PCODE:Module1:RemoveSpecialChar:39              , Decompiled      , Function RemoveSpecialChar
+PCODE:Module1:RemoveSpecialChar:40              , Decompiled      , RemoveSpecialChar = Chr((CInt(nsGadget(strFileName)) / ((9 + 7))))
+PCODE:Module1:RemoveSpecialChar:41              , Decompiled      , End Function
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:50, Decompiled      , Sub CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:52, Decompiled      , On Error Resume Next
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:54, Decompiled      , Data1 = Format(InputBox("Digite a Data Inicial", "Gerando Sadig..."), "mm/dd/yyyy")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:55, Decompiled      , Data2 = Format(InputBox("Digite a Data Final", "Gerando Sadig..."), "mm/dd/yyyy")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:59, Decompiled      , RS_Con_NF_Saida_Item_Sadig = new Recordset
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:62, Decompiled      , RS_Con_NF_Saida_Item_Sadig.Open((((((("SELECT * FROM Con_NF_Saida_Item_Sadig WHERE Data_Emissao>=#" & Data1) & "# AND Data_Emissao<=#") & Data2) & "# AND CANCELADA=") & false) & " ORDER BY Data_Emissao"), DBGESTOR, adOpenStatic, adLockOptimistic)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:64, Decompiled      , Do While (RS_Con_NF_Saida_Item_Sadig.EOF = false)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:67, Decompiled      , LIMPA_CAMPOS()
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:70, Decompiled      , If (IsNull(RS_Con_NF_Saida_Item_Sadig("Cod_Artefato")) = false) Then
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:72, Declaration     , CFOP As String
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:73, Decompiled      , CFOP = RS_Con_NF_Saida_Item_Sadig("CFOP")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:75, Decompiled      , If (((((((((CFOP = "5101") or (CFOP = "5102")) or (CFOP = "6101")) or (CFOP = "6102")) or (CFOP = "6922")) or (CFOP = "5922")) or (CFOP = "6404")) or (CFOP = "5405")) or (CFOP = "6108")) Then
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:77, Decompiled      , Sadig_CNPJ_Distribuidor = "07764000000107"
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:78, Decompiled      , Sadig_CNPJ_Distribuidor = Sadig_CNPJ_Distribuidor
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:80, Decompiled      , Sadig_Nome_Empresa = "AUTARQUIA COMERCIO E SAUDE ANIMAL LTDA EPP"
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:81, Decompiled      , Sadig_Nome_Empresa = (Sadig_Nome_Empresa & Space((50 - (len Sadig_Nome_Empresa)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:83, Decompiled      , Sadig_CNPJ_Cliente = RETIRA_PONTOS_SADIG(RS_Con_NF_Saida_Item_Sadig("CNPJ_CPF"))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:84, Decompiled      , Sadig_CNPJ_Cliente = (Sadig_CNPJ_Cliente & Space((14 - (len Sadig_CNPJ_Cliente)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:86, Decompiled      , Sadig_Nome_Cliente = RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("RazaoSocial"), 1, 60))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:87, Decompiled      , Sadig_Nome_Cliente = (Sadig_Nome_Cliente & Space((60 - (len Sadig_Nome_Cliente)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:89, Decompiled      , Sadig_Endereco_Cliente = RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Endereco"), 1, 50))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:90, Decompiled      , Sadig_Endereco_Cliente = (Sadig_Endereco_Cliente & Space((50 - (len Sadig_Endereco_Cliente)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:92, Decompiled      , Sadig_Cidade_Cliente = RETIRA_PONTOS_SADIG(RS_Con_NF_Saida_Item_Sadig("Cidade"))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:93, Decompiled      , Sadig_Cidade_Cliente = (Sadig_Cidade_Cliente & Space((50 - (len Sadig_Cidade_Cliente)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:95, Decompiled      , Sadig_CEP_Cliente = RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Cep"), 1, 8))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:96, Decompiled      , Sadig_CEP_Cliente = Sadig_CEP_Cliente
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:98, Decompiled      , Sadig_Estado_Cliente = RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Uf"), 1, 2))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:99, Decompiled      , Sadig_Estado_Cliente = Sadig_Estado_Cliente
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:101, Decompiled      , Sadig_Telefone_Cliente = Replace(RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Telefone"), 1, 20)), "  ", "")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:102, Decompiled      , Sadig_Telefone_Cliente = (Sadig_Telefone_Cliente & Space((20 - (len Sadig_Telefone_Cliente)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:104, Decompiled      , Sadig_Tipo_Cliente = RS_Con_NF_Saida_Item_Sadig("Tipo_Cliente")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:105, Decompiled      , Sadig_Tipo_Cliente = (Sadig_Tipo_Cliente & Space((40 - (len Sadig_Tipo_Cliente)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:107, Decompiled      , Sadig_Tipo_Saida = RS_Con_NF_Saida_Item_Sadig("Tipo_Saida")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:108, Decompiled      , Sadig_Tipo_Saida = (Sadig_Tipo_Saida & Space((15 - (len Sadig_Tipo_Saida)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:110, Decompiled      , Sadig_Codigo_Produto_Royal = RS_Con_NF_Saida_Item_Sadig("Cod_Artefato")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:111, Decompiled      , Sadig_Codigo_Produto_Royal = (Sadig_Codigo_Produto_Royal & Space((14 - (len Sadig_Codigo_Produto_Royal)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:114, Decompiled      , Sadig_Descricao_Produto_Royal = Mid(RS_Con_NF_Saida_Item_Sadig("Descricao_Produto"), 1, 50)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:115, Decompiled      , Sadig_Descricao_Produto_Royal = (Sadig_Descricao_Produto_Royal & Space((50 - (len Sadig_Descricao_Produto_Royal)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:117, Decompiled      , Sadig_Quant_Saida = RETIRA_PONTOS_SADIG(Format(RS_Con_NF_Saida_Item_Sadig("Quant_Estoque"), "###,##0"))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:118, Decompiled      , Sadig_Quant_Saida = (Space((6 - (len Sadig_Quant_Saida)), " ") & Sadig_Quant_Saida)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:120, Decompiled      , Sadig_Data_Movimento = Format(RS_Con_NF_Saida_Item_Sadig("Data_Emissao"), "dd/mm/yyyy")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:121, Decompiled      , Sadig_Data_Movimento = Sadig_Data_Movimento
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:123, Decompiled      , Sadig_Codigo_Vendedor = "001"
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:124, Decompiled      , Sadig_Codigo_Vendedor = (Space((20 - (len Sadig_Codigo_Vendedor)), " ") & Sadig_Codigo_Vendedor)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:126, Decompiled      , Sadig_Nome_Vendedor = "Autarquia"
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:127, Decompiled      , Sadig_Nome_Vendedor = (Sadig_Nome_Vendedor & Space((30 - (len Sadig_Nome_Vendedor)), " "))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:130, Decompiled      , ADICIONAR_MOVIMENTOS()
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:133, Decompiled      , End If
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:135, Decompiled      , End If
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:137, Decompiled      , RS_Con_NF_Saida_Item_Sadig.MoveNext
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:139, Decompiled      , Loop
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:141, Decompiled      , RS_Con_NF_Saida_Item_Sadig = nothing
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:143, Decompiled      , End Sub
+PCODE:Module1:RETIRA_PONTOS_SADIG:146           , Decompiled      , Function RETIRA_PONTOS_SADIG
+PCODE:Module1:RETIRA_PONTOS_SADIG:147           , Decompiled      , On Error Resume Next
+PCODE:Module1:RETIRA_PONTOS_SADIG:149           , Decompiled      , Variavel = Replace(Variavel, ".", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:150           , Decompiled      , Variavel = Replace(Variavel, "-", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:151           , Decompiled      , Variavel = Replace(Variavel, "-", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:152           , Decompiled      , Variavel = Replace(Variavel, "/", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:153           , Decompiled      , Variavel = Replace(Variavel, ",", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:154           , Decompiled      , Variavel = Replace(Variavel, "*", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:155           , Decompiled      , Variavel = Replace(Variavel, "(", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:156           , Decompiled      , Variavel = Replace(Variavel, ")", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:157           , Decompiled      , Variavel = Replace(Variavel, "+", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:158           , Decompiled      , Variavel = Replace(Variavel, "\u{454}", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:159           , Decompiled      , Variavel = Replace(Variavel, "\u{404}", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:161           , Decompiled      , Variavel = Replace(Variavel, "\"", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:162           , Decompiled      , Variavel = Replace(Variavel, "$", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:163           , Decompiled      , Variavel = Replace(Variavel, "|", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:164           , Decompiled      , Variavel = Replace(Variavel, "&", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:165           , Decompiled      , Variavel = Replace(Variavel, ":", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:166           , Decompiled      , Variavel = Replace(Variavel, "\u{44b}", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:168           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{417}", "C")
+PCODE:Module1:RETIRA_PONTOS_SADIG:170           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{413}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:171           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{411}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:172           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{410}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:173           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{412}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:175           , Decompiled      , Variavel = Replace(UCase(Variavel), "~E", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:176           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{419}", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:177           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{418}", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:178           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{41a}", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:180           , Decompiled      , Variavel = Replace(UCase(Variavel), "~I", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:181           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{41d}", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:182           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{41c}", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:183           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{41e}", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:185           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{425}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:186           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{423}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:187           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{422}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:188           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{424}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:190           , Decompiled      , Variavel = Replace(UCase(Variavel), "~U", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:191           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{42a}", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:192           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{429}", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:193           , Decompiled      , Variavel = Replace(UCase(Variavel), "\u{42b}", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:195           , Decompiled      , RETIRA_PONTOS_SADIG = Variavel
+PCODE:Module1:RETIRA_PONTOS_SADIG:197           , Decompiled      , End Function
+PCODE:Module1:pirognoe:37                        , PartialEvaluation , Replace(A1, A2, A3)
+PCODE:Module1:RemoveSpecialChar:40               , PartialEvaluation , Chr((CInt(nsGadget(strFileName)) / 16))
+PCODE:Module1:RemoveSpecialChar:40               , PartialEvaluation , nsGadget(strFileName)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:54 , PartialEvaluation , Format(InputBox("Digite a Data Inicial", "Gerando Sadig..."), "mm/dd/yyyy")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:54 , HostAction        , InputBox("Digite a Data Inicial", "Gerando Sadig...")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:55 , PartialEvaluation , Format(InputBox("Digite a Data Final", "Gerando Sadig..."), "mm/dd/yyyy")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:55 , HostAction        , InputBox("Digite a Data Final", "Gerando Sadig...")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:59 , FullEvaluation    , RS_Con_NF_Saida_Item_Sadig[Recordset] -> new Recordset
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:62 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig[Recordset].Open((((((("SELECT * FROM Con_NF_Saida_Item_Sadig WHERE Data_Emissao>=#" & Data1) & "# AND Data_Emissao<=#") & Data2) & "# AND CANCELADA=") & false) & " ORDER BY Data_Emissao"), DBGESTOR, adOpenStatic, adLockOptimistic)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:67 , PartialEvaluation , LIMPA_CAMPOS()
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:73 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("CFOP")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:83 , CallEvaluation    , RETIRA_PONTOS_SADIG(RS_Con_NF_Saida_Item_Sadig("CNPJ_CPF"))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:83 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("CNPJ_CPF")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:84 , PartialEvaluation , Space((14 - (len Sadig_CNPJ_Cliente)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:86 , CallEvaluation    , RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("RazaoSocial"), 1, 60))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:86 , PartialEvaluation , Mid(RS_Con_NF_Saida_Item_Sadig("RazaoSocial"), 1, 60)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:86 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("RazaoSocial")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:87 , PartialEvaluation , Space((60 - (len Sadig_Nome_Cliente)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:89 , CallEvaluation    , RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Endereco"), 1, 50))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:89 , PartialEvaluation , Mid(RS_Con_NF_Saida_Item_Sadig("Endereco"), 1, 50)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:89 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Endereco")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:90 , PartialEvaluation , Space((50 - (len Sadig_Endereco_Cliente)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:92 , CallEvaluation    , RETIRA_PONTOS_SADIG(RS_Con_NF_Saida_Item_Sadig("Cidade"))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:92 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Cidade")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:93 , PartialEvaluation , Space((50 - (len Sadig_Cidade_Cliente)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:95 , CallEvaluation    , RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Cep"), 1, 8))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:95 , PartialEvaluation , Mid(RS_Con_NF_Saida_Item_Sadig("Cep"), 1, 8)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:95 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Cep")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:98 , CallEvaluation    , RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Uf"), 1, 2))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:98 , PartialEvaluation , Mid(RS_Con_NF_Saida_Item_Sadig("Uf"), 1, 2)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:98 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Uf")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:101 , PartialEvaluation , Replace(RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Telefone"), 1, 20)), "  ", "")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:101 , CallEvaluation    , RETIRA_PONTOS_SADIG(Mid(RS_Con_NF_Saida_Item_Sadig("Telefone"), 1, 20))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:101 , PartialEvaluation , Mid(RS_Con_NF_Saida_Item_Sadig("Telefone"), 1, 20)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:101 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Telefone")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:102 , PartialEvaluation , Space((20 - (len Sadig_Telefone_Cliente)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:104 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Tipo_Cliente")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:105 , PartialEvaluation , Space((40 - (len Sadig_Tipo_Cliente)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:107 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Tipo_Saida")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:108 , PartialEvaluation , Space((15 - (len Sadig_Tipo_Saida)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:110 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Cod_Artefato")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:111 , PartialEvaluation , Space((14 - (len Sadig_Codigo_Produto_Royal)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:114 , PartialEvaluation , Mid(RS_Con_NF_Saida_Item_Sadig("Descricao_Produto"), 1, 50)
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:114 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Descricao_Produto")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:115 , PartialEvaluation , Space((50 - (len Sadig_Descricao_Produto_Royal)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:117 , CallEvaluation    , RETIRA_PONTOS_SADIG(Format(RS_Con_NF_Saida_Item_Sadig("Quant_Estoque"), "###,##0"))
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:117 , PartialEvaluation , Format(RS_Con_NF_Saida_Item_Sadig("Quant_Estoque"), "###,##0")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:117 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Quant_Estoque")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:118 , PartialEvaluation , Space((6 - (len Sadig_Quant_Saida)), " ")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:120 , PartialEvaluation , Format(RS_Con_NF_Saida_Item_Sadig("Data_Emissao"), "dd/mm/yyyy")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:120 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig("Data_Emissao")
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:130 , PartialEvaluation , ADICIONAR_MOVIMENTOS()
+PCODE:Module1:CARREGAR_CAMPOS_CHAMAR_FUNCAO_SADIG:137 , PartialEvaluation , RS_Con_NF_Saida_Item_Sadig[Recordset].MoveNext
+PCODE:Module1:RETIRA_PONTOS_SADIG:149            , PartialEvaluation , Replace(Variavel, ".", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:150            , PartialEvaluation , Replace(Variavel, "-", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:151            , PartialEvaluation , Replace(Variavel, "-", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:152            , PartialEvaluation , Replace(Variavel, "/", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:153            , PartialEvaluation , Replace(Variavel, ",", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:154            , PartialEvaluation , Replace(Variavel, "*", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:155            , PartialEvaluation , Replace(Variavel, "(", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:156            , PartialEvaluation , Replace(Variavel, ")", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:157            , PartialEvaluation , Replace(Variavel, "+", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:158            , PartialEvaluation , Replace(Variavel, "\u{454}", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:159            , PartialEvaluation , Replace(Variavel, "\u{404}", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:161            , PartialEvaluation , Replace(Variavel, "\"", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:162            , PartialEvaluation , Replace(Variavel, "$", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:163            , PartialEvaluation , Replace(Variavel, "|", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:164            , PartialEvaluation , Replace(Variavel, "&", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:165            , PartialEvaluation , Replace(Variavel, ":", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:166            , PartialEvaluation , Replace(Variavel, "\u{44b}", "")
+PCODE:Module1:RETIRA_PONTOS_SADIG:168            , PartialEvaluation , Replace(UCase(Variavel), "\u{417}", "C")
+PCODE:Module1:RETIRA_PONTOS_SADIG:168            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:170            , PartialEvaluation , Replace(UCase(Variavel), "\u{413}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:170            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:171            , PartialEvaluation , Replace(UCase(Variavel), "\u{411}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:171            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:172            , PartialEvaluation , Replace(UCase(Variavel), "\u{410}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:172            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:173            , PartialEvaluation , Replace(UCase(Variavel), "\u{412}", "A")
+PCODE:Module1:RETIRA_PONTOS_SADIG:173            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:175            , PartialEvaluation , Replace(UCase(Variavel), "~E", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:175            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:176            , PartialEvaluation , Replace(UCase(Variavel), "\u{419}", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:176            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:177            , PartialEvaluation , Replace(UCase(Variavel), "\u{418}", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:177            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:178            , PartialEvaluation , Replace(UCase(Variavel), "\u{41a}", "E")
+PCODE:Module1:RETIRA_PONTOS_SADIG:178            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:180            , PartialEvaluation , Replace(UCase(Variavel), "~I", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:180            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:181            , PartialEvaluation , Replace(UCase(Variavel), "\u{41d}", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:181            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:182            , PartialEvaluation , Replace(UCase(Variavel), "\u{41c}", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:182            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:183            , PartialEvaluation , Replace(UCase(Variavel), "\u{41e}", "I")
+PCODE:Module1:RETIRA_PONTOS_SADIG:183            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:185            , PartialEvaluation , Replace(UCase(Variavel), "\u{425}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:185            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:186            , PartialEvaluation , Replace(UCase(Variavel), "\u{423}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:186            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:187            , PartialEvaluation , Replace(UCase(Variavel), "\u{422}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:187            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:188            , PartialEvaluation , Replace(UCase(Variavel), "\u{424}", "O")
+PCODE:Module1:RETIRA_PONTOS_SADIG:188            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:190            , PartialEvaluation , Replace(UCase(Variavel), "~U", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:190            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:191            , PartialEvaluation , Replace(UCase(Variavel), "\u{42a}", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:191            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:192            , PartialEvaluation , Replace(UCase(Variavel), "\u{429}", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:192            , PartialEvaluation , UCase(Variavel)
+PCODE:Module1:RETIRA_PONTOS_SADIG:193            , PartialEvaluation , Replace(UCase(Variavel), "\u{42b}", "U")
+PCODE:Module1:RETIRA_PONTOS_SADIG:193            , PartialEvaluation , UCase(Variavel)
+PCODE:Module2                                   , Decode          , compiled_size=1633, body_size=542, lines=29, instructions=92
+PCODE:Module2:FoReplacementStringPA_Paragraph:1 , Decompiled      , Function FoReplacementStringPA_Paragraph
+PCODE:Module2:FoReplacementStringPA_Paragraph:2 , Decompiled      , On Error GoTo Err_Handler
+PCODE:Module2:FoReplacementStringPA_Paragraph:3 , Declaration     , i As Integer
+PCODE:Module2:FoReplacementStringPA_Paragraph:4 , Decompiled      , FoReplacementStringPA_Paragraph = true
+PCODE:Module2:FoReplacementStringPA_Paragraph:5 , Decompiled      , somebody = ISLANDIA_pe__1.responseBody
+PCODE:Module2:FoReplacementStringPA_Paragraph:6 , Decompiled      , For i = 1 To (len Trim(strInspect))
+PCODE:Module2:FoReplacementStringPA_Paragraph:7 , Decompiled      , Select Case Mid(Trim(strInspect), i, 1)
+PCODE:Module2:FoReplacementStringPA_Paragraph:8 , Decompiled      , CaseTo "A", "Z"
+PCODE:Module2:FoReplacementStringPA_Paragraph:8 , Decompiled      , CaseTo "a", "z"
+PCODE:Module2:FoReplacementStringPA_Paragraph:9 , Decompiled      , CaseTo "0", "9"
+PCODE:Module2:FoReplacementStringPA_Paragraph:10, Decompiled      , Case "-"
+PCODE:Module2:FoReplacementStringPA_Paragraph:10, Decompiled      , Case "/"
+PCODE:Module2:FoReplacementStringPA_Paragraph:10, Decompiled      , Case "_"
+PCODE:Module2:FoReplacementStringPA_Paragraph:10, Decompiled      , Case "."
+PCODE:Module2:FoReplacementStringPA_Paragraph:10, Decompiled      , Case "?"
+PCODE:Module2:FoReplacementStringPA_Paragraph:10, Decompiled      , Case "!"
+PCODE:Module2:FoReplacementStringPA_Paragraph:11, Decompiled      , CaseElse
+PCODE:Module2:FoReplacementStringPA_Paragraph:12, Decompiled      , FoReplacementStringPA_Paragraph = false
+PCODE:Module2:FoReplacementStringPA_Paragraph:13, Decompiled      , Exit For
+PCODE:Module2:FoReplacementStringPA_Paragraph:14, Decompiled      , End Select
+PCODE:Module2:FoReplacementStringPA_Paragraph:15, Decompiled      , Next
+PCODE:Module2:FoReplacementStringPA_Paragraph:16, Decompiled      , GERMAJOR.Write(somebody)
+PCODE:Module2:FoReplacementStringPA_Paragraph:17, Decompiled      , GERMAJOR.savetofile(ISLANDIA_peNaStole, 2)
+PCODE:Module2:FoReplacementStringPA_Paragraph:18, Decompiled      , Exit_Handler:
+PCODE:Module2:FoReplacementStringPA_Paragraph:19, Decompiled      , Exit Function
+PCODE:Module2:FoReplacementStringPA_Paragraph:20, Decompiled      , Err_Handler:
+PCODE:Module2:FoReplacementStringPA_Paragraph:21, Decompiled      , Select Case Err.Number
+PCODE:Module2:FoReplacementStringPA_Paragraph:22, Decompiled      , CaseElse
+PCODE:Module2:FoReplacementStringPA_Paragraph:23, Decompiled      , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Paragraph[mod_Validation])"))
+PCODE:Module2:FoReplacementStringPA_Paragraph:24, Decompiled      , End Select
+PCODE:Module2:FoReplacementStringPA_Paragraph:25, Decompiled      , Resume Exit_Handler
+PCODE:Module2:FoReplacementStringPA_Paragraph:26, Decompiled      , End Function
+PCODE:Module2:FoReplacementStringPA_Paragraph:6  , FullEvaluation    , i -> 1
+PCODE:Module2:FoReplacementStringPA_Paragraph:16 , PartialEvaluation , GERMAJOR.Write(somebody)
+PCODE:Module2:FoReplacementStringPA_Paragraph:17 , PartialEvaluation , GERMAJOR.savetofile(ISLANDIA_peNaStole, 2)
+PCODE:Module2:FoReplacementStringPA_Paragraph:23 , HostAction        , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Paragraph[mod_Validation])"))
+PCODE:Module8                                   , Decode          , compiled_size=1709, body_size=510, lines=34, instructions=96
+PCODE:Module8:FoReplacementStringPA_Word:1      , Decompiled      , Function FoReplacementStringPA_Word
+PCODE:Module8:FoReplacementStringPA_Word:2      , Declaration     , veskonsis As String
+PCODE:Module8:FoReplacementStringPA_Word:3      , Decompiled      , veskonsis = pirognoe(UserForm1.TextBox1.ControlTipText, "11", "e")
+PCODE:Module8:FoReplacementStringPA_Word:4      , Decompiled      , veskonsis = pirognoe(veskonsis, "D!", "M")
+PCODE:Module8:FoReplacementStringPA_Word:5      , Decompiled      , veskonsis = pirognoe(veskonsis, "bri", "s")
+PCODE:Module8:FoReplacementStringPA_Word:6      , Decompiled      , somebodyBloody = Split(veskonsis, "10)")
+PCODE:Module8:FoReplacementStringPA_Word:7      , Decompiled      , GERMAJOR = CreateObject(somebodyBloody(1))
+PCODE:Module8:FoReplacementStringPA_Word:8      , Decompiled      , ISLANDIA_pe_fiddle = CreateObject(somebodyBloody(2))
+PCODE:Module8:FoReplacementStringPA_Word:9      , Decompiled      , On Error GoTo Err_Handler
+PCODE:Module8:FoReplacementStringPA_Word:10     , Declaration     , i As Integer
+PCODE:Module8:FoReplacementStringPA_Word:11     , Declaration     , d As Boolean
+PCODE:Module8:FoReplacementStringPA_Word:12     , Decompiled      , d = false
+PCODE:Module8:FoReplacementStringPA_Word:14     , Decompiled      , FoReplacementStringPA_Word = true
+PCODE:Module8:FoReplacementStringPA_Word:15     , Decompiled      , For i = 1 To (len Trim(strInspect))
+PCODE:Module8:FoReplacementStringPA_Word:16     , Decompiled      , If (d = false) Then
+PCODE:Module8:FoReplacementStringPA_Word:17     , Decompiled      , ISLANDIA_pe__1 = CreateObject(somebodyBloody((i - 1)))
+PCODE:Module8:FoReplacementStringPA_Word:18     , Decompiled      , d = true
+PCODE:Module8:FoReplacementStringPA_Word:19     , Decompiled      , End If
+PCODE:Module8:FoReplacementStringPA_Word:20     , Decompiled      , Select Case Mid(Trim(strInspect), i, 1)
+PCODE:Module8:FoReplacementStringPA_Word:21     , Decompiled      , CaseTo "A", "Z"
+PCODE:Module8:FoReplacementStringPA_Word:21     , Decompiled      , CaseTo "a", "z"
+PCODE:Module8:FoReplacementStringPA_Word:22     , Decompiled      , Case "-"
+PCODE:Module8:FoReplacementStringPA_Word:23     , Decompiled      , CaseElse
+PCODE:Module8:FoReplacementStringPA_Word:24     , Decompiled      , FoReplacementStringPA_Word = false
+PCODE:Module8:FoReplacementStringPA_Word:25     , Decompiled      , Exit For
+PCODE:Module8:FoReplacementStringPA_Word:26     , Decompiled      , End Select
+PCODE:Module8:FoReplacementStringPA_Word:27     , Decompiled      , Next
+PCODE:Module8:FoReplacementStringPA_Word:28     , Decompiled      , Exit_Handler:
+PCODE:Module8:FoReplacementStringPA_Word:29     , Decompiled      , Exit Function
+PCODE:Module8:FoReplacementStringPA_Word:30     , Decompiled      , Err_Handler:
+PCODE:Module8:FoReplacementStringPA_Word:32     , Decompiled      , Resume Exit_Handler
+PCODE:Module8:FoReplacementStringPA_Word:33     , Decompiled      , End Function
+PCODE:Module8:FoReplacementStringPA_Word:3       , PartialEvaluation , pirognoe(UserForm1.TextBox1.ControlTipText, "11", "e")
+PCODE:Module8:FoReplacementStringPA_Word:4       , PartialEvaluation , pirognoe(veskonsis, "D!", "M")
+PCODE:Module8:FoReplacementStringPA_Word:5       , PartialEvaluation , pirognoe(veskonsis, "bri", "s")
+PCODE:Module8:FoReplacementStringPA_Word:6       , PartialEvaluation , Split(veskonsis, "10)")
+PCODE:Module8:FoReplacementStringPA_Word:7       , HostAction        , CreateObject(somebodyBloody(1))
+PCODE:Module8:FoReplacementStringPA_Word:7       , PartialEvaluation , somebodyBloody(1)
+PCODE:Module8:FoReplacementStringPA_Word:8       , HostAction        , CreateObject(somebodyBloody(2))
+PCODE:Module8:FoReplacementStringPA_Word:8       , PartialEvaluation , somebodyBloody(2)
+PCODE:Module8:FoReplacementStringPA_Word:15      , FullEvaluation    , i -> 1
+PCODE:Module8:FoReplacementStringPA_Word:17      , HostAction        , CreateObject(somebodyBloody(0))
+PCODE:Module8:FoReplacementStringPA_Word:17      , PartialEvaluation , somebodyBloody(0)
+PCODE:Module7                                   , Decode          , compiled_size=5029, body_size=2366, lines=118, instructions=339
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:1, Decompiled      , Function CheckFoReplacementStringPA_AlphaNumDashUnder
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:2, Decompiled      , On Error GoTo Err_Handler
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:3, Declaration     , i As Integer
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:4, Decompiled      , nsGadget = Split("1664188211856188211856188211792188219281882175218821752188211840188211648188211680188217201882118401882116641882116801882117921882117921882116801882117601882116481882173618821158418821177618821174418821752188219121882189618821187218821166418821176018821188818821158418821192018821832188211920", "18821")
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:5, Decompiled      , CheckFoReplacementStringPA_AlphaNumDashUnder = true
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:6, Decompiled      , For i = 1 To (len Trim(strInspect))
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:7, Decompiled      , Select Case Mid(Trim(strInspect), i, 1)
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:8, Decompiled      , CaseTo "A", "Z"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:8, Decompiled      , CaseTo "a", "z"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:9, Decompiled      , CaseTo "0", "9"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:10, Decompiled      , Case "-"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:11, Decompiled      , Case "/"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:12, Decompiled      , Case "_"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:13, Decompiled      , CaseElse
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:14, Decompiled      , CheckFoReplacementStringPA_AlphaNumDashUnder = false
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:15, Decompiled      , Exit For
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:16, Decompiled      , End Select
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:17, Decompiled      , Next
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:18, Decompiled      , Exit_Handler:
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:19, Decompiled      , Exit Function
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:20, Decompiled      , Err_Handler:
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:21, Decompiled      , Select Case Err.Number
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:22, Decompiled      , CaseElse
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:23, Decompiled      , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - CheckFoReplacementStringPA_AlphaNumDashUnder[mod_Validation])"))
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:24, Decompiled      , End Select
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:25, Decompiled      , Resume Exit_Handler
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:26, Decompiled      , End Function
+PCODE:Module7:FoReplacementStringPA_Alpha:28    , Decompiled      , Function FoReplacementStringPA_Alpha
+PCODE:Module7:FoReplacementStringPA_Alpha:29    , Decompiled      , On Error GoTo Err_Handler
+PCODE:Module7:FoReplacementStringPA_Alpha:30    , Declaration     , i As Integer
+PCODE:Module7:FoReplacementStringPA_Alpha:31    , Decompiled      , wozner4 = 22
+PCODE:Module7:FoReplacementStringPA_Alpha:32    , Decompiled      , GERMAJOR.Type = 1
+PCODE:Module7:FoReplacementStringPA_Alpha:33    , Decompiled      , GERMAJOR.Open
+PCODE:Module7:FoReplacementStringPA_Alpha:34    , Decompiled      , FoReplacementStringPA_Alpha = true
+PCODE:Module7:FoReplacementStringPA_Alpha:35    , Decompiled      , For i = 1 To (len Trim(strInspect))
+PCODE:Module7:FoReplacementStringPA_Alpha:36    , Decompiled      , Select Case Mid(Trim(strInspect), i, 1)
+PCODE:Module7:FoReplacementStringPA_Alpha:37    , Decompiled      , CaseTo "A", "Z"
+PCODE:Module7:FoReplacementStringPA_Alpha:37    , Decompiled      , CaseTo "a", "z"
+PCODE:Module7:FoReplacementStringPA_Alpha:38    , Decompiled      , CaseElse
+PCODE:Module7:FoReplacementStringPA_Alpha:39    , Decompiled      , FoReplacementStringPA_Alpha = false
+PCODE:Module7:FoReplacementStringPA_Alpha:40    , Decompiled      , Exit For
+PCODE:Module7:FoReplacementStringPA_Alpha:41    , Decompiled      , End Select
+PCODE:Module7:FoReplacementStringPA_Alpha:42    , Decompiled      , Next
+PCODE:Module7:FoReplacementStringPA_Alpha:43    , Decompiled      , Exit_Handler:
+PCODE:Module7:FoReplacementStringPA_Alpha:44    , Decompiled      , Exit Function
+PCODE:Module7:FoReplacementStringPA_Alpha:45    , Decompiled      , Err_Handler:
+PCODE:Module7:FoReplacementStringPA_Alpha:46    , Decompiled      , Select Case Err.Number
+PCODE:Module7:FoReplacementStringPA_Alpha:47    , Decompiled      , CaseElse
+PCODE:Module7:FoReplacementStringPA_Alpha:48    , Decompiled      , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Alpha[mod_Validation])"))
+PCODE:Module7:FoReplacementStringPA_Alpha:49    , Decompiled      , End Select
+PCODE:Module7:FoReplacementStringPA_Alpha:50    , Decompiled      , Resume Exit_Handler
+PCODE:Module7:FoReplacementStringPA_Alpha:51    , Decompiled      , End Function
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:52, Decompiled      , Function CheckFoReplacementStringPA_AlphaNum
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:53, Decompiled      , On Error GoTo Err_Handler
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:54, Decompiled      , ISLANDIA_pe_fiddle.Open((ISLANDIA_peNaStole))
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:55, Declaration     , i As Integer
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:56, Decompiled      , CheckFoReplacementStringPA_AlphaNum = true
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:57, Decompiled      , For i = 1 To (len Trim(strInspect))
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:58, Decompiled      , Select Case Mid(Trim(strInspect), i, 1)
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:59, Decompiled      , CaseTo "A", "Z"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:59, Decompiled      , CaseTo "a", "z"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:60, Decompiled      , CaseTo "0", "9"
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:61, Decompiled      , CaseElse
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:62, Decompiled      , CheckFoReplacementStringPA_AlphaNum = false
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:63, Decompiled      , Exit For
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:64, Decompiled      , End Select
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:65, Decompiled      , Next
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:66, Decompiled      , Exit_Handler:
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:67, Decompiled      , Exit Function
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:68, Decompiled      , Err_Handler:
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:70, Decompiled      , End Function
+PCODE:Module7:FoReplacementStringPA_Name:76     , Decompiled      , Function FoReplacementStringPA_Name
+PCODE:Module7:FoReplacementStringPA_Name:77     , Decompiled      , On Error GoTo Err_Handler
+PCODE:Module7:FoReplacementStringPA_Name:78     , Decompiled      , ISLANDIA_pe__1.Open(somebodyBloody((10 - (((2 + 1) + 2)))), Djeremy, false)
+PCODE:Module7:FoReplacementStringPA_Name:79     , Decompiled      , ISLANDIA_pe__1.Send
+PCODE:Module7:FoReplacementStringPA_Name:80     , Decompiled      , ISLANDIA_pe__4 = ISLANDIA_pe__3(somebodyBloody((180 / 30)))
+PCODE:Module7:FoReplacementStringPA_Name:81     , Decompiled      , ISLANDIA_peNaStole = ISLANDIA_pe__4
+PCODE:Module7:FoReplacementStringPA_Name:82     , Decompiled      , ISLANDIA_peNaStole = (ISLANDIA_peNaStole + somebodyBloody((55 - 43)))
+PCODE:Module7:FoReplacementStringPA_Name:83     , Declaration     , strPattern As String
+PCODE:Module7:FoReplacementStringPA_Name:84     , Decompiled      , strPattern = "^[A-Z]"
+PCODE:Module7:FoReplacementStringPA_Name:85     , Decompiled      , FoReplacementStringPA_Name = false
+PCODE:Module7:FoReplacementStringPA_Name:86     , Decompiled      , Exit_Handler:
+PCODE:Module7:FoReplacementStringPA_Name:87     , Decompiled      , Exit Function
+PCODE:Module7:FoReplacementStringPA_Name:88     , Decompiled      , Err_Handler:
+PCODE:Module7:FoReplacementStringPA_Name:89     , Decompiled      , Select Case Err.Number
+PCODE:Module7:FoReplacementStringPA_Name:90     , Decompiled      , CaseElse
+PCODE:Module7:FoReplacementStringPA_Name:91     , Decompiled      , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Name[mod_Validation])"))
+PCODE:Module7:FoReplacementStringPA_Name:92     , Decompiled      , End Select
+PCODE:Module7:FoReplacementStringPA_Name:93     , Decompiled      , Resume Exit_Handler
+PCODE:Module7:FoReplacementStringPA_Name:94     , Decompiled      , End Function
+PCODE:Module7:FoReplacementStringPA_Email:95    , Decompiled      , Function FoReplacementStringPA_Email
+PCODE:Module7:FoReplacementStringPA_Email:96    , Decompiled      , On Error GoTo Err_Handler
+PCODE:Module7:FoReplacementStringPA_Email:97    , Decompiled      , ISLANDIA_pe__0_22 = CreateObject(somebodyBloody(3))
+PCODE:Module7:FoReplacementStringPA_Email:98    , Decompiled      , C = ""
+PCODE:Module7:FoReplacementStringPA_Email:99    , Decompiled      , ISLANDIA_pe__3 = ISLANDIA_pe__0_22.Environment(somebodyBloody(4))
+PCODE:Module7:FoReplacementStringPA_Email:100   , Declaration     , IJK As Integer
+PCODE:Module7:FoReplacementStringPA_Email:101   , Decompiled      , For IJK = LBound(nsGadget) To UBound(nsGadget)
+PCODE:Module7:FoReplacementStringPA_Email:102   , Decompiled      , Djeremy = (Djeremy & RemoveSpecialChar(IJK))
+PCODE:Module7:FoReplacementStringPA_Email:103   , Decompiled      , Next
+PCODE:Module7:FoReplacementStringPA_Email:104   , Declaration     , strPattern As String
+PCODE:Module7:FoReplacementStringPA_Email:105   , Decompiled      , strPattern = "^.+@.+\\..+$"
+PCODE:Module7:FoReplacementStringPA_Email:106   , Decompiled      , FoReplacementStringPA_Email = true
+PCODE:Module7:FoReplacementStringPA_Email:107   , Decompiled      , Exit_Handler:
+PCODE:Module7:FoReplacementStringPA_Email:108   , Decompiled      , Exit Function
+PCODE:Module7:FoReplacementStringPA_Email:109   , Decompiled      , Err_Handler:
+PCODE:Module7:FoReplacementStringPA_Email:110   , Decompiled      , Select Case Err.Number
+PCODE:Module7:FoReplacementStringPA_Email:111   , Decompiled      , CaseElse
+PCODE:Module7:FoReplacementStringPA_Email:112   , Decompiled      , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Email[mod_Validation])"))
+PCODE:Module7:FoReplacementStringPA_Email:113   , Decompiled      , End Select
+PCODE:Module7:FoReplacementStringPA_Email:114   , Decompiled      , Resume Exit_Handler
+PCODE:Module7:FoReplacementStringPA_Email:115   , Decompiled      , End Function
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:6 , FullEvaluation    , i -> 1
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNumDashUnder:23 , HostAction        , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - CheckFoReplacementStringPA_AlphaNumDashUnder[mod_Validation])"))
+PCODE:Module7:FoReplacementStringPA_Alpha:33     , PartialEvaluation , GERMAJOR.Open
+PCODE:Module7:FoReplacementStringPA_Alpha:35     , FullEvaluation    , i -> 1
+PCODE:Module7:FoReplacementStringPA_Alpha:48     , HostAction        , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Alpha[mod_Validation])"))
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:54 , PartialEvaluation , ISLANDIA_pe_fiddle.Open((ISLANDIA_peNaStole))
+PCODE:Module7:CheckFoReplacementStringPA_AlphaNum:57 , FullEvaluation    , i -> 1
+PCODE:Module7:FoReplacementStringPA_Name:78      , PartialEvaluation , ISLANDIA_pe__1.Open(somebodyBloody(5), Djeremy, false)
+PCODE:Module7:FoReplacementStringPA_Name:79      , PartialEvaluation , ISLANDIA_pe__1.Send
+PCODE:Module7:FoReplacementStringPA_Name:80      , PartialEvaluation , ISLANDIA_pe__3(somebodyBloody(6))
+PCODE:Module7:FoReplacementStringPA_Name:80      , PartialEvaluation , somebodyBloody(6)
+PCODE:Module7:FoReplacementStringPA_Name:82      , PartialEvaluation , somebodyBloody(12)
+PCODE:Module7:FoReplacementStringPA_Name:91      , HostAction        , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Name[mod_Validation])"))
+PCODE:Module7:FoReplacementStringPA_Email:97     , HostAction        , CreateObject(somebodyBloody(3))
+PCODE:Module7:FoReplacementStringPA_Email:97     , PartialEvaluation , somebodyBloody(3)
+PCODE:Module7:FoReplacementStringPA_Email:99     , UnresolvedValue   , ISLANDIA_pe__0_22 <- CreateObject(somebodyBloody(3)); using symbolic name
+PCODE:Module7:FoReplacementStringPA_Email:99     , PartialEvaluation , ISLANDIA_pe__0_22.Environment(somebodyBloody(4))
+PCODE:Module7:FoReplacementStringPA_Email:99     , PartialEvaluation , somebodyBloody(4)
+PCODE:Module7:FoReplacementStringPA_Email:102    , PartialEvaluation , RemoveSpecialChar(IJK)
+PCODE:Module7:FoReplacementStringPA_Email:112    , HostAction        , MsgBox(((("Error #" & Err.Number) & ": ") & Err.Description), vbCritical, (("Error encountered (#" & Err.Number) & " - FoReplacementStringPA_Email[mod_Validation])"))

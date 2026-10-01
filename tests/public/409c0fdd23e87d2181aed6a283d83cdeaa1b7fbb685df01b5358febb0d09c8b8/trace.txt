@@ -1,0 +1,18 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: drinks!A50
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: drinks!A50
+XLM:A50                                          , FullEvaluation    , SET.NAME(exnfxzq,A49)
+XLM:A53                                          , FullEvaluation    , WHILE(ExnfXZQ<30) -> [true]
+XLM:A56                                          , FullEvaluation    , 	SET.NAME(xgjutktb,-2)
+XLM:A58                                          , FullEvaluation    , 	702
+XLM:A59                                          , FullEvaluation    , 	SET.NAME(exnfxzq,1)
+XLM:A60                                          , FullEvaluation    , 	SET.NAME(lkixrel,)
+XLM:A62                                          , FullEvaluation    , 	908
+XLM:A64                                          , FullEvaluation    , 	WHILE(XGJUtktB<209) -> [true]
+XLM:A66                                          , FullEvaluation    , 		-991
+XLM:A67                                          , FullEvaluation    , 		SET.NAME(xgjutktb,0)
+XLM:A68                                          , FullEvaluation    , 		541
+XLM:A70                                          , FullEvaluation    , 		OFFSET(C50,XGJUtktB,ExnfXZQ)
+XLM:A72                                          , FullEvaluation    , 		50
+XLM:A73                                          , Branching         , 		IF(A70="tGhgqMeqtWVt",SET.NAME("XGJUtktB",209),SET.NAME("lKIXRel",lKIXRel&A70))
+XLM:A73                                          , FullEvaluation    , 		[FALSE] SET.NAME(lkixrel,'drinks'!D50)

@@ -1,0 +1,5 @@
+sha256: "425ba4f6a7fcc14d3b24c11feeb4f07549dd703a25cb3f4e4adc1a11a72a0eeb"
+format: "xlsm"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/80"
+description: "Comparison-padding sample where nested macro-cell calls and EXEC side effects must be emitted separately."

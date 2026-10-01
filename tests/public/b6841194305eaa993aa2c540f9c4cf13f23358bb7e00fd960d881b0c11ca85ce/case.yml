@@ -1,0 +1,8 @@
+sha256: "b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce"
+format: "xls"
+references:
+  - "https://caotranminh.blogspot.com/2015/12/cai-at-du-toan-97-2012.html"
+environment:
+  get_workspace_list.37: "'unused','unused',',','.'"
+strict_semantics: false
+description: "Legacy Vietnamese Dutoan97 construction-estimation workbook with XLM startup automation, modal dialog loops, self-referential SET.NAME expressions, and declared external add-in callbacks. This case intentionally stays non-strict until the evaluator handles its partial string fallbacks without SemanticViolation diagnostics."

@@ -1,0 +1,6 @@
+sha256: "f8043ca569fd67ea76bf06b07567c4f6b4534e548689d40f6c80ddad4ba7fd92"
+format: "csv"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/msodde/dde-in-csv.csv"
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/msodde/test_basic.py"
+description: "CSV DDE formula injection sample using a command shell service, quoted topic, and cell item reference."

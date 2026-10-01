@@ -1,0 +1,28 @@
+file:
+  name: 3b1395f620e428c5f68c6497a2338da0c4f749feb64e8f12e4c5b1288cc57a1c
+  sha256: 3b1395f620e428c5f68c6497a2338da0c4f749feb64e8f12e4c5b1288cc57a1c
+  size: 121344
+  container: cfb
+  format: unknown
+  office_family: unknown
+  cfb:
+    sector_size: 512
+    fat_sector_count: 2
+    first_directory_sector: 1
+    root_clsid: D27CDB6E-AE6D-11CF-96B8-444553540000
+    root_clsid_info:
+      name: Shockwave Flash Object
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_D27CDB6E-AE6D-11cf-96B8-444553540000.html
+      - https://support.microsoft.com/en-us/topic/security-settings-for-com-objects-in-office-b08a031c-0ab8-3796-b8ec-a89f9dbb443d
+      notes:
+      - source notes many possible CVEs without naming specific IDs
+    stream_count: 1
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Contents
+      type: stream
+      size: 118328
+      sha256: 745e2c015b134bb41d132735e756c5c0219b1e5be52d880adda66761f92b7fb2

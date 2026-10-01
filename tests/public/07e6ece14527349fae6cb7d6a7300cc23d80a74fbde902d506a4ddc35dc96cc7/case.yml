@@ -1,0 +1,7 @@
+sha256: "07e6ece14527349fae6cb7d6a7300cc23d80a74fbde902d506a4ddc35dc96cc7"
+format: "xls"
+environment:
+  day: 28
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/73"
+description: "Date-keyed XLM decoder using BIFF defined-name array constants, nested WHILE loops, and FORMULA.FILL-generated malware patterns."

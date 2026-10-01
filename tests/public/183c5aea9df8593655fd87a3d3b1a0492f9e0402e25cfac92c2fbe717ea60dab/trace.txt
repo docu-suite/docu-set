@@ -1,0 +1,8 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!A1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!A1
+XLM:A1                                           , FullEvaluation    , SET.NAME(newfunction,B1)
+XLM:A2                                           , FullEvaluation    , SET.NAME(function2,B1)
+XLM:A3                                           , FullEvaluation    , FUNCTION2()
+XLM:B1                                           , HostAction        , ALERT("HELLO WORLD",2)
+XLM:B2                                           , End               , HALT()

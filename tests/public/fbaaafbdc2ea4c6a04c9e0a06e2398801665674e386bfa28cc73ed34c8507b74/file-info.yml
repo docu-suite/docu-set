@@ -1,0 +1,114 @@
+file:
+  name: fbaaafbdc2ea4c6a04c9e0a06e2398801665674e386bfa28cc73ed34c8507b74
+  sha256: fbaaafbdc2ea4c6a04c9e0a06e2398801665674e386bfa28cc73ed34c8507b74
+  size: 1654
+  container: ooxml_zip
+  format: ppsx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2015-6128
+    location: embedded OLE objects
+    evidence:
+    - embedded OLE object ppt/embeddings/oleObject1.bin uses vulnerable Event Viewer Snapin CLSID 394C052E-B830-11D0-9A86-00C04FD8DBF7
+    - embedded Package payload ppt/embeddings/oleObject2.bin carries side-loaded DLL name elsext.dll
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: e27427ca64b105dc470d73bb426e655a898bd71a74d21f3c34dd42b78e853314
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 2757af6a5a0bd4fa0897c566b6910247967f1890118c622c3748c880032a9a89
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: ba3588556a4d48355a0c32018daf834a7d08feb8bcbf3361794b490708efa18d
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: ba3588556a4d48355a0c32018daf834a7d08feb8bcbf3361794b490708efa18d
+      size: 12288
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        minor_version: 62
+        major_version: 4
+        byte_order: 65534
+        sector_shift: 12
+        sector_size: 4096
+        mini_sector_shift: 6
+        mini_sector_size: 64
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 394C052E-B830-11D0-9A86-00C04FD8DBF7
+        root_clsid_info:
+          name: ELSEXT.DLL loader
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_394C052E-B830-11D0-9A86-00C04FD8DBF7.html
+          notes:
+          - loads ELSEXT.DLL
+        stream_count: 0
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: f750d1185cf6b9a71cd3eaef000c04258a4fe4c1ab0d9615fd235164c2d40d4a
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: f750d1185cf6b9a71cd3eaef000c04258a4fe4c1ab0d9615fd235164c2d40d4a
+      size: 20480
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        minor_version: 62
+        major_version: 4
+        byte_order: 65534
+        sector_shift: 12
+        sector_size: 4096
+        mini_sector_shift: 6
+        mini_sector_size: 64
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0003000C-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 111
+          sha256: 8ab365a6e449c0503cb34229714136526c48b9f337382665584322a2128c6ce3
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 107
+          filename: elsext.dll
+          source_path: C:\Users\Public\elsext.dll
+          temp_path: C:\Users\Public\elsext.dll
+          sha256: 87ea3a0e3bfd347bfe9e390ab9dd41d8c9a9a933213f7695b071adacea1e6c5d
+          size: 28
+  - path: ppt/presentation.xml
+    sha256: 4282561b7a47c56151affdce96f7ffe6fa3ff6ac8e3fbb9ee8da4be0c4e36e61
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml
+    part_kind: main_document

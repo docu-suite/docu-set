@@ -1,0 +1,14 @@
+DOC:document                                     , Load              , opened Word 97-2003 document (.doc); container: CFB compound file
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Document_Open
+VBA:ThisDocument.cls:37::gDJXyXTs                , EnvEmulation      , GetObject("LDAP://rootDSE")
+VBA:ThisDocument.cls:38::gDJXyXTs                , PartialEvaluation , Object(LDAP://rootDSE).Get("rootDomainNamingContext")
+VBA:ThisDocument.cls:40::gDJXyXTs                , EnvEmulation      , CreateObject("ADODB.Connection")
+VBA:ThisDocument.cls:41::gDJXyXTs                , EnvEmulation      , CreateObject("ADODB.Command")
+VBA:ThisDocument.cls:43::gDJXyXTs                , HostAction        , Object(ADODB.Connection).Open("Active Directory Provider")
+VBA:ThisDocument.cls:46::gDJXyXTs                , EnvEmulation      , Environ("Username") -> "Public"
+VBA:ThisDocument.cls:57::gDJXyXTs                , PartialEvaluation , IF Not ors.EOF -> Not ors.EOF
+VBA:ThisDocument.cls:63::gDJXyXTs                , FullEvaluation    , Object(ADODB.Connection).Close()
+VBA:ThisDocument.cls:64::gDJXyXTs                , PartialEvaluation , IsNull(m)
+VBA:ThisDocument.cls:64::gDJXyXTs                , PartialEvaluation , IF Not IsNull(m) -> Not IsNull(m)
+VBA:ThisDocument.cls:29::Document_Open           , PartialEvaluation , Object(ActiveDocument).Bookmarks("Text")
+VBA:ThisDocument.cls:30::Document_Open           , PartialEvaluation , Object(ActiveDocument).Bookmarks("Image")

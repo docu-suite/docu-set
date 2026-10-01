@@ -1,0 +1,30 @@
+file:
+  name: 9d6b36b664d385980b7bd24fdd65a060a113b1d64801b1fa1292334178fcd695
+  sha256: 9d6b36b664d385980b7bd24fdd65a060a113b1d64801b1fa1292334178fcd695
+  size: 20480
+  container: cfb
+  format: unknown
+  office_family: unknown
+  warnings:
+  - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (non-empty stream child: 0)'
+  cfb:
+    minor_version: 0
+    major_version: 4
+    byte_order: 65534
+    sector_shift: 12
+    sector_size: 4096
+    mini_sector_shift: 6
+    mini_sector_size: 64
+    fat_sector_count: 1
+    first_directory_sector: 3
+    stream_count: 1
+    storage_count: 1
+    warnings:
+    - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (non-empty stream child: 0)'
+    entries:
+    - path: /Root Entry
+      type: root_storage
+    - path: /V4DataStream
+      type: stream
+      size: 5000
+      sha256: 9e43ef46f22210f0253c0ce8b8621774ccfe9457c0be0569d55df057423bdf84

@@ -1,0 +1,7 @@
+sha256: "15f08453e56b1685db8ab3376e70c46684824918dc15c20eb3e2cbb692478249"
+format: "url"
+references:
+  - "https://www.rapid7.com/db/modules/exploit/windows/fileformat/unc_url_cve_2025_33053/"
+  - "https://www.exploit-db.com/exploits/52334"
+  - "https://github.com/havij13/CVE-2025-33053-WebDAV-0-Day-RCE"
+description: "Generated CVE-2025-33053 Internet Shortcut sample based on public Check Point research, launching iediagcmd.exe with a remote WebDAV WorkingDirectory."

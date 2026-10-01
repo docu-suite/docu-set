@@ -1,0 +1,6 @@
+sha256: "2a0f7828c5c3400602debf27da880c17c2b5525f0fb6e481f3ac0b92f119b326"
+format: "xlsm"
+references:
+  - "https://www.exploit-db.com/exploits/39694"
+  - "https://gitlab.com/exploit-database/exploitdb-bin-sploits/-/raw/main/bin-sploits/39694.zip"
+description: "Public CVE-2016-0122/MS16-042 Excel .xlsm PoC with malformed OOXML ZIP worksheet relationship data; kept as corpus pressure pending a root-cause-level exact detector."

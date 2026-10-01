@@ -1,0 +1,1083 @@
+file:
+  name: 25b3886499f9fcb3402c1b02f3200cdcc0af03d8ebf524daed0ff647be197333
+  sha256: 25b3886499f9fcb3402c1b02f3200cdcc0af03d8ebf524daed0ff647be197333
+  size: 79607808
+  container: cfb
+  format: pub
+  office_family: publisher
+  metadata:
+    codepage: 1251
+    author: Дімка
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1215
+    first_directory_sector: 1
+    root_clsid: 00021201-0000-0000-00C0-000000000046
+    root_clsid_info:
+      name: Microsoft Publisher 97-2013 Document
+      references:
+      - https://windowsir.blogspot.com/2018/12/pub-file.html
+      - https://filext.com/file-extension/PUB
+      notes:
+      - Publisher CFB root CLSID
+    stream_count: 153
+    storage_count: 37
+    entries:
+    - path: /
+      type: storage
+    - path: /VBA
+      type: storage
+    - path: /Quill
+      type: storage
+    - path: /Quill/QuillSub
+      type: storage
+    - path: "/Quill/QuillSub/\x01CompObj"
+      type: stream
+      size: 86
+      sha256: 2bd190bf62d09e5acd9219988b169055a4b4eba03968512b4474c8a4400e13b8
+    - path: /Quill/QuillSub/CONTENTS
+      type: stream
+      size: 17408
+      sha256: 5eb8b56c9f2105ad08e7aa1b86de9a581382b9f9d5555403e4d1d5dcc2105b58
+    - path: /Escher
+      type: storage
+    - path: /Escher/EscherStm
+      type: stream
+      size: 14298
+      sha256: 368a89896883da2b0988f4015fcae9b63c833fe09dbe412bc5af823de62320ab
+    - path: /Escher/EscherDelayStm
+      type: stream
+      size: 138975
+      sha256: 32a2e6e23df7e10498a08697765f822e50be94d653aca32206fd48284987b3e9
+    - path: /Objects
+      type: storage
+    - path: /Objects/Object 17
+      type: storage
+    - path: "/Objects/Object 17/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 17/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 17/\x02OlePres000"
+      type: stream
+      size: 906
+      sha256: 0f8679d43eadaf9c45c983e0dbffa3a08a9eaf43cec8941f87f6bf2b22032742
+    - path: "/Objects/Object 17/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 17/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 18
+      type: storage
+    - path: "/Objects/Object 18/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 18/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 18/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 18/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 18/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 19
+      type: storage
+    - path: "/Objects/Object 19/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 19/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 19/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 19/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 20
+      type: storage
+    - path: "/Objects/Object 20/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 20/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 20/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 20/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 21
+      type: storage
+    - path: "/Objects/Object 21/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 21/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 21/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 21/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 22
+      type: storage
+    - path: "/Objects/Object 22/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 22/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 22/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 22/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 23
+      type: storage
+    - path: "/Objects/Object 23/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 23/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 23/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 23/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 23/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 24
+      type: storage
+    - path: "/Objects/Object 24/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 24/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 24/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 24/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 24/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 25
+      type: storage
+    - path: "/Objects/Object 25/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 25/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 25/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 25/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 25/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 26
+      type: storage
+    - path: "/Objects/Object 26/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 26/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 26/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 26/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 26/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 27
+      type: storage
+    - path: "/Objects/Object 27/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 27/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 27/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 27/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 27/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 28
+      type: storage
+    - path: "/Objects/Object 28/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 28/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 28/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 28/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 28/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 29
+      type: storage
+    - path: "/Objects/Object 29/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 29/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 29/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 29/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 29/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 30
+      type: storage
+    - path: "/Objects/Object 30/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 30/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 30/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 30/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 30/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 31
+      type: storage
+    - path: "/Objects/Object 31/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 31/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 31/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 31/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 31/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 32
+      type: storage
+    - path: "/Objects/Object 32/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 32/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 32/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 32/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 32/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 33
+      type: storage
+    - path: "/Objects/Object 33/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 33/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 33/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 33/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 33/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 34
+      type: storage
+    - path: "/Objects/Object 34/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 34/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 34/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 34/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 34/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 35
+      type: storage
+    - path: "/Objects/Object 35/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 35/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 35/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 35/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 36
+      type: storage
+    - path: "/Objects/Object 36/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 36/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 36/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 36/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 37
+      type: storage
+    - path: "/Objects/Object 37/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 37/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 37/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 37/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 38
+      type: storage
+    - path: "/Objects/Object 38/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 38/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 38/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 38/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 39
+      type: storage
+    - path: "/Objects/Object 39/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 39/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 39/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 39/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 39/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 40
+      type: storage
+    - path: "/Objects/Object 40/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 40/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 40/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 40/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 40/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 41
+      type: storage
+    - path: "/Objects/Object 41/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 41/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 41/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 41/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 41/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 42
+      type: storage
+    - path: "/Objects/Object 42/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 42/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 42/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 42/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 42/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 43
+      type: storage
+    - path: "/Objects/Object 43/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 43/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 43/\x02OlePres000"
+      type: stream
+      size: 984122
+      sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+    - path: "/Objects/Object 43/\x02OlePres001"
+      type: stream
+      size: 983592
+      sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - path: "/Objects/Object 43/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 44
+      type: storage
+    - path: "/Objects/Object 44/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 44/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 44/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 44/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 45
+      type: storage
+    - path: "/Objects/Object 45/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 45/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 45/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 45/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 46
+      type: storage
+    - path: "/Objects/Object 46/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 46/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 46/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 46/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: /Objects/Object 47
+      type: storage
+    - path: "/Objects/Object 47/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/Objects/Object 47/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/Objects/Object 47/\x02OlePres000"
+      type: stream
+      size: 983268
+      sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - path: "/Objects/Object 47/\x01Ole10Native"
+      type: stream
+      size: 983108
+      sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+    - path: "/\x01CompObj"
+      type: stream
+      size: 94
+      sha256: d0ecd76a1c07288350a963a5da01953ab57c2a974823d5c386025d78a3a56e98
+    - path: /Contents
+      type: stream
+      size: 18434
+      sha256: 7898d2cb05215c425ee740c3f31cda057932a48ca4a58dfbd614a57cf421928c
+    - path: /Envelope
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: "/\x03Internal"
+      type: stream
+      size: 12
+      sha256: 7e885591948fafef917cfda5caa950a703b6f4188a0584a2897666fa0569ad5c
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 45524
+      sha256: a1550394e2e81573c050d385ee69213e9fac6f54b136923bf73aaf37264c71fc
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 152
+      sha256: 38ca7e6d8e4323b7ffe0a6cc1ccff440cf510cb0a0e28bf13fb7242e3bc36013
+    ole_objects:
+    - storage: /Objects/Object 17
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 17/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 17/\x02OlePres000"
+        size: 906
+        sha256: 0f8679d43eadaf9c45c983e0dbffa3a08a9eaf43cec8941f87f6bf2b22032742
+      - stream: "/Objects/Object 17/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 18
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 18/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 18/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 18/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 19
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 19/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 19/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 20
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 20/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 20/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 21
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 21/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 21/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 22
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 22/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 22/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 23
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 23/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 23/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 23/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 24
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 24/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 24/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 24/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 25
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 25/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 25/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 25/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 26
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 26/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 26/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 26/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 27
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 27/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 27/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 27/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 28
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 28/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 28/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 28/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 29
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 29/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 29/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 29/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 30
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 30/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 30/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 30/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 31
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 31/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 31/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 31/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 32
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 32/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 32/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 32/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 33
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 33/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 33/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 33/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 34
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 34/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 34/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 34/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 35
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 35/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 35/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 36
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 36/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 36/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 37
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 37/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 37/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 38
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 38/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 38/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 39
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 39/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 39/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 39/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 40
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 40/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 40/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 40/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 41
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 41/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 41/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 41/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 42
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 42/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 42/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 42/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 43
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 43/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 43/\x02OlePres000"
+        size: 984122
+        sha256: 8dcfae1eeec399932040c382953eb8ef57a9d70534c6d427b943f083bd28df31
+      - stream: "/Objects/Object 43/\x02OlePres001"
+        size: 983592
+        sha256: e41241fb710cac4980f2334f3e6de2a6241def4c7751952dd861bf53050beef7
+    - storage: /Objects/Object 44
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 44/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 44/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 45
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 45/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 45/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 46
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 46/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 46/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace
+    - storage: /Objects/Object 47
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/Objects/Object 47/\x01Ole10Native"
+        size: 983108
+        sha256: 86265c2973cf45fa3ddfad517a7b2d85e29d949dbbaf03fd0ed3cf8b0d3dc92a
+      presentation_streams:
+      - stream: "/Objects/Object 47/\x02OlePres000"
+        size: 983268
+        sha256: ba2b55e00663c6b556e9e604be9b8a1175c80c311c8a25c658537081e79b9ace

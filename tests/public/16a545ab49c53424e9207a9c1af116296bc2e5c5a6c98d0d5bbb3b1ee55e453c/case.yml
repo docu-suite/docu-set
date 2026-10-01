@@ -1,0 +1,6 @@
+sha256: "16a545ab49c53424e9207a9c1af116296bc2e5c5a6c98d0d5bbb3b1ee55e453c"
+format: "xlsx"
+references:
+  - "https://www.exploit-db.com/exploits/42995"
+  - "https://gitlab.com/exploit-database/exploitdb-bin-sploits/-/raw/main/bin-sploits/42995.zip"
+description: "Public Exploit-DB 42995 Excel DDEService/OLE link PoC with an msprogramgroup service and path-traversal cmd.exe topic for DDE extraction coverage."

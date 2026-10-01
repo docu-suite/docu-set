@@ -1,0 +1,36 @@
+file:
+  name: 66de8e2f1d5ebbf3f8c511d5cd6394e24be3c694e78d614dfe703f8aa198906f
+  sha256: 66de8e2f1d5ebbf3f8c511d5cd6394e24be3c694e78d614dfe703f8aa198906f
+  size: 683341
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2016-7193
+    location: rtf
+    evidence:
+    - RTF starts with truncated `\rt` header followed by PNG signature bytes
+    - nibble-shifted OLE objdata rtf/objdata[1] recovers CFB Package at shifted offset 0x1b
+    - embedded OOXML package contains 42 ActiveX TabStrip XML part(s)
+    - word/activeX/ActiveX1.bin contains Talos-published ROP marker at offset 0xcf0 and shellcode marker at offset 0xe78
+  warnings:
+  - RTF header uses truncated `{\rt` prefix; treating as RTF because `\object` and `\objdata` destinations were recovered
+  rtf:
+    object_groups: 2
+    objdata_groups: 2
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 00000048h
+      sha256: d2baa014a3e1159f7ba45a58366b0fe0b45d6d922e2c8f2eefe0cfef4f605e3b
+      size: 42
+    - id: 1
+      index: 0000020Eh
+      sha256: 62226a4709e64d2e316ac0626662ae7799e998ab0b386fc0151380704514deb3
+      size: 49699

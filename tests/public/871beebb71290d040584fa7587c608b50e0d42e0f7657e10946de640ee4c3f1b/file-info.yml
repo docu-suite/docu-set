@@ -1,0 +1,121 @@
+file:
+  name: 871beebb71290d040584fa7587c608b50e0d42e0f7657e10946de640ee4c3f1b
+  sha256: 871beebb71290d040584fa7587c608b50e0d42e0f7657e10946de640ee4c3f1b
+  size: 35328
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1251
+    application: Microsoft Office Word
+    created: 25.05.2016 21:41:00 UTC
+    modified: 26.05.2016 11:11:00 UTC
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 34
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 5
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /1Table
+      type: stream
+      size: 4096
+      sha256: a47beb87f06f62b92dcc63013ef10562d74d39cb213c0f800c1f8f226edddec8
+    - path: "/\x01CompObj"
+      type: stream
+      size: 113
+      sha256: b1fd9be7b97ec748088a3777ab7b64efa69bb3e6f1c1308d732b78b82f462383
+    - path: /WordDocument
+      type: stream
+      size: 4142
+      sha256: aee6f3a7eae12046ecbe5cee13dc7307c295241c1d9bc43f1e85001458ed4360
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 360
+      sha256: 460b8d783e4d3e56d633d213806ba2285f571807de6b27b7b1d8d9d4d032df9d
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 276
+      sha256: 659c7c9cd2723b803fb5227cbfc6a6422a6a0c6dfef47bd8ed6cfe7a812e2248
+  vba_projects:
+  - source: 871beebb71290d040584fa7587c608b50e0d42e0f7657e10946de640ee4c3f1b
+    source_sha256: 871beebb71290d040584fa7587c608b50e0d42e0f7657e10946de640ee4c3f1b
+    codepage: 1251
+    name: Project
+    id: '{00000000-0000-0000-0000-000000000000}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 72
+      gc_len: 20
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: package
+      name: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+      raw_value: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+    - kind: base_class
+      name: utfUYGHbasdddc
+      raw_value: utfUYGHbasdddc
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\system32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\system32\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1494121299.8'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE11\MSO.DLL#Microsoft Office 11.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE11\MSO.DLL
+      description: Microsoft Office 11.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\Windows\system32\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\Windows\system32\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 76f615001478cc8d4cce6fe76f75b2ca62880736645e205dfce15fc20f92e650
+      stream_size: 3628
+      stream_sha256: e0bc964569182ba446ab504146a56ccd3ddcbd6e546db593917f5a705aa7108d
+      source_offset: 3471
+    - name: utfUYGHbasdddc
+      kind: document_or_class
+      stream: utfUYGHbasdddc
+      sha256: 0d41b003d1752d3c8cdc7a75134c516e54da0cb1a81aaecb956b965c4bec91dc
+      stream_size: 1166
+      stream_sha256: f40c853ace7cc9925201d8dd36c96afd189c5c295f951bf9f708fb5074b9f766
+      source_offset: 929
+    warnings:
+    - recovered VBA project from orphaned CFB directory streams

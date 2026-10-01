@@ -1,0 +1,144 @@
+file:
+  name: e097ee9a962b465405282fd3b73a8fc3a7dc9a58e282e261b2147c41c1c31fc7
+  sha256: e097ee9a962b465405282fd3b73a8fc3a7dc9a58e282e261b2147c41c1c31fc7
+  size: 24064
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    author: Weber
+    last_saved_by: Weber
+    application: Microsoft Excel
+    created: 05.08.2020 21:23:40 UTC
+    modified: 05.08.2020 21:30:23 UTC
+  features:
+    vba_project: true
+    xlm_macros: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 10
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 108
+      sha256: 1f75698fc71fdb2a15e971edbbeeb47e7bd67af8dca42b3994e337008c299ec6
+    - path: /Workbook
+      type: stream
+      size: 13673
+      sha256: fcb24645125591a9cc07e5db62b544c52987f29ee5c7629a964f6d9612ea8e5b
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 518
+      sha256: 656717a2b2a66fc952892f07ec732f9a16d5dbe9e1cf8279bb928ca3b4e4ad1a
+    - path: /_VBA_PROJECT_CUR/VBA/Sheet1
+      type: stream
+      size: 977
+      sha256: b73f9247e80d44f25a3cf743802f3582c96d0a4386c20f1d5749075a2e896705
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 985
+      sha256: 3102310646e5a1d546b202d0394c660f673251c72d75a392b84d2dedd64ed2b8
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 2432
+      sha256: c91c1cfe2241a48de74958af819e1e2a1a1350cfc07831b1976761118b0e424f
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 422
+      sha256: 6faa2f755df4c408ce4e3c8b3d964d877b8f82d7f10295462389e5f968b62baa
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 62
+      sha256: 7798a506519664a5eb93ac3c11406da80188e1a4bb4b54bfa9436bcbb76471e5
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 208
+      sha256: f8e5482142e14b90bc422feb6112c1b381349a556a53e78387403a976afe20ac
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 268
+      sha256: 111c13424aab72d657943f127f9759da88fae03223e8d76cc9668920202a6cb7
+  vba_projects:
+  - source: e097ee9a962b465405282fd3b73a8fc3a7dc9a58e282e261b2147c41c1c31fc7
+    source_sha256: e097ee9a962b465405282fd3b73a8fc3a7dc9a58e282e261b2147c41c1c31fc7
+    codepage: 1252
+    name: VBAProject
+    id: '{186F89C5-2CED-4D68-8170-96B72E8987C1}'
+    protected: true
+    protection:
+      cmg_len: 28
+      dpb_len: 20
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 14de0425a62586687c3d59b7d3d7dc60268f989ab7e07a61403525064d98502a
+      stream_size: 985
+      stream_sha256: 3102310646e5a1d546b202d0394c660f673251c72d75a392b84d2dedd64ed2b8
+      source_offset: 805
+      pcode:
+        compiled_sha256: a2d63cb5cfb8b16f2b14e6c3cf6638166e82459534f7d0cb41e1d1f7669c5074
+        version: 175
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 775
+        pcode_start: 791
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: 8e442a8e542ca01c7d87af7e9ad015863e0a19232a647712a6e31b3911beb372
+      stream_size: 977
+      stream_sha256: b73f9247e80d44f25a3cf743802f3582c96d0a4386c20f1d5749075a2e896705
+      source_offset: 805
+      pcode:
+        compiled_sha256: af8ea538e9f03568fbc95b9653c99f2c90892c434b29206696f77f223bcb0be5
+        version: 175
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 775
+        pcode_start: 791

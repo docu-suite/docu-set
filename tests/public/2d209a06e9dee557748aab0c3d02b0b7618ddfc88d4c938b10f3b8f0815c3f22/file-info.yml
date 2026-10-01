@@ -1,0 +1,519 @@
+file:
+  name: 2d209a06e9dee557748aab0c3d02b0b7618ddfc88d4c938b10f3b8f0815c3f22
+  sha256: 2d209a06e9dee557748aab0c3d02b0b7618ddfc88d4c938b10f3b8f0815c3f22
+  size: 7291421
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 4
+    objdata_groups: 4
+    objects:
+    - id: 0
+      index: 0009D07Ch
+      sha256: 5ee46c5d9b3503b9a49a8658db571cef9b400ad1e9a23a093c6907c992aedf3b
+      size: 1189912
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Word.Picture.8
+        data_size: 617984
+        data_sha256: be8577da501228d271e8f0e5f1f5e4600b07201d2dee0d9f6e6562b4999ffbf7
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 10
+        first_directory_sector: 1
+        root_clsid: 00020907-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Word Picture
+          references:
+          - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+          notes:
+          - 'ProgID: Word.Picture.8'
+        stream_count: 8
+        storage_count: 2
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: /1Table
+          type: stream
+          size: 4096
+          sha256: 126643d81b284418ecfb748ee131d3f23201bdcdb70cd4e5fd4c3a1583365d81
+        - path: "/\x01CompObj"
+          type: stream
+          size: 104
+          sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+        - path: /ObjectPool
+          type: storage
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 571884
+          sha256: 4943a4ddc8a40ce18fd3ddcb279cdd0ec87742697357fa9d6a9f0e3db324ad5e
+        - path: /WordDocument
+          type: stream
+          size: 25192
+          sha256: 86c945fd85e9d7aa227c130f0356c5e09eb0084d0c61aaed66414c0699eec75b
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 4096
+          sha256: cb76e5437a9f09e08f2ebae778a32b7a1c887f1acae47452a12f6bb7ddf5a88b
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 4096
+          sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044
+      file:
+        sha256: be8577da501228d271e8f0e5f1f5e4600b07201d2dee0d9f6e6562b4999ffbf7
+        size: 617984
+        container: cfb
+        format: doc
+        office_family: word
+        metadata:
+          codepage: 1251
+          author: AG
+          last_saved_by: AG
+          company: SS
+          application: Microsoft Word 9.0
+          created: 01.06.2004 12:28:00 UTC
+          modified: 01.06.2004 12:28:00 UTC
+        cfb:
+          sector_size: 512
+          fat_sector_count: 10
+          first_directory_sector: 1
+          root_clsid: 00020907-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Word Picture
+            references:
+            - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+            notes:
+            - 'ProgID: Word.Picture.8'
+          stream_count: 8
+          storage_count: 2
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: /1Table
+            type: stream
+            size: 4096
+            sha256: 126643d81b284418ecfb748ee131d3f23201bdcdb70cd4e5fd4c3a1583365d81
+          - path: "/\x01CompObj"
+            type: stream
+            size: 104
+            sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+          - path: /ObjectPool
+            type: storage
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 571884
+            sha256: 4943a4ddc8a40ce18fd3ddcb279cdd0ec87742697357fa9d6a9f0e3db324ad5e
+          - path: /WordDocument
+            type: stream
+            size: 25192
+            sha256: 86c945fd85e9d7aa227c130f0356c5e09eb0084d0c61aaed66414c0699eec75b
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 4096
+            sha256: cb76e5437a9f09e08f2ebae778a32b7a1c887f1acae47452a12f6bb7ddf5a88b
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 4096
+            sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044
+    - id: 1
+      index: 0041E024h
+      sha256: c9243138dba669cfb1346c5b45627b7f6b11acb21b229012a039d2bc3e7b3136
+      size: 636886
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Word.Picture.8
+        data_size: 350208
+        data_sha256: d35a1d69768ac9c2ddced2d447c076f2844ed857fbf2575a61e55250c6528f55
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 6
+        first_directory_sector: 1
+        root_clsid: 00020907-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Word Picture
+          references:
+          - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+          notes:
+          - 'ProgID: Word.Picture.8'
+        stream_count: 8
+        storage_count: 2
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: /1Table
+          type: stream
+          size: 4096
+          sha256: a801b4dbd0337ea990124cc9034011cdb730a308a4d7e462fe810ebc5a3baeb7
+        - path: "/\x01CompObj"
+          type: stream
+          size: 104
+          sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+        - path: /ObjectPool
+          type: storage
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 286634
+          sha256: 59ce6334a2454576a6c342de9d0355202046b044e18e4b46cb3e8068af0fc497
+        - path: /WordDocument
+          type: stream
+          size: 44566
+          sha256: 8e57582d6a157543260d8a7a7aa673aa1d6bd64c015408bb307a6b8ee7e05c24
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 4096
+          sha256: df237b08ce57c027ea05d0172917ca9e16b8ea973e6299ce5def52b955606c8b
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 4096
+          sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044
+      file:
+        sha256: d35a1d69768ac9c2ddced2d447c076f2844ed857fbf2575a61e55250c6528f55
+        size: 350208
+        container: cfb
+        format: doc
+        office_family: word
+        metadata:
+          codepage: 1251
+          author: AG
+          last_saved_by: AG
+          company: SS
+          application: Microsoft Word 9.0
+          created: 01.06.2004 14:00:00 UTC
+          modified: 01.06.2004 14:02:00 UTC
+        cfb:
+          sector_size: 512
+          fat_sector_count: 6
+          first_directory_sector: 1
+          root_clsid: 00020907-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Word Picture
+            references:
+            - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+            notes:
+            - 'ProgID: Word.Picture.8'
+          stream_count: 8
+          storage_count: 2
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: /1Table
+            type: stream
+            size: 4096
+            sha256: a801b4dbd0337ea990124cc9034011cdb730a308a4d7e462fe810ebc5a3baeb7
+          - path: "/\x01CompObj"
+            type: stream
+            size: 104
+            sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+          - path: /ObjectPool
+            type: storage
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 286634
+            sha256: 59ce6334a2454576a6c342de9d0355202046b044e18e4b46cb3e8068af0fc497
+          - path: /WordDocument
+            type: stream
+            size: 44566
+            sha256: 8e57582d6a157543260d8a7a7aa673aa1d6bd64c015408bb307a6b8ee7e05c24
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 4096
+            sha256: df237b08ce57c027ea05d0172917ca9e16b8ea973e6299ce5def52b955606c8b
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 4096
+            sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044
+    - id: 2
+      index: 005E8303h
+      sha256: 03d2c8280b0a3bf614720122292b02ca18c662f8a789f4991a257ea10ea41f74
+      size: 203068
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Word.Picture.8
+        data_size: 115712
+        data_sha256: 8af378e7c13b67a6fdd1dc41c54d9c6c1ff463cf0d7e6751aae46e148c4c8f91
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 2
+        first_directory_sector: 1
+        root_clsid: 00020907-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Word Picture
+          references:
+          - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+          notes:
+          - 'ProgID: Word.Picture.8'
+        stream_count: 8
+        storage_count: 2
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: /1Table
+          type: stream
+          size: 4096
+          sha256: 3aefadc11ee02d82939b042034f84250d849707ad117a1b36897e5e81455b507
+        - path: "/\x01CompObj"
+          type: stream
+          size: 104
+          sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+        - path: /ObjectPool
+          type: storage
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 87312
+          sha256: c21217cf469dfc14f656ba6e6f2ac3614e16bf41b53a2eda48124a1302fcafa6
+        - path: /WordDocument
+          type: stream
+          size: 11529
+          sha256: 05d994adef20fb29c015f14d6b928081b1ab97a594d241edb79ce159272fa0d2
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 4096
+          sha256: a5c3ae7be00d72454d38ce47583165bc430df03f183802e1ff8fb4ded46d62b6
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 4096
+          sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044
+      file:
+        sha256: 8af378e7c13b67a6fdd1dc41c54d9c6c1ff463cf0d7e6751aae46e148c4c8f91
+        size: 115712
+        container: cfb
+        format: doc
+        office_family: word
+        metadata:
+          codepage: 1251
+          author: AG
+          last_saved_by: AG
+          company: SS
+          application: Microsoft Word 9.0
+          created: 01.06.2004 12:58:00 UTC
+          modified: 01.06.2004 12:59:00 UTC
+        cfb:
+          sector_size: 512
+          fat_sector_count: 2
+          first_directory_sector: 1
+          root_clsid: 00020907-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Word Picture
+            references:
+            - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+            notes:
+            - 'ProgID: Word.Picture.8'
+          stream_count: 8
+          storage_count: 2
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: /1Table
+            type: stream
+            size: 4096
+            sha256: 3aefadc11ee02d82939b042034f84250d849707ad117a1b36897e5e81455b507
+          - path: "/\x01CompObj"
+            type: stream
+            size: 104
+            sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+          - path: /ObjectPool
+            type: storage
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 87312
+            sha256: c21217cf469dfc14f656ba6e6f2ac3614e16bf41b53a2eda48124a1302fcafa6
+          - path: /WordDocument
+            type: stream
+            size: 11529
+            sha256: 05d994adef20fb29c015f14d6b928081b1ab97a594d241edb79ce159272fa0d2
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 4096
+            sha256: a5c3ae7be00d72454d38ce47583165bc430df03f183802e1ff8fb4ded46d62b6
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 4096
+            sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044
+    - id: 3
+      index: 0067CC0Ah
+      sha256: 1e2dd62374f79e8a41aef0715a15c7ed501d12d7e155dba01af92bf2ffadbf6a
+      size: 120236
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Word.Picture.8
+        data_size: 72192
+        data_sha256: 94ae6b1317d0b02a2468bbecce44e32f0309ec481333896823386146a8918951
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 2
+        first_directory_sector: 1
+        root_clsid: 00020907-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Word Picture
+          references:
+          - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+          notes:
+          - 'ProgID: Word.Picture.8'
+        stream_count: 8
+        storage_count: 2
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: /1Table
+          type: stream
+          size: 4096
+          sha256: 4dafae4326f50b55e7eca2657ee43697e3c3ab9bec2ba260e41ad62bdc600e44
+        - path: "/\x01CompObj"
+          type: stream
+          size: 104
+          sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+        - path: /ObjectPool
+          type: storage
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 48000
+          sha256: 6e3314748d4afe55aed4e0b0b0ae989c01f89c3918c9c137d508de2cd269bae4
+        - path: /WordDocument
+          type: stream
+          size: 7393
+          sha256: 5a1d2e6e493dea68d7cbc0e2ea25b9fadf233186d838889b83cf179b24a37284
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 4096
+          sha256: 55d63657fcd6cf25e3b376067380ee6e1a75c3c65e449c9325921a4fa184999e
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 4096
+          sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044
+      file:
+        sha256: 94ae6b1317d0b02a2468bbecce44e32f0309ec481333896823386146a8918951
+        size: 72192
+        container: cfb
+        format: doc
+        office_family: word
+        metadata:
+          codepage: 1251
+          author: AG
+          last_saved_by: AG
+          company: SS
+          application: Microsoft Word 9.0
+          created: 03.06.2004 12:33:00 UTC
+          modified: 03.06.2004 12:33:00 UTC
+        cfb:
+          sector_size: 512
+          fat_sector_count: 2
+          first_directory_sector: 1
+          root_clsid: 00020907-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Word Picture
+            references:
+            - https://misc.daniel-marschall.de/projects/guid_analysis/guid.txt
+            notes:
+            - 'ProgID: Word.Picture.8'
+          stream_count: 8
+          storage_count: 2
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: /1Table
+            type: stream
+            size: 4096
+            sha256: 4dafae4326f50b55e7eca2657ee43697e3c3ab9bec2ba260e41ad62bdc600e44
+          - path: "/\x01CompObj"
+            type: stream
+            size: 104
+            sha256: 44f453157b255aeeffdbbd6c6109db322ca58b723ae863f5566dbb80595ed0dc
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+          - path: /ObjectPool
+            type: storage
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 48000
+            sha256: 6e3314748d4afe55aed4e0b0b0ae989c01f89c3918c9c137d508de2cd269bae4
+          - path: /WordDocument
+            type: stream
+            size: 7393
+            sha256: 5a1d2e6e493dea68d7cbc0e2ea25b9fadf233186d838889b83cf179b24a37284
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 4096
+            sha256: 55d63657fcd6cf25e3b376067380ee6e1a75c3c65e449c9325921a4fa184999e
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 4096
+            sha256: ccc8421fa5b7865fa3e035208cdac4385720da91234de9fe0f172ad8ddcf6044

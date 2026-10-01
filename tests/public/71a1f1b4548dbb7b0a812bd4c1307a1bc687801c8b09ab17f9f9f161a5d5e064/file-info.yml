@@ -1,0 +1,40 @@
+file:
+  name: 71a1f1b4548dbb7b0a812bd4c1307a1bc687801c8b09ab17f9f9f161a5d5e064
+  sha256: 71a1f1b4548dbb7b0a812bd4c1307a1bc687801c8b09ab17f9f9f161a5d5e064
+  size: 16896
+  container: cfb
+  format: ppt
+  office_family: power_point
+  metadata:
+    codepage: 1251
+    title: test
+    author: Admin
+    last_saved_by: Admin
+    application: Microsoft PowerPoint
+    created: 07.07.2026 17:41:40 UTC
+    modified: 07.07.2026 17:44:04 UTC
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00044851-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft PowerPoint 4.0 Presentation
+      references:
+      - https://justsolve.archiveteam.org/wiki/Microsoft_Compound_File
+      - https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/228/995.HTM
+      notes:
+      - PowerPoint 4.0 PPT
+    stream_count: 2
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /PP40
+      type: stream
+      size: 10809
+      sha256: 42a98dc1119d3481860693cbd0a38b691f5922badf75c1370b72e567b12f3c7b
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: c955fb71690e5eef2314db2839be1be70039df316432e88ee74bf37331d9ab9e

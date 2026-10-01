@@ -1,0 +1,5 @@
+sha256: "9404cbeacd30e170fe03bfdeb54663cb1439ccf73309e172e11349aa64fdbd00"
+format: "cfb"
+references:
+  - "https://github.com/decalage2/oletools/issues/515"
+description: "CFB document with VBA native declarations that load amsi.dll and perform repeated msvcrt memcpy calls through the Windows runtime layer."

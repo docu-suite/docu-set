@@ -1,0 +1,120 @@
+file:
+  name: d6b8ce8397d06d649bca003ded54e751fb35fa1b531c95cc603a8d8f22ffe845
+  sha256: d6b8ce8397d06d649bca003ded54e751fb35fa1b531c95cc603a8d8f22ffe845
+  size: 41358
+  container: cfb
+  format: doc
+  office_family: word
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  warnings:
+  - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 81 entries, but file has only 80 sectors)'
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 57
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 11
+    storage_count: 3
+    warnings:
+    - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 81 entries, but file has only 80 sectors)'
+    entries:
+    - path: /Root Entry
+      type: root_storage
+    - path: /Data
+      type: stream
+      size: 6865
+      sha256: 8b0bd7d5ee15d86fa3740609668fd65321941a44090e16ccc1154b6c10330cfc
+    - path: /1Table
+      type: stream
+      size: 8932
+      sha256: d785557881ed8cc0d3228abb4dfdf1ebce3746e4626edfea0474d62cb6981ff3
+    - path: /WordDocument
+      type: stream
+      size: 4096
+      sha256: 3b464813d25f28cb119aea6bc508981cdc66818923922385bcf2aa5394324580
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 752f45cad0c2e5605fa1f163be1d4ad9f18d0512568e10b3ddd446a522a61113
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 8effdde96629c9763ece95c33b4cab832b20a463615c6933efcc4f8b8f574934
+    - path: /Macros
+      type: storage
+    - path: /VBA
+      type: storage
+    - path: /dir
+      type: stream
+      size: 579
+      sha256: c362c176527334419c77489dc4816693ba68f352aca14294d92fc66411415d35
+    - path: /NewMacros
+      type: stream
+      size: 3644
+      sha256: 8a9da7afeeeb8f07cdf4d543eb50743119b65bcb731cdf208d474c89f55a264e
+    - path: /ThisDocument
+      type: stream
+      size: 924
+      sha256: 511fd4e30982459e343e90f2133a322b7f356c446996c78ab0e509969d6effc1
+    - path: /_VBA_PROJECT
+      type: stream
+      size: 3141
+      sha256: a982b5d16bf7cb00ea516bc00fd837280fd37e991a13ef884f190bc81fca8656
+    - path: /PROJECTwm
+      type: stream
+      size: 71
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+  vba_projects:
+  - source: d6b8ce8397d06d649bca003ded54e751fb35fa1b531c95cc603a8d8f22ffe845
+    source_sha256: d6b8ce8397d06d649bca003ded54e751fb35fa1b531c95cc603a8d8f22ffe845
+    codepage: 1252
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1437427709.2'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL#Microsoft Office 14.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\MSO.DLL
+      description: Microsoft Office 14.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 76f615001478cc8d4cce6fe76f75b2ca62880736645e205dfce15fc20f92e650
+      stream_size: 924
+      stream_sha256: 511fd4e30982459e343e90f2133a322b7f356c446996c78ab0e509969d6effc1
+      source_offset: 767
+    - name: NewMacros
+      kind: procedural
+      stream: NewMacros
+      sha256: 0da2e9a1f3dd73f7b63baba83c10f68a90e69a01d25e4ace02463a98a2d2abee
+      stream_size: 3644
+      stream_sha256: 8a9da7afeeeb8f07cdf4d543eb50743119b65bcb731cdf208d474c89f55a264e
+      source_offset: 2933
+    warnings:
+    - recovered VBA project from orphaned CFB directory streams

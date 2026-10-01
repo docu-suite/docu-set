@@ -1,0 +1,22 @@
+file:
+  name: e4311174a7942c5b4372488a036bddd494bee025c46bbab67f6ee2cf93985133
+  sha256: e4311174a7942c5b4372488a036bddd494bee025c46bbab67f6ee2cf93985133
+  size: 138
+  container: unknown
+  format: shell_link
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2010-2568
+    location: shell-link
+    evidence:
+    - Shell Link IconLocation points to a remote DLL/CPL icon resource, matching MS10-046/CVE-2010-2568 and MS15-020/CVE-2015-0096
+    - 'icon location: \\192.0.2.10\share\payload.dll'
+  - cve: CVE-2015-0096
+    location: shell-link
+    evidence:
+    - Shell Link IconLocation points to a remote DLL/CPL icon resource, matching MS10-046/CVE-2010-2568 and MS15-020/CVE-2015-0096
+    - 'icon location: \\192.0.2.10\share\payload.dll'

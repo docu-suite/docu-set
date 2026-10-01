@@ -1,0 +1,6 @@
+sha256: "2ad4b091a4fb38909c8857030085b5068d2b419578f1391b45801a5813a6d2f4"
+format: "ppsx"
+references:
+  - "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/fileformat/office_ole_multiple_dll_hijack.rb"
+  - "https://www.exploit-db.com/exploits/41706"
+description: "Generated OOXML PowerPoint slideshow fixture for CVE-2015-6133 Office OLE DLL side-loading: Windows Authentication UI CLSID plus sibling Package payload named wuaext.dll."

@@ -1,0 +1,7 @@
+sha256: "7d31ed37ce8db81b510b57493041de05240856717568512ea0d2de9ebf0ef818"
+format: "doc"
+references:
+  - "https://github.com/openwall/john-samples/blob/a2f3a3ed7819ce94f8280b0bbfc23ba576817cce/Office/Office_Secrets/Office_2003/Test-weak-XOR_myhovercraftisfullofeels_.doc"
+passwords:
+  7d31ed37ce8db81b510b57493041de05240856717568512ea0d2de9ebf0ef818: "myhovercraftisfullofeels"
+description: "Word 2003 document protected with MS-DOC XOR obfuscation; covers FibBase.fObfuscated and MS-OFFCRYPTO Method 2 verifier handling."

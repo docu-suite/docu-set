@@ -1,0 +1,6 @@
+sha256: "35e1009eab9064591307384beb5c85e3305a9d4aa6cc1307fca066e32439cf6b"
+format: "rtf"
+references:
+  - "https://www.rapid7.com/db/modules/exploit/windows/fileformat/ms10_087_rtf_pfragments_bof/"
+  - "https://www.exploit-db.com/exploits/16686"
+description: "Generated CVE-2010-3333 RTF pFragments shape-property sample with split name/value controls and an oversized hex array payload."

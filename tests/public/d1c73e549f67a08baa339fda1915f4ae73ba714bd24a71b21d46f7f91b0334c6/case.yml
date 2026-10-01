@@ -1,0 +1,6 @@
+sha256: "d1c73e549f67a08baa339fda1915f4ae73ba714bd24a71b21d46f7f91b0334c6"
+format: "xlsb"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/msodde/dde-test.xlsb"
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/msodde/test_basic.py"
+description: "XLSB external-link DDE sample whose binary External Link part stores a DDE server, topic, and item records."

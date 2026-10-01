@@ -1,0 +1,17 @@
+file:
+  name: da39461a95f23c2d76f547be8d1c5c6c0f19e4991f3c8d6340954c2a93553cab
+  sha256: da39461a95f23c2d76f547be8d1c5c6c0f19e4991f3c8d6340954c2a93553cab
+  size: 113
+  container: text
+  format: internet_shortcut
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2024-21412
+    location: internet-shortcut
+    evidence:
+    - Internet Shortcut URL points to another remote Internet Shortcut
+    - 'chained shortcut target: file://192.168.1.70/pictures/2.url'

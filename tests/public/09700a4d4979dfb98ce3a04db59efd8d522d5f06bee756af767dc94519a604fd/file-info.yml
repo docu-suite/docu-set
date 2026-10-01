@@ -1,0 +1,149 @@
+file:
+  name: 09700a4d4979dfb98ce3a04db59efd8d522d5f06bee756af767dc94519a604fd
+  sha256: 09700a4d4979dfb98ce3a04db59efd8d522d5f06bee756af767dc94519a604fd
+  size: 150354
+  container: cfb
+  format: xls
+  office_family: excel
+  encryption:
+    encrypted: true
+    scheme: XLS BIFF8 RC4 CryptoAPI
+  metadata:
+    codepage: 1252
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 10
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 109
+      sha256: e05f930d6e198610c6c4705b6bed602c8b42a98887337e0a469573bff9252c2f
+    - path: /Workbook
+      type: stream
+      size: 5131
+      sha256: c186c29f8acfb2f1a6f998b4b065c4ac2e47b6d09dc9d50213fea013c4de5153
+    - path: /encryption
+      type: stream
+      size: 2622
+      sha256: c179e2fda4e2c41aa6bb89223d47a2d3c6ac7092010ffaffcfb1a7ec581aa4f1
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 811
+      sha256: 02ba587ad07be0aefb35f267284898c21ba9fbdd4ec84b48d37855a9cbde5528
+    - path: /_VBA_PROJECT_CUR/VBA/Sheet1
+      type: stream
+      size: 1405
+      sha256: b33ad70dacd5fd05127cee5b4b3d2c5e5609de5bfd0e4bafad0d9aa233178310
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 985
+      sha256: c9d783bc088f90d304bd5bee772ee89f486cfcb0a822a676c469d8b32b094e2e
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 3032
+      sha256: 21762968cb6bb5da94f9e6532aa3ff33dc90f199a6c99e709054da6ad2bfbdbb
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 428
+      sha256: 8fb447aae1c26d6b76ebf16201ca55b2dee13849fa8f8d5ab69cf8519ac97648
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 62
+      sha256: 4ad56ac52d0bfbffae6fa3b41bf5f1286b1077cfb6156715bc2d59d2884497c8
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 72
+      sha256: 70dd6f2ccf5025eda5806426753d30fbf4a77febd7adbdf7abe66f16d3265392
+  vba_projects:
+  - source: 09700a4d4979dfb98ce3a04db59efd8d522d5f06bee756af767dc94519a604fd
+    source_sha256: 09700a4d4979dfb98ce3a04db59efd8d522d5f06bee756af767dc94519a604fd
+    codepage: 1252
+    name: VBAProject
+    id: '{539C11AC-0B29-476C-B0F2-F01B0665DB95}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 18
+      gc_len: 22
+    entries:
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\WINDOWS\system32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\WINDOWS\system32\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE11\MSO.DLL#Microsoft Office 11.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE11\MSO.DLL
+      description: Microsoft Office 11.0 Object Library
+    - kind: control
+      name: MSComctlLib
+      raw_value: '*\G{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}#2.0#0#C:\WINDOWS\system32\MSCOMCTL.OCX#Microsoft Windows Common Controls 6.0 (SP6)'
+      guid: 831FDD16-0C5C-11D2-A9FC-0000F8754DA1
+      version: '2.0'
+      lcid: '0'
+      cookie: '2'
+      path: C:\WINDOWS\system32\MSCOMCTL.OCX
+      description: Microsoft Windows Common Controls 6.0 (SP6)
+    modules:
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: 18d83ad0b4482465bec6b3b34a72ffd0d78865464d30322e7cd53762393387c8
+      stream_size: 1405
+      stream_sha256: b33ad70dacd5fd05127cee5b4b3d2c5e5609de5bfd0e4bafad0d9aa233178310
+      source_offset: 1166
+      pcode:
+        compiled_sha256: 29478d63722dcf70e2cc960336e162d90e432c1e83f32d07dc43167036ec7729
+        version: 121
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 1136
+        pcode_start: 1152
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 14de0425a62586687c3d59b7d3d7dc60268f989ab7e07a61403525064d98502a
+      stream_size: 985
+      stream_sha256: c9d783bc088f90d304bd5bee772ee89f486cfcb0a822a676c469d8b32b094e2e
+      source_offset: 805
+      pcode:
+        compiled_sha256: b22dcb7d3fce2cd7e4a7b4a62bfe07c57a04d6927e3adfd08ddd0937e53337df
+        version: 121
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 775
+        pcode_start: 791

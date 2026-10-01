@@ -1,0 +1,2288 @@
+case: 519312a969094294202a2ebe197bb4c563ba506fffbd45000f0f9cc2923695ce
+modules:
+- path: scripts/xl/vbaProject.bin/Sheet1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Sheet1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: attribute
+      line: 9
+      name: VB_Control
+      value: '"formsA, 1, 0, MSForms, Frame"'
+    - type: procedure
+      procedure:
+        line: 10
+        end_line: 12
+        name: intuis
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 11
+          kind:
+            type: assignment
+            target:
+              source: ko
+              kind:
+                type: identifier
+                name: ko
+            value:
+              source: '""'
+              kind:
+                type: literal
+                literal: string
+                value: ''
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 13
+        end_line: 27
+        name: printerSave
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 14
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: s
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+        - line: 15
+          kind:
+            type: assignment
+            target:
+              source: d1
+              kind:
+                type: identifier
+                name: d1
+            value:
+              source: rs(Int((8 - 6 + 1) * Rnd + 6))
+              kind:
+                type: call
+                callee:
+                  source: rs
+                  kind:
+                    type: identifier
+                    name: rs
+                args:
+                - name: null
+                  value:
+                    source: Int((8 - 6 + 1) * Rnd + 6)
+                    kind:
+                      type: call
+                      callee:
+                        source: Int
+                        kind:
+                          type: identifier
+                          name: Int
+                      args:
+                      - name: null
+                        value:
+                          source: (8 - 6 + 1) * Rnd + 6
+                          kind:
+                            type: binary
+                            operator: +
+                            left:
+                              source: (8 - 6 + 1) * Rnd
+                              kind:
+                                type: binary
+                                operator: '*'
+                                left:
+                                  source: (8 - 6 + 1)
+                                  kind:
+                                    type: parenthesized
+                                    expression:
+                                      source: 8 - 6 + 1
+                                      kind:
+                                        type: binary
+                                        operator: +
+                                        left:
+                                          source: 8 - 6
+                                          kind:
+                                            type: binary
+                                            operator: '-'
+                                            left:
+                                              source: '8'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '8'
+                                            right:
+                                              source: '6'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '6'
+                                        right:
+                                          source: '1'
+                                          kind:
+                                            type: literal
+                                            literal: number
+                                            value: '1'
+                                right:
+                                  source: Rnd
+                                  kind:
+                                    type: identifier
+                                    name: Rnd
+                            right:
+                              source: '6'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '6'
+            set: false
+            explicit_let: false
+        - line: 16
+          kind:
+            type: assignment
+            target:
+              source: d2
+              kind:
+                type: identifier
+                name: d2
+            value:
+              source: rs(Int((8 - 6 + 1) * Rnd + 6))
+              kind:
+                type: call
+                callee:
+                  source: rs
+                  kind:
+                    type: identifier
+                    name: rs
+                args:
+                - name: null
+                  value:
+                    source: Int((8 - 6 + 1) * Rnd + 6)
+                    kind:
+                      type: call
+                      callee:
+                        source: Int
+                        kind:
+                          type: identifier
+                          name: Int
+                      args:
+                      - name: null
+                        value:
+                          source: (8 - 6 + 1) * Rnd + 6
+                          kind:
+                            type: binary
+                            operator: +
+                            left:
+                              source: (8 - 6 + 1) * Rnd
+                              kind:
+                                type: binary
+                                operator: '*'
+                                left:
+                                  source: (8 - 6 + 1)
+                                  kind:
+                                    type: parenthesized
+                                    expression:
+                                      source: 8 - 6 + 1
+                                      kind:
+                                        type: binary
+                                        operator: +
+                                        left:
+                                          source: 8 - 6
+                                          kind:
+                                            type: binary
+                                            operator: '-'
+                                            left:
+                                              source: '8'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '8'
+                                            right:
+                                              source: '6'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '6'
+                                        right:
+                                          source: '1'
+                                          kind:
+                                            type: literal
+                                            literal: number
+                                            value: '1'
+                                right:
+                                  source: Rnd
+                                  kind:
+                                    type: identifier
+                                    name: Rnd
+                            right:
+                              source: '6'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '6'
+            set: false
+            explicit_let: false
+        - line: 17
+          kind:
+            type: assignment
+            target:
+              source: d3
+              kind:
+                type: identifier
+                name: d3
+            value:
+              source: rs(Int((8 - 6 + 1) * Rnd + 6))
+              kind:
+                type: call
+                callee:
+                  source: rs
+                  kind:
+                    type: identifier
+                    name: rs
+                args:
+                - name: null
+                  value:
+                    source: Int((8 - 6 + 1) * Rnd + 6)
+                    kind:
+                      type: call
+                      callee:
+                        source: Int
+                        kind:
+                          type: identifier
+                          name: Int
+                      args:
+                      - name: null
+                        value:
+                          source: (8 - 6 + 1) * Rnd + 6
+                          kind:
+                            type: binary
+                            operator: +
+                            left:
+                              source: (8 - 6 + 1) * Rnd
+                              kind:
+                                type: binary
+                                operator: '*'
+                                left:
+                                  source: (8 - 6 + 1)
+                                  kind:
+                                    type: parenthesized
+                                    expression:
+                                      source: 8 - 6 + 1
+                                      kind:
+                                        type: binary
+                                        operator: +
+                                        left:
+                                          source: 8 - 6
+                                          kind:
+                                            type: binary
+                                            operator: '-'
+                                            left:
+                                              source: '8'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '8'
+                                            right:
+                                              source: '6'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '6'
+                                        right:
+                                          source: '1'
+                                          kind:
+                                            type: literal
+                                            literal: number
+                                            value: '1'
+                                right:
+                                  source: Rnd
+                                  kind:
+                                    type: identifier
+                                    name: Rnd
+                            right:
+                              source: '6'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '6'
+            set: false
+            explicit_let: false
+        - line: 18
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: i
+              start:
+                source: '1112'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1112'
+              end:
+                source: '1116'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1116'
+              step: null
+            body:
+            - line: 19
+              kind:
+                type: do_loop_block
+                start: null
+                end:
+                  type: until
+                  condition:
+                    source: Right(fl, 1) = ")"
+                    kind:
+                      type: binary
+                      operator: =
+                      left:
+                        source: Right(fl, 1)
+                        kind:
+                          type: call
+                          callee:
+                            source: Right
+                            kind:
+                              type: identifier
+                              name: Right
+                          args:
+                          - name: null
+                            value:
+                              source: fl
+                              kind:
+                                type: identifier
+                                name: fl
+                          - name: null
+                            value:
+                              source: '1'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '1'
+                      right:
+                        source: '")"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: )
+                body:
+                - line: 20
+                  kind:
+                    type: assignment
+                    target:
+                      source: fl
+                      kind:
+                        type: identifier
+                        name: fl
+                    value:
+                      source: de(Cells(i, 1), Int((4 - 1 + 1) * Rnd + 1))
+                      kind:
+                        type: call
+                        callee:
+                          source: de
+                          kind:
+                            type: identifier
+                            name: de
+                        args:
+                        - name: null
+                          value:
+                            source: Cells(i, 1)
+                            kind:
+                              type: call
+                              callee:
+                                source: Cells
+                                kind:
+                                  type: identifier
+                                  name: Cells
+                              args:
+                              - name: null
+                                value:
+                                  source: i
+                                  kind:
+                                    type: identifier
+                                    name: i
+                              - name: null
+                                value:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+                        - name: null
+                          value:
+                            source: Int((4 - 1 + 1) * Rnd + 1)
+                            kind:
+                              type: call
+                              callee:
+                                source: Int
+                                kind:
+                                  type: identifier
+                                  name: Int
+                              args:
+                              - name: null
+                                value:
+                                  source: (4 - 1 + 1) * Rnd + 1
+                                  kind:
+                                    type: binary
+                                    operator: +
+                                    left:
+                                      source: (4 - 1 + 1) * Rnd
+                                      kind:
+                                        type: binary
+                                        operator: '*'
+                                        left:
+                                          source: (4 - 1 + 1)
+                                          kind:
+                                            type: parenthesized
+                                            expression:
+                                              source: 4 - 1 + 1
+                                              kind:
+                                                type: binary
+                                                operator: +
+                                                left:
+                                                  source: 4 - 1
+                                                  kind:
+                                                    type: binary
+                                                    operator: '-'
+                                                    left:
+                                                      source: '4'
+                                                      kind:
+                                                        type: literal
+                                                        literal: number
+                                                        value: '4'
+                                                    right:
+                                                      source: '1'
+                                                      kind:
+                                                        type: literal
+                                                        literal: number
+                                                        value: '1'
+                                                right:
+                                                  source: '1'
+                                                  kind:
+                                                    type: literal
+                                                    literal: number
+                                                    value: '1'
+                                        right:
+                                          source: Rnd
+                                          kind:
+                                            type: identifier
+                                            name: Rnd
+                                    right:
+                                      source: '1'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '1'
+                    set: false
+                    explicit_let: false
+            - line: 22
+              kind:
+                type: assignment
+                target:
+                  source: s
+                  kind:
+                    type: identifier
+                    name: s
+                value:
+                  source: fl
+                  kind:
+                    type: identifier
+                    name: fl
+                set: false
+                explicit_let: false
+            - line: 23
+              kind:
+                type: call
+                callee:
+                  source: ExecuteExcel4Macro
+                  kind:
+                    type: identifier
+                    name: ExecuteExcel4Macro
+                args:
+                - source: repl("$", d3, "X", GSs, repl(";", d1, "'", d2, s))
+                  kind:
+                    type: call
+                    callee:
+                      source: repl
+                      kind:
+                        type: identifier
+                        name: repl
+                    args:
+                    - name: null
+                      value:
+                        source: '"$"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: $
+                    - name: null
+                      value:
+                        source: d3
+                        kind:
+                          type: identifier
+                          name: d3
+                    - name: null
+                      value:
+                        source: '"X"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: X
+                    - name: null
+                      value:
+                        source: GSs
+                        kind:
+                          type: identifier
+                          name: GSs
+                    - name: null
+                      value:
+                        source: repl(";", d1, "'", d2, s)
+                        kind:
+                          type: call
+                          callee:
+                            source: repl
+                            kind:
+                              type: identifier
+                              name: repl
+                          args:
+                          - name: null
+                            value:
+                              source: '";"'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: ;
+                          - name: null
+                            value:
+                              source: d1
+                              kind:
+                                type: identifier
+                                name: d1
+                          - name: null
+                            value:
+                              source: '"''"'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: ''''
+                          - name: null
+                            value:
+                              source: d2
+                              kind:
+                                type: identifier
+                                name: d2
+                          - name: null
+                            value:
+                              source: s
+                              kind:
+                                type: identifier
+                                name: s
+                explicit_call: false
+            - line: 25
+              kind:
+                type: assignment
+                target:
+                  source: fl
+                  kind:
+                    type: identifier
+                    name: fl
+                value:
+                  source: '""'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: ''
+                set: false
+                explicit_let: false
+    - type: procedure
+      procedure:
+        line: 28
+        end_line: 40
+        name: GSs
+        kind: function
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 29
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: urs
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+            - name: f
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 30
+          kind:
+            type: assignment
+            target:
+              source: g
+              kind:
+                type: identifier
+                name: g
+            value:
+              source: '720'
+              kind:
+                type: literal
+                literal: number
+                value: '720'
+            set: false
+            explicit_let: false
+        - line: 30
+          kind:
+            type: assignment
+            target:
+              source: gg
+              kind:
+                type: identifier
+                name: gg
+            value:
+              source: '1008'
+              kind:
+                type: literal
+                literal: number
+                value: '1008'
+            set: false
+            explicit_let: false
+        - line: 31
+          kind:
+            type: assignment
+            target:
+              source: i
+              kind:
+                type: identifier
+                name: i
+            value:
+              source: Int((gg - g + 1) * Rnd + g)
+              kind:
+                type: call
+                callee:
+                  source: Int
+                  kind:
+                    type: identifier
+                    name: Int
+                args:
+                - name: null
+                  value:
+                    source: (gg - g + 1) * Rnd + g
+                    kind:
+                      type: binary
+                      operator: +
+                      left:
+                        source: (gg - g + 1) * Rnd
+                        kind:
+                          type: binary
+                          operator: '*'
+                          left:
+                            source: (gg - g + 1)
+                            kind:
+                              type: parenthesized
+                              expression:
+                                source: gg - g + 1
+                                kind:
+                                  type: binary
+                                  operator: +
+                                  left:
+                                    source: gg - g
+                                    kind:
+                                      type: binary
+                                      operator: '-'
+                                      left:
+                                        source: gg
+                                        kind:
+                                          type: identifier
+                                          name: gg
+                                      right:
+                                        source: g
+                                        kind:
+                                          type: identifier
+                                          name: g
+                                  right:
+                                    source: '1'
+                                    kind:
+                                      type: literal
+                                      literal: number
+                                      value: '1'
+                          right:
+                            source: Rnd
+                            kind:
+                              type: identifier
+                              name: Rnd
+                      right:
+                        source: g
+                        kind:
+                          type: identifier
+                          name: g
+            set: false
+            explicit_let: false
+        - line: 32
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: j
+              start:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+              end:
+                source: '4'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '4'
+              step: null
+            body:
+            - line: 33
+              kind:
+                type: if_block
+                condition:
+                  source: IsEmpty(Cells(i, j)) = 0
+                  kind:
+                    type: binary
+                    operator: =
+                    left:
+                      source: IsEmpty(Cells(i, j))
+                      kind:
+                        type: call
+                        callee:
+                          source: IsEmpty
+                          kind:
+                            type: identifier
+                            name: IsEmpty
+                        args:
+                        - name: null
+                          value:
+                            source: Cells(i, j)
+                            kind:
+                              type: call
+                              callee:
+                                source: Cells
+                                kind:
+                                  type: identifier
+                                  name: Cells
+                              args:
+                              - name: null
+                                value:
+                                  source: i
+                                  kind:
+                                    type: identifier
+                                    name: i
+                              - name: null
+                                value:
+                                  source: j
+                                  kind:
+                                    type: identifier
+                                    name: j
+                    right:
+                      source: '0'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '0'
+                then_branch:
+                - line: 34
+                  kind:
+                    type: assignment
+                    target:
+                      source: urs
+                      kind:
+                        type: identifier
+                        name: urs
+                    value:
+                      source: Cells(i, j)
+                      kind:
+                        type: call
+                        callee:
+                          source: Cells
+                          kind:
+                            type: identifier
+                            name: Cells
+                        args:
+                        - name: null
+                          value:
+                            source: i
+                            kind:
+                              type: identifier
+                              name: i
+                        - name: null
+                          value:
+                            source: j
+                            kind:
+                              type: identifier
+                              name: j
+                    set: false
+                    explicit_let: false
+                - line: 35
+                  kind:
+                    type: assignment
+                    target:
+                      source: f
+                      kind:
+                        type: identifier
+                        name: f
+                    value:
+                      source: j
+                      kind:
+                        type: identifier
+                        name: j
+                    set: false
+                    explicit_let: false
+                - line: 36
+                  kind:
+                    type: exit
+                    target: For
+                else_if_branches: []
+                else_branch: []
+        - line: 39
+          kind:
+            type: assignment
+            target:
+              source: GSs
+              kind:
+                type: identifier
+                name: GSs
+            value:
+              source: de(urs, f)
+              kind:
+                type: call
+                callee:
+                  source: de
+                  kind:
+                    type: identifier
+                    name: de
+                args:
+                - name: null
+                  value:
+                    source: urs
+                    kind:
+                      type: identifier
+                      name: urs
+                - name: null
+                  value:
+                    source: f
+                    kind:
+                      type: identifier
+                      name: f
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 41
+        end_line: 47
+        name: de
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: a
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        - name: b
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Integer
+          default: null
+        return_type: String
+        body:
+        - line: 42
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: ab
+              dimensions: ''
+              with_events: false
+              new: false
+              typ: Byte
+              value: null
+        - line: 43
+          kind:
+            type: assignment
+            target:
+              source: ab
+              kind:
+                type: identifier
+                name: ab
+            value:
+              source: StrConv(a, vbFromUnicode)
+              kind:
+                type: call
+                callee:
+                  source: StrConv
+                  kind:
+                    type: identifier
+                    name: StrConv
+                args:
+                - name: null
+                  value:
+                    source: a
+                    kind:
+                      type: identifier
+                      name: a
+                - name: null
+                  value:
+                    source: vbFromUnicode
+                    kind:
+                      type: identifier
+                      name: vbFromUnicode
+            set: false
+            explicit_let: false
+        - line: 44
+          kind:
+            type: for_block
+            control:
+              type: each
+              variable: s
+              collection:
+                source: ab
+                kind:
+                  type: identifier
+                  name: ab
+            body:
+            - line: 45
+              kind:
+                type: assignment
+                target:
+                  source: de
+                  kind:
+                    type: identifier
+                    name: de
+                value:
+                  source: de & Chr(s + b)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: de
+                      kind:
+                        type: identifier
+                        name: de
+                    right:
+                      source: Chr(s + b)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr
+                          kind:
+                            type: identifier
+                            name: Chr
+                        args:
+                        - name: null
+                          value:
+                            source: s + b
+                            kind:
+                              type: binary
+                              operator: +
+                              left:
+                                source: s
+                                kind:
+                                  type: identifier
+                                  name: s
+                              right:
+                                source: b
+                                kind:
+                                  type: identifier
+                                  name: b
+                set: false
+                explicit_let: false
+    - type: procedure
+      procedure:
+        line: 48
+        end_line: 53
+        name: rs
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: Length
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Long
+          default: null
+        return_type: Variant
+        body:
+        - line: 49
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: X
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Long
+              value: null
+        - line: 50
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: X
+              start:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+              end:
+                source: Length
+                kind:
+                  type: identifier
+                  name: Length
+              step: null
+            body:
+            - line: 51
+              kind:
+                type: assignment
+                target:
+                  source: rs
+                  kind:
+                    type: identifier
+                    name: rs
+                value:
+                  source: rs & [MID("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",RANDBETWEEN(1,62),1)]
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: rs
+                      kind:
+                        type: identifier
+                        name: rs
+                    right:
+                      source: '[MID("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",RANDBETWEEN(1,62),1)]'
+                      kind:
+                        type: bracketed
+                        text: MID("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",RANDBETWEEN(1,62),1)
+                set: false
+                explicit_let: false
+    - type: procedure
+      procedure:
+        line: 54
+        end_line: 56
+        name: repl
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: a1
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: a2
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: a3
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: a4
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: y
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: null
+        body:
+        - line: 55
+          kind:
+            type: assignment
+            target:
+              source: repl
+              kind:
+                type: identifier
+                name: repl
+            value:
+              source: Replace(y, a1, a2)
+              kind:
+                type: call
+                callee:
+                  source: Replace
+                  kind:
+                    type: identifier
+                    name: Replace
+                args:
+                - name: null
+                  value:
+                    source: y
+                    kind:
+                      type: identifier
+                      name: y
+                - name: null
+                  value:
+                    source: a1
+                    kind:
+                      type: identifier
+                      name: a1
+                - name: null
+                  value:
+                    source: a2
+                    kind:
+                      type: identifier
+                      name: a2
+            set: false
+            explicit_let: false
+        - line: 55
+          kind:
+            type: assignment
+            target:
+              source: repl
+              kind:
+                type: identifier
+                name: repl
+            value:
+              source: Replace(repl, a3, a4)
+              kind:
+                type: call
+                callee:
+                  source: Replace
+                  kind:
+                    type: identifier
+                    name: Replace
+                args:
+                - name: null
+                  value:
+                    source: repl
+                    kind:
+                      type: identifier
+                      name: repl
+                - name: null
+                  value:
+                    source: a3
+                    kind:
+                      type: identifier
+                      name: a3
+                - name: null
+                  value:
+                    source: a4
+                    kind:
+                      type: identifier
+                      name: a4
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 58
+        end_line: 60
+        name: formsA_Layout
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 59
+          kind:
+            type: call
+            callee:
+              source: printerSave
+              kind:
+                type: identifier
+                name: printerSave
+            args: []
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 11
+    context: assignment.target
+    expression:
+      source: ko
+      kind:
+        type: identifier
+        name: ko
+  - line: 11
+    context: assignment.value
+    expression:
+      source: '""'
+      kind:
+        type: literal
+        literal: string
+        value: ''
+  - line: 15
+    context: assignment.target
+    expression:
+      source: d1
+      kind:
+        type: identifier
+        name: d1
+  - line: 15
+    context: assignment.value
+    expression:
+      source: rs(Int((8 - 6 + 1) * Rnd + 6))
+      kind:
+        type: call
+        callee:
+          source: rs
+          kind:
+            type: identifier
+            name: rs
+        args:
+        - name: null
+          value:
+            source: Int((8 - 6 + 1) * Rnd + 6)
+            kind:
+              type: call
+              callee:
+                source: Int
+                kind:
+                  type: identifier
+                  name: Int
+              args:
+              - name: null
+                value:
+                  source: (8 - 6 + 1) * Rnd + 6
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: (8 - 6 + 1) * Rnd
+                      kind:
+                        type: binary
+                        operator: '*'
+                        left:
+                          source: (8 - 6 + 1)
+                          kind:
+                            type: parenthesized
+                            expression:
+                              source: 8 - 6 + 1
+                              kind:
+                                type: binary
+                                operator: +
+                                left:
+                                  source: 8 - 6
+                                  kind:
+                                    type: binary
+                                    operator: '-'
+                                    left:
+                                      source: '8'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '8'
+                                    right:
+                                      source: '6'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '6'
+                                right:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+                        right:
+                          source: Rnd
+                          kind:
+                            type: identifier
+                            name: Rnd
+                    right:
+                      source: '6'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '6'
+  - line: 16
+    context: assignment.target
+    expression:
+      source: d2
+      kind:
+        type: identifier
+        name: d2
+  - line: 16
+    context: assignment.value
+    expression:
+      source: rs(Int((8 - 6 + 1) * Rnd + 6))
+      kind:
+        type: call
+        callee:
+          source: rs
+          kind:
+            type: identifier
+            name: rs
+        args:
+        - name: null
+          value:
+            source: Int((8 - 6 + 1) * Rnd + 6)
+            kind:
+              type: call
+              callee:
+                source: Int
+                kind:
+                  type: identifier
+                  name: Int
+              args:
+              - name: null
+                value:
+                  source: (8 - 6 + 1) * Rnd + 6
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: (8 - 6 + 1) * Rnd
+                      kind:
+                        type: binary
+                        operator: '*'
+                        left:
+                          source: (8 - 6 + 1)
+                          kind:
+                            type: parenthesized
+                            expression:
+                              source: 8 - 6 + 1
+                              kind:
+                                type: binary
+                                operator: +
+                                left:
+                                  source: 8 - 6
+                                  kind:
+                                    type: binary
+                                    operator: '-'
+                                    left:
+                                      source: '8'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '8'
+                                    right:
+                                      source: '6'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '6'
+                                right:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+                        right:
+                          source: Rnd
+                          kind:
+                            type: identifier
+                            name: Rnd
+                    right:
+                      source: '6'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '6'
+  - line: 17
+    context: assignment.target
+    expression:
+      source: d3
+      kind:
+        type: identifier
+        name: d3
+  - line: 17
+    context: assignment.value
+    expression:
+      source: rs(Int((8 - 6 + 1) * Rnd + 6))
+      kind:
+        type: call
+        callee:
+          source: rs
+          kind:
+            type: identifier
+            name: rs
+        args:
+        - name: null
+          value:
+            source: Int((8 - 6 + 1) * Rnd + 6)
+            kind:
+              type: call
+              callee:
+                source: Int
+                kind:
+                  type: identifier
+                  name: Int
+              args:
+              - name: null
+                value:
+                  source: (8 - 6 + 1) * Rnd + 6
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: (8 - 6 + 1) * Rnd
+                      kind:
+                        type: binary
+                        operator: '*'
+                        left:
+                          source: (8 - 6 + 1)
+                          kind:
+                            type: parenthesized
+                            expression:
+                              source: 8 - 6 + 1
+                              kind:
+                                type: binary
+                                operator: +
+                                left:
+                                  source: 8 - 6
+                                  kind:
+                                    type: binary
+                                    operator: '-'
+                                    left:
+                                      source: '8'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '8'
+                                    right:
+                                      source: '6'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '6'
+                                right:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+                        right:
+                          source: Rnd
+                          kind:
+                            type: identifier
+                            name: Rnd
+                    right:
+                      source: '6'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '6'
+  - line: 18
+    context: for.start
+    expression:
+      source: '1112'
+      kind:
+        type: literal
+        literal: number
+        value: '1112'
+  - line: 18
+    context: for.end
+    expression:
+      source: '1116'
+      kind:
+        type: literal
+        literal: number
+        value: '1116'
+  - line: 19
+    context: do.end
+    expression:
+      source: Right(fl, 1) = ")"
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: Right(fl, 1)
+          kind:
+            type: call
+            callee:
+              source: Right
+              kind:
+                type: identifier
+                name: Right
+            args:
+            - name: null
+              value:
+                source: fl
+                kind:
+                  type: identifier
+                  name: fl
+            - name: null
+              value:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        right:
+          source: '")"'
+          kind:
+            type: literal
+            literal: string
+            value: )
+  - line: 20
+    context: assignment.target
+    expression:
+      source: fl
+      kind:
+        type: identifier
+        name: fl
+  - line: 20
+    context: assignment.value
+    expression:
+      source: de(Cells(i, 1), Int((4 - 1 + 1) * Rnd + 1))
+      kind:
+        type: call
+        callee:
+          source: de
+          kind:
+            type: identifier
+            name: de
+        args:
+        - name: null
+          value:
+            source: Cells(i, 1)
+            kind:
+              type: call
+              callee:
+                source: Cells
+                kind:
+                  type: identifier
+                  name: Cells
+              args:
+              - name: null
+                value:
+                  source: i
+                  kind:
+                    type: identifier
+                    name: i
+              - name: null
+                value:
+                  source: '1'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '1'
+        - name: null
+          value:
+            source: Int((4 - 1 + 1) * Rnd + 1)
+            kind:
+              type: call
+              callee:
+                source: Int
+                kind:
+                  type: identifier
+                  name: Int
+              args:
+              - name: null
+                value:
+                  source: (4 - 1 + 1) * Rnd + 1
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: (4 - 1 + 1) * Rnd
+                      kind:
+                        type: binary
+                        operator: '*'
+                        left:
+                          source: (4 - 1 + 1)
+                          kind:
+                            type: parenthesized
+                            expression:
+                              source: 4 - 1 + 1
+                              kind:
+                                type: binary
+                                operator: +
+                                left:
+                                  source: 4 - 1
+                                  kind:
+                                    type: binary
+                                    operator: '-'
+                                    left:
+                                      source: '4'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '4'
+                                    right:
+                                      source: '1'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '1'
+                                right:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+                        right:
+                          source: Rnd
+                          kind:
+                            type: identifier
+                            name: Rnd
+                    right:
+                      source: '1'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '1'
+  - line: 22
+    context: assignment.target
+    expression:
+      source: s
+      kind:
+        type: identifier
+        name: s
+  - line: 22
+    context: assignment.value
+    expression:
+      source: fl
+      kind:
+        type: identifier
+        name: fl
+  - line: 23
+    context: call.callee
+    expression:
+      source: ExecuteExcel4Macro
+      kind:
+        type: identifier
+        name: ExecuteExcel4Macro
+  - line: 23
+    context: call.arg
+    expression:
+      source: repl("$", d3, "X", GSs, repl(";", d1, "'", d2, s))
+      kind:
+        type: call
+        callee:
+          source: repl
+          kind:
+            type: identifier
+            name: repl
+        args:
+        - name: null
+          value:
+            source: '"$"'
+            kind:
+              type: literal
+              literal: string
+              value: $
+        - name: null
+          value:
+            source: d3
+            kind:
+              type: identifier
+              name: d3
+        - name: null
+          value:
+            source: '"X"'
+            kind:
+              type: literal
+              literal: string
+              value: X
+        - name: null
+          value:
+            source: GSs
+            kind:
+              type: identifier
+              name: GSs
+        - name: null
+          value:
+            source: repl(";", d1, "'", d2, s)
+            kind:
+              type: call
+              callee:
+                source: repl
+                kind:
+                  type: identifier
+                  name: repl
+              args:
+              - name: null
+                value:
+                  source: '";"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: ;
+              - name: null
+                value:
+                  source: d1
+                  kind:
+                    type: identifier
+                    name: d1
+              - name: null
+                value:
+                  source: '"''"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: ''''
+              - name: null
+                value:
+                  source: d2
+                  kind:
+                    type: identifier
+                    name: d2
+              - name: null
+                value:
+                  source: s
+                  kind:
+                    type: identifier
+                    name: s
+  - line: 25
+    context: assignment.target
+    expression:
+      source: fl
+      kind:
+        type: identifier
+        name: fl
+  - line: 25
+    context: assignment.value
+    expression:
+      source: '""'
+      kind:
+        type: literal
+        literal: string
+        value: ''
+  - line: 30
+    context: assignment.target
+    expression:
+      source: g
+      kind:
+        type: identifier
+        name: g
+  - line: 30
+    context: assignment.value
+    expression:
+      source: '720'
+      kind:
+        type: literal
+        literal: number
+        value: '720'
+  - line: 30
+    context: assignment.target
+    expression:
+      source: gg
+      kind:
+        type: identifier
+        name: gg
+  - line: 30
+    context: assignment.value
+    expression:
+      source: '1008'
+      kind:
+        type: literal
+        literal: number
+        value: '1008'
+  - line: 31
+    context: assignment.target
+    expression:
+      source: i
+      kind:
+        type: identifier
+        name: i
+  - line: 31
+    context: assignment.value
+    expression:
+      source: Int((gg - g + 1) * Rnd + g)
+      kind:
+        type: call
+        callee:
+          source: Int
+          kind:
+            type: identifier
+            name: Int
+        args:
+        - name: null
+          value:
+            source: (gg - g + 1) * Rnd + g
+            kind:
+              type: binary
+              operator: +
+              left:
+                source: (gg - g + 1) * Rnd
+                kind:
+                  type: binary
+                  operator: '*'
+                  left:
+                    source: (gg - g + 1)
+                    kind:
+                      type: parenthesized
+                      expression:
+                        source: gg - g + 1
+                        kind:
+                          type: binary
+                          operator: +
+                          left:
+                            source: gg - g
+                            kind:
+                              type: binary
+                              operator: '-'
+                              left:
+                                source: gg
+                                kind:
+                                  type: identifier
+                                  name: gg
+                              right:
+                                source: g
+                                kind:
+                                  type: identifier
+                                  name: g
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                  right:
+                    source: Rnd
+                    kind:
+                      type: identifier
+                      name: Rnd
+              right:
+                source: g
+                kind:
+                  type: identifier
+                  name: g
+  - line: 32
+    context: for.start
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 32
+    context: for.end
+    expression:
+      source: '4'
+      kind:
+        type: literal
+        literal: number
+        value: '4'
+  - line: 33
+    context: if.condition
+    expression:
+      source: IsEmpty(Cells(i, j)) = 0
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: IsEmpty(Cells(i, j))
+          kind:
+            type: call
+            callee:
+              source: IsEmpty
+              kind:
+                type: identifier
+                name: IsEmpty
+            args:
+            - name: null
+              value:
+                source: Cells(i, j)
+                kind:
+                  type: call
+                  callee:
+                    source: Cells
+                    kind:
+                      type: identifier
+                      name: Cells
+                  args:
+                  - name: null
+                    value:
+                      source: i
+                      kind:
+                        type: identifier
+                        name: i
+                  - name: null
+                    value:
+                      source: j
+                      kind:
+                        type: identifier
+                        name: j
+        right:
+          source: '0'
+          kind:
+            type: literal
+            literal: number
+            value: '0'
+  - line: 34
+    context: assignment.target
+    expression:
+      source: urs
+      kind:
+        type: identifier
+        name: urs
+  - line: 34
+    context: assignment.value
+    expression:
+      source: Cells(i, j)
+      kind:
+        type: call
+        callee:
+          source: Cells
+          kind:
+            type: identifier
+            name: Cells
+        args:
+        - name: null
+          value:
+            source: i
+            kind:
+              type: identifier
+              name: i
+        - name: null
+          value:
+            source: j
+            kind:
+              type: identifier
+              name: j
+  - line: 35
+    context: assignment.target
+    expression:
+      source: f
+      kind:
+        type: identifier
+        name: f
+  - line: 35
+    context: assignment.value
+    expression:
+      source: j
+      kind:
+        type: identifier
+        name: j
+  - line: 39
+    context: assignment.target
+    expression:
+      source: GSs
+      kind:
+        type: identifier
+        name: GSs
+  - line: 39
+    context: assignment.value
+    expression:
+      source: de(urs, f)
+      kind:
+        type: call
+        callee:
+          source: de
+          kind:
+            type: identifier
+            name: de
+        args:
+        - name: null
+          value:
+            source: urs
+            kind:
+              type: identifier
+              name: urs
+        - name: null
+          value:
+            source: f
+            kind:
+              type: identifier
+              name: f
+  - line: 43
+    context: assignment.target
+    expression:
+      source: ab
+      kind:
+        type: identifier
+        name: ab
+  - line: 43
+    context: assignment.value
+    expression:
+      source: StrConv(a, vbFromUnicode)
+      kind:
+        type: call
+        callee:
+          source: StrConv
+          kind:
+            type: identifier
+            name: StrConv
+        args:
+        - name: null
+          value:
+            source: a
+            kind:
+              type: identifier
+              name: a
+        - name: null
+          value:
+            source: vbFromUnicode
+            kind:
+              type: identifier
+              name: vbFromUnicode
+  - line: 44
+    context: for_each.collection
+    expression:
+      source: ab
+      kind:
+        type: identifier
+        name: ab
+  - line: 45
+    context: assignment.target
+    expression:
+      source: de
+      kind:
+        type: identifier
+        name: de
+  - line: 45
+    context: assignment.value
+    expression:
+      source: de & Chr(s + b)
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: de
+          kind:
+            type: identifier
+            name: de
+        right:
+          source: Chr(s + b)
+          kind:
+            type: call
+            callee:
+              source: Chr
+              kind:
+                type: identifier
+                name: Chr
+            args:
+            - name: null
+              value:
+                source: s + b
+                kind:
+                  type: binary
+                  operator: +
+                  left:
+                    source: s
+                    kind:
+                      type: identifier
+                      name: s
+                  right:
+                    source: b
+                    kind:
+                      type: identifier
+                      name: b
+  - line: 50
+    context: for.start
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 50
+    context: for.end
+    expression:
+      source: Length
+      kind:
+        type: identifier
+        name: Length
+  - line: 51
+    context: assignment.target
+    expression:
+      source: rs
+      kind:
+        type: identifier
+        name: rs
+  - line: 51
+    context: assignment.value
+    expression:
+      source: rs & [MID("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",RANDBETWEEN(1,62),1)]
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: rs
+          kind:
+            type: identifier
+            name: rs
+        right:
+          source: '[MID("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",RANDBETWEEN(1,62),1)]'
+          kind:
+            type: bracketed
+            text: MID("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",RANDBETWEEN(1,62),1)
+  - line: 55
+    context: assignment.target
+    expression:
+      source: repl
+      kind:
+        type: identifier
+        name: repl
+  - line: 55
+    context: assignment.value
+    expression:
+      source: Replace(y, a1, a2)
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: y
+            kind:
+              type: identifier
+              name: y
+        - name: null
+          value:
+            source: a1
+            kind:
+              type: identifier
+              name: a1
+        - name: null
+          value:
+            source: a2
+            kind:
+              type: identifier
+              name: a2
+  - line: 55
+    context: assignment.target
+    expression:
+      source: repl
+      kind:
+        type: identifier
+        name: repl
+  - line: 55
+    context: assignment.value
+    expression:
+      source: Replace(repl, a3, a4)
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: repl
+            kind:
+              type: identifier
+              name: repl
+        - name: null
+          value:
+            source: a3
+            kind:
+              type: identifier
+              name: a3
+        - name: null
+          value:
+            source: a4
+            kind:
+              type: identifier
+              name: a4
+  - line: 59
+    context: call.callee
+    expression:
+      source: printerSave
+      kind:
+        type: identifier
+        name: printerSave
+- path: scripts/xl/vbaProject.bin/ThisWorkbook.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisWorkbook"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020819-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []

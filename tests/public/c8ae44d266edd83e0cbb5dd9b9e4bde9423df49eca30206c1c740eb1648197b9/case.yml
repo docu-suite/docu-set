@@ -1,0 +1,5 @@
+sha256: "c8ae44d266edd83e0cbb5dd9b9e4bde9423df49eca30206c1c740eb1648197b9"
+format: "url"
+references:
+  - "https://www.thezdi.com/blog/2019/9/24/cve-2019-0801-microsoft-office-uri-hyperlink-hijinks"
+description: "Generated CVE-2019-0801 Internet Shortcut sample based on the public ZDI Office URI path-traversal primitive, with an Office URI URL value targeting a remote Excel workbook and a query string that traverses to the Startup folder."

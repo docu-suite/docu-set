@@ -1,0 +1,1661 @@
+PCODE:project                                    , Decode          , project=1 source=dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f
+PCODE:ThisDrawing                               , Decode          , compiled_size=3110, body_size=1598, lines=52, instructions=62
+PCODE:ThisDrawing:0                             , Decompiled      , comment "\'//"
+PCODE:ThisDrawing:1                             , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:ThisDrawing:2                             , Decompiled      , comment "\'//"
+PCODE:ThisDrawing:3                             , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:ThisDrawing:4                             , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:ThisDrawing:5                             , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:ThisDrawing:6                             , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:ThisDrawing:7                             , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:ThisDrawing:8                             , Decompiled      , comment "\'// documentation."
+PCODE:ThisDrawing:9                             , Decompiled      , comment "\'//"
+PCODE:ThisDrawing:10                            , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:ThisDrawing:11                            , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:ThisDrawing:12                            , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:ThisDrawing:13                            , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:ThisDrawing:14                            , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:ThisDrawing:15                            , Decompiled      , comment "\'//"
+PCODE:ThisDrawing:16                            , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:ThisDrawing:17                            , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:ThisDrawing:18                            , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:ThisDrawing:19                            , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:ThisDrawing:20                            , Decompiled      , comment ""
+PCODE:ThisDrawing:21                            , Decompiled      , comment ""
+PCODE:ThisDrawing:22                            , Decompiled      , comment ""
+PCODE:ThisDrawing:25                            , Decompiled      , comment ""
+PCODE:ThisDrawing:26                            , Decompiled      , comment "Main entry point for this reports application"
+PCODE:ThisDrawing:27                            , Decompiled      , comment ""
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:28, Decompiled      , Sub corridorSlopeStake_RunReport
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:29, Decompiled      , On Error Resume Next
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:31, Declaration     , rptDlg As ReportForm_CorridorSlopeStake
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:33, Decompiled      , comment " initialize C3D"
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:34, Decompiled      , If (InitCooridorApp = false) Then
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:35, Decompiled      , MsgBox("Error: Unable to initialize Civil 3D Object Model", vbOKOnly, "Civil 3D Reports")
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:36, Decompiled      , Exit Sub
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:37, Decompiled      , End If
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:39, Decompiled      , On Error Resume Next
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:40, Decompiled      , Err.Clear
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:41, Decompiled      , comment " Create report dialog and display it"
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:42, Decompiled      , rptDlg = new ReportForm_CorridorSlopeStake
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:43, Decompiled      , If (Err.Number <> 0) Then
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:44, Decompiled      , Exit Sub
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:45, Decompiled      , End If
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:46, Decompiled      , rptDlg.Show
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:48, Decompiled      , rptDlg = nothing
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:49, Decompiled      , End Sub
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:35 , HostAction        , MsgBox("Error: Unable to initialize Civil 3D Object Model", vbOKOnly, "Civil 3D Reports")
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:40 , PartialEvaluation , Err.Clear
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:42 , FullEvaluation    , rptDlg[ReportForm_CorridorSlopeStake] -> new ReportForm_CorridorSlopeStake
+PCODE:ThisDrawing:corridorSlopeStake_RunReport:46 , PartialEvaluation , rptDlg[ReportForm_CorridorSlopeStake].Show
+PCODE:CBaseline                                 , Decode          , compiled_size=2723, body_size=1270, lines=33, instructions=39
+PCODE:CBaseline:0                               , Decompiled      , comment "\'//"
+PCODE:CBaseline:1                               , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:CBaseline:2                               , Decompiled      , comment "\'//"
+PCODE:CBaseline:3                               , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:CBaseline:4                               , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:CBaseline:5                               , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:CBaseline:6                               , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:CBaseline:7                               , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:CBaseline:8                               , Decompiled      , comment "\'// documentation."
+PCODE:CBaseline:9                               , Decompiled      , comment "\'//"
+PCODE:CBaseline:10                              , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:CBaseline:11                              , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:CBaseline:12                              , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:CBaseline:13                              , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:CBaseline:14                              , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:CBaseline:15                              , Decompiled      , comment "\'//"
+PCODE:CBaseline:16                              , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:CBaseline:17                              , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:CBaseline:18                              , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:CBaseline:19                              , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:CBaseline:21                              , Declaration     , mObject As AeccBaseline
+PCODE:CBaseline:22                              , Declaration     , mSampleLineGroups As Dictionary
+PCODE:CBaseline:23                              , Declaration     , mLinkCodesGroups As Dictionary
+PCODE:CBaseline:Class_Initialize:25             , Decompiled      , Sub Class_Initialize
+PCODE:CBaseline:Class_Initialize:26             , Decompiled      , mSampleLineGroups = new Dictionary
+PCODE:CBaseline:Class_Initialize:27             , Decompiled      , mLinkCodesGroups = new Dictionary
+PCODE:CBaseline:Class_Initialize:28             , Decompiled      , End Sub
+PCODE:CBaseline:Class_Terminate:30              , Decompiled      , Sub Class_Terminate
+PCODE:CBaseline:Class_Terminate:31              , Decompiled      , mObject = nothing
+PCODE:CBaseline:Class_Terminate:32              , Decompiled      , End Sub
+PCODE:CBaseline:Class_Initialize:26              , FullEvaluation    , mSampleLineGroups[Dictionary] -> new Dictionary
+PCODE:CBaseline:Class_Initialize:27              , FullEvaluation    , mLinkCodesGroups[Dictionary] -> new Dictionary
+PCODE:Application                               , Decode          , compiled_size=3226, body_size=1622, lines=52, instructions=83
+PCODE:Application:0                             , Decompiled      , comment "\'//"
+PCODE:Application:1                             , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:Application:2                             , Decompiled      , comment "\'//"
+PCODE:Application:3                             , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:Application:4                             , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:Application:5                             , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:Application:6                             , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:Application:7                             , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:Application:8                             , Decompiled      , comment "\'// documentation."
+PCODE:Application:9                             , Decompiled      , comment "\'//"
+PCODE:Application:10                            , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:Application:11                            , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:Application:12                            , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:Application:13                            , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:Application:14                            , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:Application:15                            , Decompiled      , comment "\'//"
+PCODE:Application:16                            , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:Application:17                            , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:Application:18                            , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:Application:19                            , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:Application:20                            , Decompiled      , comment ""
+PCODE:Application:21                            , Decompiled      , comment ""
+PCODE:Application:22                            , Decompiled      , comment ""
+PCODE:Application:24                            , Declaration     , g_oCivilApp
+PCODE:Application:25                            , Declaration     , g_oAeccDb As AeccDatabase
+PCODE:Application:26                            , Declaration     , g_oCivilRoadwayApp As AeccRoadwayApplication
+PCODE:Application:27                            , Declaration     , g_oRoadwayDocument As AeccRoadwayDocument
+PCODE:Application:30                            , Declaration     , sAppName = ("AeccXUiLand.AeccApplication." + MODVER)
+PCODE:Application:31                            , Declaration     , sRoadwayAppName = ("AeccXUiRoadway.AeccRoadwayApplication." + MODVER)
+PCODE:Application:33                            , Decompiled      , comment ""
+PCODE:Application:34                            , Decompiled      , comment " Start Civil 3D, create document and database objects."
+PCODE:Application:35                            , Decompiled      , comment ""
+PCODE:Application:InitCooridorApp:38            , Decompiled      , Function InitCooridorApp
+PCODE:Application:InitCooridorApp:39            , Declaration     , oApp As AcadApplication
+PCODE:Application:InitCooridorApp:40            , Decompiled      , oApp = ThisDrawing.Application
+PCODE:Application:InitCooridorApp:42            , Decompiled      , g_oCivilRoadwayApp = oApp.GetInterfaceObject(sRoadwayAppName)
+PCODE:Application:InitCooridorApp:43            , Decompiled      , If (g_oCivilRoadwayApp is nothing) Then
+PCODE:Application:InitCooridorApp:44            , Decompiled      , MsgBox((("Error creating " & sRoadwayAppName) & ", exit."))
+PCODE:Application:InitCooridorApp:45            , Decompiled      , InitCooridorApp = false
+PCODE:Application:InitCooridorApp:46            , Decompiled      , Exit Function
+PCODE:Application:InitCooridorApp:47            , Decompiled      , End If
+PCODE:Application:InitCooridorApp:48            , Decompiled      , g_oRoadwayDocument = g_oCivilRoadwayApp.ActiveDocument
+PCODE:Application:InitCooridorApp:49            , Decompiled      , g_oAeccDb = g_oCivilRoadwayApp.ActiveDocument.member(0x0058)
+PCODE:Application:InitCooridorApp:50            , Decompiled      , InitCooridorApp = true
+PCODE:Application:InitCooridorApp:51            , Decompiled      , End Function
+PCODE:Application:InitCooridorApp:42             , PartialEvaluation , oApp.GetInterfaceObject(sRoadwayAppName)
+PCODE:Application:InitCooridorApp:44             , HostAction        , MsgBox((("Error creating " & sRoadwayAppName) & ", exit."))
+PCODE:ReportWriter                              , Decode          , compiled_size=9424, body_size=4366, lines=225, instructions=575
+PCODE:ReportWriter:0                            , Decompiled      , comment "\'//"
+PCODE:ReportWriter:1                            , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:ReportWriter:2                            , Decompiled      , comment "\'//"
+PCODE:ReportWriter:3                            , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:ReportWriter:4                            , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:ReportWriter:5                            , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:ReportWriter:6                            , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:ReportWriter:7                            , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:ReportWriter:8                            , Decompiled      , comment "\'// documentation."
+PCODE:ReportWriter:9                            , Decompiled      , comment "\'//"
+PCODE:ReportWriter:10                           , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:ReportWriter:11                           , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:ReportWriter:12                           , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:ReportWriter:13                           , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:ReportWriter:14                           , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:ReportWriter:15                           , Decompiled      , comment "\'//"
+PCODE:ReportWriter:16                           , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:ReportWriter:17                           , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:ReportWriter:18                           , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:ReportWriter:19                           , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:ReportWriter:20                           , Decompiled      , comment ""
+PCODE:ReportWriter:21                           , Decompiled      , comment ""
+PCODE:ReportWriter:22                           , Decompiled      , comment ""
+PCODE:ReportWriter:WriteReportHeader:27         , Decompiled      , Function WriteReportHeader
+PCODE:ReportWriter:WriteReportHeader:28         , Declaration     , str As String
+PCODE:ReportWriter:WriteReportHeader:29         , Declaration     , unitsStr As String
+PCODE:ReportWriter:WriteReportHeader:30         , Declaration     , fs
+PCODE:ReportWriter:WriteReportHeader:31         , Declaration     , ts
+PCODE:ReportWriter:WriteReportHeader:33         , Decompiled      , comment "unitsStr = GetUnitStr"
+PCODE:ReportWriter:WriteReportHeader:35         , Decompiled      , fs = CreateObject("Scripting.FileSystemObject")
+PCODE:ReportWriter:WriteReportHeader:36         , Decompiled      , ts = fs.CreateTextFile(rptName, true)
+PCODE:ReportWriter:WriteReportHeader:39         , Decompiled      , str = "<HTML title=\'Corridor Slope Stake Report\'><Body>"
+PCODE:ReportWriter:WriteReportHeader:40         , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:WriteReportHeader:41         , Decompiled      , ts.WriteLine(("<Body>"))
+PCODE:ReportWriter:WriteReportHeader:42         , Decompiled      , ts.WriteLine(("<center>"))
+PCODE:ReportWriter:WriteReportHeader:44         , Decompiled      , str = "<H1>Corridor Slope Stake Report</H1>"
+PCODE:ReportWriter:WriteReportHeader:45         , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:WriteReportHeader:46         , Decompiled      , ts.WriteLine(("</center>"))
+PCODE:ReportWriter:WriteReportHeader:50         , Decompiled      , comment " write owner and client setting"
+PCODE:ReportWriter:WriteReportHeader:51         , Decompiled      , WriteUserSetting(ts)
+PCODE:ReportWriter:WriteReportHeader:53         , Decompiled      , comment " data info"
+PCODE:ReportWriter:WriteReportHeader:54         , Decompiled      , str = (((((("Date: " & DateTime.Month(DateTime.Date)) & "-") & DateTime.Day(DateTime.Date)) & "-") & DateTime.Year(DateTime.Date)) & "<br/>")
+PCODE:ReportWriter:WriteReportHeader:55         , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:WriteReportHeader:57         , Decompiled      , ts.WriteLine(("<HR/>"))
+PCODE:ReportWriter:WriteReportHeader:58         , Decompiled      , ts.Close
+PCODE:ReportWriter:WriteReportHeader:61         , Decompiled      , fs = nothing
+PCODE:ReportWriter:WriteReportHeader:62         , Decompiled      , ts = nothing
+PCODE:ReportWriter:WriteReportHeader:65         , Decompiled      , WriteReportHeader = true
+PCODE:ReportWriter:WriteReportHeader:66         , Decompiled      , End Function
+PCODE:ReportWriter:68                           , Decompiled      , comment " Write the end of html file"
+PCODE:ReportWriter:WriteReportFooter:69         , Decompiled      , Function WriteReportFooter
+PCODE:ReportWriter:WriteReportFooter:70         , Declaration     , str As String
+PCODE:ReportWriter:WriteReportFooter:71         , Declaration     , fs
+PCODE:ReportWriter:WriteReportFooter:71         , Declaration     , ts
+PCODE:ReportWriter:WriteReportFooter:74         , Decompiled      , fs = CreateObject("Scripting.FileSystemObject")
+PCODE:ReportWriter:WriteReportFooter:76         , Decompiled      , ts = fs.OpenTextFile(rptName, ForAppending)
+PCODE:ReportWriter:WriteReportFooter:78         , Decompiled      , str = "</Body></HTML>"
+PCODE:ReportWriter:WriteReportFooter:80         , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:WriteReportFooter:81         , Decompiled      , ts.Close
+PCODE:ReportWriter:WriteReportFooter:83         , Decompiled      , ts = nothing
+PCODE:ReportWriter:WriteReportFooter:84         , Decompiled      , fs = nothing
+PCODE:ReportWriter:WriteReportFooter:87         , Decompiled      , WriteReportFooter = true
+PCODE:ReportWriter:WriteReportFooter:88         , Decompiled      , End Function
+PCODE:ReportWriter:90                           , Decompiled      , comment " Append one item\'s report to html file"
+PCODE:ReportWriter:AppendReport:91              , Decompiled      , Function AppendReport
+PCODE:ReportWriter:AppendReport:92              , Declaration     , str As String
+PCODE:ReportWriter:AppendReport:93              , Declaration     , fs As FileSystemObject
+PCODE:ReportWriter:AppendReport:94              , Declaration     , ts
+PCODE:ReportWriter:AppendReport:95              , Declaration     , oBaseAlignment As AeccAlignment
+PCODE:ReportWriter:AppendReport:96              , Declaration     , i As Integer
+PCODE:ReportWriter:AppendReport:97              , Declaration     , Stations As Variant
+PCODE:ReportWriter:AppendReport:98              , Declaration     , curStation As Double
+PCODE:ReportWriter:AppendReport:100             , Decompiled      , fs = CreateObject("Scripting.FileSystemObject")
+PCODE:ReportWriter:AppendReport:102             , Decompiled      , ts = fs.OpenTextFile(rptName, ForAppending)
+PCODE:ReportWriter:AppendReport:104             , Decompiled      , oBaseAlignment = oCorridor.Baselines(0).Alignment
+PCODE:ReportWriter:AppendReport:105             , Decompiled      , comment " Corridor info"
+PCODE:ReportWriter:AppendReport:106             , Decompiled      , str = (("Corridor Name: " & oCorridor.Name) & "<br/>")
+PCODE:ReportWriter:AppendReport:107             , Decompiled      , str = (((str & "Description: ") & oCorridor.Description) & "<br/>")
+PCODE:ReportWriter:AppendReport:108             , Decompiled      , str = (((str & "Base Alignment Name: ") & oBaseAlignment.Name) & "<br/>")
+PCODE:ReportWriter:AppendReport:109             , Decompiled      , str = (((str & "Sample Line Group Name: ") & oSampleLineGroup.Name) & "<br/>")
+PCODE:ReportWriter:AppendReport:110             , Decompiled      , str = (((str & "Link Code Name: ") & sCodeName) & "<br/>")
+PCODE:ReportWriter:AppendReport:111             , Decompiled      , str = ((((((str & "Station Range: ") & "Start: ") & oBaseAlignment.GetStationStringWithEquations(stationStart)) & ",  End: ") & oBaseAlignment.GetStationStringWithEquations(stationEnd)) & "<br/>")
+PCODE:ReportWriter:AppendReport:113             , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:AppendReport:116             , Decompiled      , comment "    extract data"
+PCODE:ReportWriter:AppendReport:117             , Decompiled      , ExtractData(oCorridor, oBaseline, oSampleLineGroup, stationStart, stationEnd, sCodeName)
+PCODE:ReportWriter:AppendReport:119             , Decompiled      , Stations = g_oSlopeStakeData.Keys
+PCODE:ReportWriter:AppendReport:120             , Decompiled      , For i = 0 To (g_oSlopeStakeData.count - 1)
+PCODE:ReportWriter:AppendReport:121             , Decompiled      , curStation = Stations(i)
+PCODE:ReportWriter:AppendReport:122             , Decompiled      , AppendSingleTable(oCorridor, curStation, ts)
+PCODE:ReportWriter:AppendReport:123             , Decompiled      , Next
+PCODE:ReportWriter:AppendReport:125             , Decompiled      , ts.WriteLine(("<HR/>"))
+PCODE:ReportWriter:AppendReport:126             , Decompiled      , ts.Close
+PCODE:ReportWriter:AppendReport:128             , Decompiled      , ts = nothing
+PCODE:ReportWriter:AppendReport:129             , Decompiled      , fs = nothing
+PCODE:ReportWriter:AppendReport:131             , Decompiled      , AppendReport = true
+PCODE:ReportWriter:AppendReport:132             , Decompiled      , End Function
+PCODE:ReportWriter:AppendSingleTable:134        , Decompiled      , Sub AppendSingleTable
+PCODE:ReportWriter:AppendSingleTable:135        , Declaration     , str As String
+PCODE:ReportWriter:AppendSingleTable:136        , Declaration     , arrDataBySta As Variant
+PCODE:ReportWriter:AppendSingleTable:137        , Declaration     , cLeftDatas As Dictionary
+PCODE:ReportWriter:AppendSingleTable:138        , Declaration     , cRightDatas As Dictionary
+PCODE:ReportWriter:AppendSingleTable:139        , Declaration     , arrLeftEndInfo As Variant
+PCODE:ReportWriter:AppendSingleTable:140        , Declaration     , arrRightEndInfo As Variant
+PCODE:ReportWriter:AppendSingleTable:142        , Declaration     , i As Long
+PCODE:ReportWriter:AppendSingleTable:144        , Decompiled      , If (not g_oSlopeStakeData.Exists(dStation)) Then
+PCODE:ReportWriter:AppendSingleTable:145        , Decompiled      , Exit Sub
+PCODE:ReportWriter:AppendSingleTable:146        , Decompiled      , End If
+PCODE:ReportWriter:AppendSingleTable:148        , Decompiled      , arrDataBySta = g_oSlopeStakeData.item(dStation)
+PCODE:ReportWriter:AppendSingleTable:149        , Decompiled      , cLeftDatas = arrDataBySta(nLeftIndex)
+PCODE:ReportWriter:AppendSingleTable:150        , Decompiled      , cRightDatas = arrDataBySta(nRightIndex)
+PCODE:ReportWriter:AppendSingleTable:151        , Decompiled      , arrLeftEndInfo = arrDataBySta(nLeftEndIndex)
+PCODE:ReportWriter:AppendSingleTable:152        , Decompiled      , arrRightEndInfo = arrDataBySta(nRightEndIndex)
+PCODE:ReportWriter:AppendSingleTable:154        , Decompiled      , ts.WriteLine(("<center>"))
+PCODE:ReportWriter:AppendSingleTable:155        , Decompiled      , str = (oCorridor.Baselines(0).Alignment.Name & "<br/>")
+PCODE:ReportWriter:AppendSingleTable:156        , Decompiled      , str = ((str & "Station: ") & oCorridor.Baselines(0).Alignment.GetStationStringWithEquations(dStation))
+PCODE:ReportWriter:AppendSingleTable:157        , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:AppendSingleTable:159        , Decompiled      , ts.WriteLine(("</center>"))
+PCODE:ReportWriter:AppendSingleTable:160        , Decompiled      , str = "<br><table border=\'1\' width=\'100%\' id=\'table1\'>"
+PCODE:ReportWriter:AppendSingleTable:161        , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:AppendSingleTable:163        , Decompiled      , i = 1
+PCODE:ReportWriter:AppendSingleTable:165        , Decompiled      , Do
+PCODE:ReportWriter:AppendSingleTable:166        , Declaration     , iRow As Long
+PCODE:ReportWriter:AppendSingleTable:166        , Decompiled      , comment "1 based"
+PCODE:ReportWriter:AppendSingleTable:167        , Decompiled      , For iRow = 1 To 4
+PCODE:ReportWriter:AppendSingleTable:168        , Declaration     , arrRowData As String dimensions=[0 To 12]
+PCODE:ReportWriter:AppendSingleTable:169        , Decompiled      , Erase arrRowData
+PCODE:ReportWriter:AppendSingleTable:170        , Decompiled      , comment "leftend and rightend info"
+PCODE:ReportWriter:AppendSingleTable:171        , Decompiled      , If ((i = 1) and (iRow < 4)) Then
+PCODE:ReportWriter:AppendSingleTable:172        , Decompiled      , arrRowData(0) = arrLeftEndInfo((iRow - 1))
+PCODE:ReportWriter:AppendSingleTable:173        , Decompiled      , arrRowData(12) = arrRightEndInfo((iRow - 1))
+PCODE:ReportWriter:AppendSingleTable:175        , Decompiled      , End If
+PCODE:ReportWriter:AppendSingleTable:177        , Declaration     , iColum As Integer
+PCODE:ReportWriter:AppendSingleTable:178        , Decompiled      , For iColum = 1 To 5
+PCODE:ReportWriter:AppendSingleTable:179        , Declaration     , arrLeftData As Variant
+PCODE:ReportWriter:AppendSingleTable:180        , Declaration     , arrRightData As Variant
+PCODE:ReportWriter:AppendSingleTable:181        , Declaration     , nCurColIndex As Long
+PCODE:ReportWriter:AppendSingleTable:181        , Decompiled      , comment "1 based"
+PCODE:ReportWriter:AppendSingleTable:182        , Decompiled      , comment "left side"
+PCODE:ReportWriter:AppendSingleTable:183        , Decompiled      , nCurColIndex = ((((i - 1)) * 5) + iColum)
+PCODE:ReportWriter:AppendSingleTable:184        , Decompiled      , If (nCurColIndex <= cLeftDatas.count) Then
+PCODE:ReportWriter:AppendSingleTable:186        , Decompiled      , arrLeftData = cLeftDatas.Items((nCurColIndex - 1))
+PCODE:ReportWriter:AppendSingleTable:187        , Decompiled      , arrRowData((6 - iColum)) = arrLeftData((iRow - 1))
+PCODE:ReportWriter:AppendSingleTable:189        , Decompiled      , End If
+PCODE:ReportWriter:AppendSingleTable:190        , Decompiled      , comment "right side"
+PCODE:ReportWriter:AppendSingleTable:191        , Decompiled      , If (nCurColIndex <= cRightDatas.count) Then
+PCODE:ReportWriter:AppendSingleTable:192        , Decompiled      , arrRightData = cRightDatas.Items((nCurColIndex - 1))
+PCODE:ReportWriter:AppendSingleTable:193        , Decompiled      , arrRowData((6 + iColum)) = arrRightData((iRow - 1))
+PCODE:ReportWriter:AppendSingleTable:195        , Decompiled      , End If
+PCODE:ReportWriter:AppendSingleTable:197        , Decompiled      , Next
+PCODE:ReportWriter:AppendSingleTable:198        , Decompiled      , WriteOneTableRow(arrRowData, ts)
+PCODE:ReportWriter:AppendSingleTable:199        , Decompiled      , Next
+PCODE:ReportWriter:AppendSingleTable:200        , Decompiled      , comment "seperate row"
+PCODE:ReportWriter:AppendSingleTable:201        , Declaration     , arrBlank As String dimensions=[0 To 12]
+PCODE:ReportWriter:AppendSingleTable:202        , Decompiled      , WriteOneTableRow(arrBlank, ts)
+PCODE:ReportWriter:AppendSingleTable:203        , Decompiled      , i = (i + 1)
+PCODE:ReportWriter:AppendSingleTable:204        , Decompiled      , Loop Until (((i * 5) >= ((cLeftDatas.count + 5))) or ((i * 5) >= ((cRightDatas.count + 5))))
+PCODE:ReportWriter:AppendSingleTable:206        , Decompiled      , ts.WriteLine(("</Table>"))
+PCODE:ReportWriter:AppendSingleTable:208        , Decompiled      , End Sub
+PCODE:ReportWriter:WriteOneTableRow:210         , Decompiled      , Sub WriteOneTableRow
+PCODE:ReportWriter:WriteOneTableRow:211         , Declaration     , i As Long
+PCODE:ReportWriter:WriteOneTableRow:212         , Declaration     , str As String
+PCODE:ReportWriter:WriteOneTableRow:213         , Decompiled      , str = "<b><tr>"
+PCODE:ReportWriter:WriteOneTableRow:214         , Decompiled      , For i = LBound(arrData) To UBound(arrData)
+PCODE:ReportWriter:WriteOneTableRow:215         , Decompiled      , If (arrData(i) = "") Then
+PCODE:ReportWriter:WriteOneTableRow:216         , Decompiled      , str = (((str & "<td>") & "&nbsp;") & "</td>")
+PCODE:ReportWriter:WriteOneTableRow:217         , Decompiled      , Else
+PCODE:ReportWriter:WriteOneTableRow:218         , Decompiled      , str = (((str & "<td>") & arrData(i)) & "</td>")
+PCODE:ReportWriter:WriteOneTableRow:219         , Decompiled      , End If
+PCODE:ReportWriter:WriteOneTableRow:220         , Decompiled      , Next
+PCODE:ReportWriter:WriteOneTableRow:221         , Decompiled      , str = (str & "</tr></b>")
+PCODE:ReportWriter:WriteOneTableRow:222         , Decompiled      , ts.WriteLine((str))
+PCODE:ReportWriter:WriteOneTableRow:224         , Decompiled      , End Sub
+PCODE:ReportWriter:WriteReportHeader:35          , FullEvaluation    , fs -> CreateObject("Scripting.FileSystemObject")
+PCODE:ReportWriter:WriteReportHeader:36          , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].CreateTextFile(rptName, true)
+PCODE:ReportWriter:WriteReportHeader:40          , StringValue       , str -> "<HTML title=\'Corridor Slope Stake Report\'><Body>"
+PCODE:ReportWriter:WriteReportHeader:40          , HostAction        , ts[Scripting.TextStream].WriteLine("<HTML title=\'Corridor Slope Stake Report\'><Body>")
+PCODE:ReportWriter:WriteReportHeader:41          , HostAction        , ts[Scripting.TextStream].WriteLine("<Body>")
+PCODE:ReportWriter:WriteReportHeader:42          , HostAction        , ts[Scripting.TextStream].WriteLine("<center>")
+PCODE:ReportWriter:WriteReportHeader:45          , StringValue       , str -> "<H1>Corridor Slope Stake Report</H1>"
+PCODE:ReportWriter:WriteReportHeader:45          , HostAction        , ts[Scripting.TextStream].WriteLine("<H1>Corridor Slope Stake Report</H1>")
+PCODE:ReportWriter:WriteReportHeader:46          , HostAction        , ts[Scripting.TextStream].WriteLine("</center>")
+PCODE:ReportWriter:WriteReportHeader:51          , PartialEvaluation , WriteUserSetting(ts)
+PCODE:ReportWriter:WriteReportHeader:54          , PartialEvaluation , DateTime.Month(DateTime.Date)
+PCODE:ReportWriter:WriteReportHeader:54          , PartialEvaluation , DateTime.Day(DateTime.Date)
+PCODE:ReportWriter:WriteReportHeader:54          , PartialEvaluation , DateTime.Year(DateTime.Date)
+PCODE:ReportWriter:WriteReportHeader:55          , HostAction        , ts[Scripting.TextStream].WriteLine("<H1>Corridor Slope Stake Report</H1>")
+PCODE:ReportWriter:WriteReportHeader:57          , HostAction        , ts[Scripting.TextStream].WriteLine("<HR/>")
+PCODE:ReportWriter:WriteReportHeader:58          , HostAction        , ts[Scripting.TextStream].Close
+PCODE:ReportWriter:WriteReportFooter:74          , FullEvaluation    , fs -> CreateObject("Scripting.FileSystemObject")
+PCODE:ReportWriter:WriteReportFooter:76          , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].OpenTextFile(rptName, ForAppending)
+PCODE:ReportWriter:WriteReportFooter:80          , StringValue       , str -> "</Body></HTML>"
+PCODE:ReportWriter:WriteReportFooter:80          , HostAction        , ts[Scripting.TextStream].WriteLine("</Body></HTML>")
+PCODE:ReportWriter:WriteReportFooter:81          , HostAction        , ts[Scripting.TextStream].Close
+PCODE:ReportWriter:AppendReport:100              , FullEvaluation    , fs -> CreateObject("Scripting.FileSystemObject")
+PCODE:ReportWriter:AppendReport:102              , FullEvaluation    , ts[Scripting.TextStream] -> fs[Scripting.FileSystemObject].OpenTextFile(rptName, ForAppending)
+PCODE:ReportWriter:AppendReport:104              , PartialEvaluation , oCorridor.Baselines(0)
+PCODE:ReportWriter:AppendReport:111              , PartialEvaluation , oBaseAlignment.GetStationStringWithEquations(stationStart)
+PCODE:ReportWriter:AppendReport:111              , PartialEvaluation , oBaseAlignment.GetStationStringWithEquations(stationEnd)
+PCODE:ReportWriter:AppendReport:113              , HostAction        , ts[Scripting.TextStream].WriteLine("</Body></HTML>")
+PCODE:ReportWriter:AppendReport:117              , PartialEvaluation , ExtractData(oCorridor, oBaseline, oSampleLineGroup, stationStart, stationEnd, sCodeName)
+PCODE:ReportWriter:AppendReport:120              , FullEvaluation    , i -> 0
+PCODE:ReportWriter:AppendReport:121              , PartialEvaluation , Stations(0)
+PCODE:ReportWriter:AppendReport:122              , CallEvaluation    , AppendSingleTable(oCorridor, curStation, ts)
+PCODE:ReportWriter:AppendReport:125              , HostAction        , ts[Scripting.TextStream].WriteLine("<HR/>")
+PCODE:ReportWriter:AppendReport:126              , HostAction        , ts[Scripting.TextStream].Close
+PCODE:ReportWriter:AppendSingleTable:148         , PartialEvaluation , g_oSlopeStakeData.item(dStation)
+PCODE:ReportWriter:AppendSingleTable:149         , PartialEvaluation , arrDataBySta(nLeftIndex)
+PCODE:ReportWriter:AppendSingleTable:150         , PartialEvaluation , arrDataBySta(nRightIndex)
+PCODE:ReportWriter:AppendSingleTable:151         , PartialEvaluation , arrDataBySta(nLeftEndIndex)
+PCODE:ReportWriter:AppendSingleTable:152         , PartialEvaluation , arrDataBySta(nRightEndIndex)
+PCODE:ReportWriter:AppendSingleTable:154         , HostAction        , ts[Scripting.TextStream].WriteLine("<center>")
+PCODE:ReportWriter:AppendSingleTable:155         , PartialEvaluation , oCorridor.Baselines(0)
+PCODE:ReportWriter:AppendSingleTable:156         , PartialEvaluation , oCorridor.Baselines(0).Alignment.GetStationStringWithEquations(dStation)
+PCODE:ReportWriter:AppendSingleTable:156         , PartialEvaluation , oCorridor.Baselines(0)
+PCODE:ReportWriter:AppendSingleTable:157         , HostAction        , ts[Scripting.TextStream].WriteLine("</Body></HTML>")
+PCODE:ReportWriter:AppendSingleTable:159         , HostAction        , ts[Scripting.TextStream].WriteLine("</center>")
+PCODE:ReportWriter:AppendSingleTable:161         , StringValue       , str -> "<br><table border=\'1\' width=\'100%\' id=\'table1\'>"
+PCODE:ReportWriter:AppendSingleTable:161         , HostAction        , ts[Scripting.TextStream].WriteLine("<br><table border=\'1\' width=\'100%\' id=\'table1\'>")
+PCODE:ReportWriter:AppendSingleTable:167         , FullEvaluation    , iRow -> 1
+PCODE:ReportWriter:AppendSingleTable:178         , FullEvaluation    , iColum -> 1
+PCODE:ReportWriter:AppendSingleTable:186         , FullEvaluation    , nCurColIndex -> 1
+PCODE:ReportWriter:AppendSingleTable:186         , PartialEvaluation , cLeftDatas.Items(0)
+PCODE:ReportWriter:AppendSingleTable:192         , PartialEvaluation , cRightDatas.Items(0)
+PCODE:ReportWriter:AppendSingleTable:198         , CallEvaluation    , WriteOneTableRow(arrRowData, ts)
+PCODE:ReportWriter:AppendSingleTable:202         , CallEvaluation    , WriteOneTableRow(arrBlank, ts)
+PCODE:ReportWriter:AppendSingleTable:206         , HostAction        , ts[Scripting.TextStream].WriteLine("</Table>")
+PCODE:ReportWriter:WriteOneTableRow:218          , PartialEvaluation , arrData(i)
+PCODE:ReportWriter:WriteOneTableRow:222          , HostAction        , ts[Scripting.TextStream].WriteLine("<br><table border=\'1\' width=\'100%\' id=\'table1\'>")
+PCODE:CFileDialog                               , Decode          , compiled_size=16054, body_size=6670, lines=388, instructions=535
+PCODE:CFileDialog:0                             , Decompiled      , comment "\'//"
+PCODE:CFileDialog:1                             , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:CFileDialog:2                             , Decompiled      , comment "\'//"
+PCODE:CFileDialog:3                             , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:CFileDialog:4                             , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:CFileDialog:5                             , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:CFileDialog:6                             , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:CFileDialog:7                             , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:CFileDialog:8                             , Decompiled      , comment "\'// documentation."
+PCODE:CFileDialog:9                             , Decompiled      , comment "\'//"
+PCODE:CFileDialog:10                            , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:CFileDialog:11                            , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:CFileDialog:12                            , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:CFileDialog:13                            , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:CFileDialog:14                            , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:CFileDialog:15                            , Decompiled      , comment "\'//"
+PCODE:CFileDialog:16                            , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:CFileDialog:17                            , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:CFileDialog:18                            , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:CFileDialog:19                            , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:CFileDialog:21                            , Decompiled      , comment " Class       : CFileDialog"
+PCODE:CFileDialog:22                            , Decompiled      , comment " Description : Class for displaying the File Open/Save Common Dialog."
+PCODE:CFileDialog:23                            , Decompiled      , comment " Source      : Total VB SourceBook 5"
+PCODE:CFileDialog:24                            , Decompiled      , comment " Update      : Code Service Pack 1"
+PCODE:CFileDialog:26                            , Decompiled      , Type OPENFILENAME
+PCODE:CFileDialog:27                            , Declaration     , lStructSize As Long
+PCODE:CFileDialog:28                            , Declaration     , hwndOwner As Long
+PCODE:CFileDialog:29                            , Declaration     , hInstance As Long
+PCODE:CFileDialog:30                            , Declaration     , lpstrFilter As String
+PCODE:CFileDialog:31                            , Declaration     , lpstrCustomFilter As String
+PCODE:CFileDialog:32                            , Declaration     , nMaxCustFilter As Long
+PCODE:CFileDialog:33                            , Declaration     , nFilterIndex As Long
+PCODE:CFileDialog:34                            , Declaration     , lpstrFile As String
+PCODE:CFileDialog:35                            , Declaration     , nMaxFile As Long
+PCODE:CFileDialog:36                            , Declaration     , lpstrFileTitle As String
+PCODE:CFileDialog:37                            , Declaration     , nMaxFileTitle As Long
+PCODE:CFileDialog:38                            , Declaration     , lpstrInitialDir As String
+PCODE:CFileDialog:39                            , Declaration     , lpstrTitle As String
+PCODE:CFileDialog:40                            , Declaration     , Flags As Long
+PCODE:CFileDialog:41                            , Declaration     , nFileOffset As Integer
+PCODE:CFileDialog:42                            , Declaration     , nFileExtension As Integer
+PCODE:CFileDialog:43                            , Declaration     , lpstrDefExt As String
+PCODE:CFileDialog:44                            , Declaration     , lCustData As Long
+PCODE:CFileDialog:45                            , Declaration     , lpfnHook As Long
+PCODE:CFileDialog:46                            , Declaration     , lpTemplateName As String
+PCODE:CFileDialog:47                            , Decompiled      , EndType
+PCODE:CFileDialog:53                            , Declaration     , m_strDefaultExt As String
+PCODE:CFileDialog:54                            , Declaration     , m_strDialogTitle As String
+PCODE:CFileDialog:55                            , Declaration     , m_strFileName As String
+PCODE:CFileDialog:56                            , Declaration     , m_strFileTitle As String
+PCODE:CFileDialog:57                            , Declaration     , m_strInitialDir As String
+PCODE:CFileDialog:58                            , Declaration     , m_strFilter As String
+PCODE:CFileDialog:59                            , Declaration     , m_intFilterIndex As Integer
+PCODE:CFileDialog:60                            , Declaration     , m_eFlags As Variant
+PCODE:CFileDialog:61                            , Declaration     , m_intMaxFileSize As Integer
+PCODE:CFileDialog:62                            , Declaration     , m_lnghWndParent As Long
+PCODE:CFileDialog:64                            , Declaration     , cintMaxFileLength As Integer = 260
+PCODE:CFileDialog:66                            , Declaration     , EnumFilFlags
+PCODE:CFileDialog:67                            , Declaration     , FleReadOnly
+PCODE:CFileDialog:68                            , Declaration     , FleOverWritePrompt
+PCODE:CFileDialog:69                            , Declaration     , FleHideReadOnly
+PCODE:CFileDialog:70                            , Declaration     , FleNoChangeDir
+PCODE:CFileDialog:71                            , Declaration     , FleShowHelp
+PCODE:CFileDialog:72                            , Declaration     , FleEnableHook
+PCODE:CFileDialog:73                            , Declaration     , FleEnableTemplate
+PCODE:CFileDialog:74                            , Declaration     , FleEnableTemplateHandle
+PCODE:CFileDialog:75                            , Declaration     , FleNoValidate
+PCODE:CFileDialog:76                            , Declaration     , FleAllowMultiSelect
+PCODE:CFileDialog:77                            , Declaration     , FleExtensionDifferent
+PCODE:CFileDialog:78                            , Declaration     , FlePathMustExist
+PCODE:CFileDialog:79                            , Declaration     , FleFileMustExist
+PCODE:CFileDialog:80                            , Declaration     , FleCreatePrompt
+PCODE:CFileDialog:81                            , Declaration     , FleShareAware
+PCODE:CFileDialog:82                            , Declaration     , FleNoReadOnlyReturn
+PCODE:CFileDialog:83                            , Declaration     , FleNoTestFileCreate
+PCODE:CFileDialog:84                            , Declaration     , FleNoNetworkButton
+PCODE:CFileDialog:85                            , Declaration     , FleExplorer
+PCODE:CFileDialog:86                            , Declaration     , FleLongnames
+PCODE:CFileDialog:89                            , Decompiled      , comment " Returns: The default extension"
+PCODE:CFileDialog:90                            , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:92                            , Decompiled      , DefaultExt = m_strDefaultExt
+PCODE:CFileDialog:94                            , Decompiled      , EndProp
+PCODE:CFileDialog:97                            , Decompiled      , comment " strValue: Set the default extension used for a filename"
+PCODE:CFileDialog:98                            , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:100                           , Decompiled      , m_strDefaultExt = strValue
+PCODE:CFileDialog:102                           , Decompiled      , EndProp
+PCODE:CFileDialog:105                           , Decompiled      , comment " Returns: The title displayed in the dialog"
+PCODE:CFileDialog:106                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:108                           , Decompiled      , DialogTitle = m_strDialogTitle
+PCODE:CFileDialog:110                           , Decompiled      , EndProp
+PCODE:CFileDialog:113                           , Decompiled      , comment " strValue: Set the title displayed in the dialog"
+PCODE:CFileDialog:114                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:116                           , Decompiled      , m_strDialogTitle = strValue
+PCODE:CFileDialog:118                           , Decompiled      , EndProp
+PCODE:CFileDialog:121                           , Decompiled      , comment " Returns: The path and filename"
+PCODE:CFileDialog:122                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:124                           , Decompiled      , FileName = m_strFileName
+PCODE:CFileDialog:126                           , Decompiled      , EndProp
+PCODE:CFileDialog:129                           , Decompiled      , comment " strValue: Set the filename"
+PCODE:CFileDialog:130                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:132                           , Decompiled      , m_strFileName = strValue
+PCODE:CFileDialog:134                           , Decompiled      , EndProp
+PCODE:CFileDialog:137                           , Decompiled      , comment " Returns: The filename without the path"
+PCODE:CFileDialog:138                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:140                           , Decompiled      , FileTitle = m_strFileTitle
+PCODE:CFileDialog:142                           , Decompiled      , EndProp
+PCODE:CFileDialog:145                           , Decompiled      , comment " strValue: Set the file title"
+PCODE:CFileDialog:146                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:148                           , Decompiled      , m_strFileTitle = strValue
+PCODE:CFileDialog:150                           , Decompiled      , EndProp
+PCODE:CFileDialog:153                           , Decompiled      , comment " Returns: The filter string"
+PCODE:CFileDialog:154                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:156                           , Decompiled      , Filter = m_strFilter
+PCODE:CFileDialog:158                           , Decompiled      , EndProp
+PCODE:CFileDialog:161                           , Decompiled      , comment " strValue: Set the filter string"
+PCODE:CFileDialog:162                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:164                           , Decompiled      , m_strFilter = strValue
+PCODE:CFileDialog:166                           , Decompiled      , EndProp
+PCODE:CFileDialog:169                           , Decompiled      , comment " Returns: The index of the filter to display"
+PCODE:CFileDialog:170                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:172                           , Decompiled      , FilterIndex = m_intFilterIndex
+PCODE:CFileDialog:174                           , Decompiled      , EndProp
+PCODE:CFileDialog:177                           , Decompiled      , comment " Set the index of the filter to display"
+PCODE:CFileDialog:178                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:180                           , Decompiled      , m_intFilterIndex = intValue
+PCODE:CFileDialog:182                           , Decompiled      , EndProp
+PCODE:CFileDialog:185                           , Decompiled      , comment " Returns: The flags"
+PCODE:CFileDialog:186                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:188                           , Decompiled      , Flags = m_eFlags
+PCODE:CFileDialog:190                           , Decompiled      , EndProp
+PCODE:CFileDialog:193                           , Decompiled      , comment " eValue: Set the flags"
+PCODE:CFileDialog:194                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:196                           , Decompiled      , m_eFlags = eValue
+PCODE:CFileDialog:198                           , Decompiled      , EndProp
+PCODE:CFileDialog:201                           , Decompiled      , comment " Returns: The parent hwnd"
+PCODE:CFileDialog:202                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:204                           , Decompiled      , hWndParent = m_lnghWndParent
+PCODE:CFileDialog:206                           , Decompiled      , EndProp
+PCODE:CFileDialog:209                           , Decompiled      , comment " lngValue: Set the parent hwnd"
+PCODE:CFileDialog:210                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:212                           , Decompiled      , m_lnghWndParent = lngValue
+PCODE:CFileDialog:214                           , Decompiled      , EndProp
+PCODE:CFileDialog:217                           , Decompiled      , comment " Returns: The current value of InitialDir"
+PCODE:CFileDialog:218                           , Decompiled      , comment " Source : Total VB SourceBook 5"
+PCODE:CFileDialog:219                           , Decompiled      , comment " Update : Code Service Pack 1"
+PCODE:CFileDialog:221                           , Decompiled      , InitialDir = m_strInitialDir
+PCODE:CFileDialog:223                           , Decompiled      , EndProp
+PCODE:CFileDialog:226                           , Decompiled      , comment " strValue: Set to the path where the dialog should open"
+PCODE:CFileDialog:227                           , Decompiled      , comment " Source  : Total VB SourceBook 5"
+PCODE:CFileDialog:228                           , Decompiled      , comment " Update  : Code Service Pack 1"
+PCODE:CFileDialog:230                           , Decompiled      , m_strInitialDir = strValue
+PCODE:CFileDialog:232                           , Decompiled      , EndProp
+PCODE:CFileDialog:235                           , Decompiled      , comment " Returns: The maximum length of the filename"
+PCODE:CFileDialog:236                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:238                           , Decompiled      , MaxFileSize = m_intMaxFileSize
+PCODE:CFileDialog:240                           , Decompiled      , EndProp
+PCODE:CFileDialog:243                           , Decompiled      , comment " intValue: Set the maximum length of the filename"
+PCODE:CFileDialog:244                           , Decompiled      , comment " Source: Total VB SourceBook 5"
+PCODE:CFileDialog:246                           , Decompiled      , m_intMaxFileSize = intValue
+PCODE:CFileDialog:248                           , Decompiled      , EndProp
+PCODE:CFileDialog:251                           , Decompiled      , comment " Comments  : This procedure displays the file Open/Save common dialog"
+PCODE:CFileDialog:252                           , Decompiled      , comment " Parameters: fOpen - Determines if the Open or Save dialog is displayed."
+PCODE:CFileDialog:253                           , Decompiled      , comment " Returns   : False if cancel selected, true otherwise."
+PCODE:CFileDialog:254                           , Decompiled      , comment " Source    : Total VB SourceBook 5"
+PCODE:CFileDialog:255                           , Decompiled      , comment " Update    : Code Service Pack 1"
+PCODE:CFileDialog:256                           , Decompiled      , comment ""
+PCODE:CFileDialog:258                           , Declaration     , of As OPENFILENAME
+PCODE:CFileDialog:259                           , Declaration     , strChar dimensions=[1]
+PCODE:CFileDialog:260                           , Declaration     , intCounter As Integer
+PCODE:CFileDialog:261                           , Declaration     , strtemp As String
+PCODE:CFileDialog:263                           , Decompiled      , On Error GoTo PROC_ERR
+PCODE:CFileDialog:265                           , Decompiled      , comment " Initialize the OPENFILENAME type"
+PCODE:CFileDialog:266                           , Decompiled      , of.lpstrTitle = (m_strDialogTitle & "")
+PCODE:CFileDialog:267                           , Decompiled      , of.Flags = m_eFlags
+PCODE:CFileDialog:268                           , Decompiled      , of.lpstrDefExt = (m_strDefaultExt & "")
+PCODE:CFileDialog:269                           , Decompiled      , of.lStructSize = (lenb of)
+PCODE:CFileDialog:270                           , Decompiled      , of.lpstrFilter = (m_strFilter & "||")
+PCODE:CFileDialog:271                           , Decompiled      , of.nFilterIndex = m_intFilterIndex
+PCODE:CFileDialog:273                           , Decompiled      , comment " To make Windows-style filter, replace pipes with nulls"
+PCODE:CFileDialog:274                           , Decompiled      , For intCounter = 1 To (len m_strFilter)
+PCODE:CFileDialog:275                           , Decompiled      , strChar = Mid(m_strFilter, intCounter, 1)
+PCODE:CFileDialog:276                           , Decompiled      , If (strChar = "|") Then
+PCODE:CFileDialog:277                           , Decompiled      , strtemp = (strtemp & vbNullChar)
+PCODE:CFileDialog:278                           , Decompiled      , Else
+PCODE:CFileDialog:279                           , Decompiled      , strtemp = (strtemp & strChar)
+PCODE:CFileDialog:280                           , Decompiled      , End If
+PCODE:CFileDialog:281                           , Decompiled      , Next
+PCODE:CFileDialog:283                           , Decompiled      , comment " Put double null at end"
+PCODE:CFileDialog:284                           , Decompiled      , strtemp = ((strtemp & vbNullChar) & vbNullChar)
+PCODE:CFileDialog:285                           , Decompiled      , of.lpstrFilter = strtemp
+PCODE:CFileDialog:287                           , Decompiled      , comment " Pad file and file title buffers to maximum path length"
+PCODE:CFileDialog:288                           , Decompiled      , strtemp = (m_strFileName & Space((cintMaxFileLength - (len m_strFileName)), 0))
+PCODE:CFileDialog:289                           , Decompiled      , of.lpstrFile = strtemp
+PCODE:CFileDialog:290                           , Decompiled      , of.nMaxFile = cintMaxFileLength
+PCODE:CFileDialog:292                           , Decompiled      , strtemp = (m_strFileTitle & Space((cintMaxFileLength - (len m_strFileTitle)), 0))
+PCODE:CFileDialog:293                           , Decompiled      , of.lpstrFileTitle = strtemp
+PCODE:CFileDialog:294                           , Decompiled      , of.lpstrInitialDir = m_strInitialDir
+PCODE:CFileDialog:295                           , Decompiled      , of.nMaxFileTitle = cintMaxFileLength
+PCODE:CFileDialog:296                           , Decompiled      , of.hwndOwner = m_lnghWndParent
+PCODE:CFileDialog:298                           , Decompiled      , comment " If fOpen is true, show the Open file dialog, otherwise show the Save dialog"
+PCODE:CFileDialog:299                           , Decompiled      , If fOpen Then
+PCODE:CFileDialog:300                           , Decompiled      , If GetOpenFileName(of) Then
+PCODE:CFileDialog:301                           , Decompiled      , Show = true
+PCODE:CFileDialog:302                           , Decompiled      , comment " Assign property variables to appropriate values"
+PCODE:CFileDialog:303                           , Decompiled      , m_strFileName = TrimNulls(of.lpstrFile)
+PCODE:CFileDialog:304                           , Decompiled      , m_strFileTitle = TrimNulls(of.lpstrFileTitle)
+PCODE:CFileDialog:305                           , Decompiled      , Else
+PCODE:CFileDialog:306                           , Decompiled      , Show = false
+PCODE:CFileDialog:307                           , Decompiled      , End If
+PCODE:CFileDialog:308                           , Decompiled      , Else
+PCODE:CFileDialog:309                           , Decompiled      , If GetSaveFileName(of) Then
+PCODE:CFileDialog:310                           , Decompiled      , Show = true
+PCODE:CFileDialog:311                           , Decompiled      , comment " Assign property variables to appropriate values"
+PCODE:CFileDialog:312                           , Decompiled      , m_strFileName = TrimNulls(of.lpstrFile)
+PCODE:CFileDialog:313                           , Decompiled      , m_strFileTitle = TrimNulls(of.lpstrFileTitle)
+PCODE:CFileDialog:314                           , Decompiled      , Else
+PCODE:CFileDialog:315                           , Decompiled      , Show = false
+PCODE:CFileDialog:316                           , Decompiled      , End If
+PCODE:CFileDialog:317                           , Decompiled      , End If
+PCODE:CFileDialog:319                           , Decompiled      , PROC_EXIT:
+PCODE:CFileDialog:320                           , Decompiled      , Exit Function
+PCODE:CFileDialog:322                           , Decompiled      , PROC_ERR:
+PCODE:CFileDialog:323                           , Decompiled      , MsgBox(((("Error: " & Err.Number) & ". ") & Err.Description), <omitted>, "Show")
+PCODE:CFileDialog:324                           , Decompiled      , Resume PROC_EXIT
+PCODE:CFileDialog:329                           , Decompiled      , comment " Comments  : Returns the passed string terminated at the first null"
+PCODE:CFileDialog:330                           , Decompiled      , comment " Parameters: strIn - Value to parse"
+PCODE:CFileDialog:331                           , Decompiled      , comment " Returns   : Parsed string"
+PCODE:CFileDialog:332                           , Decompiled      , comment " Source    : Total VB SourceBook 5"
+PCODE:CFileDialog:333                           , Decompiled      , comment ""
+PCODE:CFileDialog:334                           , Declaration     , intPos As Integer
+PCODE:CFileDialog:336                           , Decompiled      , On Error GoTo PROC_ERR
+PCODE:CFileDialog:338                           , Decompiled      , intPos = InStr(strIn, vbNullChar)
+PCODE:CFileDialog:340                           , Decompiled      , If (intPos = 0) Then
+PCODE:CFileDialog:341                           , Decompiled      , comment " No nulls in the string, just return it as is"
+PCODE:CFileDialog:342                           , Decompiled      , TrimNulls = strIn
+PCODE:CFileDialog:343                           , Decompiled      , Else
+PCODE:CFileDialog:344                           , Decompiled      , If (intPos = 1) Then
+PCODE:CFileDialog:345                           , Decompiled      , comment " If the null character is at the first position, the"
+PCODE:CFileDialog:346                           , Decompiled      , comment " entire string is a null string, so return a zero-length string"
+PCODE:CFileDialog:347                           , Decompiled      , TrimNulls = ""
+PCODE:CFileDialog:348                           , Decompiled      , Else
+PCODE:CFileDialog:349                           , Decompiled      , comment " Not at the first position, so return the contents up"
+PCODE:CFileDialog:350                           , Decompiled      , comment " to the occurrence of the null character"
+PCODE:CFileDialog:351                           , Decompiled      , TrimNulls = Left(strIn, (intPos - 1))
+PCODE:CFileDialog:352                           , Decompiled      , End If
+PCODE:CFileDialog:353                           , Decompiled      , End If
+PCODE:CFileDialog:355                           , Decompiled      , PROC_EXIT:
+PCODE:CFileDialog:356                           , Decompiled      , Exit Function
+PCODE:CFileDialog:358                           , Decompiled      , PROC_ERR:
+PCODE:CFileDialog:359                           , Decompiled      , MsgBox(((("Error: " & Err.Number) & ". ") & Err.Description), <omitted>, "TrimNulls")
+PCODE:CFileDialog:360                           , Decompiled      , Resume PROC_EXIT
+PCODE:CFileDialog:365                           , Decompiled      , FleReadOnly = 1
+PCODE:CFileDialog:366                           , Decompiled      , FleOverWritePrompt = 2
+PCODE:CFileDialog:367                           , Decompiled      , FleHideReadOnly = 4
+PCODE:CFileDialog:368                           , Decompiled      , FleNoChangeDir = 8
+PCODE:CFileDialog:369                           , Decompiled      , FleShowHelp = 16
+PCODE:CFileDialog:370                           , Decompiled      , FleEnableHook = 32
+PCODE:CFileDialog:371                           , Decompiled      , FleEnableTemplate = 64
+PCODE:CFileDialog:372                           , Decompiled      , FleEnableTemplateHandle = 128
+PCODE:CFileDialog:373                           , Decompiled      , FleNoValidate = 256
+PCODE:CFileDialog:374                           , Decompiled      , FleAllowMultiSelect = 512
+PCODE:CFileDialog:375                           , Decompiled      , FleExtensionDifferent = 1024
+PCODE:CFileDialog:376                           , Decompiled      , FlePathMustExist = 2048
+PCODE:CFileDialog:377                           , Decompiled      , FleFileMustExist = 4096
+PCODE:CFileDialog:378                           , Decompiled      , FleCreatePrompt = 8192
+PCODE:CFileDialog:379                           , Decompiled      , FleShareAware = 16384
+PCODE:CFileDialog:380                           , Decompiled      , FleNoReadOnlyReturn = 32768
+PCODE:CFileDialog:381                           , Decompiled      , FleNoTestFileCreate = 65536
+PCODE:CFileDialog:382                           , Decompiled      , FleNoNetworkButton = 131072
+PCODE:CFileDialog:383                           , Decompiled      , FleExplorer = 524288
+PCODE:CFileDialog:384                           , Decompiled      , FleLongnames = 2097152
+PCODE:CFileDialog:274                            , FullEvaluation    , intCounter -> 1
+PCODE:CFileDialog:275                            , PartialEvaluation , Mid(m_strFilter, 1, 1)
+PCODE:CFileDialog:288                            , PartialEvaluation , Space((cintMaxFileLength - (len m_strFileName)), 0)
+PCODE:CFileDialog:292                            , PartialEvaluation , Space((cintMaxFileLength - (len m_strFileTitle)), 0)
+PCODE:CFileDialog:303                            , CallEvaluation    , TrimNulls(of.lpstrFile)
+PCODE:CFileDialog:304                            , CallEvaluation    , TrimNulls(of.lpstrFileTitle)
+PCODE:CFileDialog:312                            , CallEvaluation    , TrimNulls(of.lpstrFile)
+PCODE:CFileDialog:313                            , CallEvaluation    , TrimNulls(of.lpstrFileTitle)
+PCODE:CFileDialog:323                            , HostAction        , MsgBox(((("Error: " & Err.Number) & ". ") & Err.Description), <omitted>, "Show")
+PCODE:CFileDialog:351                            , PartialEvaluation , Left(strIn, (intPos - 1))
+PCODE:CFileDialog:359                            , HostAction        , MsgBox(((("Error: " & Err.Number) & ". ") & Err.Description), <omitted>, "TrimNulls")
+PCODE:DataExtractor                             , Decode          , compiled_size=11521, body_size=4726, lines=272, instructions=747
+PCODE:DataExtractor:0                           , Decompiled      , comment "\'//"
+PCODE:DataExtractor:1                           , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:DataExtractor:2                           , Decompiled      , comment "\'//"
+PCODE:DataExtractor:3                           , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:DataExtractor:4                           , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:DataExtractor:5                           , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:DataExtractor:6                           , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:DataExtractor:7                           , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:DataExtractor:8                           , Decompiled      , comment "\'// documentation."
+PCODE:DataExtractor:9                           , Decompiled      , comment "\'//"
+PCODE:DataExtractor:10                          , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:DataExtractor:11                          , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:DataExtractor:12                          , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:DataExtractor:13                          , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:DataExtractor:14                          , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:DataExtractor:15                          , Decompiled      , comment "\'//"
+PCODE:DataExtractor:16                          , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:DataExtractor:17                          , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:DataExtractor:18                          , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:DataExtractor:19                          , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:DataExtractor:20                          , Decompiled      , comment ""
+PCODE:DataExtractor:21                          , Decompiled      , comment ""
+PCODE:DataExtractor:22                          , Decompiled      , comment ""
+PCODE:DataExtractor:25                          , Declaration     , nStartStationIndex = 0
+PCODE:DataExtractor:26                          , Declaration     , nStartNorthingIndex = 1
+PCODE:DataExtractor:27                          , Declaration     , nStartEastingIndex = 2
+PCODE:DataExtractor:28                          , Declaration     , nEndStationIndex = 3
+PCODE:DataExtractor:29                          , Declaration     , nEndNorthingIndex = 4
+PCODE:DataExtractor:30                          , Declaration     , nEndEastingIndex = 5
+PCODE:DataExtractor:31                          , Declaration     , nLengthValueIndex = 6
+PCODE:DataExtractor:32                          , Declaration     , nDirectionIndex = 7
+PCODE:DataExtractor:33                          , Declaration     , nLastIndex = nDirectionIndex
+PCODE:DataExtractor:35                          , Declaration     , nLeftIndex = 0
+PCODE:DataExtractor:36                          , Declaration     , nRightIndex = 1
+PCODE:DataExtractor:37                          , Declaration     , nLeftEndIndex = 2
+PCODE:DataExtractor:38                          , Declaration     , nRightEndIndex = 3
+PCODE:DataExtractor:40                          , Declaration     , nCodeIndex = 0
+PCODE:DataExtractor:41                          , Declaration     , nOffsetIndex = 1
+PCODE:DataExtractor:42                          , Declaration     , nElevIndex = 2
+PCODE:DataExtractor:43                          , Declaration     , nSlopeIndex = 3
+PCODE:DataExtractor:45                          , Declaration     , g_oSlopeStakeData New
+PCODE:DataExtractor:FormatCoordSettings:47      , Decompiled      , Function FormatCoordSettings
+PCODE:DataExtractor:FormatCoordSettings:48      , Declaration     , oCoordSettings As AeccSettingsCoordinate
+PCODE:DataExtractor:FormatCoordSettings:49      , Decompiled      , oCoordSettings = g_oAeccDb.Settings.AlignmentSettings.AmbientSettings.CoordinateSettings
+PCODE:DataExtractor:FormatCoordSettings:51      , Decompiled      , FormatCoordSettings = FormatDistance(dDis, oCoordSettings.Unit.Value, oCoordSettings.Precision.Value, oCoordSettings.Rounding.Value, oCoordSettings.Sign.Value)
+PCODE:DataExtractor:FormatCoordSettings:52      , Decompiled      , End Function
+PCODE:DataExtractor:FormatDistSettings:53       , Decompiled      , Function FormatDistSettings
+PCODE:DataExtractor:FormatDistSettings:54       , Declaration     , oDistSettings As AeccSettingsDistance
+PCODE:DataExtractor:FormatDistSettings:55       , Decompiled      , oDistSettings = g_oAeccDb.Settings.AlignmentSettings.AmbientSettings.DistanceSettings
+PCODE:DataExtractor:FormatDistSettings:57       , Decompiled      , FormatDistSettings = FormatDistance(dDis, oDistSettings.Unit.Value, oDistSettings.Precision.Value, oDistSettings.Rounding.Value, oDistSettings.Sign.Value)
+PCODE:DataExtractor:FormatDistSettings:58       , Decompiled      , End Function
+PCODE:DataExtractor:FormatDirSettings:59        , Decompiled      , Function FormatDirSettings
+PCODE:DataExtractor:FormatDirSettings:60        , Declaration     , oDirSettings As AeccSettingsDirection
+PCODE:DataExtractor:FormatDirSettings:61        , Decompiled      , oDirSettings = g_oAeccDb.Settings.AlignmentSettings.AmbientSettings.DirectionSettings
+PCODE:DataExtractor:FormatDirSettings:63        , Decompiled      , FormatDirSettings = FormatDirection(dDirection, oDirSettings.Unit.Value, oDirSettings.Precision.Value, oDirSettings.Rounding.Value, oDirSettings.Format.Value, oDirSettings.Direction.Value, oDirSettings.Capitalization.Value, oDirSettings.Sign.Value, oDirSettings.MeasurementType.Value, oDirSettings.BearingQuadrant)
+PCODE:DataExtractor:FormatDirSettings:64        , Decompiled      , End Function
+PCODE:DataExtractor:FormatElevSettings:66       , Decompiled      , Function FormatElevSettings
+PCODE:DataExtractor:FormatElevSettings:67       , Declaration     , oElevSettings As AeccSettingsElevation
+PCODE:DataExtractor:FormatElevSettings:68       , Decompiled      , oElevSettings = g_oAeccDb.Settings.AlignmentSettings.AmbientSettings.ElevationSettings
+PCODE:DataExtractor:FormatElevSettings:70       , Decompiled      , FormatElevSettings = FormatDistance(dDis, oElevSettings.Unit.Value, oElevSettings.Precision.Value, oElevSettings.Rounding.Value, oElevSettings.Sign.Value)
+PCODE:DataExtractor:FormatElevSettings:71       , Decompiled      , End Function
+PCODE:DataExtractor:ExtractData:74              , Decompiled      , Function ExtractData
+PCODE:DataExtractor:ExtractData:75              , Declaration     , oSampleLine As AeccSampleLine
+PCODE:DataExtractor:ExtractData:76              , Declaration     , oLinks As AeccCalculatedLinks
+PCODE:DataExtractor:ExtractData:77              , Declaration     , curStation As Double
+PCODE:DataExtractor:ExtractData:78              , Declaration     , datumElevation As Double
+PCODE:DataExtractor:ExtractData:79              , Declaration     , cLeftDatas
+PCODE:DataExtractor:ExtractData:80              , Declaration     , cRightDatas
+PCODE:DataExtractor:ExtractData:81              , Decompiled      , ExtractData = false
+PCODE:DataExtractor:ExtractData:83              , Decompiled      , g_oSlopeStakeData.removeAll
+PCODE:DataExtractor:ExtractData:85              , Declaration     , dLastStation As Double
+PCODE:DataExtractor:ExtractData:86              , Decompiled      , dLastStation = (-1122323.323)
+PCODE:DataExtractor:ExtractData:88              , Decompiled      , For Each oSampleLine In oSampleLineGroups.SampleLines
+PCODE:DataExtractor:ExtractData:89              , Declaration     , aDataBySta As Variant dimensions=[0 To 3]
+PCODE:DataExtractor:ExtractData:91              , Declaration     , oLink As AeccCalculatedLink
+PCODE:DataExtractor:ExtractData:92              , Declaration     , leftOff As Double
+PCODE:DataExtractor:ExtractData:93              , Declaration     , leftElev As Double
+PCODE:DataExtractor:ExtractData:94              , Declaration     , rightOff As Double
+PCODE:DataExtractor:ExtractData:95              , Declaration     , rightElev As Double
+PCODE:DataExtractor:ExtractData:96              , Declaration     , dLastLeftOff As Double
+PCODE:DataExtractor:ExtractData:97              , Declaration     , dLastLeftElev As Double
+PCODE:DataExtractor:ExtractData:98              , Declaration     , dLastRightOff As Double
+PCODE:DataExtractor:ExtractData:99              , Declaration     , dLastRightElev As Double
+PCODE:DataExtractor:ExtractData:100             , Decompiled      , curStation = oSampleLine.Station
+PCODE:DataExtractor:ExtractData:101             , Decompiled      , curStation = GetRawStation(oSampleLineGroups.Parent.GetStationStringWithEquations(curStation))
+PCODE:DataExtractor:ExtractData:102             , Decompiled      , If ((curStation < stationStart) or (curStation > stationEnd)) Then
+PCODE:DataExtractor:ExtractData:103             , Decompiled      , GoTo ErrHandler
+PCODE:DataExtractor:ExtractData:104             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:105             , Decompiled      , If ((curStation - dLastStation) < 0.001) Then
+PCODE:DataExtractor:ExtractData:106             , Decompiled      , GoTo ErrHandler
+PCODE:DataExtractor:ExtractData:107             , Decompiled      , Else
+PCODE:DataExtractor:ExtractData:108             , Decompiled      , dLastStation = curStation
+PCODE:DataExtractor:ExtractData:109             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:111             , Decompiled      , datumElevation = oBaseline.profile.ElevationAt(curStation)
+PCODE:DataExtractor:ExtractData:112             , Decompiled      , On Error GoTo ErrHandler
+PCODE:DataExtractor:ExtractData:113             , Decompiled      , oLinks = oBaseline.AppliedAssembly(curStation).GetLinksByCode(sCodeName)
+PCODE:DataExtractor:ExtractData:114             , Decompiled      , cLeftDatas = new Dictionary
+PCODE:DataExtractor:ExtractData:115             , Decompiled      , cRightDatas = new Dictionary
+PCODE:DataExtractor:ExtractData:116             , Decompiled      , leftElev = datumElevation
+PCODE:DataExtractor:ExtractData:117             , Decompiled      , leftOff = 0
+PCODE:DataExtractor:ExtractData:118             , Decompiled      , rightElev = datumElevation
+PCODE:DataExtractor:ExtractData:119             , Decompiled      , rightOff = 0
+PCODE:DataExtractor:ExtractData:120             , Decompiled      , For Each oLink In oLinks
+PCODE:DataExtractor:ExtractData:121             , Declaration     , oPoint As AeccCalculatedPoint
+PCODE:DataExtractor:ExtractData:122             , Declaration     , vx As Variant
+PCODE:DataExtractor:ExtractData:123             , Declaration     , off As Double
+PCODE:DataExtractor:ExtractData:124             , Decompiled      , For Each oPoint In oLink.CalculatedPoints
+PCODE:DataExtractor:ExtractData:125             , Declaration     , oDataArr dimensions=[0 To 3]
+PCODE:DataExtractor:ExtractData:127             , Decompiled      , vx = oPoint.GetStationOffsetElevationToBaseline
+PCODE:DataExtractor:ExtractData:128             , Decompiled      , off = vx(1)
+PCODE:DataExtractor:ExtractData:129             , Decompiled      , If (off < 0) Then
+PCODE:DataExtractor:ExtractData:130             , Decompiled      , If (not cLeftDatas.Exists(off)) Then
+PCODE:DataExtractor:ExtractData:131             , Decompiled      , dLastLeftOff = leftOff
+PCODE:DataExtractor:ExtractData:132             , Decompiled      , dLastLeftElev = leftElev
+PCODE:DataExtractor:ExtractData:133             , Decompiled      , leftOff = off
+PCODE:DataExtractor:ExtractData:133             , Decompiled      , leftElev = (vx(2) + datumElevation)
+PCODE:DataExtractor:ExtractData:134             , Decompiled      , oDataArr(nOffsetIndex) = leftOff
+PCODE:DataExtractor:ExtractData:135             , Decompiled      , oDataArr(nElevIndex) = leftElev
+PCODE:DataExtractor:ExtractData:136             , Decompiled      , oDataArr(nCodeIndex) = oPoint.CorridorCodes(0)
+PCODE:DataExtractor:ExtractData:137             , Decompiled      , oDataArr(nSlopeIndex) = GetSlopeData(leftOff, dLastLeftOff, leftElev, dLastLeftElev)
+PCODE:DataExtractor:ExtractData:138             , Decompiled      , dLastLeftElev = leftElev
+PCODE:DataExtractor:ExtractData:139             , Decompiled      , cLeftDatas.Add(leftOff, oDataArr)
+PCODE:DataExtractor:ExtractData:140             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:141             , Decompiled      , Else
+PCODE:DataExtractor:ExtractData:142             , Decompiled      , If (not cRightDatas.Exists(off)) Then
+PCODE:DataExtractor:ExtractData:143             , Decompiled      , dLastRightOff = rightOff
+PCODE:DataExtractor:ExtractData:144             , Decompiled      , dLastRightElev = rightElev
+PCODE:DataExtractor:ExtractData:145             , Decompiled      , rightOff = off
+PCODE:DataExtractor:ExtractData:145             , Decompiled      , rightElev = (vx(2) + datumElevation)
+PCODE:DataExtractor:ExtractData:146             , Decompiled      , oDataArr(nOffsetIndex) = rightOff
+PCODE:DataExtractor:ExtractData:147             , Decompiled      , oDataArr(nElevIndex) = rightElev
+PCODE:DataExtractor:ExtractData:148             , Decompiled      , oDataArr(nCodeIndex) = oPoint.CorridorCodes(0)
+PCODE:DataExtractor:ExtractData:149             , Decompiled      , oDataArr(nSlopeIndex) = GetSlopeData(rightOff, dLastRightOff, rightElev, dLastRightElev)
+PCODE:DataExtractor:ExtractData:150             , Decompiled      , cRightDatas.Add(rightOff, oDataArr)
+PCODE:DataExtractor:ExtractData:151             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:152             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:154             , Decompiled      , Next
+PCODE:DataExtractor:ExtractData:157             , Decompiled      , Next
+PCODE:DataExtractor:ExtractData:159             , Decompiled      , comment "now sort the keys"
+PCODE:DataExtractor:ExtractData:160             , Declaration     , varLeftKeyArray As Variant
+PCODE:DataExtractor:ExtractData:161             , Decompiled      , varLeftKeyArray = cLeftDatas.Keys
+PCODE:DataExtractor:ExtractData:162             , Decompiled      , quicksort(varLeftKeyArray)
+PCODE:DataExtractor:ExtractData:163             , Declaration     , varRightKeyArray As Variant
+PCODE:DataExtractor:ExtractData:164             , Decompiled      , varRightKeyArray = cRightDatas.Keys
+PCODE:DataExtractor:ExtractData:165             , Decompiled      , quicksort((varRightKeyArray))
+PCODE:DataExtractor:ExtractData:167             , Declaration     , cNewLeftDatas
+PCODE:DataExtractor:ExtractData:168             , Declaration     , cNewRightDatas
+PCODE:DataExtractor:ExtractData:169             , Decompiled      , cNewLeftDatas = new Dictionary
+PCODE:DataExtractor:ExtractData:170             , Decompiled      , cNewRightDatas = new Dictionary
+PCODE:DataExtractor:ExtractData:172             , Declaration     , dPreKey As Variant
+PCODE:DataExtractor:ExtractData:173             , Declaration     , dKey As Variant
+PCODE:DataExtractor:ExtractData:174             , Declaration     , arrLeftData As Variant
+PCODE:DataExtractor:ExtractData:175             , Declaration     , arrRightData As Variant
+PCODE:DataExtractor:ExtractData:176             , Declaration     , iIndex As Integer
+PCODE:DataExtractor:ExtractData:177             , Decompiled      , dPreKey = 1.0
+PCODE:DataExtractor:ExtractData:178             , Declaration     , arrLeftDataStr As String dimensions=[0 To 3]
+PCODE:DataExtractor:ExtractData:179             , Declaration     , arrRightDataStr As String dimensions=[0 To 3]
+PCODE:DataExtractor:ExtractData:180             , Decompiled      , For iIndex = UBound(varLeftKeyArray) To 0 Step (-1)
+PCODE:DataExtractor:ExtractData:181             , Decompiled      , dKey = varLeftKeyArray(iIndex)
+PCODE:DataExtractor:ExtractData:182             , Decompiled      , If ((abs (dKey - dPreKey)) > 0.01) Then
+PCODE:DataExtractor:ExtractData:183             , Decompiled      , dLastLeftOff = leftOff
+PCODE:DataExtractor:ExtractData:184             , Decompiled      , dLastLeftElev = leftElev
+PCODE:DataExtractor:ExtractData:185             , Decompiled      , arrLeftData = cLeftDatas.item(dKey)
+PCODE:DataExtractor:ExtractData:186             , Decompiled      , arrLeftDataStr(nOffsetIndex) = FormatDistSettings(arrLeftData(nOffsetIndex))
+PCODE:DataExtractor:ExtractData:187             , Decompiled      , arrLeftDataStr(nElevIndex) = FormatElevSettings(arrLeftData(nElevIndex))
+PCODE:DataExtractor:ExtractData:188             , Decompiled      , arrLeftDataStr(nCodeIndex) = arrLeftData(nCodeIndex)
+PCODE:DataExtractor:ExtractData:189             , Decompiled      , arrLeftDataStr(nSlopeIndex) = arrLeftData(nSlopeIndex)
+PCODE:DataExtractor:ExtractData:190             , Decompiled      , cNewLeftDatas.Add(dKey, arrLeftDataStr)
+PCODE:DataExtractor:ExtractData:191             , Decompiled      , leftOff = arrLeftData(nOffsetIndex)
+PCODE:DataExtractor:ExtractData:192             , Decompiled      , leftElev = arrLeftData(nElevIndex)
+PCODE:DataExtractor:ExtractData:193             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:194             , Decompiled      , dPreKey = dKey
+PCODE:DataExtractor:ExtractData:195             , Decompiled      , Next
+PCODE:DataExtractor:ExtractData:196             , Decompiled      , dPreKey = (-1.0)
+PCODE:DataExtractor:ExtractData:197             , Decompiled      , For Each dKey In varRightKeyArray
+PCODE:DataExtractor:ExtractData:198             , Decompiled      , If ((abs (dKey - dPreKey)) > 0.01) Then
+PCODE:DataExtractor:ExtractData:199             , Decompiled      , dLastRightOff = rightOff
+PCODE:DataExtractor:ExtractData:200             , Decompiled      , dLastRightElev = rightElev
+PCODE:DataExtractor:ExtractData:201             , Decompiled      , arrRightData = cRightDatas.item(dKey)
+PCODE:DataExtractor:ExtractData:202             , Decompiled      , arrRightDataStr(nOffsetIndex) = FormatDistSettings(arrRightData(nOffsetIndex))
+PCODE:DataExtractor:ExtractData:203             , Decompiled      , arrRightDataStr(nElevIndex) = FormatElevSettings(arrRightData(nElevIndex))
+PCODE:DataExtractor:ExtractData:204             , Decompiled      , arrRightDataStr(nCodeIndex) = arrRightData(nCodeIndex)
+PCODE:DataExtractor:ExtractData:205             , Decompiled      , arrRightDataStr(nSlopeIndex) = arrRightData(nSlopeIndex)
+PCODE:DataExtractor:ExtractData:206             , Decompiled      , cNewRightDatas.Add(dKey, arrRightDataStr)
+PCODE:DataExtractor:ExtractData:207             , Decompiled      , rightOff = arrRightData(nOffsetIndex)
+PCODE:DataExtractor:ExtractData:208             , Decompiled      , rightElev = arrRightData(nElevIndex)
+PCODE:DataExtractor:ExtractData:209             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:210             , Decompiled      , dPreKey = dKey
+PCODE:DataExtractor:ExtractData:211             , Decompiled      , Next
+PCODE:DataExtractor:ExtractData:214             , Decompiled      , aDataBySta(nLeftEndIndex) = GetEndColumInfo(dLastLeftOff, dLastLeftElev, leftOff, leftElev)
+PCODE:DataExtractor:ExtractData:215             , Decompiled      , aDataBySta(nRightEndIndex) = GetEndColumInfo(dLastRightOff, dLastRightElev, rightOff, rightElev)
+PCODE:DataExtractor:ExtractData:216             , Decompiled      , Set aDataBySta(nLeftIndex) = cNewLeftDatas
+PCODE:DataExtractor:ExtractData:217             , Decompiled      , Set aDataBySta(nRightIndex) = cNewRightDatas
+PCODE:DataExtractor:ExtractData:219             , Decompiled      , If (false = g_oSlopeStakeData.Exists(curStation)) Then
+PCODE:DataExtractor:ExtractData:220             , Decompiled      , g_oSlopeStakeData.Add(curStation, aDataBySta)
+PCODE:DataExtractor:ExtractData:221             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:222             , Decompiled      , ErrHandler:
+PCODE:DataExtractor:ExtractData:223             , Decompiled      , If (Err.Number <> 0) Then
+PCODE:DataExtractor:ExtractData:224             , Decompiled      , Resume NextLoop
+PCODE:DataExtractor:ExtractData:225             , Decompiled      , End If
+PCODE:DataExtractor:ExtractData:226             , Decompiled      , NextLoop:
+PCODE:DataExtractor:ExtractData:227             , Decompiled      , Next
+PCODE:DataExtractor:ExtractData:230             , Decompiled      , ExtractData = true
+PCODE:DataExtractor:ExtractData:232             , Decompiled      , End Function
+PCODE:DataExtractor:GetSlopeData:235            , Decompiled      , Function GetSlopeData
+PCODE:DataExtractor:GetSlopeData:236            , Declaration     , deltaX As Double
+PCODE:DataExtractor:GetSlopeData:237            , Declaration     , deltaY As Double
+PCODE:DataExtractor:GetSlopeData:238            , Declaration     , slope As Double
+PCODE:DataExtractor:GetSlopeData:239            , Declaration     , percent2Slope = 0.1
+PCODE:DataExtractor:GetSlopeData:240            , Decompiled      , deltaX = (abs (curOff - lastOff))
+PCODE:DataExtractor:GetSlopeData:241            , Decompiled      , deltaY = (curElev - lastElev)
+PCODE:DataExtractor:GetSlopeData:243            , Decompiled      , If ((deltaX <> 0)) Then
+PCODE:DataExtractor:GetSlopeData:244            , Decompiled      , slope = (deltaY / deltaX)
+PCODE:DataExtractor:GetSlopeData:245            , Decompiled      , If (((abs slope) <= percent2Slope)) Then
+PCODE:DataExtractor:GetSlopeData:246            , Decompiled      , GetSlopeData = VBA.Format(slope, "percent")
+PCODE:DataExtractor:GetSlopeData:247            , Decompiled      , Else
+PCODE:DataExtractor:GetSlopeData:248            , Decompiled      , GetSlopeData = ("1:" & VBA.Format(slope, "0.00"))
+PCODE:DataExtractor:GetSlopeData:249            , Decompiled      , End If
+PCODE:DataExtractor:GetSlopeData:250            , Decompiled      , Else
+PCODE:DataExtractor:GetSlopeData:251            , Decompiled      , GetSlopeData = VBA.Format(0, "0.00")
+PCODE:DataExtractor:GetSlopeData:252            , Decompiled      , End If
+PCODE:DataExtractor:GetSlopeData:255            , Decompiled      , End Function
+PCODE:DataExtractor:GetEndColumInfo:257         , Decompiled      , Function GetEndColumInfo
+PCODE:DataExtractor:GetEndColumInfo:258         , Declaration     , tmpArr dimensions=[0 To 2]
+PCODE:DataExtractor:GetEndColumInfo:259         , Declaration     , deltaY As Double
+PCODE:DataExtractor:GetEndColumInfo:261         , Decompiled      , deltaY = (lastElev - last2Elev)
+PCODE:DataExtractor:GetEndColumInfo:262         , Decompiled      , If (deltaY < 0) Then
+PCODE:DataExtractor:GetEndColumInfo:263         , Decompiled      , tmpArr(0) = ("F" & VBA.Format((abs deltaY), "0.00"))
+PCODE:DataExtractor:GetEndColumInfo:264         , Decompiled      , Else
+PCODE:DataExtractor:GetEndColumInfo:265         , Decompiled      , tmpArr(0) = ("C" & VBA.Format(deltaY, "0.00"))
+PCODE:DataExtractor:GetEndColumInfo:266         , Decompiled      , End If
+PCODE:DataExtractor:GetEndColumInfo:267         , Decompiled      , tmpArr(1) = ("@" & VBA.Format((abs (lastOff - last2Off)), "0.00"))
+PCODE:DataExtractor:GetEndColumInfo:268         , Decompiled      , tmpArr(2) = GetSlopeData(last2Off, lastOff, last2Elev, lastElev)
+PCODE:DataExtractor:GetEndColumInfo:270         , Decompiled      , GetEndColumInfo = tmpArr
+PCODE:DataExtractor:GetEndColumInfo:271         , Decompiled      , End Function
+PCODE:DataExtractor:FormatCoordSettings:51       , PartialEvaluation , FormatDistance(dDis, oCoordSettings.Unit.Value, oCoordSettings.Precision.Value, oCoordSettings.Rounding.Value, oCoordSettings.Sign.Value)
+PCODE:DataExtractor:FormatDistSettings:57        , PartialEvaluation , FormatDistance(dDis, oDistSettings.Unit.Value, oDistSettings.Precision.Value, oDistSettings.Rounding.Value, oDistSettings.Sign.Value)
+PCODE:DataExtractor:FormatDirSettings:63         , PartialEvaluation , FormatDirection(dDirection, oDirSettings.Unit.Value, oDirSettings.Precision.Value, oDirSettings.Rounding.Value, oDirSettings.Format.Value, oDirSettings.Direction.Value, oDirSettings.Capitalization.Value, oDirSettings.Sign.Value, oDirSettings.MeasurementType.Value, oDirSettings.BearingQuadrant)
+PCODE:DataExtractor:FormatElevSettings:70        , PartialEvaluation , FormatDistance(dDis, oElevSettings.Unit.Value, oElevSettings.Precision.Value, oElevSettings.Rounding.Value, oElevSettings.Sign.Value)
+PCODE:DataExtractor:ExtractData:83               , PartialEvaluation , g_oSlopeStakeData.removeAll
+PCODE:DataExtractor:ExtractData:101              , PartialEvaluation , GetRawStation(oSampleLineGroups.Parent.GetStationStringWithEquations(curStation))
+PCODE:DataExtractor:ExtractData:101              , PartialEvaluation , oSampleLineGroups.Parent.GetStationStringWithEquations(curStation)
+PCODE:DataExtractor:ExtractData:111              , PartialEvaluation , oBaseline.profile.ElevationAt(curStation)
+PCODE:DataExtractor:ExtractData:113              , PartialEvaluation , oBaseline.AppliedAssembly(curStation).GetLinksByCode(sCodeName)
+PCODE:DataExtractor:ExtractData:113              , PartialEvaluation , oBaseline.AppliedAssembly(curStation)
+PCODE:DataExtractor:ExtractData:114              , FullEvaluation    , cLeftDatas[Dictionary] -> new Dictionary
+PCODE:DataExtractor:ExtractData:115              , FullEvaluation    , cRightDatas[Dictionary] -> new Dictionary
+PCODE:DataExtractor:ExtractData:128              , PartialEvaluation , vx(1)
+PCODE:DataExtractor:ExtractData:133              , PartialEvaluation , vx(2)
+PCODE:DataExtractor:ExtractData:139              , PartialEvaluation , cLeftDatas[Dictionary].Add(leftOff, oDataArr)
+PCODE:DataExtractor:ExtractData:145              , PartialEvaluation , vx(2)
+PCODE:DataExtractor:ExtractData:150              , PartialEvaluation , cRightDatas[Dictionary].Add(rightOff, oDataArr)
+PCODE:DataExtractor:ExtractData:162              , PartialEvaluation , quicksort(varLeftKeyArray)
+PCODE:DataExtractor:ExtractData:165              , PartialEvaluation , quicksort((varRightKeyArray))
+PCODE:DataExtractor:ExtractData:169              , FullEvaluation    , cNewLeftDatas[Dictionary] -> new Dictionary
+PCODE:DataExtractor:ExtractData:170              , FullEvaluation    , cNewRightDatas[Dictionary] -> new Dictionary
+PCODE:DataExtractor:ExtractData:181              , PartialEvaluation , varLeftKeyArray(iIndex)
+PCODE:DataExtractor:ExtractData:185              , PartialEvaluation , cLeftDatas[Dictionary].item(dKey)
+PCODE:DataExtractor:ExtractData:190              , PartialEvaluation , cNewLeftDatas[Dictionary].Add(dKey, arrLeftDataStr)
+PCODE:DataExtractor:ExtractData:191              , FullEvaluation    , nOffsetIndex -> 1
+PCODE:DataExtractor:ExtractData:191              , PartialEvaluation , arrLeftData(1)
+PCODE:DataExtractor:ExtractData:192              , FullEvaluation    , nElevIndex -> 2
+PCODE:DataExtractor:ExtractData:192              , PartialEvaluation , arrLeftData(2)
+PCODE:DataExtractor:ExtractData:201              , PartialEvaluation , cRightDatas[Dictionary].item(dKey)
+PCODE:DataExtractor:ExtractData:206              , PartialEvaluation , cNewRightDatas[Dictionary].Add(dKey, arrRightDataStr)
+PCODE:DataExtractor:ExtractData:207              , PartialEvaluation , arrRightData(1)
+PCODE:DataExtractor:ExtractData:208              , PartialEvaluation , arrRightData(2)
+PCODE:DataExtractor:ExtractData:216              , FullEvaluation    , aDataBySta(0)[Dictionary] -> cNewLeftDatas
+PCODE:DataExtractor:ExtractData:217              , FullEvaluation    , aDataBySta(1)[Dictionary] -> cNewRightDatas
+PCODE:DataExtractor:ExtractData:220              , PartialEvaluation , g_oSlopeStakeData.Add(curStation, aDataBySta)
+PCODE:DataExtractor:GetSlopeData:246             , PartialEvaluation , VBA.Format(slope, "percent")
+PCODE:DataExtractor:GetSlopeData:248             , PartialEvaluation , VBA.Format(slope, "0.00")
+PCODE:DataExtractor:GetSlopeData:251             , PartialEvaluation , VBA.Format(0, "0.00")
+PCODE:CSampleLineGroup                          , Decode          , compiled_size=2406, body_size=1206, lines=26, instructions=27
+PCODE:CSampleLineGroup:0                        , Decompiled      , comment "\'//"
+PCODE:CSampleLineGroup:1                        , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:CSampleLineGroup:2                        , Decompiled      , comment "\'//"
+PCODE:CSampleLineGroup:3                        , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:CSampleLineGroup:4                        , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:CSampleLineGroup:5                        , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:CSampleLineGroup:6                        , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:CSampleLineGroup:7                        , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:CSampleLineGroup:8                        , Decompiled      , comment "\'// documentation."
+PCODE:CSampleLineGroup:9                        , Decompiled      , comment "\'//"
+PCODE:CSampleLineGroup:10                       , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:CSampleLineGroup:11                       , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:CSampleLineGroup:12                       , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:CSampleLineGroup:13                       , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:CSampleLineGroup:14                       , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:CSampleLineGroup:15                       , Decompiled      , comment "\'//"
+PCODE:CSampleLineGroup:16                       , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:CSampleLineGroup:17                       , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:CSampleLineGroup:18                       , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:CSampleLineGroup:19                       , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:CSampleLineGroup:21                       , Declaration     , mObject As AeccSampleLineGroup
+PCODE:CSampleLineGroup:Class_Terminate:23       , Decompiled      , Sub Class_Terminate
+PCODE:CSampleLineGroup:Class_Terminate:24       , Decompiled      , mObject = nothing
+PCODE:CSampleLineGroup:Class_Terminate:25       , Decompiled      , End Sub
+PCODE:CCorridor                                 , Decode          , compiled_size=2643, body_size=1246, lines=31, instructions=34
+PCODE:CCorridor:0                               , Decompiled      , comment "\'//"
+PCODE:CCorridor:1                               , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:CCorridor:2                               , Decompiled      , comment "\'//"
+PCODE:CCorridor:3                               , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:CCorridor:4                               , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:CCorridor:5                               , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:CCorridor:6                               , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:CCorridor:7                               , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:CCorridor:8                               , Decompiled      , comment "\'// documentation."
+PCODE:CCorridor:9                               , Decompiled      , comment "\'//"
+PCODE:CCorridor:10                              , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:CCorridor:11                              , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:CCorridor:12                              , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:CCorridor:13                              , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:CCorridor:14                              , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:CCorridor:15                              , Decompiled      , comment "\'//"
+PCODE:CCorridor:16                              , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:CCorridor:17                              , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:CCorridor:18                              , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:CCorridor:19                              , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:CCorridor:21                              , Declaration     , mObject As AeccCorridor
+PCODE:CCorridor:22                              , Declaration     , mBaselines As Dictionary
+PCODE:CCorridor:Class_Initialize:24             , Decompiled      , Sub Class_Initialize
+PCODE:CCorridor:Class_Initialize:25             , Decompiled      , mBaselines = new Dictionary
+PCODE:CCorridor:Class_Initialize:26             , Decompiled      , End Sub
+PCODE:CCorridor:Class_Terminate:28              , Decompiled      , Sub Class_Terminate
+PCODE:CCorridor:Class_Terminate:29              , Decompiled      , mObject = nothing
+PCODE:CCorridor:Class_Terminate:30              , Decompiled      , End Sub
+PCODE:CCorridor:Class_Initialize:25              , FullEvaluation    , mBaselines[Dictionary] -> new Dictionary
+PCODE:ReportForm_CorridorSlopeStake             , Decode          , compiled_size=24574, body_size=9990, lines=670, instructions=1608
+PCODE:ReportForm_CorridorSlopeStake:0           , Decompiled      , comment "\'//"
+PCODE:ReportForm_CorridorSlopeStake:1           , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:ReportForm_CorridorSlopeStake:2           , Decompiled      , comment "\'//"
+PCODE:ReportForm_CorridorSlopeStake:3           , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:ReportForm_CorridorSlopeStake:4           , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:ReportForm_CorridorSlopeStake:5           , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:ReportForm_CorridorSlopeStake:6           , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:ReportForm_CorridorSlopeStake:7           , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:ReportForm_CorridorSlopeStake:8           , Decompiled      , comment "\'// documentation."
+PCODE:ReportForm_CorridorSlopeStake:9           , Decompiled      , comment "\'//"
+PCODE:ReportForm_CorridorSlopeStake:10          , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:ReportForm_CorridorSlopeStake:11          , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:ReportForm_CorridorSlopeStake:12          , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:ReportForm_CorridorSlopeStake:13          , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:ReportForm_CorridorSlopeStake:14          , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:ReportForm_CorridorSlopeStake:15          , Decompiled      , comment "\'//"
+PCODE:ReportForm_CorridorSlopeStake:16          , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:ReportForm_CorridorSlopeStake:17          , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:ReportForm_CorridorSlopeStake:18          , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:ReportForm_CorridorSlopeStake:19          , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:ReportForm_CorridorSlopeStake:20          , Decompiled      , comment ""
+PCODE:ReportForm_CorridorSlopeStake:21          , Decompiled      , comment ""
+PCODE:ReportForm_CorridorSlopeStake:22          , Decompiled      , comment ""
+PCODE:ReportForm_CorridorSlopeStake:24          , Decompiled      , comment ""
+PCODE:ReportForm_CorridorSlopeStake:25          , Decompiled      , Type ItemStationInfo
+PCODE:ReportForm_CorridorSlopeStake:26          , Declaration     , index As Long
+PCODE:ReportForm_CorridorSlopeStake:27          , Declaration     , oSampleLineGroup As AeccSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:27          , Decompiled      , comment ""
+PCODE:ReportForm_CorridorSlopeStake:28          , Declaration     , startStation As Double
+PCODE:ReportForm_CorridorSlopeStake:29          , Declaration     , endStation As Double
+PCODE:ReportForm_CorridorSlopeStake:30          , Declaration     , curStartStation As Double
+PCODE:ReportForm_CorridorSlopeStake:31          , Declaration     , curEndStation As Double
+PCODE:ReportForm_CorridorSlopeStake:32          , Decompiled      , EndType
+PCODE:ReportForm_CorridorSlopeStake:34          , Declaration     , g_StationInfo As ItemStationInfo
+PCODE:ReportForm_CorridorSlopeStake:36          , Declaration     , g_sFileName As String
+PCODE:ReportForm_CorridorSlopeStake:37          , Declaration     , g_reportFileName As String
+PCODE:ReportForm_CorridorSlopeStake:39          , Declaration     , g_Corridors New As Dictionary
+PCODE:ReportForm_CorridorSlopeStake:41          , Declaration     , nNameIndex = 0
+PCODE:ReportForm_CorridorSlopeStake:42          , Declaration     , nAlignmentIndex = 1
+PCODE:ReportForm_CorridorSlopeStake:43          , Declaration     , nSampleLineGroup = 2
+PCODE:ReportForm_CorridorSlopeStake:44          , Declaration     , nLinkCodes = 3
+PCODE:ReportForm_CorridorSlopeStake:45          , Declaration     , nStationStartIndex = 4
+PCODE:ReportForm_CorridorSlopeStake:46          , Declaration     , nStationEndIndex = 5
+PCODE:ReportForm_CorridorSlopeStake:47          , Declaration     , nLastIndex = nStationEndIndex
+PCODE:ReportForm_CorridorSlopeStake:49          , Declaration     , sCaptionArr As String
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:52, Decompiled      , Sub DeleteButton_Click
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:53, Declaration     , i As Long
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:54, Declaration     , item As ListItem
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:55, Declaration     , colItems As ListItems
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:56, Declaration     , oCorridorInfo As CCorridor
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:57, Declaration     , oBaselineInfo As CBaseline
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:58, Declaration     , oSampleLineGroupInfo As CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:59, Declaration     , oLinkCodeInfo As CLinkCodes
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:61, Decompiled      , colItems = ListView.ListItems
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:62, Decompiled      , For i = 1 To colItems.count Step 1
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:63, Decompiled      , item = colItems.item(i)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:64, Decompiled      , If (item.Selected = true) Then
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:65, Decompiled      , oCorridorInfo = g_Corridors.item(item.Text)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:66, Decompiled      , oBaselineInfo = oCorridorInfo.mBaselines.item(item.SubItems(nAlignmentIndex))
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:67, Decompiled      , oSampleLineGroupInfo = oBaselineInfo.mSampleLineGroups.item(item.SubItems(nSampleLineGroup))
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:68, Decompiled      , oLinkCodeInfo = oBaselineInfo.mLinkCodesGroups.item(item.SubItems(nLinkCodes))
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:69, Decompiled      , oLinkCodeInfo.mAdded = false
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:70, Decompiled      , If (item.index = g_StationInfo.index) Then
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:71, Decompiled      , StartStaEdit.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:72, Decompiled      , StartStaEdit.Value = ""
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:73, Decompiled      , EndStaEdit.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:74, Decompiled      , EndStaEdit.Value = ""
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:75, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:76, Decompiled      , colItems.Remove(i)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:77, Decompiled      , i = (i - 1)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:78, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:79, Decompiled      , If (i = colItems.count) Then
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:80, Decompiled      , Exit For
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:81, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:82, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:85, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:86, Decompiled      , Sub AddButton_Click
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:87, Decompiled      , If ((Combo_LineGroup.ListCount = 0) or (Combo_Link.ListCount = 0)) Then
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:88, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:89, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:91, Declaration     , oSampleLineGroupInfo As CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:92, Declaration     , oSampleLineGroup As AeccSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:93, Decompiled      , oSampleLineGroupInfo = FindSampleLineGroupInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_LineGroup.SelText)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:94, Decompiled      , oSampleLineGroup = oSampleLineGroupInfo.mObject
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:96, Declaration     , oLinkCodesInfo As CLinkCodes
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:97, Declaration     , sCodeName As String
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:98, Decompiled      , oLinkCodesInfo = FindLinkCodesInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_Link.SelText)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:99, Decompiled      , sCodeName = oLinkCodesInfo.mCodeName
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:101, Decompiled      , If (oLinkCodesInfo.mAdded = false) Then
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:102, Declaration     , item As ListItem
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:103, Declaration     , dStartStation As Double
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:103, Declaration     , dEndStation As Double
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:104, Decompiled      , StartStationOfSampleLineGroup(oSampleLineGroup, dStartStation, dEndStation)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:106, Decompiled      , item = ListView.ListItems.Add(<omitted>, <omitted>, Combo_Corridor.SelText)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:107, Decompiled      , item.SubItems(nAlignmentIndex) = Combo_Align.SelText
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:108, Decompiled      , item.SubItems(nSampleLineGroup) = Combo_LineGroup.SelText
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:109, Decompiled      , item.SubItems(nLinkCodes) = Combo_Link.SelText
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:110, Decompiled      , item.SubItems(nStationStartIndex) = oSampleLineGroup.Parent.GetStationStringWithEquations(dStartStation)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:111, Decompiled      , item.SubItems(nStationEndIndex) = oSampleLineGroup.Parent.GetStationStringWithEquations(dEndStation)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:112, Decompiled      , oLinkCodesInfo.mAdded = true
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:113, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:114, Decompiled      , MsgBox("The component has already been to be reported.")
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:115, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:117, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:119, Decompiled      , Sub Combo_LineGroup_Change
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:120, Declaration     , oSampleLineGroupInfo As CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:121, Decompiled      , If (Combo_LineGroup.ListCount = 0) Then
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:122, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:123, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:124, Decompiled      , oSampleLineGroupInfo = FindSampleLineGroupInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_LineGroup.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:125, Decompiled      , If (oSampleLineGroupInfo.mObject.SampleLines.count = 0) Then
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:126, Decompiled      , AddButton.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:127, Decompiled      , MsgBox("The Selected Sample Line Group has no Sample line.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:128, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:129, Decompiled      , AddButton.Enabled = true
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:130, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:133, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:135, Decompiled      , Sub Combo_Align_Change
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:136, Declaration     , oCorridorInfo As CCorridor
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:137, Declaration     , oBaselineInfo As CBaseline
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:138, Declaration     , sSampleLineGroupName
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:139, Declaration     , sLinkCodeName
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:142, Decompiled      , If (Combo_Align.ListCount = 0) Then
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:143, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:144, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:146, Decompiled      , oCorridorInfo = g_Corridors.item(Combo_Corridor.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:147, Decompiled      , oBaselineInfo = oCorridorInfo.mBaselines.item(Combo_Align.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:149, Decompiled      , Combo_LineGroup.Clear
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:150, Decompiled      , For Each sSampleLineGroupName In oBaselineInfo.mSampleLineGroups.Keys
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:151, Decompiled      , Combo_LineGroup.AddItem(sSampleLineGroupName)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:152, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:154, Decompiled      , Combo_Link.Clear
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:155, Decompiled      , For Each sLinkCodeName In oBaselineInfo.mLinkCodesGroups.Keys
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:156, Decompiled      , Combo_Link.AddItem(sLinkCodeName)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:157, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:159, Decompiled      , If (Combo_LineGroup.ListCount > 0) Then
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:160, Decompiled      , Combo_LineGroup.ListIndex = 0
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:161, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:162, Decompiled      , AddButton.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:163, Decompiled      , MsgBox("No Sample Line Group available in select alignment.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:164, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:166, Decompiled      , If (Combo_Link.ListCount > 0) Then
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:167, Decompiled      , Combo_Link.ListIndex = 0
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:168, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:169, Decompiled      , AddButton.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:170, Decompiled      , MsgBox("No Link available in select alignment.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:171, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:172, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:174, Decompiled      , Sub Combo_Corridor_Change
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:175, Declaration     , oCorridorInfo As CCorridor
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:176, Declaration     , sAlignmentName
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:178, Decompiled      , If (Combo_Corridor.ListCount = 0) Then
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:179, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:180, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:182, Decompiled      , oCorridorInfo = g_Corridors.item(Combo_Corridor.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:183, Decompiled      , Combo_Align.Clear
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:184, Decompiled      , For Each sAlignmentName In oCorridorInfo.mBaselines.Keys
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:185, Decompiled      , Combo_Align.AddItem(sAlignmentName)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:186, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:188, Decompiled      , If (Combo_Align.ListCount > 0) Then
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:189, Decompiled      , Combo_Align.ListIndex = 0
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:190, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:191, Decompiled      , AddButton.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:192, Decompiled      , MsgBox("No Alignment available.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:193, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:194, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:HelpButton_Click:198, Decompiled      , Sub HelpButton_Click
+PCODE:ReportForm_CorridorSlopeStake:HelpButton_Click:199, Decompiled      , ReportsHH_hWnd = ReportsHtmlHelp(0, getReportsHelpFile, HH_HELP_CONTEXT, IDH_AECC_REPORTS_CREATE_SLOPE_GRADE_REPORT)
+PCODE:ReportForm_CorridorSlopeStake:HelpButton_Click:200, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:202, Decompiled      , Sub SelectButton_Click
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:203, Decompiled      , On Error GoTo Cancel
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:204, Declaration     , oEntity As Object
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:205, Declaration     , pt As Double dimensions=[2]
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:206, Decompiled      , Me.Hide
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:207, Decompiled      , ThisDrawing.Utility.GetEntity(oEntity, pt, "Select a Corridor.")
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:208, Decompiled      , Do While TypeOf oEntity Is AeccSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:209, Decompiled      , ThisDrawing.Utility.GetEntity(oEntity, pt, "Please select a Corridor.")
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:210, Decompiled      , Loop
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:211, Decompiled      , Combo_Corridor.Text = oEntity.Name
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:212, Decompiled      , Cancel:
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:213, Decompiled      , Me.Show
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:214, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:216         , Decompiled      , comment " Initialize the main dialog"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:217, Decompiled      , Sub UserForm_Initialize
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:218, Declaration     , tempPath As String
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:219, Declaration     , oCorridors As AeccCorridors
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:220, Declaration     , oCorridor As AeccCorridor
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:221, Declaration     , oCorridorInfo As CCorridor
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:222, Decompiled      , g_sFileName = g_oCivilRoadwayApp.Path
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:224, Decompiled      , tempPath = Environ("temp")
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:225, Decompiled      , g_reportFileName = (tempPath & "\\civilreport.html")
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:228, Decompiled      , ReportFileNameEdit.Text = g_reportFileName
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:230, Decompiled      , comment "initial Select report Components"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:232, Decompiled      , g_Corridors.removeAll
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:233, Decompiled      , On Error GoTo NoCorridor
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:234, Decompiled      , oCorridors = g_oRoadwayDocument.Corridors
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:235, Decompiled      , On Error GoTo 0
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:236, Decompiled      , For Each oCorridor In oCorridors
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:237, Decompiled      , If (g_Corridors.Exists(oCorridor.Name) = false) Then
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:238, Decompiled      , oCorridorInfo = new CCorridor
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:239, Decompiled      , BuildCorridorInfo(oCorridor, oCorridorInfo)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:240, Decompiled      , g_Corridors.Add(oCorridor.Name, oCorridorInfo)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:241, Decompiled      , Combo_Corridor.AddItem(oCorridor.Name)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:242, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:243, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:244, Decompiled      , If (g_Corridors.count > 0) Then
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:245, Decompiled      , Combo_Corridor.ListIndex = 0
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:246, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:247, Decompiled      , AddButton.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:248, Decompiled      , GoTo NoCorridor
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:249, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:252, Decompiled      , comment " progress bar settings"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:253, Decompiled      , ProgressBar.Min = 0
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:254, Decompiled      , ProgressBar.Max = 100
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:255, Decompiled      , ProgressBar.Visible = false
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:256, Decompiled      , progressBarLabel.Visible = false
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:259, Decompiled      , comment " Get Captions"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:260, Decompiled      , GetCaptions()
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:262, Decompiled      , comment " list view grid setup"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:263, Decompiled      , comment " setup columns"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:265, Decompiled      , ListView.ColumnHeaders.Add(<omitted>, 1, sCaptionArr(nNameIndex, <omitted>), 100, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:266, Decompiled      , ListView.ColumnHeaders.Add(<omitted>, 2, sCaptionArr(nAlignmentIndex, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:267, Decompiled      , ListView.ColumnHeaders.Add(<omitted>, 3, sCaptionArr(nSampleLineGroup, <omitted>), 100, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:268, Decompiled      , ListView.ColumnHeaders.Add(<omitted>, 4, sCaptionArr(nLinkCodes, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:269, Decompiled      , ListView.ColumnHeaders.Add(<omitted>, 5, sCaptionArr(nStationStartIndex, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:270, Decompiled      , ListView.ColumnHeaders.Add(<omitted>, 6, sCaptionArr(nStationEndIndex, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:272, Decompiled      , StartStaEdit.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:273, Decompiled      , EndStaEdit.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:274, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:275, Decompiled      , NoCorridor:
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:276, Decompiled      , MsgBox((("No corridors in " & ThisDrawing.Name) & " exist."))
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:277, Decompiled      , End
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:278, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:281         , Decompiled      , comment " Do the real work of gnerating the report here"
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:282, Decompiled      , Sub ExecuteButton_Click
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:283, Declaration     , t
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:283, Declaration     , pbarInc
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:283, Declaration     , cCount As Integer
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:284, Declaration     , stat As Boolean
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:285, Declaration     , curListItem As ListItem
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:286, Declaration     , exeStr As String
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:287, Declaration     , inStartStation As Double
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:288, Declaration     , inEndStation As Double
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:289, Declaration     , oCorridorInfo As CCorridor
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:290, Declaration     , oBaselineInfo As CBaseline
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:291, Declaration     , oSampleLineGroupInfo As CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:292, Declaration     , oLinkCodesInfo As CLinkCodes
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:294, Decompiled      , If (ListView.ListItems.count = 0) Then
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:295, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:296, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:298, Decompiled      , For t = 1 To ListView.ListItems.count
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:299, Decompiled      , If (ListView.ListItems(t).Checked = true) Then
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:300, Decompiled      , cCount = (cCount + 1)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:301, Decompiled      , pbarInc = (80 / cCount)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:302, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:303, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:305, Decompiled      , ProgressBar.Value = 0
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:307, Decompiled      , progressBarLabel.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:308, Decompiled      , progressBarLabel.Enabled = true
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:310, Decompiled      , progressBarLabel.Visible = true
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:311, Decompiled      , ProgressBar.Visible = true
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:313, Decompiled      , WriteReportHeader(g_reportFileName)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:315, Decompiled      , comment "update progress bar"
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:316, Decompiled      , ProgressBar.Value = 10
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:318, Decompiled      , For t = 1 To ListView.ListItems.count
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:319, Decompiled      , curListItem = ListView.ListItems(t)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:320, Decompiled      , inStartStation = GetRawStation(curListItem.SubItems(nStationStartIndex))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:321, Decompiled      , inEndStation = GetRawStation(curListItem.SubItems(nStationEndIndex))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:322, Decompiled      , oCorridorInfo = g_Corridors.item(curListItem.Text)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:323, Decompiled      , oBaselineInfo = oCorridorInfo.mBaselines.item(curListItem.SubItems(nAlignmentIndex))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:324, Decompiled      , oSampleLineGroupInfo = oBaselineInfo.mSampleLineGroups.item(curListItem.SubItems(nSampleLineGroup))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:325, Decompiled      , oLinkCodesInfo = oBaselineInfo.mLinkCodesGroups.item(curListItem.SubItems(nLinkCodes))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:326, Decompiled      , stat = AppendReport(oCorridorInfo.mObject, oBaselineInfo.mObject, oSampleLineGroupInfo.mObject, inStartStation, inEndStation, g_reportFileName, oLinkCodesInfo.mCodeName)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:327, Decompiled      , ProgressBar.Value = (ProgressBar.Value + pbarInc)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:329, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:331, Decompiled      , comment "update progress bar"
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:332, Decompiled      , ProgressBar.Value = 100
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:334, Decompiled      , ProgressBar.Visible = false
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:335, Decompiled      , progressBarLabel.Visible = false
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:338, Decompiled      , WriteReportFooter(g_reportFileName)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:340, Decompiled      , OpenFileByDefaultBrowser(g_reportFileName)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:342, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:CancelButton_Click:344, Decompiled      , Sub CancelButton_Click
+PCODE:ReportForm_CorridorSlopeStake:CancelButton_Click:346, Decompiled      , Unload(Me)
+PCODE:ReportForm_CorridorSlopeStake:CancelButton_Click:348, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:350, Decompiled      , Sub UserForm_Terminate
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:352, Decompiled      , comment " clean up created objects"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:353, Decompiled      , g_oCivilApp = nothing
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:354, Decompiled      , g_oAeccDb = nothing
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:355, Decompiled      , g_oCivilRoadwayApp = nothing
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:356, Decompiled      , g_oRoadwayDocument = nothing
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:357, Decompiled      , g_Corridors = nothing
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:358, Decompiled      , g_oSlopeStakeData = nothing
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Terminate:360, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:362, Decompiled      , Sub ListView_ItemClick
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:363, Decompiled      , If (MultiItemsSelected = true) Then
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:364, Decompiled      , StartStaEdit.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:365, Decompiled      , EndStaEdit.Enabled = false
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:366, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:367, Declaration     , oSampleLineGroupInfo As CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:368, Declaration     , dStartStation As Double
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:368, Declaration     , dEndStation As Double
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:369, Decompiled      , oSampleLineGroupInfo = FindSampleLineGroupInfo(item.Text, item.SubItems(nAlignmentIndex), item.SubItems(nSampleLineGroup))
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:370, Decompiled      , StartStationOfSampleLineGroup(oSampleLineGroupInfo.mObject, dStartStation, dEndStation)
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:371, Decompiled      , Set g_StationInfo.oSampleLineGroup = oSampleLineGroupInfo.mObject
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:372, Decompiled      , g_StationInfo.index = item.index
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:373, Decompiled      , g_StationInfo.startStation = GetRawStation(oSampleLineGroupInfo.mObject.Parent.GetStationStringWithEquations(dStartStation))
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:374, Decompiled      , g_StationInfo.endStation = GetRawStation(oSampleLineGroupInfo.mObject.Parent.GetStationStringWithEquations(dEndStation))
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:375, Decompiled      , g_StationInfo.curStartStation = GetRawStation(item.SubItems(nStationStartIndex))
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:376, Decompiled      , g_StationInfo.curEndStation = GetRawStation(item.SubItems(nStationEndIndex))
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:377, Decompiled      , StartStaEdit.Enabled = true
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:378, Decompiled      , EndStaEdit.Enabled = true
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:379, Decompiled      , StartStaEdit.Value = item.SubItems(nStationStartIndex)
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:380, Decompiled      , EndStaEdit.Value = item.SubItems(nStationEndIndex)
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:381, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:382, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Change:384, Decompiled      , Sub EndStaEdit_Change
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Change:385, Declaration     , curListItem As ListItem
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Change:386, Decompiled      , curListItem = ListView.SelectedItem
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Change:387, Decompiled      , If (not (curListItem is nothing)) Then
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Change:388, Decompiled      , curListItem.SubItems(nStationEndIndex) = EndStaEdit.Value
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Change:389, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Change:390, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:392, Decompiled      , Sub EndStaEdit_Exit
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:393, Decompiled      , On Error Resume Next
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:394, Declaration     , oAlignment As AeccAlignment
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:395, Declaration     , rawStation As Double
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:396, Declaration     , curListItem As ListItem
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:398, Decompiled      , curListItem = ListView.SelectedItem
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:399, Decompiled      , If (curListItem is nothing) Then
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:400, Decompiled      , StartStaEdit.Value = ""
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:401, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:402, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:403, Decompiled      , oAlignment = g_StationInfo.oSampleLineGroup.Parent
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:404, Decompiled      , comment "verify the station is in right format"
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:405, Decompiled      , rawStation = CDbl(EndStaEdit.Value)
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:406, Decompiled      , If Err Then
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:407, Decompiled      , Err.Clear
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:408, Decompiled      , rawStation = GetRawStation(EndStaEdit.Value)
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:409, Decompiled      , If Err Then
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:410, Decompiled      , MsgBox("Please input right format for station.")
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:411, Decompiled      , rawStation = g_StationInfo.curEndStation
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:412, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:413, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:415, Decompiled      , comment "verify the startStation >= default value"
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:416, Decompiled      , If ((rawStation > g_StationInfo.endStation) or (rawStation < g_StationInfo.curStartStation)) Then
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:417, Decompiled      , MsgBox("The EndStation Value is out of range")
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:418, Decompiled      , rawStation = g_StationInfo.endStation
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:419, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:420, Decompiled      , g_StationInfo.curEndStation = rawStation
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:421, Decompiled      , EndStaEdit.Value = oAlignment.GetStationStringWithEquations(rawStation)
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:422, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_KeyPress:424, Decompiled      , Sub EndStaEdit_KeyPress
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_KeyPress:425, Decompiled      , If (((((KeyAscii <> 8) and (((KeyAscii < 48) or (KeyAscii > 57)))) and (KeyAscii <> 46)) and (KeyAscii <> Asc("+"))) and (KeyAscii <> Asc("-"))) Then
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_KeyPress:426, Decompiled      , Beep()
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_KeyPress:427, Decompiled      , KeyAscii = 0
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_KeyPress:428, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_KeyPress:429, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Change:431, Decompiled      , Sub StartStaEdit_Change
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Change:432, Declaration     , curListItem As ListItem
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Change:433, Decompiled      , curListItem = ListView.SelectedItem
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Change:434, Decompiled      , If (not (curListItem is nothing)) Then
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Change:435, Decompiled      , curListItem.SubItems(nStationStartIndex) = StartStaEdit.Value
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Change:436, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Change:437, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:439, Decompiled      , Sub StartStaEdit_Exit
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:440, Decompiled      , On Error Resume Next
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:441, Declaration     , oAlignment As AeccAlignment
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:442, Declaration     , rawStation As Double
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:443, Declaration     , curListItem As ListItem
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:445, Decompiled      , curListItem = ListView.SelectedItem
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:446, Decompiled      , If (curListItem is nothing) Then
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:447, Decompiled      , StartStaEdit.Value = ""
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:448, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:449, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:451, Decompiled      , oAlignment = g_StationInfo.oSampleLineGroup.Parent
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:452, Decompiled      , comment "verify the station is in right format"
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:453, Decompiled      , rawStation = CDbl(StartStaEdit.Value)
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:454, Decompiled      , If Err Then
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:455, Decompiled      , Err.Clear
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:456, Decompiled      , rawStation = GetRawStation(StartStaEdit.Value)
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:457, Decompiled      , If Err Then
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:458, Decompiled      , MsgBox("Please input right format for station.")
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:459, Decompiled      , rawStation = g_StationInfo.curStartStation
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:460, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:461, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:463, Decompiled      , comment "verify the startStation >= default value"
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:464, Decompiled      , If ((rawStation > g_StationInfo.curEndStation) or (rawStation < g_StationInfo.startStation)) Then
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:465, Decompiled      , MsgBox("The StartStation Value is out of range")
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:466, Decompiled      , rawStation = g_StationInfo.startStation
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:467, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:468, Decompiled      , g_StationInfo.curStartStation = rawStation
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:469, Decompiled      , StartStaEdit.Value = oAlignment.GetStationStringWithEquations(rawStation)
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:470, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_KeyPress:474, Decompiled      , Sub StartStaEdit_KeyPress
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_KeyPress:475, Decompiled      , If (((((KeyAscii <> 8) and (((KeyAscii < 48) or (KeyAscii > 57)))) and (KeyAscii <> 46)) and (KeyAscii <> Asc("+"))) and (KeyAscii <> Asc("-"))) Then
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_KeyPress:476, Decompiled      , Beep()
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_KeyPress:477, Decompiled      , KeyAscii = 0
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_KeyPress:478, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_KeyPress:479, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:481, Decompiled      , Sub Frame3_Exit
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:482, Decompiled      , If (Frame3.ActiveControl = StartStaEdit) Then
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:483, Decompiled      , StartStaEdit_Exit(Cancel)
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:484, Decompiled      , ElseIf (Frame3.ActiveControl = EndStaEdit) Then
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:485, Decompiled      , EndStaEdit_Exit(Cancel)
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:486, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:487, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:490, Decompiled      , Sub FileSelectionButton_Click
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:492, Declaration     , fileDialog New As CFileDialog
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:494, Decompiled      , With fileDialog
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:496, Decompiled      , DefaultExt = "html"
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:498, Decompiled      , DialogTitle = "Select a HTML File"
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:500, Decompiled      , Filter = "HTML Files|*.HTML"
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:502, Decompiled      , FilterIndex = 1
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:504, Decompiled      , MaxFileSize = 255
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:506, Decompiled      , FileName = g_reportFileName
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:508, Decompiled      , If Show(true) Then
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:510, Decompiled      , g_reportFileName = fileDialog.FileName
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:511, Decompiled      , ReportFileNameEdit.Text = g_reportFileName
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:513, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:515, Decompiled      , Exit Sub
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:517, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:519, Decompiled      , End With
+PCODE:ReportForm_CorridorSlopeStake:FileSelectionButton_Click:521, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:526, Decompiled      , Sub GetCaptions
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:527, Decompiled      , ReDim sCaptionArr(nLastIndex)
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:529, Decompiled      , sCaptionArr(nNameIndex) = "Name"
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:530, Decompiled      , sCaptionArr(nAlignmentIndex) = "Alignment"
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:531, Decompiled      , sCaptionArr(nSampleLineGroup) = "Sample Line Group"
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:532, Decompiled      , sCaptionArr(nLinkCodes) = "Link"
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:533, Decompiled      , sCaptionArr(nStationStartIndex) = "Station Start"
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:534, Decompiled      , sCaptionArr(nStationEndIndex) = "Station End"
+PCODE:ReportForm_CorridorSlopeStake:GetCaptions:535, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:539         , Decompiled      , comment "Get the start Station and end Station of the Sample Line Group. Assume that the lines in group are sorted."
+PCODE:ReportForm_CorridorSlopeStake:540         , Decompiled      , comment " if there is no sampleline in group, the function return false and the startstation and endstation is invalid."
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:541, Decompiled      , Function StartStationOfSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:542, Declaration     , oSampleLine As AeccSampleLine
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:543, Decompiled      , If (oSampleLineGroup.SampleLines.count < 0) Then
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:544, Decompiled      , StartStationOfSampleLineGroup = false
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:545, Decompiled      , Else
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:546, Decompiled      , dStartStation = oSampleLineGroup.SampleLines(0).Station
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:547, Decompiled      , dEndStation = dStartStation
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:548, Decompiled      , StartStationOfSampleLineGroup = true
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:549, Decompiled      , For Each oSampleLine In oSampleLineGroup.SampleLines
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:550, Decompiled      , If (oSampleLine.Station > dEndStation) Then
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:551, Decompiled      , dEndStation = oSampleLine.Station
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:552, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:553, Decompiled      , If (oSampleLine.Station < dStartStation) Then
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:554, Decompiled      , dStartStation = oSampleLine.Station
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:555, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:556, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:557, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:559, Decompiled      , End Function
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:561, Decompiled      , Sub BuildCorridorInfo
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:562, Declaration     , dicBaselines As Dictionary
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:563, Declaration     , oBaselineInfo As CBaseline
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:565, Declaration     , oBaseline As AeccBaseline
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:568, Decompiled      , dicBaselines = oCorridorInfo.mBaselines
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:569, Decompiled      , Set oCorridorInfo.mObject = oCorridor
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:570, Decompiled      , dicBaselines.removeAll
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:572, Decompiled      , For Each oBaseline In oCorridor.Baselines
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:573, Decompiled      , If (dicBaselines.Exists(oBaseline.Alignment.Name) = false) Then
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:574, Decompiled      , oBaselineInfo = new CBaseline
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:575, Decompiled      , BuildBaselineInfo(oCorridor, oBaseline, oBaselineInfo)
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:576, Decompiled      , dicBaselines.Add(oBaseline.Alignment.Name, oBaselineInfo)
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:577, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:578, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:579, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:580, Decompiled      , Sub BuildBaselineInfo
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:581, Declaration     , dicSampleLineGroups As Dictionary
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:582, Declaration     , oSampleLineGroupInfo As CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:584, Declaration     , oSampleLineGroup As AeccSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:585, Declaration     , oBaselineRegion As AeccBaselineRegion
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:587, Decompiled      , dicSampleLineGroups = oBaselineInfo.mSampleLineGroups
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:588, Decompiled      , Set oBaselineInfo.mObject = oBaseline
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:589, Decompiled      , dicSampleLineGroups.removeAll
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:591, Declaration     , dicLinkCodesGroups As Dictionary
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:592, Declaration     , oLinkCodesInfo As CLinkCodes
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:593, Decompiled      , dicLinkCodesGroups = oBaselineInfo.mLinkCodesGroups
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:594, Decompiled      , Set oBaselineInfo.mObject = oBaseline
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:595, Decompiled      , dicLinkCodesGroups.removeAll
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:597, Decompiled      , If ((oBaseline.Alignment.SampleLineGroups.count > 0) and (oBaseline.BaselineRegions.count > 0)) Then
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:598, Decompiled      , For Each oSampleLineGroup In oBaseline.Alignment.SampleLineGroups
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:599, Decompiled      , If (dicSampleLineGroups.Exists(oSampleLineGroup.Name) = false) Then
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:600, Decompiled      , oSampleLineGroupInfo = new CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:601, Decompiled      , Set oSampleLineGroupInfo.mObject = oSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:602, Decompiled      , dicSampleLineGroups.Add(oSampleLineGroup.Name, oSampleLineGroupInfo)
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:603, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:604, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:606, Declaration     , oSubAssembly As AeccSubassembly
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:607, Decompiled      , For Each oSubAssembly In g_oRoadwayDocument.Subassemblies
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:608, Declaration     , oRoadwayLinks As AeccRoadwayLinks
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:609, Decompiled      , oRoadwayLinks = oSubAssembly.Links
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:610, Declaration     , oRoadwayLink As AeccRoadwayLink
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:611, Decompiled      , For Each oRoadwayLink In oRoadwayLinks
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:612, Declaration     , iIndex As Integer
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:613, Decompiled      , For iIndex = 0 To (oRoadwayLink.RoadwayCodes.count - 1)
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:614, Declaration     , sCodeName As String
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:615, Decompiled      , sCodeName = oRoadwayLink.RoadwayCodes.item(iIndex)
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:616, Decompiled      , If (dicLinkCodesGroups.Exists(sCodeName) = false) Then
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:617, Decompiled      , oLinkCodesInfo = new CLinkCodes
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:618, Decompiled      , oLinkCodesInfo.mCodeName = sCodeName
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:619, Decompiled      , dicLinkCodesGroups.Add(sCodeName, oLinkCodesInfo)
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:620, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:621, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:622, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:623, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:625, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:626, Decompiled      , End Sub
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:628, Decompiled      , Function FindSampleLineGroupInfo
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:629, Decompiled      , On Error GoTo ErrHandle
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:630, Declaration     , oCorridorInfo As CCorridor
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:631, Declaration     , oBaselineInfo As CBaseline
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:633, Decompiled      , oCorridorInfo = g_Corridors.item(sCorridor)
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:634, Decompiled      , oBaselineInfo = oCorridorInfo.mBaselines.item(sAlignment)
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:635, Decompiled      , FindSampleLineGroupInfo = oBaselineInfo.mSampleLineGroups.item(sSampleLineGroupName)
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:637, Decompiled      , Exit Function
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:638, Decompiled      , ErrHandle:
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:639, Decompiled      , FindSampleLineGroupInfo = nothing
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:640, Decompiled      , End Function
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:642, Decompiled      , Function FindLinkCodesInfo
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:643, Decompiled      , On Error GoTo ErrHandle
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:644, Declaration     , oCorridorInfo As CCorridor
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:645, Declaration     , oBaselineInfo As CBaseline
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:647, Decompiled      , oCorridorInfo = g_Corridors.item(sCorridor)
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:648, Decompiled      , oBaselineInfo = oCorridorInfo.mBaselines.item(sAlignment)
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:649, Decompiled      , FindLinkCodesInfo = oBaselineInfo.mLinkCodesGroups.item(sCodeName)
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:651, Decompiled      , Exit Function
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:652, Decompiled      , ErrHandle:
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:653, Decompiled      , FindLinkCodesInfo = nothing
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:654, Decompiled      , End Function
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:656, Decompiled      , Function MultiItemsSelected
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:657, Declaration     , count As Integer
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:658, Declaration     , item As ListItem
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:659, Decompiled      , MultiItemsSelected = false
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:660, Decompiled      , For Each item In ListView.ListItems
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:661, Decompiled      , If (item.Selected = true) Then
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:662, Decompiled      , count = (count + 1)
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:663, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:664, Decompiled      , If (count = 2) Then
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:665, Decompiled      , MultiItemsSelected = true
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:666, Decompiled      , Exit Function
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:667, Decompiled      , End If
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:668, Decompiled      , Next
+PCODE:ReportForm_CorridorSlopeStake:MultiItemsSelected:669, Decompiled      , End Function
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:62 , FullEvaluation    , i -> 1
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:63 , PartialEvaluation , colItems.item(1)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:65 , PartialEvaluation , g_Corridors.item(item.Text)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:66 , FullEvaluation    , nAlignmentIndex -> 1
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:66 , PartialEvaluation , oCorridorInfo.mBaselines.item(item.SubItems(nAlignmentIndex))
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:66 , PartialEvaluation , item.SubItems(1)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:67 , FullEvaluation    , nSampleLineGroup -> 2
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:67 , PartialEvaluation , oBaselineInfo.mSampleLineGroups.item(item.SubItems(nSampleLineGroup))
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:67 , PartialEvaluation , item.SubItems(2)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:68 , FullEvaluation    , nLinkCodes -> 3
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:68 , PartialEvaluation , oBaselineInfo.mLinkCodesGroups.item(item.SubItems(nLinkCodes))
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:68 , PartialEvaluation , item.SubItems(3)
+PCODE:ReportForm_CorridorSlopeStake:DeleteButton_Click:76 , PartialEvaluation , colItems.Remove(1)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:93 , CallEvaluation    , FindSampleLineGroupInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_LineGroup.SelText)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:98 , CallEvaluation    , FindLinkCodesInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_Link.SelText)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:104 , CallEvaluation    , StartStationOfSampleLineGroup(oSampleLineGroup, dStartStation, dEndStation)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:106 , PartialEvaluation , ListView.ListItems.Add(<omitted>, <omitted>, Combo_Corridor.SelText)
+PCODE:ReportForm_CorridorSlopeStake:AddButton_Click:114 , HostAction        , MsgBox("The component has already been to be reported.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:124 , CallEvaluation    , FindSampleLineGroupInfo(Combo_Corridor.SelText, Combo_Align.SelText, Combo_LineGroup.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_LineGroup_Change:127 , HostAction        , MsgBox("The Selected Sample Line Group has no Sample line.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:146 , PartialEvaluation , g_Corridors.item(Combo_Corridor.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:147 , PartialEvaluation , oCorridorInfo.mBaselines.item(Combo_Align.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:149 , PartialEvaluation , Combo_LineGroup.Clear
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:151 , PartialEvaluation , Combo_LineGroup.AddItem(sSampleLineGroupName)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:154 , PartialEvaluation , Combo_Link.Clear
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:156 , PartialEvaluation , Combo_Link.AddItem(sLinkCodeName)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:163 , HostAction        , MsgBox("No Sample Line Group available in select alignment.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_Align_Change:170 , HostAction        , MsgBox("No Link available in select alignment.")
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:182 , PartialEvaluation , g_Corridors.item(Combo_Corridor.SelText)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:183 , PartialEvaluation , Combo_Align.Clear
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:185 , PartialEvaluation , Combo_Align.AddItem(sAlignmentName)
+PCODE:ReportForm_CorridorSlopeStake:Combo_Corridor_Change:192 , HostAction        , MsgBox("No Alignment available.")
+PCODE:ReportForm_CorridorSlopeStake:HelpButton_Click:199 , PartialEvaluation , ReportsHtmlHelp(0, getReportsHelpFile, HH_HELP_CONTEXT, IDH_AECC_REPORTS_CREATE_SLOPE_GRADE_REPORT)
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:206 , PartialEvaluation , Me.Hide
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:207 , PartialEvaluation , ThisDrawing.Utility.GetEntity(oEntity, pt, "Select a Corridor.")
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:209 , PartialEvaluation , ThisDrawing.Utility.GetEntity(oEntity, pt, "Please select a Corridor.")
+PCODE:ReportForm_CorridorSlopeStake:SelectButton_Click:213 , PartialEvaluation , Me.Show
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:224 , EnvEmulation      , Environ("temp") -> "C:\\Users\\Public\\Temp"
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:232 , PartialEvaluation , g_Corridors.removeAll
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:238 , FullEvaluation    , oCorridorInfo[CCorridor] -> new CCorridor
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:239 , CallEvaluation    , BuildCorridorInfo(oCorridor, oCorridorInfo)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:240 , PartialEvaluation , g_Corridors.Add(oCorridor.Name, oCorridorInfo)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:241 , PartialEvaluation , Combo_Corridor.AddItem(oCorridor.Name)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:260 , CallEvaluation    , GetCaptions()
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:265 , FullEvaluation    , nNameIndex -> 0
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:265 , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 1, sCaptionArr(0, <omitted>), 100, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:266 , FullEvaluation    , nAlignmentIndex -> 1
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:266 , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 2, sCaptionArr(1, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:267 , FullEvaluation    , nSampleLineGroup -> 2
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:267 , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 3, sCaptionArr(2, <omitted>), 100, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:268 , FullEvaluation    , nLinkCodes -> 3
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:268 , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 4, sCaptionArr(3, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:269 , FullEvaluation    , nStationStartIndex -> 4
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:269 , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 5, sCaptionArr(4, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:270 , FullEvaluation    , nStationEndIndex -> 5
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:270 , PartialEvaluation , ListView.ColumnHeaders.Add(<omitted>, 6, sCaptionArr(5, <omitted>), 80, lvwColumnLeft)
+PCODE:ReportForm_CorridorSlopeStake:UserForm_Initialize:276 , HostAction        , MsgBox((("No corridors in " & ThisDrawing.Name) & " exist."))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:298 , FullEvaluation    , t -> 1
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:313 , PartialEvaluation , WriteReportHeader(g_reportFileName)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:319 , PartialEvaluation , ListView.ListItems(1)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:320 , FullEvaluation    , nStationStartIndex -> 4
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:320 , PartialEvaluation , GetRawStation(curListItem.SubItems(nStationStartIndex))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:320 , PartialEvaluation , curListItem.SubItems(4)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:321 , FullEvaluation    , nStationEndIndex -> 5
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:321 , PartialEvaluation , GetRawStation(curListItem.SubItems(nStationEndIndex))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:321 , PartialEvaluation , curListItem.SubItems(5)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:322 , PartialEvaluation , g_Corridors.item(curListItem.Text)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:323 , FullEvaluation    , nAlignmentIndex -> 1
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:323 , PartialEvaluation , oCorridorInfo.mBaselines.item(curListItem.SubItems(nAlignmentIndex))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:323 , PartialEvaluation , curListItem.SubItems(1)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:324 , FullEvaluation    , nSampleLineGroup -> 2
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:324 , PartialEvaluation , oBaselineInfo.mSampleLineGroups.item(curListItem.SubItems(nSampleLineGroup))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:324 , PartialEvaluation , curListItem.SubItems(2)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:325 , FullEvaluation    , nLinkCodes -> 3
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:325 , PartialEvaluation , oBaselineInfo.mLinkCodesGroups.item(curListItem.SubItems(nLinkCodes))
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:325 , PartialEvaluation , curListItem.SubItems(3)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:326 , PartialEvaluation , AppendReport(oCorridorInfo.mObject, oBaselineInfo.mObject, oSampleLineGroupInfo.mObject, inStartStation, inEndStation, g_reportFileName, oLinkCodesInfo.mCodeName)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:338 , PartialEvaluation , WriteReportFooter(g_reportFileName)
+PCODE:ReportForm_CorridorSlopeStake:ExecuteButton_Click:340 , PartialEvaluation , OpenFileByDefaultBrowser(g_reportFileName)
+PCODE:ReportForm_CorridorSlopeStake:CancelButton_Click:346 , HostAction        , Unload(Me)
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:369 , FullEvaluation    , nAlignmentIndex -> 1
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:369 , FullEvaluation    , nSampleLineGroup -> 2
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:369 , CallEvaluation    , FindSampleLineGroupInfo(item.Text, item.SubItems(nAlignmentIndex), item.SubItems(nSampleLineGroup))
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:369 , PartialEvaluation , item.SubItems(1)
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:369 , PartialEvaluation , item.SubItems(2)
+PCODE:ReportForm_CorridorSlopeStake:ListView_ItemClick:370 , CallEvaluation    , StartStationOfSampleLineGroup(oSampleLineGroupInfo.mObject, dStartStation, dEndStation)
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:407 , PartialEvaluation , Err.Clear
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:408 , PartialEvaluation , GetRawStation(EndStaEdit.Value)
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:410 , HostAction        , MsgBox("Please input right format for station.")
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_Exit:417 , HostAction        , MsgBox("The EndStation Value is out of range")
+PCODE:ReportForm_CorridorSlopeStake:EndStaEdit_KeyPress:426 , PartialEvaluation , Beep()
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:455 , PartialEvaluation , Err.Clear
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:456 , PartialEvaluation , GetRawStation(StartStaEdit.Value)
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:458 , HostAction        , MsgBox("Please input right format for station.")
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_Exit:465 , HostAction        , MsgBox("The StartStation Value is out of range")
+PCODE:ReportForm_CorridorSlopeStake:StartStaEdit_KeyPress:476 , PartialEvaluation , Beep()
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:483 , CallEvaluation    , StartStaEdit_Exit(Cancel)
+PCODE:ReportForm_CorridorSlopeStake:Frame3_Exit:485 , CallEvaluation    , EndStaEdit_Exit(Cancel)
+PCODE:ReportForm_CorridorSlopeStake:StartStationOfSampleLineGroup:546 , PartialEvaluation , oSampleLineGroup.SampleLines(0)
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:570 , PartialEvaluation , dicBaselines.removeAll
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:574 , FullEvaluation    , oBaselineInfo[CBaseline] -> new CBaseline
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:575 , CallEvaluation    , BuildBaselineInfo(oCorridor, oBaseline, oBaselineInfo)
+PCODE:ReportForm_CorridorSlopeStake:BuildCorridorInfo:576 , PartialEvaluation , dicBaselines.Add(oBaseline.Alignment.Name, oBaselineInfo)
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:589 , PartialEvaluation , dicSampleLineGroups.removeAll
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:595 , PartialEvaluation , dicLinkCodesGroups.removeAll
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:600 , FullEvaluation    , oSampleLineGroupInfo[CSampleLineGroup] -> new CSampleLineGroup
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:602 , PartialEvaluation , dicSampleLineGroups.Add(oSampleLineGroup.Name, oSampleLineGroupInfo)
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:613 , FullEvaluation    , iIndex -> 0
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:615 , PartialEvaluation , oRoadwayLink.RoadwayCodes.item(0)
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:617 , FullEvaluation    , oLinkCodesInfo[CLinkCodes] -> new CLinkCodes
+PCODE:ReportForm_CorridorSlopeStake:BuildBaselineInfo:619 , PartialEvaluation , dicLinkCodesGroups.Add(sCodeName, oLinkCodesInfo)
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:633 , PartialEvaluation , g_Corridors.item(sCorridor)
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:634 , PartialEvaluation , oCorridorInfo.mBaselines.item(sAlignment)
+PCODE:ReportForm_CorridorSlopeStake:FindSampleLineGroupInfo:635 , PartialEvaluation , oBaselineInfo.mSampleLineGroups.item(sSampleLineGroupName)
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:647 , PartialEvaluation , g_Corridors.item(sCorridor)
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:648 , PartialEvaluation , oCorridorInfo.mBaselines.item(sAlignment)
+PCODE:ReportForm_CorridorSlopeStake:FindLinkCodesInfo:649 , PartialEvaluation , oBaselineInfo.mLinkCodesGroups.item(sCodeName)
+PCODE:CLinkCodes                                , Decode          , compiled_size=2521, body_size=1214, lines=27, instructions=28
+PCODE:CLinkCodes:0                              , Decompiled      , comment "\'//"
+PCODE:CLinkCodes:1                              , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."
+PCODE:CLinkCodes:2                              , Decompiled      , comment "\'//"
+PCODE:CLinkCodes:3                              , Decompiled      , comment "\'// Permission to use, copy, modify, and distribute this software in"
+PCODE:CLinkCodes:4                              , Decompiled      , comment "\'// object code form for any purpose and without fee is hereby granted,"
+PCODE:CLinkCodes:5                              , Decompiled      , comment "\'// provided that the above copyright notice appears in all copies and"
+PCODE:CLinkCodes:6                              , Decompiled      , comment "\'// that both that copyright notice and the limited warranty and"
+PCODE:CLinkCodes:7                              , Decompiled      , comment "\'// restricted rights notice below appear in all supporting"
+PCODE:CLinkCodes:8                              , Decompiled      , comment "\'// documentation."
+PCODE:CLinkCodes:9                              , Decompiled      , comment "\'//"
+PCODE:CLinkCodes:10                             , Decompiled      , comment "\'// AUTODESK PROVIDES THIS PROGRAM \"AS IS\" AND WITH ALL FAULTS."
+PCODE:CLinkCodes:11                             , Decompiled      , comment "\'// AUTODESK SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTY OF"
+PCODE:CLinkCodes:12                             , Decompiled      , comment "\'// MERCHANTABILITY OR FITNESS FOR A PARTICULAR USE.  AUTODESK, INC."
+PCODE:CLinkCodes:13                             , Decompiled      , comment "\'// DOES NOT WARRANT THAT THE OPERATION OF THE PROGRAM WILL BE"
+PCODE:CLinkCodes:14                             , Decompiled      , comment "\'// UNINTERRUPTED OR ERROR FREE."
+PCODE:CLinkCodes:15                             , Decompiled      , comment "\'//"
+PCODE:CLinkCodes:16                             , Decompiled      , comment "\'// Use, duplication, or disclosure by the U.S. Government is subject to"
+PCODE:CLinkCodes:17                             , Decompiled      , comment "\'// restrictions set forth in FAR 52.227-19 (Commercial Computer"
+PCODE:CLinkCodes:18                             , Decompiled      , comment "\'// Software - Restricted Rights) and DFAR 252.227-7013(c)(1)(ii)"
+PCODE:CLinkCodes:19                             , Decompiled      , comment "\'// (Rights in Technical Data and Computer Software), as applicable."
+PCODE:CLinkCodes:21                             , Declaration     , mCodeName As String
+PCODE:CLinkCodes:22                             , Declaration     , mAdded As Boolean
+PCODE:CLinkCodes:Class_Initialize:23            , Decompiled      , Sub Class_Initialize
+PCODE:CLinkCodes:Class_Initialize:24            , Decompiled      , mAdded = false
+PCODE:CLinkCodes:Class_Initialize:25            , Decompiled      , End Sub

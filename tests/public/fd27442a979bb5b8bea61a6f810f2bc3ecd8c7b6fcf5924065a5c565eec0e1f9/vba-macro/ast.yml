@@ -1,0 +1,168 @@
+case: fd27442a979bb5b8bea61a6f810f2bc3ecd8c7b6fcf5924065a5c565eec0e1f9
+modules:
+- path: scripts/word/vbaProject.bin/NewMacros.bas
+  ast:
+    items:
+    - type: procedure
+      procedure:
+        line: 1
+        end_line: null
+        name: Hello
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 2
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: X
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 3
+          kind:
+            type: assignment
+            target:
+              source: X
+              kind:
+                type: identifier
+                name: X
+            value:
+              source: MsgBox("hell")
+              kind:
+                type: call
+                callee:
+                  source: MsgBox
+                  kind:
+                    type: identifier
+                    name: MsgBox
+                args:
+                - name: null
+                  value:
+                    source: '"hell"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: hell
+            set: false
+            explicit_let: false
+    diagnostics:
+    - message: procedure Hello is missing an End statement
+      span: null
+  expressions:
+  - line: 3
+    context: assignment.target
+    expression:
+      source: X
+      kind:
+        type: identifier
+        name: X
+  - line: 3
+    context: assignment.value
+    expression:
+      source: MsgBox("hell")
+      kind:
+        type: call
+        callee:
+          source: MsgBox
+          kind:
+            type: identifier
+            name: MsgBox
+        args:
+        - name: null
+          value:
+            source: '"hell"'
+            kind:
+              type: literal
+              literal: string
+              value: hell
+- path: scripts/word/vbaProject.bin/ThisDocument.cls
+  ast:
+    items:
+    - type: procedure
+      procedure:
+        line: 1
+        end_line: null
+        name: Hello
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 2
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: X
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 3
+          kind:
+            type: assignment
+            target:
+              source: X
+              kind:
+                type: identifier
+                name: X
+            value:
+              source: MsgBox("hell")
+              kind:
+                type: call
+                callee:
+                  source: MsgBox
+                  kind:
+                    type: identifier
+                    name: MsgBox
+                args:
+                - name: null
+                  value:
+                    source: '"hell"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: hell
+            set: false
+            explicit_let: false
+    diagnostics:
+    - message: procedure Hello is missing an End statement
+      span: null
+  expressions:
+  - line: 3
+    context: assignment.target
+    expression:
+      source: X
+      kind:
+        type: identifier
+        name: X
+  - line: 3
+    context: assignment.value
+    expression:
+      source: MsgBox("hell")
+      kind:
+        type: call
+        callee:
+          source: MsgBox
+          kind:
+            type: identifier
+            name: MsgBox
+        args:
+        - name: null
+          value:
+            source: '"hell"'
+            kind:
+              type: literal
+              literal: string
+              value: hell

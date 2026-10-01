@@ -1,0 +1,5 @@
+sha256: "2bfb95bc1e1ff7801796cfb8c1047feebfd8576b8496030cd559d5bac804c9bb"
+format: "doc"
+references:
+  - "https://github.com/decalage2/oletools/issues/629"
+description: "Word document with malformed VBA source stream where compiled P-code still reconstructs shellcode staging and native process-injection calls."

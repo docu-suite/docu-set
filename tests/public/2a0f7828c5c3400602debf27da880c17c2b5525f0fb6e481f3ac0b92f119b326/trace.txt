@@ -1,0 +1,6 @@
+DOC:document                                     , Load              , opened Excel macro-enabled workbook (.xlsm); container: OPC/OOXML ZIP package
+DOC:document                                     , RuntimeWarning    , summary warning: ZIP entry xl/worksheets/_rels/sheet1.xml.rels failed checksum validation; recovered streamed bytes
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , EmulationFlow     , VBA P-code flow: preview; entrypoint: Module1::ValidateData
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; emitting full project preview
+VBA-PCode:Module1:2::ValidateData                , PartialEvaluation , ActiveSheet.CircleInvalid

@@ -1,0 +1,7 @@
+sha256: "582e03fefa4da38ecedd2afc3625ed152f98854c986d95ca9b0aca8b7a3d260f"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/66"
+environment:
+  day: 11
+description: "Date-dependent string builder that uses DAY(NOW()) in the decoder key."

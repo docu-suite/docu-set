@@ -1,0 +1,19 @@
+file:
+  name: 7cec567b1c8f43ba9ad57546f752ff3e9bb48c2a6850eb182c066b925ad60ce7
+  sha256: 7cec567b1c8f43ba9ad57546f752ff3e9bb48c2a6850eb182c066b925ad60ce7
+  size: 27289
+  container: xml
+  format: word_xml
+  office_family: word
+  features:
+    dde_indicators: true
+  inherited_features:
+    dde_indicators: true
+  dde:
+  - format: word_xml
+    location: word-xml#instrText
+    kind: field
+    expression: DDEAUTO c:\\windows\\system32\\cmd.exe "/k calc.exe"
+    application: c:\\windows\\system32\\cmd.exe
+    topic: /k calc.exe
+    auto: true

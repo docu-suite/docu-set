@@ -1,0 +1,145 @@
+file:
+  name: 77e74e002a7e19061761da1d6fdfff220743de74c24fc7008a43f6c5c9809c4c
+  sha256: 77e74e002a7e19061761da1d6fdfff220743de74c24fc7008a43f6c5c9809c4c
+  size: 26080
+  container: one_note
+  format: one_note_section
+  office_family: one_note
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  onenote:
+    file_data_store_objects:
+    - guid: b4032f79-23b6-4c30-be63-e12a4d9d4199
+      offset: 12824
+      data_offset: 12860
+      size: 11260
+      sha256: e4ef907b3676bd51b0aac3c9d50b10d4532c46c6d430fb7bd56ecec8af801ef3
+      payload_kind: rtf
+      embedded_file_name: deploy.rtf
+      source_path: C:\Users\dino\Downloads\deploy.rtf
+      extension: .rtf
+      binding:
+        embedded_file_node_offset: 25203
+        file_data_declaration_offset: 25275
+        file_data_object_reference_offset: 24152
+      file:
+        name: deploy.rtf
+        sha256: e4ef907b3676bd51b0aac3c9d50b10d4532c46c6d430fb7bd56ecec8af801ef3
+        size: 11260
+        container: rtf
+        format: rtf
+        office_family: word
+        features:
+          exploit_indicators: true
+          embedded_objects: true
+        inherited_features:
+          exploit_indicators: true
+          embedded_objects: true
+        exploits:
+        - cve: CVE-2026-21509
+          location: rtf/objdata[0]
+          evidence:
+          - 'embedded OLE CFB; CFB root storage CLSID is Shell.Explorer.1: EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B'
+          - 'Shell.Explorer.1 browser target: file://supportzimbra.net/davwwwroot/documents/aaaaaaaa.lnk'
+          - Office embedded WebBrowser ActiveX control with remote content matches CVE-2026-21509 kill-bit bypass primitive
+        - cve: CVE-2023-36563
+          location: rtf/objdata[1]
+          evidence:
+          - OLE1 LinkedObject class Word.Document.8 uses a remote UNC TopicName
+          - 'linked OLESTREAM target: \\supportzimbra.net@80\davwwwroot\documents\\aaaaaaaaaa.doc'
+        rtf:
+          object_groups: 2
+          objdata_groups: 2
+          objects:
+          - id: 0
+            index: 00000082h
+            sha256: 33abb43139a8ab8d7d2b855edd8dffc6d8ce3a4c8ed06f1589af219be8c206d8
+            size: 2609
+            ole:
+              ole_version: 1281
+              format_id: 2
+              format: embedded
+              class_name: file
+              data_size: 2560
+              data_sha256: 16272560bf6430ab53589e756a69bf1ea64e93a74b8301924b9de46e08f1108c
+            cfb_offset: 0
+            cfb:
+              sector_size: 512
+              fat_sector_count: 1
+              first_directory_sector: 1
+              root_clsid: EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B
+              root_clsid_info:
+                name: Shell.Explorer
+                references:
+                - https://strontic.github.io/xcyclopedia/library/clsid_EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B.html
+              stream_count: 2
+              storage_count: 1
+              entries:
+              - path: /
+                type: storage
+              - path: /CONTENTS
+                type: stream
+                size: 432
+                sha256: 1fa43d381a040a9e638b37c7e13867043af80e432b47f4d9c6a6337d712afc4c
+              - path: /RichEditFlags
+                type: stream
+                size: 12
+                sha256: 847ba9c74a6059f8cba87537b5c5784f0527950a1b9283b3714c2a866131101d
+            file:
+              sha256: 16272560bf6430ab53589e756a69bf1ea64e93a74b8301924b9de46e08f1108c
+              size: 2560
+              container: cfb
+              format: unknown
+              office_family: unknown
+              features:
+                exploit_indicators: true
+              inherited_features:
+                exploit_indicators: true
+              exploits:
+              - cve: CVE-2026-21509
+                location: cfb
+                evidence:
+                - 'CFB byte stream; CFB root storage CLSID is Shell.Explorer.1: EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B'
+                - 'Shell.Explorer.1 browser target: file://supportzimbra.net/davwwwroot/documents/aaaaaaaa.lnk'
+                - Office embedded WebBrowser ActiveX control with remote content matches CVE-2026-21509 kill-bit bypass primitive
+              cfb:
+                sector_size: 512
+                fat_sector_count: 1
+                first_directory_sector: 1
+                root_clsid: EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B
+                root_clsid_info:
+                  name: Shell.Explorer
+                  references:
+                  - https://strontic.github.io/xcyclopedia/library/clsid_EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B.html
+                stream_count: 2
+                storage_count: 1
+                entries:
+                - path: /
+                  type: storage
+                - path: /CONTENTS
+                  type: stream
+                  size: 432
+                  sha256: 1fa43d381a040a9e638b37c7e13867043af80e432b47f4d9c6a6337d712afc4c
+                - path: /RichEditFlags
+                  type: stream
+                  size: 12
+                  sha256: 847ba9c74a6059f8cba87537b5c5784f0527950a1b9283b3714c2a866131101d
+          - id: 1
+            index: 000015E8h
+            sha256: 89a01776b9f2f12f94231c43883c594e13458521d4a83de901bccc9bc4b8baea
+            size: 2809
+            ole:
+              ole_version: 1281
+              format_id: 1
+              format: linked
+              class_name: Word.Document.8
+              topic_name: \\supportzimbra.net@80\davwwwroot\documents\\aaaaaaaaaa.doc
+              data_size: 0
+              data_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - offset: 24424
+      data_offset: 24460
+      size: 599
+      sha256: 53f19fc776f561408b84771445bf51f2a9afede2fcba8ada79370829f9cc7f87
+      payload_kind: png

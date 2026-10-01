@@ -1,0 +1,5 @@
+sha256: "8821dd555708adbee310071a507292bb9892ec0b7db80337696fc078fbbeaee9"
+format: "vba"
+references:
+  - "https://github.com/google/maldoca/blob/dc14ae0a5452a2f47a1c28e0aecd691639c097cf/maldoca/service/testdata/MALICIOUS_vba1_xor_0x42_encoded.bin"
+description: "Decoded public VBA fixture with CrunchCode-style string decoder that exercises InStr-driven loop decoding."

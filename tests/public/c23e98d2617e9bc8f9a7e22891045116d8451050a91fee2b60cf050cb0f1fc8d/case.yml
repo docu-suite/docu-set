@@ -1,0 +1,7 @@
+sha256: "c23e98d2617e9bc8f9a7e22891045116d8451050a91fee2b60cf050cb0f1fc8d"
+format: "docx"
+references:
+  - "https://github.com/0xdeadbeefjerky/Office-DDE-Payloads"
+  - "https://github.com/0xdeadbeefjerky/Office-DDE-Payloads/blob/master/ddeword.py"
+  - "https://staaldraad.github.io/2017/10/23/msword-field-codes/"
+description: "Generated Word DDE sample using SET/REF fields with QUOTE field-code obfuscation; useful for DDE deobfuscation coverage."

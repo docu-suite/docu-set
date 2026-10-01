@@ -1,0 +1,12 @@
+DOC:document                                     , Load              , opened Excel binary workbook (.xlsb); container: OPC/OOXML ZIP package
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , EmulationFlow     , VBA P-code flow: callgraph; entrypoint: Module1::自動分頁
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; running callgraph-inferred entrypoint: Module1::自動分頁
+VBA-PCode:Module1:4::自動分頁                        , HostAction        , Cells.Select
+VBA-PCode:Module1:5::自動分頁                        , HostAction        , Range("A229").Activate
+VBA-PCode:Module1:6::自動分頁                        , PartialEvaluation , ActiveSheet.ResetAllPageBreaks
+VBA-PCode:Module1:8::自動分頁                        , HostAction        , Rows("9:9").Select
+VBA-PCode:Module1:10::自動分頁                       , FullEvaluation    , 次數 -> 1
+VBA-PCode:Module1:11::自動分頁                       , FullEvaluation    , 行數 -> 40
+VBA-PCode:Module1:11::自動分頁                       , PartialEvaluation , Selection.Offset(行數, 0).Select
+VBA-PCode:Module1:12::自動分頁                       , PartialEvaluation , ActiveWindow.SelectedSheets.HPageBreaks.Add(Before: ActiveCell)

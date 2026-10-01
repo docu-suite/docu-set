@@ -1,0 +1,507 @@
+file:
+  name: 381ad5eabe618fc31a87e0b410a49b4d627b09d244053d99caa74e4d683401b7
+  sha256: 381ad5eabe618fc31a87e0b410a49b4d627b09d244053d99caa74e4d683401b7
+  size: 936960
+  container: cfb
+  format: ppt
+  office_family: power_point
+  metadata:
+    codepage: 65001
+    title: 漫步在雲端   資安新戰場
+    author: aaa
+    last_saved_by: Windows User
+    company: CMT
+    application: Microsoft Office PowerPoint
+    created: 31.05.2011 13:26:31 UTC
+    modified: 12.04.2016 10:31:37 UTC
+  cfb:
+    sector_size: 512
+    fat_sector_count: 15
+    first_directory_sector: 1827
+    root_clsid: 64818D10-4F9B-11CF-86EA-00AA00B929E8
+    root_clsid_info:
+      name: Microsoft PowerPoint.Show.8
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_64818D10-4F9B-11CF-86EA-00AA00B929E8.html
+    stream_count: 5
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Pictures
+      type: stream
+      size: 198093
+      sha256: 3ecb72fff527b9620e204e407daf817c0970cbcacdfa34395cde3136795c1881
+    - path: /Current User
+      type: stream
+      size: 4096
+      sha256: 5f7e8c393a7940e2e929be83afbaab72116c05740e0a63d80271e5e5d731c8c6
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 58088
+      sha256: 059c30b07fc4a4fd95042eccf9121172c8a7e4322473a56d04c26e8b01fbc8bd
+    - path: /PowerPoint Document
+      type: stream
+      size: 662931
+      sha256: 4fcd6500bb9c7221306449649dcf4d55e5ef312ff019fd9c7440ef456ca90ef5
+      embedded_documents:
+      - offset: 10678
+        sha256: 88334564f976717b05eea4a0831c2fb2b3d5630a40fa51740606f7f957dc560b
+        size: 1986
+        file:
+          sha256: 88334564f976717b05eea4a0831c2fb2b3d5630a40fa51740606f7f957dc560b
+          size: 1986
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: tableStyles
+            role: settings
+            target: tableStyles.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 44515cc7a29b63d74680a3ff11e939bf39a3398ac797951e81b41252e5b6e31c
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: ce2f2da3dc47b38d1d8c9f8971a8553cb19e20d24926cc0bbfa3bd773e5444c6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: tableStyles.xml
+            sha256: 0e7ac03251337ecbaf6c8ca13619db1caeda5c90c4e3210d45d6c3f5df4de103
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml
+            part_kind: settings
+      - offset: 13888
+        sha256: a8a3e2152968c0b5092cdc4f6506f224c43a2487e98366ea3644bb2a93f1d97a
+        size: 1808
+        file:
+          sha256: a8a3e2152968c0b5092cdc4f6506f224c43a2487e98366ea3644bb2a93f1d97a
+          size: 1808
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideMaster
+            target: drs/slideMasters/slideMaster1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 37af6b22bc6b93e0de9f3a2221d8205b45a1702fd528b83dec65a094a2bcc148
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 44409b4447ec824435216cf2fc28447905e16650a980a03c74d18c9eba7d80e3
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideMasters/slideMaster1.xml
+            sha256: f944d136afe04641f6c80672b1228466600627b1a2f5e8542026b032be55cd81
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml
+            part_kind: slide_master
+      - offset: 16420
+        sha256: f595af1b03493dfe6b67da78dfd3ed2a362506169309612e2f87f524f8acd735
+        size: 2089
+        file:
+          sha256: f595af1b03493dfe6b67da78dfd3ed2a362506169309612e2f87f524f8acd735
+          size: 2089
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: a863618665e423a6bc6adfbd6fc2cf087b72b3a736c5c18fbd3bef346a940120
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 6598e04f37d5adf6164e2545801cfacf4a0250bc90d951ac64da55cb5a6d7258
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 18825
+        sha256: a1679992c2de21d0d464b60849d94d2da6292499907163f51a81e24e95323560
+        size: 2101
+        file:
+          sha256: a1679992c2de21d0d464b60849d94d2da6292499907163f51a81e24e95323560
+          size: 2101
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: 16e70f790431a31224deb7660e899b31a3044758416d6f62e396bb918e77f32a
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 3ded4e3faf7354728e30f7740d101a6f6a6ceac4732085409339bd84c03649b4
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 21244
+        sha256: 682a1d1d5c9c6c359422f78ed029833bb30c6952fc1a8013012851ecf5bbd633
+        size: 2189
+        file:
+          sha256: 682a1d1d5c9c6c359422f78ed029833bb30c6952fc1a8013012851ecf5bbd633
+          size: 2189
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: bb5cceaae6eda6a6995ff8531ae2602a3964fffe83aec30b3f41bd59b388d9e0
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: aee2cecb5b72785c71780c10736671f9472cb99842ddae6d3efe27cdc72fb620
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 23880
+        sha256: e5908f65196eb191640bc70f840ee9d00ea866d5f2de16d4fa6c6e3c5a1a51b2
+        size: 3689
+        file:
+          sha256: e5908f65196eb191640bc70f840ee9d00ea866d5f2de16d4fa6c6e3c5a1a51b2
+          size: 3689
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: 62a5660b1796df8c9d470ab18348908e4750e58ddc7f1ba96688379101a5952b
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+      - offset: 27899
+        sha256: fb0046a095d8528d1082845df683659a2d2639d20f6fa49dd86345fb8fff3bce
+        size: 1587
+        file:
+          sha256: fb0046a095d8528d1082845df683659a2d2639d20f6fa49dd86345fb8fff3bce
+          size: 1587
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: 73f84842125e7088130d4ef81ae59df30657ef866fe7ebc8ed2fa1b54e85768c
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 29494
+        sha256: 5a1095131a816bdf5abce2e2289b33b55fde38f6af6f6457de8bf3fb047461bc
+        size: 1516
+        file:
+          sha256: 5a1095131a816bdf5abce2e2289b33b55fde38f6af6f6457de8bf3fb047461bc
+          size: 1516
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: cef270684a9a3140a745bc630fb76e78ec0d5322c444a5be5b241f640b82df41
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 31018
+        sha256: 12c7df2106e9132c887adea053d46052a31cee922b9944dda0f786744491ce3f
+        size: 2245
+        file:
+          sha256: 12c7df2106e9132c887adea053d46052a31cee922b9944dda0f786744491ce3f
+          size: 2245
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: 9d8af4ea311c62c9a8e674f2dae84edaef1d9838691972749b93a3782d3c88ff
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 33271
+        sha256: df35a1b1e20e3ea875f96e6433397d1384d1d0868fdaf092c277c33509096f4b
+        size: 1910
+        file:
+          sha256: df35a1b1e20e3ea875f96e6433397d1384d1d0868fdaf092c277c33509096f4b
+          size: 1910
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: 49fc424a5a15f7931e6e948b900a55c397568f3d9c20b61e1339bfdd4477c8e1
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 35189
+        sha256: c6365254893169953f79146f55c3d04a592c191d00e4fad94fdf316b7ca0fcd4
+        size: 1154
+        file:
+          sha256: c6365254893169953f79146f55c3d04a592c191d00e4fad94fdf316b7ca0fcd4
+          size: 1154
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: a1774208fcdd1430f81cfff2da961eea669dea2160b3d96e6d357d4805c61cbb
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 36351
+        sha256: 104d49232afe3ad2fadceb0694f91f268b7836f43a4a452571c71c6d7be45100
+        size: 1353
+        file:
+          sha256: 104d49232afe3ad2fadceb0694f91f268b7836f43a4a452571c71c6d7be45100
+          size: 1353
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: 168ea22ed683dfac780312162f52542c668c63f3e7165fd51505e0906c6a91dc
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 37712
+        sha256: d9d1ca320a91f06fffaa0dd65b15889a97e19440c1fedd3cc4e7180e3dd844cc
+        size: 2037
+        file:
+          sha256: d9d1ca320a91f06fffaa0dd65b15889a97e19440c1fedd3cc4e7180e3dd844cc
+          size: 2037
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: 10d9629b10f22252bf42f60e064efaf88677a1f3e04aa0fa9fd970cabaf2a7be
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 39757
+        sha256: 9c5993d3fe1c7f033b68a856da382a92b662597336a46143db71bc0d942ad0e3
+        size: 1701
+        file:
+          sha256: 9c5993d3fe1c7f033b68a856da382a92b662597336a46143db71bc0d942ad0e3
+          size: 1701
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: e98e450118740fdeb23f8fecb845f13c266e87ee0ae9e27c48ff0ae5e08fbda3
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 41466
+        sha256: fb7ba287dd3558b677cf10842d8128b45f025eef368c30f527577868a92352ec
+        size: 1710
+        file:
+          sha256: fb7ba287dd3558b677cf10842d8128b45f025eef368c30f527577868a92352ec
+          size: 1710
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: 069b739529fa79fe0c359bde5aa893e4c8a564ec834bc8e06eb1130b66817dbb
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+      - offset: 43184
+        sha256: d5f8c2ea78173805373dd415b0696475d9ea261bee60d169440857fa1c9ea39a
+        size: 1489
+        file:
+          sha256: d5f8c2ea78173805373dd415b0696475d9ea261bee60d169440857fa1c9ea39a
+          size: 1489
+          container: ooxml_zip
+          format: office_presentation_auxiliary
+          office_family: power_point
+          relationships:
+          - id: rId1
+            type: slideLayout
+            target: drs/slideLayouts/slideLayout1.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 7a460415444e649030ca7e6e7e4f906d81c41e66380fd8577c8ef499f3855644
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 384dea1e7bd9746c808e15f79e6e22a3bc47347a4dc00295334c6450b0af2cf6
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/slideLayouts/slideLayout1.xml
+            sha256: 777a649d4021b12bf44b763c705bc4f542065083c957f2f92136d11c4e18c827
+            content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+            part_kind: slide_layout
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: a03753d5f0a0c565714a19ef9297a0d5a3f1e181a8829820e06d588009375487

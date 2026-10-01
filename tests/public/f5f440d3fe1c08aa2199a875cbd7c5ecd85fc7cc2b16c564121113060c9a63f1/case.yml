@@ -1,0 +1,5 @@
+sha256: "f5f440d3fe1c08aa2199a875cbd7c5ecd85fc7cc2b16c564121113060c9a63f1"
+format: "docx"
+references:
+  - "https://github.com/jakabakos/CVE-2023-36884-MS-Office-HTML-RCE"
+description: "DOCX generated from public CVE-2023-36884 research shape with Word aFChunk RTF carrying OLE auto-link/update objects, a UNC file001.url shortcut target, and an OLE2Link URL Moniker XML loader."

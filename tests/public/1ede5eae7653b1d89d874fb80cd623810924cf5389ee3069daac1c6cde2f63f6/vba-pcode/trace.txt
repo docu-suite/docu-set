@@ -1,0 +1,74 @@
+PCODE:project                                    , Decode          , project=1 source=1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6
+PCODE:ThisWorkbook                              , Decode          , compiled_size=805, body_size=14, lines=1, instructions=1
+PCODE:Sheet1                                    , Decode          , compiled_size=805, body_size=14, lines=1, instructions=1
+PCODE:Sheet2                                    , Decode          , compiled_size=805, body_size=14, lines=1, instructions=1
+PCODE:Module1                                   , Decode          , compiled_size=2628, body_size=1158, lines=30, instructions=261
+PCODE:Module1:PasswordBreaker:0                 , Decompiled      , Sub PasswordBreaker
+PCODE:Module1:PasswordBreaker:1                 , Decompiled      , comment "Author unknown but submitted by brettdj of www.experts-exchange.com"
+PCODE:Module1:PasswordBreaker:3                 , Declaration     , i As Integer
+PCODE:Module1:PasswordBreaker:3                 , Declaration     , j As Integer
+PCODE:Module1:PasswordBreaker:3                 , Declaration     , k As Integer
+PCODE:Module1:PasswordBreaker:4                 , Declaration     , l As Integer
+PCODE:Module1:PasswordBreaker:4                 , Declaration     , m As Integer
+PCODE:Module1:PasswordBreaker:4                 , Declaration     , n As Integer
+PCODE:Module1:PasswordBreaker:5                 , Declaration     , i1 As Integer
+PCODE:Module1:PasswordBreaker:5                 , Declaration     , i2 As Integer
+PCODE:Module1:PasswordBreaker:5                 , Declaration     , i3 As Integer
+PCODE:Module1:PasswordBreaker:6                 , Declaration     , i4 As Integer
+PCODE:Module1:PasswordBreaker:6                 , Declaration     , i5 As Integer
+PCODE:Module1:PasswordBreaker:6                 , Declaration     , i6 As Integer
+PCODE:Module1:PasswordBreaker:7                 , Decompiled      , On Error Resume Next
+PCODE:Module1:PasswordBreaker:8                 , Decompiled      , For i = 65 To 66
+PCODE:Module1:PasswordBreaker:8                 , Decompiled      , For j = 65 To 66
+PCODE:Module1:PasswordBreaker:8                 , Decompiled      , For k = 65 To 66
+PCODE:Module1:PasswordBreaker:9                 , Decompiled      , For l = 65 To 66
+PCODE:Module1:PasswordBreaker:9                 , Decompiled      , For m = 65 To 66
+PCODE:Module1:PasswordBreaker:9                 , Decompiled      , For i1 = 65 To 66
+PCODE:Module1:PasswordBreaker:10                , Decompiled      , For i2 = 65 To 66
+PCODE:Module1:PasswordBreaker:10                , Decompiled      , For i3 = 65 To 66
+PCODE:Module1:PasswordBreaker:10                , Decompiled      , For i4 = 65 To 66
+PCODE:Module1:PasswordBreaker:11                , Decompiled      , For i5 = 65 To 66
+PCODE:Module1:PasswordBreaker:11                , Decompiled      , For i6 = 65 To 66
+PCODE:Module1:PasswordBreaker:11                , Decompiled      , For n = 32 To 126
+PCODE:Module1:PasswordBreaker:14                , Decompiled      , ActiveSheet.Unprotect((((((((((((Chr(i) & Chr(j)) & Chr(k)) & Chr(l)) & Chr(m)) & Chr(i1)) & Chr(i2)) & Chr(i3)) & Chr(i4)) & Chr(i5)) & Chr(i6)) & Chr(n)))
+PCODE:Module1:PasswordBreaker:15                , Decompiled      , If (ActiveSheet.ProtectContents = false) Then
+PCODE:Module1:PasswordBreaker:16                , Decompiled      , MsgBox((((((((((((("One usable password is " & Chr(i)) & Chr(j)) & Chr(k)) & Chr(l)) & Chr(m)) & Chr(i1)) & Chr(i2)) & Chr(i3)) & Chr(i4)) & Chr(i5)) & Chr(i6)) & Chr(n)))
+PCODE:Module1:PasswordBreaker:17                , Decompiled      , ActiveWorkbook.Sheets(1).Select
+PCODE:Module1:PasswordBreaker:18                , Decompiled      , Range("a1").FormulaR1C1 = (((((((((((Chr(i) & Chr(j)) & Chr(k)) & Chr(l)) & Chr(m)) & Chr(i1)) & Chr(i2)) & Chr(i3)) & Chr(i4)) & Chr(i5)) & Chr(i6)) & Chr(n))
+PCODE:Module1:PasswordBreaker:19                , Decompiled      , Exit Sub
+PCODE:Module1:PasswordBreaker:20                , Decompiled      , End If
+PCODE:Module1:PasswordBreaker:21                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:21                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:21                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:21                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:21                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:21                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:22                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:22                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:22                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:22                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:22                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:22                , Decompiled      , Next
+PCODE:Module1:PasswordBreaker:25                , Decompiled      , End Sub
+PCODE:Module1:PasswordBreaker:8                  , FullEvaluation    , i -> 65
+PCODE:Module1:PasswordBreaker:8                  , FullEvaluation    , j -> 65
+PCODE:Module1:PasswordBreaker:8                  , FullEvaluation    , k -> 65
+PCODE:Module1:PasswordBreaker:9                  , FullEvaluation    , l -> 65
+PCODE:Module1:PasswordBreaker:9                  , FullEvaluation    , m -> 65
+PCODE:Module1:PasswordBreaker:9                  , FullEvaluation    , i1 -> 65
+PCODE:Module1:PasswordBreaker:10                 , FullEvaluation    , i2 -> 65
+PCODE:Module1:PasswordBreaker:10                 , FullEvaluation    , i3 -> 65
+PCODE:Module1:PasswordBreaker:10                 , FullEvaluation    , i4 -> 65
+PCODE:Module1:PasswordBreaker:11                 , FullEvaluation    , i5 -> 65
+PCODE:Module1:PasswordBreaker:11                 , FullEvaluation    , i6 -> 65
+PCODE:Module1:PasswordBreaker:11                 , FullEvaluation    , n -> 32
+PCODE:Module1:PasswordBreaker:14                 , HostAction        , ActiveSheet.Unprotect("AAAAAAAAAAA ")
+PCODE:Module1:PasswordBreaker:16                 , HostAction        , MsgBox("One usable password is AAAAAAAAAAA ")
+PCODE:Module1:PasswordBreaker:17                 , HostAction        , ActiveWorkbook.Sheets(1).Select
+PCODE:Module2                                   , Decode          , compiled_size=1034, body_size=62, lines=7, instructions=9
+PCODE:Module2:test:0                            , Decompiled      , Sub test
+PCODE:Module2:test:1                            , Declaration     , wb
+PCODE:Module2:test:2                            , Declaration     , ws As Worksheet
+PCODE:Module2:test:3                            , Decompiled      , ws = ActiveSheet
+PCODE:Module2:test:6                            , Decompiled      , End Sub
+PCODE:Module2:test:3                             , FullEvaluation    , ws[Excel.Worksheet] -> ActiveSheet

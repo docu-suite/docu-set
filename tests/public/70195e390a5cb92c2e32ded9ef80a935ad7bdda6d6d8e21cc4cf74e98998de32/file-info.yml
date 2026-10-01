@@ -1,0 +1,188 @@
+file:
+  name: 70195e390a5cb92c2e32ded9ef80a935ad7bdda6d6d8e21cc4cf74e98998de32
+  sha256: 70195e390a5cb92c2e32ded9ef80a935ad7bdda6d6d8e21cc4cf74e98998de32
+  size: 486153
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2018-0798
+    location: rtf/objdata[1]/Equation Native
+    evidence:
+    - OLE byte stream; embedded CFB; recovered CFB stream /Equation Native; MTEF version 3 at payload offset 0x1c
+    - MATRIX record at payload offset 0x36
+    - NumberOfRows=0x20 copies 9 bytes into an 8-byte row-partition buffer
+  rtf:
+    object_groups: 6
+    objdata_groups: 3
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 00008ADAh
+      sha256: 62cb958e87ba429ccf978104e80d3567f4c99c86281cb3f7479dcf85008ee174
+      size: 45808
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 45768
+        data_sha256: 10e9eaba435729f01371764784eec4d5850c651366104f562e063bb49a8cd341
+        package:
+          filename: 8.t
+          source_path: C:\Aaa\tmp\8.t
+          temp_path: C:\Users\ADMINI~1\AppData\Local\Temp\8.t
+          sha256: d66e522c3860896532cc855db54aa004f1cfdfc69e03090dc6c8797c6db16e71
+          size: 45568
+    - id: 1
+      index: 0001F125h
+      sha256: bf84955bfce28a1a607372dad734517677ad2d3f28f5db09271a6ff71611f90d
+      size: 12066
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Equation.3
+        class_clsid: 0002CE02-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        data_size: 11776
+        data_sha256: 52cceeae2e7df9fe9e420e17ebf2bc19e3a228f700d0f14b592f4721a0d038f7
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0002CE02-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        stream_count: 4
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+        - path: "/\x01CompObj"
+          type: stream
+          size: 105
+          sha256: bb03894137705839d13b6293683f29cf47d2bdd858f1fa60cc156f98205e22f8
+        - path: "/\x03objinfo"
+          type: stream
+          size: 6
+          sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+        - path: /Equation Native
+          type: stream
+          size: 8192
+          sha256: a1b6d77c2da2b6414e889c474a4e1241c52ed8325bd21513c2e78ecb9dd0b603
+      file:
+        sha256: 52cceeae2e7df9fe9e420e17ebf2bc19e3a228f700d0f14b592f4721a0d038f7
+        size: 11776
+        container: cfb
+        format: unknown
+        office_family: unknown
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2018-0798
+          location: cfb/Equation Native
+          evidence:
+          - CFB byte stream; recovered CFB stream /Equation Native; MTEF version 3 at payload offset 0x1c
+          - MATRIX record at payload offset 0x36
+          - NumberOfRows=0x20 copies 9 bytes into an 8-byte row-partition buffer
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 0002CE02-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Equation 3.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+          stream_count: 4
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+          - path: "/\x01CompObj"
+            type: stream
+            size: 105
+            sha256: bb03894137705839d13b6293683f29cf47d2bdd858f1fa60cc156f98205e22f8
+          - path: "/\x03objinfo"
+            type: stream
+            size: 6
+            sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+          - path: /Equation Native
+            type: stream
+            size: 8192
+            sha256: a1b6d77c2da2b6414e889c474a4e1241c52ed8325bd21513c2e78ecb9dd0b603
+    - id: 2
+      index: 00025238h
+      sha256: 46440b7979b22e1f7150802e7d3f6bbe10113c1dae213e566ba5e45d58e7da09
+      size: 167011
+      malformed_ole:
+        ole_version: 1281
+        format_id: 2
+        data_size: 166960
+        data_sha256: 044c53a038d4afbfc46ab4b3342ae874b2de27737eca86cce8db78c618acf74f
+      cfb_offset: 51
+      cfb:
+        sector_size: 512
+        fat_sector_count: 3
+        first_directory_sector: 1
+        root_clsid: 4F5FC7B4-4456-B804-AF46-79732AC06070
+        stream_count: 0
+        storage_count: 0
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 384 entries, but file has only 326 sectors)'
+        - skipped 5 malformed CFB directory entries
+        entries:
+        - path: /Аذ۰ߐЀ۰ؠ
+          type: entry
+      file:
+        sha256: 044c53a038d4afbfc46ab4b3342ae874b2de27737eca86cce8db78c618acf74f
+        size: 166960
+        container: cfb
+        format: unknown
+        office_family: unknown
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 384 entries, but file has only 326 sectors)'
+        - skipped 5 malformed CFB directory entries
+        cfb:
+          sector_size: 512
+          fat_sector_count: 3
+          first_directory_sector: 1
+          root_clsid: 4F5FC7B4-4456-B804-AF46-79732AC06070
+          stream_count: 0
+          storage_count: 0
+          warnings:
+          - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 384 entries, but file has only 326 sectors)'
+          - skipped 5 malformed CFB directory entries
+          entries:
+          - path: /Аذ۰ߐЀ۰ؠ
+            type: entry

@@ -1,0 +1,5 @@
+sha256: "42c9491a576ec29dac88698fd62972d6f42fb7286bd9e62d12b2a86f3e8b7634"
+format: "docm"
+references:
+  - "https://github.com/decalage2/oletools/issues/8"
+description: "Word macro-enabled document with valid VBA streams orphaned from the CFB directory tree; verifies tolerant VBA stream recovery reaches URLDownloadToFileA and ShellExecute payloads."

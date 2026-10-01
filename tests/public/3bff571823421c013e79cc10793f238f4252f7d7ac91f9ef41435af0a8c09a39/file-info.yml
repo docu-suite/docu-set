@@ -1,0 +1,495 @@
+file:
+  name: 3bff571823421c013e79cc10793f238f4252f7d7ac91f9ef41435af0a8c09a39
+  sha256: 3bff571823421c013e79cc10793f238f4252f7d7ac91f9ef41435af0a8c09a39
+  size: 255465
+  container: ooxml_zip
+  format: docx
+  office_family: word
+  metadata:
+    title: DBPIA-NURIMEDIA
+    author: NuriMedia Contents Team
+    last_saved_by: Spring
+    application: Microsoft Office Word
+    created: 2022-11-09T05:10:00Z
+    modified: 2022-11-09T05:12:00Z
+  features:
+    external_relationships: true
+  inherited_features:
+    external_relationships: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  - id: rId4
+    type: custom-properties
+    target: docProps/custom.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 7488e3cf15261f0be4db99431b871a8edac7117676f663a80892e26e88318c63
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: c30fe099dbcfed4ecc4ae544ccf82f432c8d3bb665e2a301df283738b196d803
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/_rels/item1.xml.rels
+    sha256: 80482f86e196171d66001e0e74d1900408a3aaf2463e54005d251b5f2db9a0b0
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/item1.xml
+    sha256: 6484d95a7eb59c4beac874cc1fae10b7f7f4cfb7caeb09dfc375ad3ac4ad6ba0
+    content_type: application/xml
+    part_kind: xml
+    relationships:
+    - id: rId1
+      type: customXmlProps
+      role: custom_xml
+      target: customXml/itemProps1.xml
+  - path: customXml/itemProps1.xml
+    sha256: e1b1ad61088e941ac98d74621960ddbfdd34e9d8e806526fc7ba8a8c231e9e9c
+    content_type: application/vnd.openxmlformats-officedocument.customXmlProperties+xml
+    part_kind: custom_xml
+  - path: docProps/app.xml
+    sha256: 4fa6b97fa56e87e92fb9bfb7cfe56eb9487a7f1dfc45c610e970b7e7fed7fd35
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 0c091b630b980ad268e6c59c7437aae986052c478717794031b909536104568e
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: docProps/custom.xml
+    sha256: d5c2a4d3f18f79c86aeda455fc9b0674dac6ff6224f013a928863cabfaa4c0f5
+    content_type: application/vnd.openxmlformats-officedocument.custom-properties+xml
+    part_kind: custom_properties
+  - path: word/_rels/document.xml.rels
+    sha256: 9c641a43e6aa98bf2a1be0c97ad94d083ee256df6a1e746e63c152cab55026a9
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/footer2.xml.rels
+    sha256: dd26d551fc840eef8ecc03a16af9fb946e75b6d9f01db65a5708a5dcc25d4669
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/footer3.xml.rels
+    sha256: 17915cfd4e7922084e4a875c40a1d3eefc5dc0e8066ec28e9a56ecef85e30c8a
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/settings.xml.rels
+    sha256: cf6b5a446c3c47ea815dcb5d54f52ba8dc0a3e3b9513f164cae74957c6b08e6f
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: b9ee9e59ddf027afbebb50664a4eab01a0202b50802a39ed6c3a1524f5450efc
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: customXml
+      target: customXml/item1.xml
+    - id: rId10
+      type: image
+      target: word/media/image2.png
+    - id: rId11
+      type: image
+      target: word/media/image3.png
+    - id: rId12
+      type: header
+      role: header_footer
+      target: word/header1.xml
+    - id: rId13
+      type: image
+      target: word/media/image4.png
+    - id: rId14
+      type: image
+      target: word/media/image5.png
+    - id: rId15
+      type: header
+      role: header_footer
+      target: word/header2.xml
+    - id: rId16
+      type: header
+      role: header_footer
+      target: word/header3.xml
+    - id: rId17
+      type: header
+      role: header_footer
+      target: word/header4.xml
+    - id: rId18
+      type: header
+      role: header_footer
+      target: word/header5.xml
+    - id: rId19
+      type: header
+      role: header_footer
+      target: word/header6.xml
+    - id: rId2
+      type: numbering
+      target: word/numbering.xml
+    - id: rId20
+      type: footer
+      role: header_footer
+      target: word/footer2.xml
+    - id: rId21
+      type: header
+      role: header_footer
+      target: word/header7.xml
+    - id: rId22
+      type: footer
+      role: header_footer
+      target: word/footer3.xml
+    - id: rId23
+      type: header
+      role: header_footer
+      target: word/header8.xml
+    - id: rId24
+      type: image
+      target: word/media/image6.png
+    - id: rId25
+      type: image
+      target: word/media/image7.png
+    - id: rId26
+      type: header
+      role: header_footer
+      target: word/header9.xml
+    - id: rId27
+      type: header
+      role: header_footer
+      target: word/header10.xml
+    - id: rId28
+      type: header
+      role: header_footer
+      target: word/header11.xml
+    - id: rId29
+      type: header
+      role: header_footer
+      target: word/header12.xml
+    - id: rId3
+      type: styles
+      target: word/styles.xml
+    - id: rId30
+      type: header
+      role: header_footer
+      target: word/header13.xml
+    - id: rId31
+      type: header
+      role: header_footer
+      target: word/header14.xml
+    - id: rId32
+      type: header
+      role: header_footer
+      target: word/header15.xml
+    - id: rId33
+      type: header
+      role: header_footer
+      target: word/header16.xml
+    - id: rId34
+      type: header
+      role: header_footer
+      target: word/header17.xml
+    - id: rId35
+      type: header
+      role: header_footer
+      target: word/header18.xml
+    - id: rId36
+      type: header
+      role: header_footer
+      target: word/header19.xml
+    - id: rId37
+      type: header
+      role: header_footer
+      target: word/header20.xml
+    - id: rId38
+      type: header
+      role: header_footer
+      target: word/header21.xml
+    - id: rId39
+      type: header
+      role: header_footer
+      target: word/header22.xml
+    - id: rId4
+      type: settings
+      target: word/settings.xml
+    - id: rId40
+      type: header
+      role: header_footer
+      target: word/header23.xml
+    - id: rId41
+      type: header
+      role: header_footer
+      target: word/header24.xml
+    - id: rId42
+      type: header
+      role: header_footer
+      target: word/header25.xml
+    - id: rId43
+      type: header
+      role: header_footer
+      target: word/header26.xml
+    - id: rId44
+      type: header
+      role: header_footer
+      target: word/header27.xml
+    - id: rId45
+      type: header
+      role: header_footer
+      target: word/header28.xml
+    - id: rId46
+      type: header
+      role: header_footer
+      target: word/header29.xml
+    - id: rId47
+      type: header
+      role: header_footer
+      target: word/header30.xml
+    - id: rId48
+      type: header
+      role: header_footer
+      target: word/header31.xml
+    - id: rId49
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId5
+      type: webSettings
+      role: settings
+      target: word/webSettings.xml
+    - id: rId50
+      type: theme
+      target: word/theme/theme1.xml
+    - id: rId6
+      type: footnotes
+      role: header_footer
+      target: word/footnotes.xml
+    - id: rId7
+      type: endnotes
+      role: header_footer
+      target: word/endnotes.xml
+    - id: rId8
+      type: image
+      target: word/media/image1.png
+    - id: rId9
+      type: footer
+      role: header_footer
+      target: word/footer1.xml
+  - path: word/endnotes.xml
+    sha256: 0ce3fbb0c1bfe2916e147868e63e83d98b7e08b5df31dad26f1a9ba4952b846a
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml
+    part_kind: header_footer
+  - path: word/fontTable.xml
+    sha256: fb2ec90e8d9d5b1fa65962fecd52a6ba2cc40799e8513933e277855a9f1de6aa
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+    part_kind: font_table
+  - path: word/footer1.xml
+    sha256: aefcb7d83acfe80bdb5d905720e38343fc8a671b0c8d6a487168534e24264fe0
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml
+    part_kind: header_footer
+  - path: word/footer2.xml
+    sha256: 245846963067f8e5a6a5116fddccbf48ab9f46a65c61a51ab2852c081ccd9709
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml
+    part_kind: header_footer
+    relationships:
+    - id: rId1
+      type: image
+      target: word/media/image3.png
+    - id: rId2
+      type: image
+      target: word/media/image2.png
+    - id: rId3
+      type: hyperlink
+      target: http://www.dbpia.co.kr/
+      target_mode: External
+  - path: word/footer3.xml
+    sha256: fdd5d0d54e48ab623452ef005d361c0270db5edee08093aeafc57684c16962bf
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml
+    part_kind: header_footer
+    relationships:
+    - id: rId1
+      type: hyperlink
+      target: http://www.dbpia.co.kr/
+      target_mode: External
+  - path: word/footnotes.xml
+    sha256: dcdad4c5cb66e2542263b09936a186be2b867935941b1c5c78a3de7058735b62
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml
+    part_kind: header_footer
+  - path: word/header1.xml
+    sha256: e44b5ae1f05decec1e0c22fd2a03fa25e099861917b78319af05b8fdc2931a5c
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header10.xml
+    sha256: 45239f5396f2ad729aede545eb26fb286ebfe2f582304293e79563009b9e2cee
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header11.xml
+    sha256: 321d4c1766edb5c70c65e97b0a16235ba5dd0eba909c429a1ec4fd80ed0f32da
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header12.xml
+    sha256: 7f56f7d4309156012e532783d254473c6f0f3a72d14862527c29fa2b47f12e6e
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header13.xml
+    sha256: ae1b45dbb2779a88c737597896a1fbff3bbbc383ec0b131659857cf4e4d2e706
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header14.xml
+    sha256: 8d4ea22325a3e617d677da57d3b32e478ee50c2ef6c3dcb3bea5301bd1b21be5
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header15.xml
+    sha256: ac065ab5f33f6dba2293f87d613fdf0c0b3cb10e83389b8783ee34d32a367340
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header16.xml
+    sha256: 9b0795239c391085c859d2f0af704319e264d19c4cbe1d7f23e9706f23b25e34
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header17.xml
+    sha256: fedba7d5e3df7a878efc1157e6fb726cab03614e158a09b3ea57f9d42a6f93f4
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header18.xml
+    sha256: d0a6f3bbfebc614b0436dae3cc6ed4863c2ec5593309740e510c788d741504ba
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header19.xml
+    sha256: 9de2108373146b8cc090757d0e34d222455011737c0a398401aadae76cc65239
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header2.xml
+    sha256: 5fb2df7cd985888b7b4544db402481c2c2202fc9bd2918efa855b68722db0829
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header20.xml
+    sha256: 3475149bc2871cd7288e0ee6232a3ae3c61acca7547393887be41847d0825fd6
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header21.xml
+    sha256: e06a133e89b34f8a77806d77cc131876b21f2e3d94f5af482c1ad5172dda226a
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header22.xml
+    sha256: 10d7aea377b8fd54b25a9abb8c646184e2dc74f6c6d019bb44a4f78d48eb3f87
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header23.xml
+    sha256: f665588bafa61b539065931df4a5a0023415bba947d8b44d5d6d7ecba49eb12c
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header24.xml
+    sha256: 3dc4e6d96fb2c3e62c6ba53cfa091700e636bc382b767fb2c00fe070e70fd938
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header25.xml
+    sha256: 1ba62f9695e827f230a67ebd26423d2f3cc9c1df9ced4046f7a7764db55ace87
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header26.xml
+    sha256: f3184d01163d7084549b35b0adba3a0f5588bff2fa280307b3d768d37200b11c
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header27.xml
+    sha256: 2fd6dce2815db63fe78a422b53a438d775fa1b2a08b29a9ccdff650104ff6a32
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header28.xml
+    sha256: 1ea569409ce21c028678acf6db58bd4cdbcbc94b29247c294f323c0d54e4b415
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header29.xml
+    sha256: 5119a94a0fabc7f6fbe49eff3c94ca3f2a0a0089a5da9f0828876274e08de0e0
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header3.xml
+    sha256: 87162887d9e76cdf7e02249b4e6c9b873886e50f57d329664f29f0000b4a7ec7
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header30.xml
+    sha256: ee247bd15307d0df7792ac9f0d26377d5a3d384dc0e6618131e8e1c988e30045
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header31.xml
+    sha256: 9d8484c38454afaffb389a1b6a5dd587165d24cf52dc5e77a0dec3eab7985c44
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header4.xml
+    sha256: 8c53324bd06594e51783ecf1d312336a10c375f4978c5c417f8ae5e73f807f86
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header5.xml
+    sha256: 640ab44093ae4b2e1a21331f8a6d2954d260aff07af02415ac52c80ffb3dda21
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header6.xml
+    sha256: e8a4072062e062e43df36ce6828d07d01a72a028ca8d111863e6f9deb51d6be2
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header7.xml
+    sha256: 8f4f067b46dcc9999dd700c9dcadf00c4e68664a9d09cf49aee078ee8587e25e
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header8.xml
+    sha256: 1ee69dc54eae94ee87997767d175a5dc9c5c48eb9671b70deeecf75e50480ea4
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/header9.xml
+    sha256: df9e9a1c07b4200008e86be048a55e05a6f86341cf84a3a73c01c78e672b0d04
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/media/image1.png
+    sha256: 9efea9f2591896e96047c0a99aae485804639ce32e09459c8429b78753cf7af2
+    content_type: image/png
+    part_kind: image
+  - path: word/media/image2.png
+    sha256: 8b16ba5e06c6e548f3a457a1268f98460173de9f9c9afb162ee94c1c58a237e1
+    content_type: image/png
+    part_kind: image
+  - path: word/media/image3.png
+    sha256: 04827e5ce0a4a0efd5c2bab920cbbee357fd48b515563ee8c08818aaced15100
+    content_type: image/png
+    part_kind: image
+  - path: word/media/image4.png
+    sha256: b8bc0a941588ab5418f57c04523b016bf11831f46a8e33d193a49dfb48e00374
+    content_type: image/png
+    part_kind: image
+  - path: word/media/image5.png
+    sha256: 14a68f123ea9f56288ee0e448844011d15160e5cf452078883f729c940720592
+    content_type: image/png
+    part_kind: image
+  - path: word/media/image6.png
+    sha256: 88bb63ad01a8b1e1307e8db045b0242a060fa8df00a1530410b207c09bdb2f56
+    content_type: image/png
+    part_kind: image
+  - path: word/media/image7.png
+    sha256: 551c1eba7d46aabd8946d832a7536b454eb614e09072044eabaf37a808984f71
+    content_type: image/png
+    part_kind: image
+  - path: word/numbering.xml
+    sha256: ef1ccfa439157662df4d1aeadbad3ca0dc18601f450a33b716ff7875f8766546
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml
+    part_kind: numbering
+  - path: word/settings.xml
+    sha256: f1a8ff0b4a2b295f0cc6aa4ca5b7bebd2f497c21a8dbc2ba3799f18bccb736e6
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+    relationships:
+    - id: rId1
+      type: attachedTemplate
+      role: settings
+      target: http://schemas.openxmlformat.org/officeDocument/2006/relationships/o/word?officeid=NPW5DLGHWNSDBS3V
+      target_mode: External
+  - path: word/styles.xml
+    sha256: b1506b48a00f1430e501be5ca267ccca67aa97cc6ed050bddefe14fa0bf9d215
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+    part_kind: styles
+  - path: word/theme/theme1.xml
+    sha256: bf4992e3fa7832e5c68fdbc4ec5189c8e5d347fef03c5ba2522ad704bde5078f
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: word/webSettings.xml
+    sha256: 83840800b8130a9849b245a3207662d6e47fba312127bdf5c4d611b2a67ab00b
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+    part_kind: settings

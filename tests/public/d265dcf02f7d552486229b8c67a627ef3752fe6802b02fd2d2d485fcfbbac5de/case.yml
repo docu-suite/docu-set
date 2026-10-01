@@ -1,0 +1,8 @@
+sha256: "d265dcf02f7d552486229b8c67a627ef3752fe6802b02fd2d2d485fcfbbac5de"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/nolze/msoffcrypto-tool/blob/6d9e72c58de2cf7df1ab45ac0d74ebedac8c58e3/tests/inputs/ecma376standard_password.docx"
+  - "https://github.com/nolze/msoffcrypto-tool/blob/6d9e72c58de2cf7df1ab45ac0d74ebedac8c58e3/tests/test_compare_known_output.py"
+passwords:
+  d265dcf02f7d552486229b8c67a627ef3752fe6802b02fd2d2d485fcfbbac5de: "Password1234_"
+description: "Public ECMA-376 Standard encrypted DOCX fixture; covers Standard EncryptionInfo version 3.2 and AES package decryption."

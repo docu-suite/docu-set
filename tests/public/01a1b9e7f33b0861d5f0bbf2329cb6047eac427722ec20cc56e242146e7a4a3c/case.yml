@@ -1,0 +1,5 @@
+sha256: "01a1b9e7f33b0861d5f0bbf2329cb6047eac427722ec20cc56e242146e7a4a3c"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/9"
+description: "Issue #9 BIFF fixture for invalid AUTO_OPEN bytes, PtgArray/high-bit function indexes, and reserved column-bit masking so FORMULA-generated cells remain reachable."

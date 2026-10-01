@@ -1,0 +1,41 @@
+file:
+  name: 93d5dfbd7e59eb106ed553e40db8b67468b5dc8a8fe0fbf67c1b1e1f76c9db10
+  sha256: 93d5dfbd7e59eb106ed553e40db8b67468b5dc8a8fe0fbf67c1b1e1f76c9db10
+  size: 489
+  container: text
+  format: internet_message
+  office_family: outlook
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2015-6172
+    location: mail/part/1
+    evidence:
+    - TNEF attAttachRendData at offset 0x6 declares OLE render type 0x0006
+    - TNEF attAttachment at offset 0x1f contains OLE/CFB payload (64 bytes)
+  internet_message:
+    from: a@example.test
+    to: b@example.test
+    subject: BadWinmail TNEF fixture
+    mime_version: '1.0'
+    headers: 5
+    root:
+      content_type: multipart/mixed; boundary="b"
+      body_size: 347
+      body_sha256: 69aa8e254e472e2db76538366ddbcc19128119f9531d3616c33f9f629f0613f9
+      parts:
+      - content_type: text/plain
+        body_size: 5
+        body_sha256: 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
+      - content_type: application/ms-tnef; name="winmail.dat"
+        content_disposition: attachment; filename="winmail.dat"
+        filename: winmail.dat
+        transfer_encoding: base64
+        body_size: 144
+        body_sha256: 19a231c553a8fc393e56b4d57d2a111c8c6b1624123ea074aec6d1d5b5bceca1
+        decoded_size: 106
+        decoded_sha256: ef315e44862b2e4be95fcffcc045afa6f74e82dfaeeadf5664d036cda5822f18

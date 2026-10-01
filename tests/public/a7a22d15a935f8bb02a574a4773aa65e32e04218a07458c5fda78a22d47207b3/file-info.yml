@@ -1,0 +1,43 @@
+file:
+  name: a7a22d15a935f8bb02a574a4773aa65e32e04218a07458c5fda78a22d47207b3
+  sha256: a7a22d15a935f8bb02a574a4773aa65e32e04218a07458c5fda78a22d47207b3
+  size: 381952
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1251
+    last_saved_by: gosh-van
+    application: Microsoft Excel
+    created: 16.09.2006 00:00:00 UTC
+    modified: 19.03.2021 09:49:52 UTC
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 6
+    first_directory_sector: 744
+    root_clsid: 00020810-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel.Sheet.5
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020810-0000-0000-C000-000000000046.html
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Book
+      type: stream
+      size: 369541
+      sha256: 95a54aba6548100b88455a4ea38d7136e346e9c559ab901333b764d2c5206f64
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: ed83b4c99fe1ff573afe32f7fbf5c98f3c7d3d8fef9a32b336c84565e8bf5c77
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 39bc33f8347ae5099f274df1edcb9fcad5601caad4b67099315f646fdf13db84

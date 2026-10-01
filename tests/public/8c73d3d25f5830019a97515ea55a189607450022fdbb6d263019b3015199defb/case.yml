@@ -1,0 +1,6 @@
+sha256: "8c73d3d25f5830019a97515ea55a189607450022fdbb6d263019b3015199defb"
+format: "pptx"
+references:
+  - "https://www.exploit-db.com/exploits/41706"
+  - "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/office_ole_multiple_dll_hijack.rb"
+description: "Generated CVE-2016-0041 Office OLE DLL sideload sample with a MapsUpdateTask CLSID object and embedded Package payload named phoneinfo.dll."

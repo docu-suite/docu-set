@@ -1,0 +1,6 @@
+sha256: "da28e722cb7a206206064ebd8abc1c003fe12c2d554d7264b57a7cae891dc641"
+format: "lnk"
+references:
+  - "https://github.com/Amperclock/CVE-2025-9491_POC"
+  - "https://github.com/Amperclock/CVE-2025-9491_POC/blob/main/main.py"
+description: "Generated CVE-2025-9491 Windows Shell Link UI-misrepresentation sample with COMMAND_LINE_ARGUMENTS padded by public whitespace characters before a harmless PowerShell argument payload."

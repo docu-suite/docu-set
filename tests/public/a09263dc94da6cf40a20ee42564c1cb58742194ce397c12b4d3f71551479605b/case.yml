@@ -1,0 +1,8 @@
+sha256: "a09263dc94da6cf40a20ee42564c1cb58742194ce397c12b4d3f71551479605b"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/zurmokeeper/officecrypto-tool/blob/a9c18b89c58b95439d40a531fae6fcc0d5c77e4f/tests/ecma376_standard/decrypt.test.js"
+  - "https://github.com/zurmokeeper/test_files/blob/6c0f52251f2a29da6e01df455835f0640547556b/decrypt/standard_pass_test.xlsx"
+passwords:
+  a09263dc94da6cf40a20ee42564c1cb58742194ce397c12b4d3f71551479605b: "123456"
+description: "Public ECMA-376 Standard encrypted XLSX fixture; covers Standard EncryptionInfo version 4.2 and AES package decryption."

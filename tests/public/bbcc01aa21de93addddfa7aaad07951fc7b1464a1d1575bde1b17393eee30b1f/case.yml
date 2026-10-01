@@ -1,0 +1,7 @@
+sha256: "bbcc01aa21de93addddfa7aaad07951fc7b1464a1d1575bde1b17393eee30b1f"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.docm"
+passwords:
+  bbcc01aa21de93addddfa7aaad07951fc7b1464a1d1575bde1b17393eee30b1f: "encrypted"
+description: "Encrypted DOCM package with an explicit password; covers OOXML wrapper decryption for macro-enabled Word documents."

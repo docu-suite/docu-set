@@ -1,0 +1,91 @@
+file:
+  name: 0b4ef455e385b750d9f90749f1467eaf00e46e8d6c2885c260e1b78211a51684
+  sha256: 0b4ef455e385b750d9f90749f1467eaf00e46e8d6c2885c260e1b78211a51684
+  size: 52911
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2017-8759
+    location: rtf/objdata[0]
+    evidence:
+    - "embedded OLE CFB; SOAP Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+    - 'decoded SOAP WSDL moniker target: wsdl=http://91.219.236.207/img/office.png'
+  rtf:
+    object_groups: 1
+    objdata_groups: 1
+    objects:
+    - id: 0
+      index: 000077E7h
+      sha256: 89f14313e0747af6ee761a01aed72c8b0c4735cf8cca0404671db099e4cbb73f
+      size: 2600
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: âºäå>"1
+        data_size: 2560
+        data_sha256: 7f8e14b84ea1c47f1f70e338d0e6a4e6815e071404997acde2f0440f24c99338
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00000300-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 472
+          sha256: d1b57e6fdab417e56f3c7582370d0062a813333b0e40f1e9daf9a397209c858d
+      file:
+        sha256: 7f8e14b84ea1c47f1f70e338d0e6a4e6815e071404997acde2f0440f24c99338
+        size: 2560
+        container: cfb
+        format: unknown
+        office_family: unknown
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2017-8759
+          location: cfb
+          evidence:
+          - "StdOleLink CFB byte stream; SOAP Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+          - 'decoded SOAP WSDL moniker target: wsdl=http://91.219.236.207/img/office.png'
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 00000300-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: StdOleLink
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+            notes:
+            - embedded OLE object
+          stream_count: 1
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 472
+            sha256: d1b57e6fdab417e56f3c7582370d0062a813333b0e40f1e9daf9a397209c858d

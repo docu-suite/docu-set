@@ -1,0 +1,5 @@
+DOC:document                                     , Load              , opened Excel macro-enabled template (.xltm); container: OPC/OOXML ZIP package
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!A1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!A1
+XLM:A1                                           , HostAction        , ALERT("This is a sample Excel 4 macro")
+XLM:A2                                           , End               , HALT()

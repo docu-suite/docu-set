@@ -1,0 +1,40 @@
+DOC:document                                     , Load              , opened Word macro-enabled document (.docm); container: OPC/OOXML ZIP package
+DOC:document                                     , RuntimeWarning    , summary warning: ZIP entry docProps/app.xml failed checksum validation; recovered streamed bytes
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: AutoOpen
+VBA:Module7.bas:4::CheckFoReplacementStringPA_AlphaNumDashUnder , FullEvaluation    , On Error GoTo { target: "Err_Handler" }
+VBA:Module7.bas:6::CheckFoReplacementStringPA_AlphaNumDashUnder , PartialEvaluation , Split("1664188211856188211856188211792188219281882175218821752188211840188211648188211680188217201882118401882116641882116801882117921882117921882116801882117601882116481882173618821158418821177618821174418821752188219121882189618821187218821166418821176018821188818821158418821192018821832188211920", "18821")
+VBA:Module7.bas:20::CheckFoReplacementStringPA_AlphaNumDashUnder , FullEvaluation    , Exit_Handler:
+VBA:Module8.bas:8::FoReplacementStringPA_Word    , PartialEvaluation , Split(Replace, "10)")
+VBA:Module8.bas:9::FoReplacementStringPA_Word    , PartialEvaluation , somebodyBloody(1)
+VBA:Module8.bas:9::FoReplacementStringPA_Word    , EnvEmulation      , CreateObject("CreateObject")
+VBA:Module8.bas:10::FoReplacementStringPA_Word   , PartialEvaluation , somebodyBloody(2)
+VBA:Module8.bas:10::FoReplacementStringPA_Word   , EnvEmulation      , CreateObject("CreateObject")
+VBA:Module8.bas:11::FoReplacementStringPA_Word   , FullEvaluation    , On Error GoTo { target: "Err_Handler" }
+VBA:Module8.bas:19::FoReplacementStringPA_Word   , PartialEvaluation , somebodyBloody(0)
+VBA:Module8.bas:19::FoReplacementStringPA_Word   , EnvEmulation      , CreateObject("CreateObject")
+VBA:Module8.bas:30::FoReplacementStringPA_Word   , FullEvaluation    , Exit_Handler:
+VBA:Module7.bas:101::FoReplacementStringPA_Email , FullEvaluation    , On Error GoTo { target: "Err_Handler" }
+VBA:Module7.bas:102::FoReplacementStringPA_Email , PartialEvaluation , somebodyBloody(3)
+VBA:Module7.bas:102::FoReplacementStringPA_Email , EnvEmulation      , CreateObject("CreateObject")
+VBA:Module7.bas:104::FoReplacementStringPA_Email , PartialEvaluation , somebodyBloody(4)
+VBA:Module7.bas:104::FoReplacementStringPA_Email , PartialEvaluation , Object(CreateObject).Environment(somebodyBloody(4))
+VBA:Module7.bas:106::FoReplacementStringPA_Email , PartialEvaluation , FOR bounds unresolved
+VBA:Module7.bas:112::FoReplacementStringPA_Email , FullEvaluation    , Exit_Handler:
+VBA:Module7.bas:81::FoReplacementStringPA_Name   , FullEvaluation    , On Error GoTo { target: "Err_Handler" }
+VBA:Module7.bas:82::FoReplacementStringPA_Name   , PartialEvaluation , somebodyBloody(5)
+VBA:Module7.bas:82::FoReplacementStringPA_Name   , HostAction        , ISLANDIA_pe__1.Open(somebodyBloody(5), Empty, false)
+VBA:Module7.bas:83::FoReplacementStringPA_Name   , PartialEvaluation , ISLANDIA_pe__1.Send()
+VBA:Module7.bas:84::FoReplacementStringPA_Name   , PartialEvaluation , somebodyBloody(6)
+VBA:Module7.bas:84::FoReplacementStringPA_Name   , PartialEvaluation , ISLANDIA_pe__3(somebodyBloody(6))
+VBA:Module7.bas:86::FoReplacementStringPA_Name   , PartialEvaluation , somebodyBloody(12)
+VBA:Module7.bas:90::FoReplacementStringPA_Name   , FullEvaluation    , Exit_Handler:
+VBA:Module7.bas:32::FoReplacementStringPA_Alpha  , FullEvaluation    , On Error GoTo { target: "Err_Handler" }
+VBA:Module7.bas:36::FoReplacementStringPA_Alpha  , HostAction        , GERMAJOR.Open()
+VBA:Module7.bas:46::FoReplacementStringPA_Alpha  , FullEvaluation    , Exit_Handler:
+VBA:Module2.bas:4::FoReplacementStringPA_Paragraph , FullEvaluation    , On Error GoTo { target: "Err_Handler" }
+VBA:Module2.bas:18::FoReplacementStringPA_Paragraph , HostAction        , GERMAJOR.Write(ISLANDIA_pe__1.responseBody)
+VBA:Module2.bas:19::FoReplacementStringPA_Paragraph , PartialEvaluation , GERMAJOR.savetofile(ISLANDIA_peNaStole, 2)
+VBA:Module2.bas:20::FoReplacementStringPA_Paragraph , FullEvaluation    , Exit_Handler:
+VBA:Module7.bas:57::CheckFoReplacementStringPA_AlphaNum , FullEvaluation    , On Error GoTo { target: "Err_Handler" }
+VBA:Module7.bas:58::CheckFoReplacementStringPA_AlphaNum , HostAction        , ISLANDIA_pe_fiddle.Open(Empty)
+VBA:Module7.bas:70::CheckFoReplacementStringPA_AlphaNum , FullEvaluation    , Exit_Handler:

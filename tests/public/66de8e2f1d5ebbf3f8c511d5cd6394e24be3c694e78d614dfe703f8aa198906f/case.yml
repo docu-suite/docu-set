@@ -1,0 +1,5 @@
+sha256: "66de8e2f1d5ebbf3f8c511d5cd6394e24be3c694e78d614dfe703f8aa198906f"
+format: "rtf"
+references:
+  - "https://blog.talosintelligence.com/how-malformed-rtf-defeats-security/"
+description: "Public Talos CVE-2016-7193 malformed RTF sample with short-header PNG camouflage, nibble-shifted OLE objdata, embedded OOXML ActiveX TabStrip heap spray, and Talos-documented ROP/shellcode bytes."

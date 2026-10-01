@@ -1,0 +1,8 @@
+sha256: 519312a969094294202a2ebe197bb4c563ba506fffbd45000f0f9cc2923695ce
+format: xlsm
+description: VBA form/event logic decodes worksheet strings and invokes ExecuteExcel4Macro with XLM CALL formulas.
+references:
+  - https://www.fortinet.com/blog/threat-research/hundreds-of-urls-inside-microsoft-excel-spreads-new-dridex-trojan-variant
+vba_entrypoints:
+  - printerSave
+max_vba_steps: 20000

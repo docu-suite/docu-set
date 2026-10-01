@@ -1,0 +1,7 @@
+PCODE:project                                    , Decode          , project=1 source=xl/vbaProject.bin
+PCODE:ThisWorkbook                              , Decode          , compiled_size=1808, body_size=118, lines=3, instructions=12
+PCODE:ThisWorkbook:Workbook_Open:0              , Decompiled      , Sub Workbook_Open
+PCODE:ThisWorkbook:Workbook_Open:1              , Decompiled      , ActiveWorkbook.Sheets("Macro1").Range("A1").Value = (Environ("allusersprofile") & "\\NKtieMEFYtpS.sct")
+PCODE:ThisWorkbook:Workbook_Open:2              , Decompiled      , End Sub
+PCODE:Sheet1                                    , Decode          , compiled_size=821, body_size=14, lines=1, instructions=1
+PCODE:Sheet2                                    , Decode          , compiled_size=821, body_size=14, lines=1, instructions=1

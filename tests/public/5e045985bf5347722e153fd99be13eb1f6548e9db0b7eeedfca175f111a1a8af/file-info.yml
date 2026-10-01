@@ -1,0 +1,103 @@
+file:
+  name: 5e045985bf5347722e153fd99be13eb1f6548e9db0b7eeedfca175f111a1a8af
+  sha256: 5e045985bf5347722e153fd99be13eb1f6548e9db0b7eeedfca175f111a1a8af
+  size: 55808
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1252
+    author: TimePR-User02
+    last_saved_by: TimePR-User02
+    application: Microsoft Office Word
+    created: 18.10.2010 15:18:00 UTC
+    modified: 19.10.2010 06:34:00 UTC
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2016-3316
+    location: cfb
+    evidence:
+    - WordDocument section PRL at offset 0x2a1c sets sprmSDyaTop to 0x8ba0
+    - same section property run declares page height 0x41c6; top margin is larger than the page
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 104
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 6
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7
+    - path: /1Table
+      type: stream
+      size: 9668
+      sha256: 03ea73128f395bb556bd2b6c7458c37077b2eafdf209878f1863b46a40a88bff
+      embedded_documents:
+      - offset: 1996
+        sha256: d02f1d89374db1303396a4e12166f6113c88deaece3d58b61850a76d56eacb78
+        size: 3084
+        file:
+          sha256: d02f1d89374db1303396a4e12166f6113c88deaece3d58b61850a76d56eacb78
+          size: 3084
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 9261727e109769db72752d53cca7ce3b271bff872f1a92b28e7f11b242a3aae9
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: 4e84002fc6d727b315eea5c99e6f083f8954305c92b839b97e3829decceb65f6
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: "/\x01CompObj"
+      type: stream
+      size: 120
+      sha256: 7eb56b03d4202b35e60f053193b6b9380105c1ff670649531676a91a8c717d2f
+    - path: /WordDocument
+      type: stream
+      size: 30644
+      sha256: 01edc0fb70daf374681e1ce78b382f38b8a96098740c82977f87fdab7cd336e2
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 87cac5e848bf5be907c09182b7893b2346dcb50247e55759b5edbe0d40d6ad70
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 315380b057355e38054b6ca3134ab2c1560c0a4d4d93905827349e81161b0883

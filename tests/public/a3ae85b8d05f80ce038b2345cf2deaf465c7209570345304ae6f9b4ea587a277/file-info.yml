@@ -1,0 +1,50 @@
+file:
+  name: a3ae85b8d05f80ce038b2345cf2deaf465c7209570345304ae6f9b4ea587a277
+  sha256: a3ae85b8d05f80ce038b2345cf2deaf465c7209570345304ae6f9b4ea587a277
+  size: 417280
+  container: cfb
+  format: xls
+  office_family: excel
+  encryption:
+    encrypted: true
+    scheme: XLS BIFF8 RC4
+    password_provided: true
+  metadata:
+    codepage: 1252
+    author: User
+    last_saved_by: user
+    application: Microsoft Excel
+    created: 17.12.2021 13:23:39 UTC
+    modified: 22.12.2021 15:58:44 UTC
+  cfb:
+    sector_size: 512
+    fat_sector_count: 7
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 4
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: 67e84247aa56fc6cb4735058bb59260c84a96df6e87ba9aa5aea57a06144871b
+    - path: /Workbook
+      type: stream
+      size: 410146
+      sha256: 731b3ee10f7887afee7cef7928fcf6597f4368d971970184b38504ce6ec6c6df
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 208
+      sha256: ce53fd8e9b3d66f82bc1269fa6984c65b01ecc47d373258f57f879fa61242bef
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 280
+      sha256: efd2fed60086c570c1ce874af3b7dcaee1561040654b83544248bc6f22065994

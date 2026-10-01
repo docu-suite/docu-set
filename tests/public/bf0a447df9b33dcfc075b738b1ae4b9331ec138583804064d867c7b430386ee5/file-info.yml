@@ -1,0 +1,18 @@
+file:
+  name: bf0a447df9b33dcfc075b738b1ae4b9331ec138583804064d867c7b430386ee5
+  sha256: bf0a447df9b33dcfc075b738b1ae4b9331ec138583804064d867c7b430386ee5
+  size: 96
+  container: text
+  format: internet_shortcut
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2024-43451
+    location: internet-shortcut
+    evidence:
+    - Internet Shortcut URL points to an SMB target while IconFile uses local shell32.dll
+    - 'smb target: \\192.0.2.10\share'
+    - 'icon file: C:\Windows\System32\shell32.dll'

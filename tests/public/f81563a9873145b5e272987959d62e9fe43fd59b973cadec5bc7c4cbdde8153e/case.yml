@@ -1,0 +1,6 @@
+sha256: f81563a9873145b5e272987959d62e9fe43fd59b973cadec5bc7c4cbdde8153e
+format: xls
+references:
+  - https://github.com/michaelweber/Macrome/blob/06af79d0f2fa007315d9d80183576de0920325bb/UnitTests/TestDocs/auto_open_test.xls
+  - https://github.com/michaelweber/Macrome/blob/06af79d0f2fa007315d9d80183576de0920325bb/UnitTests/BiffSerializationTests.cs
+description: "Macrome Auto_Open fixture with a high-bit BIFF CETAB ALERT command; catches command-table IDs being decoded as worksheet functions."

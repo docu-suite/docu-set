@@ -1,0 +1,3 @@
+sha256: "49c24a7b2e2f25f173aeb2de81490c4e9bf711048c455b31ec599740b10ea616"
+format: "xls"
+description: "BIFF XLM sample using nested User/CALL branches to stage CreateDirectoryA and URLDownloadToFileA calls; branch falloff must not resume stale parent continuations."

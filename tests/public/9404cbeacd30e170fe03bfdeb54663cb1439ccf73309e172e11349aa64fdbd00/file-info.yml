@@ -1,0 +1,189 @@
+file:
+  name: 9404cbeacd30e170fe03bfdeb54663cb1439ccf73309e172e11349aa64fdbd00
+  sha256: 9404cbeacd30e170fe03bfdeb54663cb1439ccf73309e172e11349aa64fdbd00
+  size: 45056
+  container: cfb
+  format: unknown
+  office_family: unknown
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    stream_count: 15
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: /VBA
+      type: storage
+    - path: /VBA/dir
+      type: stream
+      size: 846
+      sha256: 324aa34d244e3424caf013f1896028d7a45b337b1ce1a24d8dec6843a677b8c0
+    - path: /VBA/__SRP_0
+      type: stream
+      size: 3736
+      sha256: 9977d30b6cc3e157a667444508a4a4bff03c7471158ad4293bee671ff01581fd
+    - path: /VBA/__SRP_1
+      type: stream
+      size: 1032
+      sha256: dea34714629c356c451ee3b5f7ac68869381d27435ef26b47aa5bd181c4fd590
+    - path: /VBA/__SRP_2
+      type: stream
+      size: 600
+      sha256: 28d9608117cdba0292970db8a5c5768601d5beeceda3fbfcf5089a2f0ae15b22
+    - path: /VBA/__SRP_3
+      type: stream
+      size: 1554
+      sha256: 8fa9a693fb2ed88de850532c9ec37c16e1c8689e2ef89f4d318e274571322ce8
+    - path: /VBA/NewMacros
+      type: stream
+      size: 17827
+      sha256: a4c72ba4ea38c51914328a3e51ed090b0cecb0cca97b2806bd00596f5a0283b0
+    - path: /VBA/UserForm1
+      type: stream
+      size: 1775
+      sha256: 6b00c95ed8f3a535eb14eb003b45436dcdf3f582adfd3f6d8d8b5510cb2de663
+    - path: /VBA/ThisDocument
+      type: stream
+      size: 954
+      sha256: 84fe01b75faa9f02a0047c38ef4218defeafb79e8d6f321b94b8fc563fdcf710
+    - path: /VBA/_VBA_PROJECT
+      type: stream
+      size: 6213
+      sha256: 99d6ea9d32e5846c84dbe42495d4cc0f62d5df50ad32cbc3a446f500d9370871
+    - path: /PROJECT
+      type: stream
+      size: 527
+      sha256: 26643bcb5d240310bbb86d43e2107de7ae9fcc35e84a34498a4f36bd227594f0
+    - path: /PROJECTwm
+      type: stream
+      size: 101
+      sha256: 8cf72a71cfd1f9229037867346608d8d82343899743bdf3f323d31d884efc9cb
+    - path: /UserForm1
+      type: storage
+    - path: /UserForm1/f
+      type: stream
+      size: 151
+      sha256: b39a7c3b449daf852ee88dd5dc653d9625ff2f2f4bf1f4364a20a68548a3f14c
+    - path: /UserForm1/o
+      type: stream
+      size: 3496
+      sha256: 8a3cd3d3be84b219b36e692eea90f020f5b19cc181101be05d98f4e2b5892914
+    - path: "/UserForm1/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/UserForm1/\x03VBFrame"
+      type: stream
+      size: 293
+      sha256: 211e00c69aa60fea500aad9b6e480263f88a150251f1b8393e28411661dd9951
+  vba_projects:
+  - source: 9404cbeacd30e170fe03bfdeb54663cb1439ccf73309e172e11349aa64fdbd00
+    source_sha256: 9404cbeacd30e170fe03bfdeb54663cb1439ccf73309e172e11349aa64fdbd00
+    codepage: 1252
+    name: Project
+    id: '{3A514C23-F1A8-4138-BC36-2B85B3459EA4}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 20
+      gc_len: 16
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: module
+      name: NewMacros
+      raw_value: NewMacros
+    - kind: package
+      name: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+      raw_value: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+    - kind: base_class
+      name: UserForm1
+      raw_value: UserForm1
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\System32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\System32\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1601916062.26'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\WINDOWS\system32\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\WINDOWS\system32\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 76f615001478cc8d4cce6fe76f75b2ca62880736645e205dfce15fc20f92e650
+      stream_size: 954
+      stream_sha256: 84fe01b75faa9f02a0047c38ef4218defeafb79e8d6f321b94b8fc563fdcf710
+      source_offset: 797
+      pcode:
+        compiled_sha256: 6424bab30a3c6210c0e46e0a27e17568dccbc5b46aa70a6036cbd1d3259d98cd
+        version: 178
+        vba_version: 7
+        is_64bit: true
+        line_count: 0
+        line_table_offset: 767
+        pcode_start: 783
+    - name: NewMacros
+      kind: procedural
+      stream: NewMacros
+      sha256: f3d78aa7fec03b731f70890b83312d44c4a201b167111ac4f713f70228967cbd
+      stream_size: 17827
+      stream_sha256: a4c72ba4ea38c51914328a3e51ed090b0cecb0cca97b2806bd00596f5a0283b0
+      source_offset: 14260
+      pcode:
+        compiled_sha256: 8912ab3dacb8bb3e1f223a567cc623c0cb3a9706d4922326cea020349c48ebc4
+        version: 178
+        vba_version: 7
+        is_64bit: true
+        line_count: 240
+        line_table_offset: 7774
+        pcode_start: 10670
+    - name: UserForm1
+      kind: document_or_class
+      stream: UserForm1
+      sha256: a787119f1295aaa1cae8bf43ed2ff487cf3ea078baf2a34e2e03715305c6f229
+      stream_size: 1775
+      stream_sha256: 6b00c95ed8f3a535eb14eb003b45436dcdf3f582adfd3f6d8d8b5510cb2de663
+      source_offset: 1499
+      pcode:
+        compiled_sha256: 04a8364046aa2cc9138eabeca19216cbcd71a539cde910c75cbe3579b7fc9220
+        version: 178
+        vba_version: 7
+        is_64bit: true
+        line_count: 7
+        line_table_offset: 1353
+        pcode_start: 1453
+    form_properties:
+    - form: UserForm1
+      property: Caption
+      value: UserForm1

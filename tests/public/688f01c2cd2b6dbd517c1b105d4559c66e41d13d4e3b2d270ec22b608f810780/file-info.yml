@@ -1,0 +1,17 @@
+file:
+  name: 688f01c2cd2b6dbd517c1b105d4559c66e41d13d4e3b2d270ec22b608f810780
+  sha256: 688f01c2cd2b6dbd517c1b105d4559c66e41d13d4e3b2d270ec22b608f810780
+  size: 308
+  container: unknown
+  format: shell_link
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2024-38217
+    location: shell-link
+    evidence:
+    - Shell Link target path ends with a dot or space after an executable name, matching the LNK Stomping dot/space variant
+    - 'target path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe.'

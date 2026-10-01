@@ -1,0 +1,20 @@
+case: 7631858874171fe3d76b954d5f8d7c458472a35907f6085cf6ab5e380ca418cd
+modules:
+- path: scripts/word/vbaProject.bin/NewMacros.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Base
+      value: '"0{00020906-0000-0000-C000-000000000046}"'
+    diagnostics: []
+  expressions: []
+- path: scripts/word/vbaProject.bin/ThisDocument.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Base
+      value: '"0{00020906-0000-0000-C000-000000000046}"'
+    diagnostics: []
+  expressions: []

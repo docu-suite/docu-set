@@ -1,0 +1,133 @@
+file:
+  name: 403412aac1f9f094e7d080eb691a669093aa0e7de1b5b60d5d22257750d4488b
+  sha256: 403412aac1f9f094e7d080eb691a669093aa0e7de1b5b60d5d22257750d4488b
+  size: 655479
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 1
+    objdata_groups: 1
+    objects:
+    - id: 0
+      index: 000006E0h
+      sha256: f7009daab987c3e04e09f0e1944c43f567fae4c21ab7949ba4dc009681db646b
+      size: 216623
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Word.Picture.6
+        data_size: 216576
+        data_sha256: 139d0c34034d9745e1d7b8337ec955bacfb87c2d6c8c467ec77d5fa5546db7dc
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 4
+        first_directory_sector: 1
+        root_clsid: 00020901-0000-0000-C000-000000000046
+        stream_count: 9
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/\x03PIC"
+          type: stream
+          size: 76
+          sha256: c12e51aadef235532fecf88be21f8d27cd5126490d44aeb1466c43c90b72421c
+        - path: "/\x03META"
+          type: stream
+          size: 103612
+          sha256: e6ba8b4684e4c2505da89648a613be23b60abb975e76498ff5b8080090523af9
+        - path: "/\x01CompObj"
+          type: stream
+          size: 104
+          sha256: 85d162db2965ba088a2d2986e07d37d796fb95d4f0f96dfa62d0f33606249bfc
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 4
+          sha256: 1112da16eb081d8d3dedf4cfb31fb10f96d713988136da3dc00e9f0c8def0e0e
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 40
+          sha256: 47fd3dfb7ecb0ddecf9d709cbdda69c6be44e65d70ed9445ef605f9e284362cf
+        - path: /WordDocument
+          type: stream
+          size: 106393
+          sha256: b2bcfa89920b93d1de5bcc2bdadb81b0f5e832b431c34f0f6d66a7d41fb7b0f9
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 448
+          sha256: 998a9761edf23202d37f948723908cb448f700252405cb3ab94ce92328c804bc
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 236
+          sha256: 899c2f3175874c608b6721e8ccedc01736782bf4afc0f7ad5b0fb0accf708a2a
+      file:
+        sha256: 139d0c34034d9745e1d7b8337ec955bacfb87c2d6c8c467ec77d5fa5546db7dc
+        size: 216576
+        container: cfb
+        format: doc
+        office_family: word
+        metadata:
+          codepage: 1252
+          author: Rolf Fromme
+          last_saved_by: Rolf Fromme
+          company: Diamond MultiMedia System, Inc
+          application: Microsoft Word for Windows 95
+          created: 24.10.1995 04:24:00 UTC
+          modified: 23.10.1995 21:24:00 UTC
+        cfb:
+          sector_size: 512
+          fat_sector_count: 4
+          first_directory_sector: 1
+          root_clsid: 00020901-0000-0000-C000-000000000046
+          stream_count: 9
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/\x03PIC"
+            type: stream
+            size: 76
+            sha256: c12e51aadef235532fecf88be21f8d27cd5126490d44aeb1466c43c90b72421c
+          - path: "/\x03META"
+            type: stream
+            size: 103612
+            sha256: e6ba8b4684e4c2505da89648a613be23b60abb975e76498ff5b8080090523af9
+          - path: "/\x01CompObj"
+            type: stream
+            size: 104
+            sha256: 85d162db2965ba088a2d2986e07d37d796fb95d4f0f96dfa62d0f33606249bfc
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 4
+            sha256: 1112da16eb081d8d3dedf4cfb31fb10f96d713988136da3dc00e9f0c8def0e0e
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 40
+            sha256: 47fd3dfb7ecb0ddecf9d709cbdda69c6be44e65d70ed9445ef605f9e284362cf
+          - path: /WordDocument
+            type: stream
+            size: 106393
+            sha256: b2bcfa89920b93d1de5bcc2bdadb81b0f5e832b431c34f0f6d66a7d41fb7b0f9
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 448
+            sha256: 998a9761edf23202d37f948723908cb448f700252405cb3ab94ce92328c804bc
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 236
+            sha256: 899c2f3175874c608b6721e8ccedc01736782bf4afc0f7ad5b0fb0accf708a2a

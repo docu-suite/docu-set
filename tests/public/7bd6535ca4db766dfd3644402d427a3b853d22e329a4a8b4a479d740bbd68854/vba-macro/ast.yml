@@ -1,0 +1,1125 @@
+case: 7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854
+modules:
+- path: scripts/7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/Sheet1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Sheet1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: option
+      line: 9
+      kind:
+        type: explicit
+    - type: procedure
+      procedure:
+        line: 11
+        end_line: 19
+        name: Worksheet_Change
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters:
+        - name: Target
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: Range
+          default: null
+        return_type: null
+        body:
+        - line: 12
+          kind:
+            type: if_block
+            condition:
+              source: Not Intersect(Target, Range("rngDisplayName")) Is Nothing
+              kind:
+                type: binary
+                operator: Is
+                left:
+                  source: Not Intersect(Target, Range("rngDisplayName"))
+                  kind:
+                    type: unary
+                    operator: Not
+                    expression:
+                      source: Intersect(Target, Range("rngDisplayName"))
+                      kind:
+                        type: call
+                        callee:
+                          source: Intersect
+                          kind:
+                            type: identifier
+                            name: Intersect
+                        args:
+                        - name: null
+                          value:
+                            source: Target
+                            kind:
+                              type: identifier
+                              name: Target
+                        - name: null
+                          value:
+                            source: Range("rngDisplayName")
+                            kind:
+                              type: call
+                              callee:
+                                source: Range
+                                kind:
+                                  type: identifier
+                                  name: Range
+                              args:
+                              - name: null
+                                value:
+                                  source: '"rngDisplayName"'
+                                  kind:
+                                    type: literal
+                                    literal: string
+                                    value: rngDisplayName
+                right:
+                  source: Nothing
+                  kind:
+                    type: literal
+                    literal: nothing
+                    value: Nothing
+            then_branch:
+            - line: 13
+              kind:
+                type: call
+                callee:
+                  source: InsertPicFromFile
+                  kind:
+                    type: identifier
+                    name: InsertPicFromFile
+                args:
+                - source: strFileLoc:=Range("rngFileLocation").Value
+                  kind:
+                    type: named_argument
+                    name: strFileLoc
+                    value:
+                      source: Range("rngFileLocation").Value
+                      kind:
+                        type: member
+                        target:
+                          source: Range("rngFileLocation")
+                          kind:
+                            type: call
+                            callee:
+                              source: Range
+                              kind:
+                                type: identifier
+                                name: Range
+                            args:
+                            - name: null
+                              value:
+                                source: '"rngFileLocation"'
+                                kind:
+                                  type: literal
+                                  literal: string
+                                  value: rngFileLocation
+                        member: Value
+                - source: rDestCells:=Range("rngPicDisplayCells")
+                  kind:
+                    type: named_argument
+                    name: rDestCells
+                    value:
+                      source: Range("rngPicDisplayCells")
+                      kind:
+                        type: call
+                        callee:
+                          source: Range
+                          kind:
+                            type: identifier
+                            name: Range
+                        args:
+                        - name: null
+                          value:
+                            source: '"rngPicDisplayCells"'
+                            kind:
+                              type: literal
+                              literal: string
+                              value: rngPicDisplayCells
+                - source: blnFitInDestHeight:=True
+                  kind:
+                    type: named_argument
+                    name: blnFitInDestHeight
+                    value:
+                      source: 'True'
+                      kind:
+                        type: literal
+                        literal: boolean
+                        value: 'True'
+                - source: strPicName:="MyDVPic"
+                  kind:
+                    type: named_argument
+                    name: strPicName
+                    value:
+                      source: '"MyDVPic"'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: MyDVPic
+                explicit_call: false
+            else_if_branches: []
+            else_branch: []
+    diagnostics: []
+  expressions:
+  - line: 12
+    context: if.condition
+    expression:
+      source: Not Intersect(Target, Range("rngDisplayName")) Is Nothing
+      kind:
+        type: binary
+        operator: Is
+        left:
+          source: Not Intersect(Target, Range("rngDisplayName"))
+          kind:
+            type: unary
+            operator: Not
+            expression:
+              source: Intersect(Target, Range("rngDisplayName"))
+              kind:
+                type: call
+                callee:
+                  source: Intersect
+                  kind:
+                    type: identifier
+                    name: Intersect
+                args:
+                - name: null
+                  value:
+                    source: Target
+                    kind:
+                      type: identifier
+                      name: Target
+                - name: null
+                  value:
+                    source: Range("rngDisplayName")
+                    kind:
+                      type: call
+                      callee:
+                        source: Range
+                        kind:
+                          type: identifier
+                          name: Range
+                      args:
+                      - name: null
+                        value:
+                          source: '"rngDisplayName"'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: rngDisplayName
+        right:
+          source: Nothing
+          kind:
+            type: literal
+            literal: nothing
+            value: Nothing
+  - line: 13
+    context: call.callee
+    expression:
+      source: InsertPicFromFile
+      kind:
+        type: identifier
+        name: InsertPicFromFile
+  - line: 13
+    context: call.arg
+    expression:
+      source: strFileLoc:=Range("rngFileLocation").Value
+      kind:
+        type: named_argument
+        name: strFileLoc
+        value:
+          source: Range("rngFileLocation").Value
+          kind:
+            type: member
+            target:
+              source: Range("rngFileLocation")
+              kind:
+                type: call
+                callee:
+                  source: Range
+                  kind:
+                    type: identifier
+                    name: Range
+                args:
+                - name: null
+                  value:
+                    source: '"rngFileLocation"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: rngFileLocation
+            member: Value
+  - line: 13
+    context: call.arg
+    expression:
+      source: rDestCells:=Range("rngPicDisplayCells")
+      kind:
+        type: named_argument
+        name: rDestCells
+        value:
+          source: Range("rngPicDisplayCells")
+          kind:
+            type: call
+            callee:
+              source: Range
+              kind:
+                type: identifier
+                name: Range
+            args:
+            - name: null
+              value:
+                source: '"rngPicDisplayCells"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: rngPicDisplayCells
+  - line: 13
+    context: call.arg
+    expression:
+      source: blnFitInDestHeight:=True
+      kind:
+        type: named_argument
+        name: blnFitInDestHeight
+        value:
+          source: 'True'
+          kind:
+            type: literal
+            literal: boolean
+            value: 'True'
+  - line: 13
+    context: call.arg
+    expression:
+      source: strPicName:="MyDVPic"
+      kind:
+        type: named_argument
+        name: strPicName
+        value:
+          source: '"MyDVPic"'
+          kind:
+            type: literal
+            literal: string
+            value: MyDVPic
+- path: scripts/7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/ThisWorkbook.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisWorkbook"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020819-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: option
+      line: 9
+      kind:
+        type: explicit
+    diagnostics: []
+  expressions: []
+- path: scripts/7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/modShowFilePics.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"modShowFilePics"'
+    - type: option
+      line: 2
+      kind:
+        type: explicit
+    - type: procedure
+      procedure:
+        line: 9
+        end_line: 47
+        name: InsertPicFromFile
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters:
+        - name: strFileLoc
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        - name: rDestCells
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Range
+          default: null
+        - name: blnFitInDestHeight
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Boolean
+          default: null
+        - name: strPicName
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: null
+        body:
+        - line: 15
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: oNewPic
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Shape
+              value: null
+        - line: 16
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: shtWS
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Worksheet
+              value: null
+        - line: 18
+          kind:
+            type: assignment
+            target:
+              source: shtWS
+              kind:
+                type: identifier
+                name: shtWS
+            value:
+              source: rDestCells.Parent
+              kind:
+                type: member
+                target:
+                  source: rDestCells
+                  kind:
+                    type: identifier
+                    name: rDestCells
+                member: Parent
+            set: true
+            explicit_let: false
+        - line: 20
+          kind:
+            type: on_error
+            mode:
+              type: resume_next
+        - line: 22
+          kind:
+            type: call
+            callee:
+              source: shtWS.Shapes(strPicName).Delete
+              kind:
+                type: member
+                target:
+                  source: shtWS.Shapes(strPicName)
+                  kind:
+                    type: call
+                    callee:
+                      source: shtWS.Shapes
+                      kind:
+                        type: member
+                        target:
+                          source: shtWS
+                          kind:
+                            type: identifier
+                            name: shtWS
+                        member: Shapes
+                    args:
+                    - name: null
+                      value:
+                        source: strPicName
+                        kind:
+                          type: identifier
+                          name: strPicName
+                member: Delete
+            args: []
+            explicit_call: false
+        - line: 24
+          kind:
+            type: on_error
+            mode:
+              type: resume_next
+        - line: 25
+          kind:
+            type: with_block
+            expression:
+              source: rDestCells
+              kind:
+                type: identifier
+                name: rDestCells
+            body:
+            - line: 28
+              kind:
+                type: assignment
+                target:
+                  source: oNewPic
+                  kind:
+                    type: identifier
+                    name: oNewPic
+                value:
+                  source: shtWS.Shapes.AddPicture(          Filename:=strFileLoc,          LinkToFile:=msoFalse,          SaveWithDocument:=msoTrue,          Left:=.Left + 1, Top:=.Top + 1, Width:=.Height - 1, Height:=.Height - 1)
+                  kind:
+                    type: call
+                    callee:
+                      source: shtWS.Shapes.AddPicture
+                      kind:
+                        type: member
+                        target:
+                          source: shtWS.Shapes
+                          kind:
+                            type: member
+                            target:
+                              source: shtWS
+                              kind:
+                                type: identifier
+                                name: shtWS
+                            member: Shapes
+                        member: AddPicture
+                    args:
+                    - name: Filename
+                      value:
+                        source: strFileLoc
+                        kind:
+                          type: identifier
+                          name: strFileLoc
+                    - name: LinkToFile
+                      value:
+                        source: msoFalse
+                        kind:
+                          type: identifier
+                          name: msoFalse
+                    - name: SaveWithDocument
+                      value:
+                        source: msoTrue
+                        kind:
+                          type: identifier
+                          name: msoTrue
+                    - name: Left
+                      value:
+                        source: .Left + 1
+                        kind:
+                          type: binary
+                          operator: +
+                          left:
+                            source: .Left
+                            kind:
+                              type: with_member
+                              member: Left
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                    - name: Top
+                      value:
+                        source: .Top + 1
+                        kind:
+                          type: binary
+                          operator: +
+                          left:
+                            source: .Top
+                            kind:
+                              type: with_member
+                              member: Top
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                    - name: Width
+                      value:
+                        source: .Height - 1
+                        kind:
+                          type: binary
+                          operator: '-'
+                          left:
+                            source: .Height
+                            kind:
+                              type: with_member
+                              member: Height
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                    - name: Height
+                      value:
+                        source: .Height - 1
+                        kind:
+                          type: binary
+                          operator: '-'
+                          left:
+                            source: .Height
+                            kind:
+                              type: with_member
+                              member: Height
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                set: true
+                explicit_let: false
+            - line: 35
+              kind:
+                type: assignment
+                target:
+                  source: oNewPic.LockAspectRatio
+                  kind:
+                    type: member
+                    target:
+                      source: oNewPic
+                      kind:
+                        type: identifier
+                        name: oNewPic
+                    member: LockAspectRatio
+                value:
+                  source: msoTrue
+                  kind:
+                    type: identifier
+                    name: msoTrue
+                set: false
+                explicit_let: false
+            - line: 36
+              kind:
+                type: call
+                callee:
+                  source: oNewPic.ScaleHeight
+                  kind:
+                    type: member
+                    target:
+                      source: oNewPic
+                      kind:
+                        type: identifier
+                        name: oNewPic
+                    member: ScaleHeight
+                args:
+                - source: Factor:=1
+                  kind:
+                    type: named_argument
+                    name: Factor
+                    value:
+                      source: '1'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '1'
+                - source: RelativeToOriginalSize:=msoTrue
+                  kind:
+                    type: named_argument
+                    name: RelativeToOriginalSize
+                    value:
+                      source: msoTrue
+                      kind:
+                        type: identifier
+                        name: msoTrue
+                explicit_call: false
+            - line: 37
+              kind:
+                type: call
+                callee:
+                  source: oNewPic.ScaleWidth
+                  kind:
+                    type: member
+                    target:
+                      source: oNewPic
+                      kind:
+                        type: identifier
+                        name: oNewPic
+                    member: ScaleWidth
+                args:
+                - source: Factor:=1
+                  kind:
+                    type: named_argument
+                    name: Factor
+                    value:
+                      source: '1'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '1'
+                - source: RelativeToOriginalSize:=msoTrue
+                  kind:
+                    type: named_argument
+                    name: RelativeToOriginalSize
+                    value:
+                      source: msoTrue
+                      kind:
+                        type: identifier
+                        name: msoTrue
+                explicit_call: false
+            - line: 39
+              kind:
+                type: if_block
+                condition:
+                  source: blnFitInDestHeight = True
+                  kind:
+                    type: binary
+                    operator: =
+                    left:
+                      source: blnFitInDestHeight
+                      kind:
+                        type: identifier
+                        name: blnFitInDestHeight
+                    right:
+                      source: 'True'
+                      kind:
+                        type: literal
+                        literal: boolean
+                        value: 'True'
+                then_branch:
+                - line: 41
+                  kind:
+                    type: assignment
+                    target:
+                      source: oNewPic.Height
+                      kind:
+                        type: member
+                        target:
+                          source: oNewPic
+                          kind:
+                            type: identifier
+                            name: oNewPic
+                        member: Height
+                    value:
+                      source: .Height - 1
+                      kind:
+                        type: binary
+                        operator: '-'
+                        left:
+                          source: .Height
+                          kind:
+                            type: with_member
+                            member: Height
+                        right:
+                          source: '1'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '1'
+                    set: false
+                    explicit_let: false
+                else_if_branches: []
+                else_branch: []
+            - line: 45
+              kind:
+                type: assignment
+                target:
+                  source: oNewPic.Name
+                  kind:
+                    type: member
+                    target:
+                      source: oNewPic
+                      kind:
+                        type: identifier
+                        name: oNewPic
+                    member: Name
+                value:
+                  source: strPicName
+                  kind:
+                    type: identifier
+                    name: strPicName
+                set: false
+                explicit_let: false
+    diagnostics: []
+  expressions:
+  - line: 18
+    context: assignment.target
+    expression:
+      source: shtWS
+      kind:
+        type: identifier
+        name: shtWS
+  - line: 18
+    context: assignment.value
+    expression:
+      source: rDestCells.Parent
+      kind:
+        type: member
+        target:
+          source: rDestCells
+          kind:
+            type: identifier
+            name: rDestCells
+        member: Parent
+  - line: 22
+    context: call.callee
+    expression:
+      source: shtWS.Shapes(strPicName).Delete
+      kind:
+        type: member
+        target:
+          source: shtWS.Shapes(strPicName)
+          kind:
+            type: call
+            callee:
+              source: shtWS.Shapes
+              kind:
+                type: member
+                target:
+                  source: shtWS
+                  kind:
+                    type: identifier
+                    name: shtWS
+                member: Shapes
+            args:
+            - name: null
+              value:
+                source: strPicName
+                kind:
+                  type: identifier
+                  name: strPicName
+        member: Delete
+  - line: 25
+    context: with.expression
+    expression:
+      source: rDestCells
+      kind:
+        type: identifier
+        name: rDestCells
+  - line: 28
+    context: assignment.target
+    expression:
+      source: oNewPic
+      kind:
+        type: identifier
+        name: oNewPic
+  - line: 28
+    context: assignment.value
+    expression:
+      source: shtWS.Shapes.AddPicture(          Filename:=strFileLoc,          LinkToFile:=msoFalse,          SaveWithDocument:=msoTrue,          Left:=.Left + 1, Top:=.Top + 1, Width:=.Height - 1, Height:=.Height - 1)
+      kind:
+        type: call
+        callee:
+          source: shtWS.Shapes.AddPicture
+          kind:
+            type: member
+            target:
+              source: shtWS.Shapes
+              kind:
+                type: member
+                target:
+                  source: shtWS
+                  kind:
+                    type: identifier
+                    name: shtWS
+                member: Shapes
+            member: AddPicture
+        args:
+        - name: Filename
+          value:
+            source: strFileLoc
+            kind:
+              type: identifier
+              name: strFileLoc
+        - name: LinkToFile
+          value:
+            source: msoFalse
+            kind:
+              type: identifier
+              name: msoFalse
+        - name: SaveWithDocument
+          value:
+            source: msoTrue
+            kind:
+              type: identifier
+              name: msoTrue
+        - name: Left
+          value:
+            source: .Left + 1
+            kind:
+              type: binary
+              operator: +
+              left:
+                source: .Left
+                kind:
+                  type: with_member
+                  member: Left
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        - name: Top
+          value:
+            source: .Top + 1
+            kind:
+              type: binary
+              operator: +
+              left:
+                source: .Top
+                kind:
+                  type: with_member
+                  member: Top
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        - name: Width
+          value:
+            source: .Height - 1
+            kind:
+              type: binary
+              operator: '-'
+              left:
+                source: .Height
+                kind:
+                  type: with_member
+                  member: Height
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        - name: Height
+          value:
+            source: .Height - 1
+            kind:
+              type: binary
+              operator: '-'
+              left:
+                source: .Height
+                kind:
+                  type: with_member
+                  member: Height
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+  - line: 35
+    context: assignment.target
+    expression:
+      source: oNewPic.LockAspectRatio
+      kind:
+        type: member
+        target:
+          source: oNewPic
+          kind:
+            type: identifier
+            name: oNewPic
+        member: LockAspectRatio
+  - line: 35
+    context: assignment.value
+    expression:
+      source: msoTrue
+      kind:
+        type: identifier
+        name: msoTrue
+  - line: 36
+    context: call.callee
+    expression:
+      source: oNewPic.ScaleHeight
+      kind:
+        type: member
+        target:
+          source: oNewPic
+          kind:
+            type: identifier
+            name: oNewPic
+        member: ScaleHeight
+  - line: 36
+    context: call.arg
+    expression:
+      source: Factor:=1
+      kind:
+        type: named_argument
+        name: Factor
+        value:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 36
+    context: call.arg
+    expression:
+      source: RelativeToOriginalSize:=msoTrue
+      kind:
+        type: named_argument
+        name: RelativeToOriginalSize
+        value:
+          source: msoTrue
+          kind:
+            type: identifier
+            name: msoTrue
+  - line: 37
+    context: call.callee
+    expression:
+      source: oNewPic.ScaleWidth
+      kind:
+        type: member
+        target:
+          source: oNewPic
+          kind:
+            type: identifier
+            name: oNewPic
+        member: ScaleWidth
+  - line: 37
+    context: call.arg
+    expression:
+      source: Factor:=1
+      kind:
+        type: named_argument
+        name: Factor
+        value:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 37
+    context: call.arg
+    expression:
+      source: RelativeToOriginalSize:=msoTrue
+      kind:
+        type: named_argument
+        name: RelativeToOriginalSize
+        value:
+          source: msoTrue
+          kind:
+            type: identifier
+            name: msoTrue
+  - line: 39
+    context: if.condition
+    expression:
+      source: blnFitInDestHeight = True
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: blnFitInDestHeight
+          kind:
+            type: identifier
+            name: blnFitInDestHeight
+        right:
+          source: 'True'
+          kind:
+            type: literal
+            literal: boolean
+            value: 'True'
+  - line: 41
+    context: assignment.target
+    expression:
+      source: oNewPic.Height
+      kind:
+        type: member
+        target:
+          source: oNewPic
+          kind:
+            type: identifier
+            name: oNewPic
+        member: Height
+  - line: 41
+    context: assignment.value
+    expression:
+      source: .Height - 1
+      kind:
+        type: binary
+        operator: '-'
+        left:
+          source: .Height
+          kind:
+            type: with_member
+            member: Height
+        right:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 45
+    context: assignment.target
+    expression:
+      source: oNewPic.Name
+      kind:
+        type: member
+        target:
+          source: oNewPic
+          kind:
+            type: identifier
+            name: oNewPic
+        member: Name
+  - line: 45
+    context: assignment.value
+    expression:
+      source: strPicName
+      kind:
+        type: identifier
+        name: strPicName

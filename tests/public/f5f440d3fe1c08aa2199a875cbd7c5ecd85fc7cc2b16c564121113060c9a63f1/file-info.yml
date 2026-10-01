@@ -1,0 +1,166 @@
+file:
+  name: f5f440d3fe1c08aa2199a875cbd7c5ecd85fc7cc2b16c564121113060c9a63f1
+  sha256: f5f440d3fe1c08aa2199a875cbd7c5ecd85fc7cc2b16c564121113060c9a63f1
+  size: 1935
+  container: ooxml_zip
+  format: docx
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2023-36884
+    location: word/afChunk.rtf
+    evidence:
+    - RTF contains auto-link and auto-update OLE controls used by the Office CVE-2023-36884 chain
+    - 'linked OLE object rtf/objdata[0] targets URL shortcut: \\104.234.239.26\share1\MSHTML_C7\file001.url'
+    - 'OLE2Link URL Moniker rtf/objdata[1] target: http://104.234.239.26/share1/MSHTML_C7/start.xml'
+  - cve: CVE-2023-36563
+    location: word/afChunk.rtf/objdata[0]
+    evidence:
+    - OLE1 LinkedObject class Package uses a remote UNC TopicName
+    - 'linked OLESTREAM target: \\104.234.239.26\share1\MSHTML_C7\file001.url'
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 72498eb789367558badbc6ddbf7727c24bce66d26811e13ee6720b648ed2eaa3
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: e9369a2425724259c87f4b280c2466ca505ff37212fdb8daeccdfd73ffb27101
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/document.xml.rels
+    sha256: b53f9952cfc2c2260a9cf0e5610b9c26a1db26f28f73c5b8507145d2165f3d06
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/afChunk.rtf
+    sha256: a4f848cd141332d45e16d26ffaa567f13b39b9ffccaf6abef61b10bce56a9003
+    content_type: application/rtf
+    part_kind: rtf
+    file:
+      name: afChunk.rtf
+      sha256: a4f848cd141332d45e16d26ffaa567f13b39b9ffccaf6abef61b10bce56a9003
+      size: 41269
+      container: rtf
+      format: rtf
+      office_family: word
+      features:
+        exploit_indicators: true
+        embedded_objects: true
+      inherited_features:
+        exploit_indicators: true
+        embedded_objects: true
+      exploits:
+      - cve: CVE-2023-36884
+        location: rtf
+        evidence:
+        - RTF contains auto-link and auto-update OLE controls used by the Office CVE-2023-36884 chain
+        - 'linked OLE object rtf/objdata[0] targets URL shortcut: \\104.234.239.26\share1\MSHTML_C7\file001.url'
+        - 'OLE2Link URL Moniker rtf/objdata[1] target: http://104.234.239.26/share1/MSHTML_C7/start.xml'
+      - cve: CVE-2023-36563
+        location: rtf/objdata[0]
+        evidence:
+        - OLE1 LinkedObject class Package uses a remote UNC TopicName
+        - 'linked OLESTREAM target: \\104.234.239.26\share1\MSHTML_C7\file001.url'
+      rtf:
+        object_groups: 2
+        objdata_groups: 2
+        objects:
+        - id: 0
+          index: 0000002Ch
+          sha256: 29ff82f445e82fdc35f8d3ee8e4d55083ebf545ca3fc27f7c437757c95e44ea3
+          size: 75
+          ole:
+            ole_version: 1281
+            format_id: 1
+            format: linked
+            class_name: Package
+            class_clsid: 0003000C-0000-0000-C000-000000000046
+            class_clsid_info:
+              name: OLE Package Object
+              references:
+              - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+              notes:
+              - may contain and run an embedded file
+            topic_name: \\104.234.239.26\share1\MSHTML_C7\file001.url
+            data_size: 0
+            data_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        - id: 1
+          index: 000000EBh
+          sha256: e80340e51ef4af965b65444ac2954ba0287dbbdbba5942f621932689512cde16
+          size: 20515
+          ole:
+            ole_version: 1281
+            format_id: 2
+            format: embedded
+            class_name: OLE2Link
+            class_clsid: 00000300-0000-0000-C000-000000000046
+            class_clsid_info:
+              name: StdOleLink
+              references:
+              - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+              notes:
+              - embedded OLE object
+            data_size: 20480
+            data_sha256: 5eae002b8746c4d0de7b7c2d4233960edd762e5cb2381bf720c62612b0f01dbf
+          cfb_offset: 0
+          cfb:
+            minor_version: 62
+            major_version: 4
+            byte_order: 65534
+            sector_shift: 12
+            sector_size: 4096
+            mini_sector_shift: 6
+            mini_sector_size: 64
+            fat_sector_count: 1
+            first_directory_sector: 1
+            stream_count: 1
+            storage_count: 1
+            entries:
+            - path: /
+              type: storage
+            - path: /LinkInfo
+              type: stream
+              size: 122
+              sha256: 232ee5db275fed60a0d2b230e4dd4f9094b82b4b842a81d22b39a30a24fa88f6
+          file:
+            sha256: 5eae002b8746c4d0de7b7c2d4233960edd762e5cb2381bf720c62612b0f01dbf
+            size: 20480
+            container: cfb
+            format: unknown
+            office_family: unknown
+            cfb:
+              minor_version: 62
+              major_version: 4
+              byte_order: 65534
+              sector_shift: 12
+              sector_size: 4096
+              mini_sector_shift: 6
+              mini_sector_size: 64
+              fat_sector_count: 1
+              first_directory_sector: 1
+              stream_count: 1
+              storage_count: 1
+              entries:
+              - path: /
+                type: storage
+              - path: /LinkInfo
+                type: stream
+                size: 122
+                sha256: 232ee5db275fed60a0d2b230e4dd4f9094b82b4b842a81d22b39a30a24fa88f6
+  - path: word/document.xml
+    sha256: b70bd56d5401b29a2599193158db791c96a5e7a84bf78b6259158d8f61ddee36
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rIdAfChunk1
+      type: aFChunk
+      role: alternative_format_import
+      target: word/afChunk.rtf

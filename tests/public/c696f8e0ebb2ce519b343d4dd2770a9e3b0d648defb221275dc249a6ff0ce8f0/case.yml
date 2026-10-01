@@ -1,0 +1,5 @@
+sha256: "c696f8e0ebb2ce519b343d4dd2770a9e3b0d648defb221275dc249a6ff0ce8f0"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/33"
+description: "FORMULA staging sample where partially evaluated setup text still assembles parseable generated CALL/EXEC formulas."

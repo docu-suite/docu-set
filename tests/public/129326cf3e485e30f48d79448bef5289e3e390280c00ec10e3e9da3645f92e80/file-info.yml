@@ -1,0 +1,54 @@
+file:
+  name: 129326cf3e485e30f48d79448bef5289e3e390280c00ec10e3e9da3645f92e80
+  sha256: 129326cf3e485e30f48d79448bef5289e3e390280c00ec10e3e9da3645f92e80
+  size: 1776
+  container: ooxml_zip
+  format: xlsx
+  office_family: excel
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2021-42292
+    location: customUI/customUI.xml
+    evidence:
+    - 'Office customUI onLoad invokes remote Excel workbook callback: https://example.test/payload.xls!ThisWorkbook.test'
+    - customUI XML matches the CVE-2021-42292 remote workbook loading primitive
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: extensibility
+    role: custom_ui
+    target: customUI/customUI.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: b4cd3b8debab255cf200be82ca90e8251540dd148c43a0c7c7f95d9645f7a693
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 28b97beb44104d07e31472dffbb375ee3821dfa47d479dd523f2f5adea18d59c
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customUI/customUI.xml
+    sha256: a2b8aa6f12e66fc13c73919cced40909e6a0cdc3147c73dfb665bbdabe37dd7b
+    content_type: application/xml
+    part_kind: custom_ui
+  - path: xl/_rels/workbook.xml.rels
+    sha256: c5e1a0957a9e56aaefa6490977825023c10a6d020d1e625527a6e45ad1b1df47
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/workbook.xml
+    sha256: cb357dc9085b487ae12084c45d66a7c789144a46940fedefdeecee6a1229a82a
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+  - path: xl/worksheets/sheet1.xml
+    sha256: 5407aa8699a1dc56880dd584f275ee498b766c88f5eeabda2e3ea2fcea6d01bb
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet

@@ -1,0 +1,114 @@
+file:
+  name: 2ad4b091a4fb38909c8857030085b5068d2b419578f1391b45801a5813a6d2f4
+  sha256: 2ad4b091a4fb38909c8857030085b5068d2b419578f1391b45801a5813a6d2f4
+  size: 1653
+  container: ooxml_zip
+  format: ppsx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2015-6133
+    location: embedded OLE objects
+    evidence:
+    - embedded OLE object ppt/embeddings/oleObject1.bin uses vulnerable Windows Authentication UI / Shutdown UX CLSID D93CE8B5-3BF8-462C-A03F-DED2730078BA
+    - embedded Package payload ppt/embeddings/oleObject2.bin carries side-loaded DLL name wuaext.dll
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: e27427ca64b105dc470d73bb426e655a898bd71a74d21f3c34dd42b78e853314
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 2757af6a5a0bd4fa0897c566b6910247967f1890118c622c3748c880032a9a89
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: f6ad8f6a364b7be6c35dd0fee239bc881affd4beb2c55f82b71c8a3863589147
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: f6ad8f6a364b7be6c35dd0fee239bc881affd4beb2c55f82b71c8a3863589147
+      size: 12288
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        minor_version: 62
+        major_version: 4
+        byte_order: 65534
+        sector_shift: 12
+        sector_size: 4096
+        mini_sector_shift: 6
+        mini_sector_size: 64
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: D93CE8B5-3BF8-462C-A03F-DED2730078BA
+        root_clsid_info:
+          name: WUAEXT.DLL loader
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_D93CE8B5-3BF8-462C-A03F-DED2730078BA.html
+          notes:
+          - loads WUAEXT.DLL
+        stream_count: 0
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: b82df77ecfb3178aee5c3cdb32d46659fbd843e8c525ae93c819f20e234038e5
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: b82df77ecfb3178aee5c3cdb32d46659fbd843e8c525ae93c819f20e234038e5
+      size: 20480
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        minor_version: 62
+        major_version: 4
+        byte_order: 65534
+        sector_shift: 12
+        sector_size: 4096
+        mini_sector_shift: 6
+        mini_sector_size: 64
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0003000C-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 111
+          sha256: a87b643c54dd62695d34d5ccd73a8e6d00e350569d34cd519c36e38a96865cca
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 107
+          filename: wuaext.dll
+          source_path: C:\Users\Public\wuaext.dll
+          temp_path: C:\Users\Public\wuaext.dll
+          sha256: 87ea3a0e3bfd347bfe9e390ab9dd41d8c9a9a933213f7695b071adacea1e6c5d
+          size: 28
+  - path: ppt/presentation.xml
+    sha256: 4282561b7a47c56151affdce96f7ffe6fa3ff6ac8e3fbb9ee8da4be0c4e36e61
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml
+    part_kind: main_document

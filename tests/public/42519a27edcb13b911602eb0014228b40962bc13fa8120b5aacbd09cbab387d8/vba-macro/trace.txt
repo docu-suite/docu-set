@@ -1,0 +1,19 @@
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:10::Document_Open , FullEvaluation    , Document_Open()
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:11::Document_Open , EnvEmulation      , CreateObject("CreateObject")
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:11::Document_Open , FullEvaluation    , Set msOfficeOnlineLeague = Object(CreateObject)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:12::Document_Open , EnvEmulation      , CreateObject("Adodb.Stream")
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:12::Document_Open , FullEvaluation    , Set ck1s = Object(Adodb.Stream)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:13::Document_Open , HostAction        , Object(CreateObject).Open("GET", UserForm1.Frame1.Tag, false)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:14::Document_Open , PartialEvaluation , Object(CreateObject).Send()
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:16::Document_Open , PartialEvaluation , pest = UserForm1.ToggleButton1.Tag + UserForm1.ToggleButton2.Tag
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:17::Document_Open , FullEvaluation    , With Object(Adodb.Stream)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:18::Document_Open , FullEvaluation    , .Type = 1
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:19::Document_Open , HostAction        , Object(Adodb.Stream).Open()
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:21::Document_Open , FullEvaluation    , With Object(Adodb.Stream)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:22::Document_Open , HostAction        , Object(Adodb.Stream).write(Object(CreateObject.responseBody))
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:27::Document_Open , EnvEmulation      , CreateObject("Shell.Application")
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:27::Document_Open , FullEvaluation    , Set oShell = Object(Shell.Application)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:30::Document_Open , PartialEvaluation , Object(Shell.Application).NameSpace(26)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:30::Document_Open , PartialEvaluation , pathfind = Object(Shell.Application).NameSpace(26).Self.Path
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:32::Document_Open , PartialEvaluation , CallByName(Object(Adodb.Stream), "", Object(Shell.Application).NameSpace(26).Self.Path & "\" + UserForm1.Label3, 2)
+VBA:42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls:34::Document_Open , HostAction        , Shell(Object(Shell.Application).NameSpace(26).Self.Path & "\" + UserForm1.Label3)

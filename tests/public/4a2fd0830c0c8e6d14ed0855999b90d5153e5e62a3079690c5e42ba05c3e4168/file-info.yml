@@ -1,0 +1,28 @@
+file:
+  name: 4a2fd0830c0c8e6d14ed0855999b90d5153e5e62a3079690c5e42ba05c3e4168
+  sha256: 4a2fd0830c0c8e6d14ed0855999b90d5153e5e62a3079690c5e42ba05c3e4168
+  size: 289
+  container: text
+  format: internet_message
+  office_family: outlook
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2023-35636
+    location: mail/message
+    evidence:
+    - 'Outlook sharing message has Content-Class: Sharing'
+    - 'x-sharing-config-url remote calendar target: \\10.10.10.10\calendar.ics'
+  internet_message:
+    from: attacker@example.test
+    to: victim@example.test
+    subject: Shared calendar
+    date: Tue, 12 Dec 2023 10:00:00 +0000
+    mime_version: '1.0'
+    headers: 8
+    root:
+      content_type: text/plain; charset=utf-8
+      body_size: 34
+      body_sha256: ce65a8a7e83b33f0416b24693594b3868adc66d6ade651430fc9af2e78193877

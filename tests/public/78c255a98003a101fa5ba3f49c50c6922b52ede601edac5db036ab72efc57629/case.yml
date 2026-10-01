@@ -1,0 +1,9 @@
+sha256: 78c255a98003a101fa5ba3f49c50c6922b52ede601edac5db036ab72efc57629
+format: xls
+description: Large VBA staging routine builds byte arrays and bridges into XLM through ExecuteExcel4Macro native CALL formulas.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2022/07/27/untangling-knotweed-european-private-sector-offensive-actor-using-0-day-exploits/
+vba_entrypoints:
+  - boop
+max_vba_steps: 3000000
+max_vba_loop_iterations: 20000

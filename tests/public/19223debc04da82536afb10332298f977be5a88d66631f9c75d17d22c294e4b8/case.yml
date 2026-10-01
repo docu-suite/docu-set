@@ -1,0 +1,7 @@
+sha256: "19223debc04da82536afb10332298f977be5a88d66631f9c75d17d22c294e4b8"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/40"
+  - "https://malware.pizza/2020/05/12/evading-av-with-excel-macros-and-biff8-xls/"
+  - "https://github.com/michaelweber/Macrome"
+description: "BIFF/runtime defined-name normalization with decoy invisible-character names and byte-by-byte formula materialization."

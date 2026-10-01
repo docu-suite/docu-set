@@ -1,0 +1,840 @@
+file:
+  name: 2c085a1f806f8e03a2327b0cb6cb1dd8d1da132bc09f06f6b94cefff5c023cbc
+  sha256: 2c085a1f806f8e03a2327b0cb6cb1dd8d1da132bc09f06f6b94cefff5c023cbc
+  size: 59904
+  container: ooxml_encrypted_package
+  format: ooxml_encrypted
+  office_family: unknown
+  encryption:
+    encrypted: true
+    scheme: OOXML encrypted package
+    password_provided: true
+  warnings:
+  - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 128 entries, but file has only 116 sectors)'
+  decrypted_package:
+    password: '1234567'
+    file:
+      name: 2c085a1f806f8e03a2327b0cb6cb1dd8d1da132bc09f06f6b94cefff5c023cbc.pptx
+      sha256: 33020e2381e2db0f1c0f26eb62e3a07eac237347b46e39e74c6883a3393a81f5
+      size: 55904
+      container: ooxml_zip
+      format: pptx
+      office_family: power_point
+      metadata:
+        title: 空白演示
+        last_saved_by: Zero琳
+        application: WPS 演示
+        created: 2019-06-19T02:08:00Z
+        modified: 2025-08-15T05:47:01Z
+      relationships:
+      - id: rId1
+        type: officeDocument
+        target: ppt/presentation.xml
+      - id: rId2
+        type: extended-properties
+        target: docProps/app.xml
+      - id: rId3
+        type: core-properties
+        target: docProps/core.xml
+      - id: rId4
+        type: custom-properties
+        target: docProps/custom.xml
+      struct:
+      - path: '[Content_Types].xml'
+        sha256: 813e3de5028c817915fa95b5bb1a4006fe42a06b3d51179c27c0ad7fb0feb137
+        content_type: application/vnd.openxmlformats-package.content-types+xml
+        part_kind: content_types
+      - path: _rels/.rels
+        sha256: 144833163cea8f9647b0ebc96e879320273f804f7c78836078d88b29a7361c6f
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: docProps/app.xml
+        sha256: 0b478b3572db142606e44ce7a20ab80ff6c1384748890bd785c2de3dbc1eb19d
+        content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+        part_kind: extended_properties
+      - path: docProps/core.xml
+        sha256: 955cc86ffef5bc607c63e701b048ad19dea5bab48ed2007b8a44bd98f3010387
+        content_type: application/vnd.openxmlformats-package.core-properties+xml
+        part_kind: core_properties
+      - path: docProps/custom.xml
+        sha256: 0bff28e746aa744f8000ff309363dd492c83447f2757bb7aaee12676f1684137
+        content_type: application/vnd.openxmlformats-officedocument.custom-properties+xml
+        part_kind: custom_properties
+      - path: ppt/_rels/presentation.xml.rels
+        sha256: c2af9ed6f4f0d68c59db912bc5deb5388d1020d1f36ee16adfba42563bd60507
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/presProps.xml
+        sha256: 6c6f405ef1c571adecab9deeef51da4712ef561e87ee2ec12aa2999abc6aa5e2
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.presProps+xml
+        part_kind: settings
+      - path: ppt/presentation.xml
+        sha256: c886670470f253182fc6ae8cd71357b040f3eee37c602354a984aa2bbf835eae
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+        part_kind: main_document
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: theme
+          target: ppt/theme/theme1.xml
+        - id: rId3
+          type: slide
+          target: ppt/slides/slide1.xml
+        - id: rId4
+          type: presProps
+          role: settings
+          target: ppt/presProps.xml
+        - id: rId5
+          type: viewProps
+          role: settings
+          target: ppt/viewProps.xml
+        - id: rId6
+          type: tableStyles
+          role: settings
+          target: ppt/tableStyles.xml
+      - path: ppt/slideLayouts/_rels/slideLayout1.xml.rels
+        sha256: acdca62f347aaca6fb05d9104e61f61dfb933a43606414d944b22a10ef823f13
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout10.xml.rels
+        sha256: 37f910ce5c3c756df14b5c4c202f394e31adef836a26d2219793979873ef364c
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout11.xml.rels
+        sha256: 58fca31cdd0a46ceffe8e8c56f2e8d9bf491a4f95a06e6e9266a5152638de977
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout2.xml.rels
+        sha256: 5456bd7bf069b23e7801d2ced485177d77c1ce8d47209eefc38512adb41c7375
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout3.xml.rels
+        sha256: a3775f886c79bfa7d9a3721dca23b63553dbce8e7babb387ba519215f5358233
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout4.xml.rels
+        sha256: c409f0faafeb3dc86cda8b8ede3b8bd6dff36810bc4420de0da69621812caba6
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout5.xml.rels
+        sha256: bc6bab2d97484c9eda029e5795c64e903a24babe3120e6a80a631ae52ba388e0
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout6.xml.rels
+        sha256: d92962b9ee5e1f86a61b827af6ce98766352b9c3587d4c5fb998fcf815651f8a
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout7.xml.rels
+        sha256: 9bed051e9110d435605e2d6221691af8cb0065b82778c9424a62366e059a9423
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout8.xml.rels
+        sha256: 1ceacbe6d6fe787ed4e24a0378cfc0f334262f829f14d039d1a1b6b4c5b794cb
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/_rels/slideLayout9.xml.rels
+        sha256: 9b6244891408460e08297da4f1063f9085002b9f76d7ee67e8070a9b0f3d9012
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideLayouts/slideLayout1.xml
+        sha256: 538ba59c9cdfa5d8e041127ab43edc97a52af2a296f8d0b42460c45bff7fb468
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag1.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag2.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag3.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag4.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag5.xml
+      - path: ppt/slideLayouts/slideLayout10.xml
+        sha256: 4e34a3a756cadea22d92ed46fc3d067e621a3f4df99a5e963ecec2e343593e5c
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag48.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag49.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag50.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag51.xml
+      - path: ppt/slideLayouts/slideLayout11.xml
+        sha256: 7bd94c0acb6b91a340421b44b9855e8cc3ca7ca84c3183ca46d4fd2a769b5b9e
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag52.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag53.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag54.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag55.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag56.xml
+      - path: ppt/slideLayouts/slideLayout2.xml
+        sha256: 88a8d6ad98da64ca9885489a86f9dc2e99e483757473e7175179886571148377
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag6.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag7.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag8.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag9.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag10.xml
+      - path: ppt/slideLayouts/slideLayout3.xml
+        sha256: 364c998fa1d07c08d702785d9c6c069065488a16933cedd4a2ffc432e43ce10c
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag11.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag12.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag13.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag14.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag15.xml
+      - path: ppt/slideLayouts/slideLayout4.xml
+        sha256: cffe2dc2b9048527bbdd13176584ba87602d4da78c849b15ceb9a011abe5ad31
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag16.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag17.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag18.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag19.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag20.xml
+        - id: rId7
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag21.xml
+      - path: ppt/slideLayouts/slideLayout5.xml
+        sha256: 06c1f31ea2dbd6c80246cc29b50cc75325eac22818e564b91da19b439192eb85
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag22.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag23.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag24.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag25.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag26.xml
+        - id: rId7
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag27.xml
+        - id: rId8
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag28.xml
+        - id: rId9
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag29.xml
+      - path: ppt/slideLayouts/slideLayout6.xml
+        sha256: fb39593457475bbf63d79e46e6e0fdf4d394e6f046601c8c80f045eeadc4e085
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag30.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag31.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag32.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag33.xml
+      - path: ppt/slideLayouts/slideLayout7.xml
+        sha256: e62a36d63f89cc2c8963e968abe6e63ccc15b8c22bb7b2464988824703ff68cb
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag34.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag35.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag36.xml
+      - path: ppt/slideLayouts/slideLayout8.xml
+        sha256: 5602d29700153ab981fafec678f2394d2f732e13475c39c7c8ea24cc9f9de39b
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag37.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag38.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag39.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag40.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag41.xml
+        - id: rId7
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag42.xml
+      - path: ppt/slideLayouts/slideLayout9.xml
+        sha256: a97a1cc2ca7062876a18c8087a32767474c71e718bf0ac60de550433bcdf581e
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+        part_kind: slide_layout
+        relationships:
+        - id: rId1
+          type: slideMaster
+          target: ppt/slideMasters/slideMaster1.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag43.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag44.xml
+        - id: rId4
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag45.xml
+        - id: rId5
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag46.xml
+        - id: rId6
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag47.xml
+      - path: ppt/slideMasters/_rels/slideMaster1.xml.rels
+        sha256: bf6f2220610f2e78650e0e1a094f81125ef177516a861cb4c1acff6bedfaf0a2
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slideMasters/slideMaster1.xml
+        sha256: c71bc9da01fefc7f8cac961480b39ce67696254deffd6ae6d6f1e3ff1fef073b
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml
+        part_kind: slide_master
+        relationships:
+        - id: rId1
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout1.xml
+        - id: rId10
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout10.xml
+        - id: rId11
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout11.xml
+        - id: rId12
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag57.xml
+        - id: rId13
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag58.xml
+        - id: rId14
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag59.xml
+        - id: rId15
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag60.xml
+        - id: rId16
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag61.xml
+        - id: rId17
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag62.xml
+        - id: rId18
+          type: theme
+          target: ppt/theme/theme1.xml
+        - id: rId2
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout2.xml
+        - id: rId3
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout3.xml
+        - id: rId4
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout4.xml
+        - id: rId5
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout5.xml
+        - id: rId6
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout6.xml
+        - id: rId7
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout7.xml
+        - id: rId8
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout8.xml
+        - id: rId9
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout9.xml
+      - path: ppt/slides/_rels/slide1.xml.rels
+        sha256: a4271b3f3d7955093936ef72c3495ef2fb58aa61bf5e0fd2e091141dc49d30ef
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: ppt/slides/slide1.xml
+        sha256: 09dc9a094f5447dbbe48fbc7f82f127df5eab1ffe79cf5d4bff737ae050bcc32
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.slide+xml
+        part_kind: slide
+        relationships:
+        - id: rId1
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag63.xml
+        - id: rId2
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag64.xml
+        - id: rId3
+          type: tags
+          role: user_defined_tags
+          target: ppt/tags/tag65.xml
+        - id: rId4
+          type: slideLayout
+          target: ppt/slideLayouts/slideLayout1.xml
+      - path: ppt/tableStyles.xml
+        sha256: 0e7ac03251337ecbaf6c8ca13619db1caeda5c90c4e3210d45d6c3f5df4de103
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml
+        part_kind: settings
+      - path: ppt/tags/tag1.xml
+        sha256: 3d012f267d09e0ff8b496c5c1985e20f6de33725a15a75abb0bef2921b9ff6bb
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag10.xml
+        sha256: cd3118e2cfd076496433aaab43b1c5064f4d56629408ef2e163b92b4023e3495
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag11.xml
+        sha256: bfb7550864107986ac67b01b82c0495b6cade39237d32d8e5b8e28f21c1afa4d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag12.xml
+        sha256: bfb7550864107986ac67b01b82c0495b6cade39237d32d8e5b8e28f21c1afa4d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag13.xml
+        sha256: bfb7550864107986ac67b01b82c0495b6cade39237d32d8e5b8e28f21c1afa4d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag14.xml
+        sha256: bfb7550864107986ac67b01b82c0495b6cade39237d32d8e5b8e28f21c1afa4d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag15.xml
+        sha256: bfb7550864107986ac67b01b82c0495b6cade39237d32d8e5b8e28f21c1afa4d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag16.xml
+        sha256: 4914f09fa573ec5915369513cfbd15177c20c1913670f49cd8e7bb6fd9b373f8
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag17.xml
+        sha256: 4914f09fa573ec5915369513cfbd15177c20c1913670f49cd8e7bb6fd9b373f8
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag18.xml
+        sha256: 4914f09fa573ec5915369513cfbd15177c20c1913670f49cd8e7bb6fd9b373f8
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag19.xml
+        sha256: 4914f09fa573ec5915369513cfbd15177c20c1913670f49cd8e7bb6fd9b373f8
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag2.xml
+        sha256: 3d012f267d09e0ff8b496c5c1985e20f6de33725a15a75abb0bef2921b9ff6bb
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag20.xml
+        sha256: 4914f09fa573ec5915369513cfbd15177c20c1913670f49cd8e7bb6fd9b373f8
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag21.xml
+        sha256: 4914f09fa573ec5915369513cfbd15177c20c1913670f49cd8e7bb6fd9b373f8
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag22.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag23.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag24.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag25.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag26.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag27.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag28.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag29.xml
+        sha256: eacb7fa3cdc8f7eae4735c9e3a03fd0ee8123b02cea391a02ce977432b9fb16a
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag3.xml
+        sha256: 3d012f267d09e0ff8b496c5c1985e20f6de33725a15a75abb0bef2921b9ff6bb
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag30.xml
+        sha256: d707af2ab05f628b30b405b737ac3bd04822d16b8569973670f71e6795780272
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag31.xml
+        sha256: d707af2ab05f628b30b405b737ac3bd04822d16b8569973670f71e6795780272
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag32.xml
+        sha256: d707af2ab05f628b30b405b737ac3bd04822d16b8569973670f71e6795780272
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag33.xml
+        sha256: d707af2ab05f628b30b405b737ac3bd04822d16b8569973670f71e6795780272
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag34.xml
+        sha256: 1435f63c03b6f4a3e01dcd7f1376e26f8d0b854f6c746a4616f234c8e3a5d711
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag35.xml
+        sha256: 1435f63c03b6f4a3e01dcd7f1376e26f8d0b854f6c746a4616f234c8e3a5d711
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag36.xml
+        sha256: 1435f63c03b6f4a3e01dcd7f1376e26f8d0b854f6c746a4616f234c8e3a5d711
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag37.xml
+        sha256: a8d231e8de24b2e021b1df99d8b88710df10fcb6040f3ac6b2de05ce9b466578
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag38.xml
+        sha256: a8d231e8de24b2e021b1df99d8b88710df10fcb6040f3ac6b2de05ce9b466578
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag39.xml
+        sha256: a8d231e8de24b2e021b1df99d8b88710df10fcb6040f3ac6b2de05ce9b466578
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag4.xml
+        sha256: 3d012f267d09e0ff8b496c5c1985e20f6de33725a15a75abb0bef2921b9ff6bb
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag40.xml
+        sha256: a8d231e8de24b2e021b1df99d8b88710df10fcb6040f3ac6b2de05ce9b466578
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag41.xml
+        sha256: a8d231e8de24b2e021b1df99d8b88710df10fcb6040f3ac6b2de05ce9b466578
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag42.xml
+        sha256: a8d231e8de24b2e021b1df99d8b88710df10fcb6040f3ac6b2de05ce9b466578
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag43.xml
+        sha256: 66539ab87bdaa2290eaeda663b70d2e8edb268218902caf1b1261cefb75b7c42
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag44.xml
+        sha256: 66539ab87bdaa2290eaeda663b70d2e8edb268218902caf1b1261cefb75b7c42
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag45.xml
+        sha256: 66539ab87bdaa2290eaeda663b70d2e8edb268218902caf1b1261cefb75b7c42
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag46.xml
+        sha256: 66539ab87bdaa2290eaeda663b70d2e8edb268218902caf1b1261cefb75b7c42
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag47.xml
+        sha256: 66539ab87bdaa2290eaeda663b70d2e8edb268218902caf1b1261cefb75b7c42
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag48.xml
+        sha256: e687175c3fc3d81c618b1ea8b3cd80ff60e616c099413f5659c942aa1fe724da
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag49.xml
+        sha256: e687175c3fc3d81c618b1ea8b3cd80ff60e616c099413f5659c942aa1fe724da
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag5.xml
+        sha256: 3d012f267d09e0ff8b496c5c1985e20f6de33725a15a75abb0bef2921b9ff6bb
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag50.xml
+        sha256: e687175c3fc3d81c618b1ea8b3cd80ff60e616c099413f5659c942aa1fe724da
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag51.xml
+        sha256: e687175c3fc3d81c618b1ea8b3cd80ff60e616c099413f5659c942aa1fe724da
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag52.xml
+        sha256: f27b94368bada1b0f60f7ab75ed24c98f9ada0019bab2577baa1ac95eb7af23d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag53.xml
+        sha256: f27b94368bada1b0f60f7ab75ed24c98f9ada0019bab2577baa1ac95eb7af23d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag54.xml
+        sha256: f27b94368bada1b0f60f7ab75ed24c98f9ada0019bab2577baa1ac95eb7af23d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag55.xml
+        sha256: f27b94368bada1b0f60f7ab75ed24c98f9ada0019bab2577baa1ac95eb7af23d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag56.xml
+        sha256: f27b94368bada1b0f60f7ab75ed24c98f9ada0019bab2577baa1ac95eb7af23d
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag57.xml
+        sha256: 087a0256eddb62a1e7fcbea077fde6f70156a44f2be09f6049d310cffa63ba89
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag58.xml
+        sha256: 087a0256eddb62a1e7fcbea077fde6f70156a44f2be09f6049d310cffa63ba89
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag59.xml
+        sha256: 173c313a980356c3efedc3171a21990481f271d51070f4bffc03d3bf9bc1af50
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag6.xml
+        sha256: cd3118e2cfd076496433aaab43b1c5064f4d56629408ef2e163b92b4023e3495
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag60.xml
+        sha256: 173c313a980356c3efedc3171a21990481f271d51070f4bffc03d3bf9bc1af50
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag61.xml
+        sha256: 173c313a980356c3efedc3171a21990481f271d51070f4bffc03d3bf9bc1af50
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag62.xml
+        sha256: 5e0e19c9f53d6c97cbf403e7421a3b8c2cb494c95f0ab49c044c7b08bc037a55
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag63.xml
+        sha256: 5f8190eb8155f24c405f7f2a0c4ea5a067d0170f1fb86194a3768fda7b9e9c3e
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag64.xml
+        sha256: c4e020d2d53ef6cfc1317bd0d4fb19f3649e22d8673ea6de7242a34e8c636578
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag65.xml
+        sha256: fc4ecfaf68018b3df2677aa5670bf8884b5ba5d2458f0d740a4184b19109ff92
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag7.xml
+        sha256: cd3118e2cfd076496433aaab43b1c5064f4d56629408ef2e163b92b4023e3495
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag8.xml
+        sha256: cd3118e2cfd076496433aaab43b1c5064f4d56629408ef2e163b92b4023e3495
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/tags/tag9.xml
+        sha256: cd3118e2cfd076496433aaab43b1c5064f4d56629408ef2e163b92b4023e3495
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.tags+xml
+        part_kind: user_defined_tags
+      - path: ppt/theme/theme1.xml
+        sha256: 3e697f74a6c0e2310ef43bb35ed5ed71bab1777ff5b7058dc09a5dbfb81d96f8
+        content_type: application/vnd.openxmlformats-officedocument.theme+xml
+        part_kind: theme
+      - path: ppt/viewProps.xml
+        sha256: d3a4a71e7584310d4158ae6a52b807e07ae9507ae44aeced9ddeb7891241e664
+        content_type: application/vnd.openxmlformats-officedocument.presentationml.viewProps+xml
+        part_kind: settings
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 2
+    stream_count: 3
+    storage_count: 1
+    warnings:
+    - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 128 entries, but file has only 116 sectors)'
+    entries:
+    - path: /Root Entry
+      type: root_storage
+    - path: "/\x01Sh33tJ5"
+      type: stream
+      size: 4
+      sha256: b821f9bed23a241d0c5dc288477e19eff97ab9b98bdb9c5ce8c4c6c6886d5ee3
+    - path: /EncryptionInfo
+      type: stream
+      size: 1318
+      sha256: fd287acf0b96aaf0805402605676708f4ed3c26bcd3bd7522ad613c86e9db752
+    - path: /EncryptedPackage
+      type: stream
+      size: 55912
+      sha256: 6448ceca20ce9be58de8d9b42e39d36f03a123fe028d64a1be36ef0a86dd324e

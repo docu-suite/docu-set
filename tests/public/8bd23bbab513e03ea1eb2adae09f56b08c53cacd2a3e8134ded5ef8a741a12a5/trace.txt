@@ -1,0 +1,11 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Sheet15!Z1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Sheet15!Z1
+XLM:Z1                                           , PartialEvaluation , WORKBOOK.UNHIDE("Sheet1")
+XLM:Z2                                           , FullEvaluation    , ERROR(0)
+XLM:Z3                                           , PartialEvaluation , WAIT(45000+"00:00:02")
+XLM:Z4                                           , PartialEvaluation , WORKBOOK.HIDE("Sheet2",true)
+XLM:Z5                                           , FullEvaluation    , Windows (64-bit) NT :.00
+XLM:Z6                                           , Branching         , IF(COUNTIF(Z5,"Windows*"),IF(GET.WORKSPACE(42),IF(GET.WORKSPACE(19),,HALT()),HALT()),HALT())
+XLM:Z6                                           , Branching         , [TRUE] IF(GET.WORKSPACE(42),IF(GET.WORKSPACE(19),,HALT()),HALT())
+XLM:Z6                                           , FullEvaluation    , [TRUE] IF(GET.WORKSPACE(19),,HALT())

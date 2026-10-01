@@ -1,0 +1,6 @@
+sha256: "9d6b36b664d385980b7bd24fdd65a060a113b1d64801b1fa1292334178fcd695"
+format: "cfb"
+references:
+  - "https://github.com/VirusTotal/yara-x/commit/818af03f552badb15ef462e2fea5023d52fe50da"
+  - "https://github.com/VirusTotal/yara-x/blob/818af03f552badb15ef462e2fea5023d52fe50da/lib/src/modules/olecf/tests/testdata/v4_stream.in.zip"
+description: "Synthetic OLECF v4 fixture from VirusTotal yara-x commit 818af03f552badb15ef462e2fea5023d52fe50da; covers a CFB major version 4 container with 4096-byte sectors, a stream larger than one sector, and tolerant directory recovery for the fixture's non-empty stream child fields."

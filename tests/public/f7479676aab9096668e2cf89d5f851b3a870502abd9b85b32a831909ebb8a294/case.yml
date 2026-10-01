@@ -1,0 +1,5 @@
+sha256: "f7479676aab9096668e2cf89d5f851b3a870502abd9b85b32a831909ebb8a294"
+format: "doc"
+references:
+  - "https://github.com/decalage2/oletools/blob/6ec3ec96f7c2f60195bd7f58c2d1a6b77e57637d/tests/test-data/oleobj/embedded-unicode.doc"
+description: "Word document with an Ole10Native package whose filename and paths use Windows ANSI characters."

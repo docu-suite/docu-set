@@ -1,0 +1,185 @@
+file:
+  name: 9d92a23892165eb2cb56760c7e5e94822d29f9573fc3e063bbe0c78e6c4cd91c
+  sha256: 9d92a23892165eb2cb56760c7e5e94822d29f9573fc3e063bbe0c78e6c4cd91c
+  size: 52224
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    application: Microsoft Excel
+    created: 16.09.2006 00:00:00 UTC
+    modified: 22.07.2025 15:16:42 UTC
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 100
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 42196
+      sha256: 5d0acfc8d080179d8fae1d4db0f41a988abd36688afe7156455a99c2b1e4e25b
+      embedded_documents:
+      - offset: 26637
+        sha256: f4e0df92c63170b6b7023d3bdf891e34f13dec066bde2fc481e39725db2e74ff
+        size: 2275
+        file:
+          sha256: f4e0df92c63170b6b7023d3bdf891e34f13dec066bde2fc481e39725db2e74ff
+          size: 2275
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: adb6aba80e73930c00381861066461959dbebd1f0db56af48138fd66b831a2c0
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 85ea756ae92ad1c36e0db5dbe9b71ccafaee4d1f7d511b3018890e3865606397
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 29271
+        sha256: c998b97e140fd752168ed640704563de9dd10ad43a90e18965a645a78556bd69
+        size: 2875
+        file:
+          sha256: c998b97e140fd752168ed640704563de9dd10ad43a90e18965a645a78556bd69
+          size: 2875
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: df4074fa17d6d348745aa3f3582efc430e3a9c62e606813dc0db9dadb0a39866
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 5bb111ffbae193863f2e59269229882b5edf44a8249dce6bb60ac30bea7a591f
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 33428
+        sha256: 721e159f6ef3f0100a55ec761f0e6c04aa8690d3f6d937b7ce77cf8802346880
+        size: 1779
+        file:
+          sha256: 721e159f6ef3f0100a55ec761f0e6c04aa8690d3f6d937b7ce77cf8802346880
+          size: 1779
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: bc931780aa72af1b9c8082389206bf793b9e30f882686c871c9033887a02064b
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: cdeeb6741935c8e9bfaab85ed09556bd9937e0f2c03f192eda2050c776ca7235
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 35401
+        sha256: 1138752bbe069bfd1f8f4a77b48854bf46a921251f6ce9b9c51b847bdee6cdc0
+        size: 1788
+        file:
+          sha256: 1138752bbe069bfd1f8f4a77b48854bf46a921251f6ce9b9c51b847bdee6cdc0
+          size: 1788
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: 5b9e053e5b42005e308e97a46193abf7834eb86a83e832b8ec3f30187131f554
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 0efa6f1247fb925b48c0b568d098a1b0aa33ce765045d3a0ff3d483f0c0692d7
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: a42d44b89e53cd41c32c6526e2c2476f2d008b259b94318fa07f11ad66681bb2
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 38c3af26d772efadc0b3131a32042cd31b9c3b68e6be74e73e7593348d865e64

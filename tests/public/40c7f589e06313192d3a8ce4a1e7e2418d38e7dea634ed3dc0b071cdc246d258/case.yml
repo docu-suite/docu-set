@@ -1,0 +1,6 @@
+sha256: "40c7f589e06313192d3a8ce4a1e7e2418d38e7dea634ed3dc0b071cdc246d258"
+format: "pptx"
+references:
+  - "https://www.exploit-db.com/exploits/41706"
+  - "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/office_ole_multiple_dll_hijack.rb"
+description: "Generated CVE-2016-3235 Office OLE DLL sideload sample with a Visio DWG Display Creator CLSID object and embedded Package payload named msoutls.dll."

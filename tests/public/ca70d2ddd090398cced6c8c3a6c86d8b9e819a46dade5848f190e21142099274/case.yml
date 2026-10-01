@@ -1,0 +1,6 @@
+sha256: "ca70d2ddd090398cced6c8c3a6c86d8b9e819a46dade5848f190e21142099274"
+format: "rtf"
+references:
+  - "https://www.rapid7.com/db/modules/exploit/windows/fileformat/ms14_017_rtf/"
+  - "https://www.exploit-db.com/exploits/32793"
+description: "Generated CVE-2014-1761 RTF listoverride sample with listoverridecount 25 and more lfolevel controls than the allocated count."

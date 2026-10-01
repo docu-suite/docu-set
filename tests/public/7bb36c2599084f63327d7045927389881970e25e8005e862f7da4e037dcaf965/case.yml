@@ -1,0 +1,6 @@
+sha256: "7bb36c2599084f63327d7045927389881970e25e8005e862f7da4e037dcaf965"
+format: "pptx"
+references:
+  - "https://www.exploit-db.com/exploits/41706"
+  - "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/office_ole_multiple_dll_hijack.rb"
+description: "Generated CVE-2016-0041 Office OLE DLL sideload sample with an Oracle OLE DB Provider CLSID object and embedded Package payload named oci.dll."

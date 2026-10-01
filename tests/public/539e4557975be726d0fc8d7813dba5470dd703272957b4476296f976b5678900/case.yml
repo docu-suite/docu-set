@@ -1,0 +1,7 @@
+sha256: "539e4557975be726d0fc8d7813dba5470dd703272957b4476296f976b5678900"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.docx"
+passwords:
+  539e4557975be726d0fc8d7813dba5470dd703272957b4476296f976b5678900: "encrypted"
+description: "Encrypted DOCX package with an explicit password; covers OOXML wrapper decryption for Word documents."

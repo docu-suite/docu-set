@@ -1,0 +1,5 @@
+sha256: "77ee213b8790da89694d63a2288e223450c67fa75c82aceb968625c509154937"
+format: "xlsx"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/102"
+description: "Emotet macrosheet-loading sample with nested FORMULA/FILL/ARRAY side effects that stage downloader and DllRegisterServer cells."

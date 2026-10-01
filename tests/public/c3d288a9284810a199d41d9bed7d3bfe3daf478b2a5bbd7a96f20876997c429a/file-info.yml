@@ -1,0 +1,202 @@
+file:
+  name: c3d288a9284810a199d41d9bed7d3bfe3daf478b2a5bbd7a96f20876997c429a
+  sha256: c3d288a9284810a199d41d9bed7d3bfe3daf478b2a5bbd7a96f20876997c429a
+  size: 27648
+  container: cfb
+  format: xlsm
+  office_family: excel
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00020832-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel macro-enabled worksheet
+      references:
+      - https://github.com/apache/poi/blob/aa268199243921dd0d9e1dc8d96cc06331280c94/poi/src/main/java/org/apache/poi/hpsf/ClassIDPredefined.java#L48
+      notes:
+      - 'ProgID: Excel.SheetMacroEnabled.12'
+    stream_count: 5
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01Ole"
+      type: stream
+      size: 20
+      sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+    - path: "/\x03EPRINT"
+      type: stream
+      size: 8968
+      sha256: 2ed1bb1ab2809f671eb9ffe093e3c2fe180f15334718edb18b4f31023341d449
+    - path: /Package
+      type: stream
+      size: 15298
+      sha256: 2dc4e55f8c31f1cd143ef1628a3ffd2817f9e1479cf083537918a7695b2c9b29
+    - path: "/\x01CompObj"
+      type: stream
+      size: 131
+      sha256: 40e730a9d752df5dca24b419e08d6e6beb8f1a3bf5fa45add53052381ecbe906
+    - path: "/\x03ObjInfo"
+      type: stream
+      size: 6
+      sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+    embedded_package:
+      stream: /Package
+      sha256: 2dc4e55f8c31f1cd143ef1628a3ffd2817f9e1479cf083537918a7695b2c9b29
+      size: 15298
+      file:
+        name: Package
+        sha256: 2dc4e55f8c31f1cd143ef1628a3ffd2817f9e1479cf083537918a7695b2c9b29
+        size: 15298
+        container: ooxml_zip
+        format: xlsm
+        office_family: excel
+        metadata:
+          title: Power
+          subject: Domitian
+          last_saved_by: Administrator
+          application: Microsoft Excel
+          created: 2020-04-29T04:48:13Z
+          modified: 2020-04-29T04:48:22Z
+        features:
+          vba_project: true
+          xlm_macros: true
+        inherited_features:
+          vba_project: true
+          xlm_macros: true
+        relationships:
+        - id: rId1
+          type: officeDocument
+          target: xl/workbook.xml
+        - id: rId2
+          type: core-properties
+          target: docProps/core.xml
+        - id: rId3
+          type: extended-properties
+          target: docProps/app.xml
+        struct:
+        - path: '[Content_Types].xml'
+          sha256: 6bdda38121224a246c2b8fcfe5bdcbd865cbe343c4663fb9decd379f184a89a9
+          content_type: application/vnd.openxmlformats-package.content-types+xml
+          part_kind: content_types
+        - path: _rels/.rels
+          sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+          content_type: application/vnd.openxmlformats-package.relationships+xml
+          part_kind: relationships
+        - path: docProps/app.xml
+          sha256: 213053d181f89e1198be2ba7433b4de03f06d224d801d6953983dc249093463d
+          content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+          part_kind: extended_properties
+        - path: docProps/core.xml
+          sha256: c9b3cd9b602cb08e82edbc46d2a7bd4937f601b518bb3240ca9545f66a79b014
+          content_type: application/vnd.openxmlformats-package.core-properties+xml
+          part_kind: core_properties
+        - path: xl/_rels/workbook.xml.rels
+          sha256: 6a737f9550704bf432de1fed95135c4df7200ad2216233614a628388504e873b
+          content_type: application/vnd.openxmlformats-package.relationships+xml
+          part_kind: relationships
+        - path: xl/macrosheets/_rels/sheet1.xml.rels
+          sha256: 65cefb6727e21f882eb83bb6c10370afa59aafda7f007f531df0c30026dc4684
+          content_type: application/vnd.openxmlformats-package.relationships+xml
+          part_kind: relationships
+        - path: xl/macrosheets/sheet1.xml
+          sha256: ba81c852a8e19c1253de7bb62e87a400048b1571b1ce0518bbb209f54fcc2713
+          content_type: application/vnd.ms-excel.macrosheet+xml
+          part_kind: macro_sheet
+          relationships:
+          - id: rId1
+            type: printerSettings
+            target: xl/printerSettings/printerSettings1.bin
+        - path: xl/printerSettings/printerSettings1.bin
+          sha256: 940fc35343ac8810bcfa9493ada08de0910d87fbd30d576abfd92453d273140e
+          content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.printerSettings
+          part_kind: printer_settings
+        - path: xl/sharedStrings.xml
+          sha256: 2a1a6784fceafbc6cf161aba498af773c32323652f7c041f36c9ffb0c28e8d3d
+          content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+          part_kind: shared_strings
+        - path: xl/styles.xml
+          sha256: 02e6380738d05fcaa8da0b4f78a2fe96d15560970a37e96e5768e94fde516e09
+          content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+          part_kind: styles
+        - path: xl/theme/theme1.xml
+          sha256: b97bd0f2ce85e1289f2f55c716a3157e32b7aa6bf6567f7d6307bb5cd72c2639
+          content_type: application/vnd.openxmlformats-officedocument.theme+xml
+          part_kind: theme
+        - path: xl/vbaProject.bin
+          sha256: 0f4a2a05cccb0d6b18ec6522aae4623f50a285a942f9046e149e912cbf528ff2
+          content_type: application/vnd.ms-office.vbaProject
+          part_kind: vba_project
+        - path: xl/workbook.xml
+          sha256: 1e22289c87cfd18deae41053064587d1bae5a87764bb42ed856051431e280f1b
+          content_type: application/vnd.ms-excel.sheet.macroEnabled.main+xml
+          part_kind: workbook
+          relationships:
+          - id: rId1
+            type: xlMacrosheet
+            role: macro_sheet
+            target: xl/macrosheets/sheet1.xml
+          - id: rId2
+            type: theme
+            target: xl/theme/theme1.xml
+          - id: rId3
+            type: styles
+            target: xl/styles.xml
+          - id: rId4
+            type: sharedStrings
+            target: xl/sharedStrings.xml
+          - id: rId5
+            type: vbaProject
+            target: xl/vbaProject.bin
+        vba_projects:
+        - source: xl/vbaProject.bin
+          source_sha256: 0f4a2a05cccb0d6b18ec6522aae4623f50a285a942f9046e149e912cbf528ff2
+          codepage: 1252
+          name: VBAProject
+          id: '{F8884532-9237-419D-A175-E800FC96CE91}'
+          protected: true
+          protection:
+            cmg_len: 22
+            dpb_len: 22
+            gc_len: 22
+          entries:
+          - kind: document
+            name: BuÇalismaKitabi
+            raw_value: BuÇalismaKitabi/&H00000000
+          references:
+          - kind: registered
+            name: stdole
+            raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\System32\stdole2.tlb#OLE Automation'
+            guid: 00020430-0000-0000-C000-000000000046
+            version: '2.0'
+            lcid: '0'
+            path: C:\Windows\System32\stdole2.tlb
+            description: OLE Automation
+          - kind: registered
+            name: Office
+            raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+            guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+            version: '2.0'
+            lcid: '0'
+            path: C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+            description: Microsoft Office 16.0 Object Library
+          modules:
+          - name: BuÇalismaKitabi
+            kind: document_or_class
+            stream: BuÇalismaKitabi
+            sha256: 229b0e2ada167dfff7268d628db35e4701fd93d727b6f0cee31e2ab921caaf06
+            stream_size: 5674
+            stream_sha256: c5b3b01c0b7539f33997a9285539cf87b71ef9c63426d757c18d3478eaebf013
+            source_offset: 4899
+            pcode:
+              compiled_sha256: 21183fb9f08c5c989944277f0b63612a8997679c3dd31d1069a031321ec88a9a
+              version: 178
+              vba_version: 7
+              is_64bit: true
+              line_count: 274
+              line_table_offset: 1197
+              pcode_start: 4501

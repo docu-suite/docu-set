@@ -1,0 +1,7 @@
+sha256: "fd12f906e409b95c0836cac55a2fc1b3fa3884508aa308a002a53a6496e4e26a"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.pptm"
+passwords:
+  fd12f906e409b95c0836cac55a2fc1b3fa3884508aa308a002a53a6496e4e26a: "encrypted"
+description: "Encrypted PPTM package with an explicit password; covers OOXML wrapper decryption for macro-enabled PowerPoint presentations."

@@ -1,0 +1,5 @@
+DOC:document                                     , Load              , opened Word 97-2003 document (.doc); container: CFB compound file
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: AutoOpen
+VBA:LpPrint.bas:37::LPPrintDoc                   , PartialEvaluation , IF ActiveWindow.View.SplitSpecial = wdPaneNone -> ActiveWindow.View.SplitSpecial = wdPaneNone
+VBA:LpPrint.bas:46::LPPrintDoc                   , PartialEvaluation , FOR bounds unresolved
+VBA:AutoOpen.bas:5::AutoOpen                     , FullEvaluation    , Object(ThisDocument.ActiveWindow).Close(Empty)

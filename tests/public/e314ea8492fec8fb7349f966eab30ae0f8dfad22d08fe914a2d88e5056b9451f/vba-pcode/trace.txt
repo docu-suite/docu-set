@@ -1,0 +1,123 @@
+PCODE:project                                    , Decode          , project=1 source=e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f
+PCODE:ThisWorkbook                              , Decode          , compiled_size=978, body_size=14, lines=1, instructions=1
+PCODE:NT Reg Code                               , Decode          , compiled_size=8815, body_size=1686, lines=117, instructions=293
+PCODE:NT Reg Code:3                             , Declaration     , SZREGPATH As String = "Software\\Microsoft\\Office\\8.0\\Excel\\"
+PCODE:NT Reg Code:5                             , Declaration     , HKEY_CLASSES_ROOT As Long = 2147483648
+PCODE:NT Reg Code:6                             , Declaration     , HKEY_CURRENT_USER As Long = 2147483649
+PCODE:NT Reg Code:7                             , Declaration     , HKEY_LOCAL_MACHINE As Long = 2147483650
+PCODE:NT Reg Code:8                             , Declaration     , HKEY_USERS As Long = 2147483651
+PCODE:NT Reg Code:10                            , Declaration     , ERROR_SUCCESS As Long = 0
+PCODE:NT Reg Code:11                            , Declaration     , ERROR_FILE_NOT_FOUND As Long = 2
+PCODE:NT Reg Code:12                            , Declaration     , ERROR_INVALID_HANDLE As Long = 6
+PCODE:NT Reg Code:13                            , Declaration     , ERROR_NO_ACCESS As Long = 998
+PCODE:NT Reg Code:15                            , Declaration     , REG_SZ As Long = 1
+PCODE:NT Reg Code:16                            , Declaration     , REG_DWORD As Long = 4
+PCODE:NT Reg Code:28                            , Decompiled      , On Error GoTo lbl_Error
+PCODE:NT Reg Code:29                            , Decompiled      , If IsMissing(vDefaultValue) Then
+PCODE:NT Reg Code:29                            , Decompiled      , vDefaultValue = CVErr(xlErrNA)
+PCODE:NT Reg Code:29                            , Decompiled      , End If
+PCODE:NT Reg Code:30                            , Declaration     , hkey
+PCODE:NT Reg Code:30                            , Declaration     , lResult
+PCODE:NT Reg Code:30                            , Declaration     , lcbValue
+PCODE:NT Reg Code:30                            , Declaration     , szValue
+PCODE:NT Reg Code:30                            , Declaration     , lValue
+PCODE:NT Reg Code:31                            , Decompiled      , lResult = D893SD93V(HKEY_CURRENT_USER, (SZREGPATH & szSection), hkeyXL5)
+PCODE:NT Reg Code:32                            , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:33                            , Decompiled      , RegGetXLValue = vDefaultValue
+PCODE:NT Reg Code:34                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:35                            , Decompiled      , End If
+PCODE:NT Reg Code:36                            , Decompiled      , lResult = M38b3325Bz(hkeyXL5, szKey, 0, lType, 0, lcbValue)
+PCODE:NT Reg Code:37                            , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:38                            , Decompiled      , RegGetXLValue = vDefaultValue
+PCODE:NT Reg Code:39                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:40                            , Decompiled      , End If
+PCODE:NT Reg Code:41                            , Decompiled      , If (lType = REG_SZ) Then
+PCODE:NT Reg Code:42                            , Decompiled      , szValue = Space(lcbValue, " ")
+PCODE:NT Reg Code:43                            , Decompiled      , lResult = CI38X3jb(hkeyXL5, szKey, 0, lType, szValue, lcbValue)
+PCODE:NT Reg Code:44                            , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:45                            , Decompiled      , RegGetXLValue = vDefaultValue
+PCODE:NT Reg Code:46                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:47                            , Decompiled      , End If
+PCODE:NT Reg Code:48                            , Decompiled      , RegGetXLValue = Left(szValue, (lcbValue - 1))
+PCODE:NT Reg Code:49                            , Decompiled      , ElseIf (lType = REG_DWORD) Then
+PCODE:NT Reg Code:50                            , Decompiled      , lValue = 0
+PCODE:NT Reg Code:51                            , Decompiled      , lResult = R329BXX2(hkeyXL5, szKey, 0, lType, lValue, lcbValue)
+PCODE:NT Reg Code:52                            , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:53                            , Decompiled      , RegGetXLValue = vDefaultValue
+PCODE:NT Reg Code:54                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:55                            , Decompiled      , End If
+PCODE:NT Reg Code:56                            , Decompiled      , RegGetXLValue = lValue
+PCODE:NT Reg Code:57                            , Decompiled      , End If
+PCODE:NT Reg Code:58                            , Decompiled      , lResult = XX348HJKL(hkeyXL5)
+PCODE:NT Reg Code:59                            , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:60                            , Decompiled      , RegGetXLValue = vDefaultValue
+PCODE:NT Reg Code:61                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:62                            , Decompiled      , End If
+PCODE:NT Reg Code:63                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:64                            , Decompiled      , lbl_Error:
+PCODE:NT Reg Code:65                            , Decompiled      , RegGetXLValue = vDefaultValue
+PCODE:NT Reg Code:69                            , Declaration     , hkey
+PCODE:NT Reg Code:69                            , Declaration     , lResult
+PCODE:NT Reg Code:69                            , Declaration     , lcbValue
+PCODE:NT Reg Code:69                            , Declaration     , szValue
+PCODE:NT Reg Code:69                            , Declaration     , lValue
+PCODE:NT Reg Code:71                            , Decompiled      , comment " Open XL5 registry key, create if it doesn\'t already exist"
+PCODE:NT Reg Code:72                            , Decompiled      , lResult = Z38B15G(HKEY_CURRENT_USER, (SZREGPATH & szSection), hkeyXL5)
+PCODE:NT Reg Code:73                            , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:74                            , Decompiled      , zRg12583927 = CVErr(xlErrNA)
+PCODE:NT Reg Code:75                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:76                            , Decompiled      , End If
+PCODE:NT Reg Code:78                            , Decompiled      , If (TypeName(Value) = "String") Then
+PCODE:NT Reg Code:79                            , Decompiled      , lType = REG_SZ
+PCODE:NT Reg Code:80                            , Decompiled      , Value = (Value & Chr(0))
+PCODE:NT Reg Code:81                            , Decompiled      , lcbValue = (len Value)
+PCODE:NT Reg Code:82                            , Decompiled      , lResult = VC839NBmC(hkeyXL5, szKey, 0, lType, CStr(Value), lcbValue)
+PCODE:NT Reg Code:83                            , Decompiled      , comment " NOTE: REG_DWORD code below doesn\'t really work"
+PCODE:NT Reg Code:84                            , Decompiled      , ElseIf ((TypeName(Value) = "Integer") or (TypeName(Value) = "Long")) Then
+PCODE:NT Reg Code:85                            , Decompiled      , lType = REG_DWORD
+PCODE:NT Reg Code:86                            , Decompiled      , lcbValue = 4
+PCODE:NT Reg Code:87                            , Decompiled      , lValue = CLng(Value)
+PCODE:NT Reg Code:88                            , Decompiled      , lResult = B3139Jsx2(hkeyXL5, szKey, 0, lType, lValue, lcbValue)
+PCODE:NT Reg Code:89                            , Decompiled      , Else
+PCODE:NT Reg Code:90                            , Decompiled      , Value = CStr(Value)
+PCODE:NT Reg Code:91                            , Decompiled      , lType = REG_SZ
+PCODE:NT Reg Code:92                            , Decompiled      , Value = (Value & Chr(0))
+PCODE:NT Reg Code:93                            , Decompiled      , lcbValue = (len Value)
+PCODE:NT Reg Code:94                            , Decompiled      , lResult = VC839NBmC(hkeyXL5, szKey, 0, lType, CStr(Value), lcbValue)
+PCODE:NT Reg Code:95                            , Decompiled      , End If
+PCODE:NT Reg Code:97                            , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:98                            , Decompiled      , zRg12583927 = CVErr(xlErrNA)
+PCODE:NT Reg Code:99                            , Decompiled      , Exit Function
+PCODE:NT Reg Code:100                           , Decompiled      , End If
+PCODE:NT Reg Code:102                           , Decompiled      , comment " Close the XL5 reg key"
+PCODE:NT Reg Code:103                           , Decompiled      , lResult = XX348HJKL(hkeyXL5)
+PCODE:NT Reg Code:104                           , Decompiled      , If (lResult <> ERROR_SUCCESS) Then
+PCODE:NT Reg Code:105                           , Decompiled      , zRg12583927 = false
+PCODE:NT Reg Code:106                           , Decompiled      , Exit Function
+PCODE:NT Reg Code:107                           , Decompiled      , End If
+PCODE:NT Reg Code:111                           , Declaration     , vValue As Variant
+PCODE:NT Reg Code:111                           , Declaration     , iValue As Integer
+PCODE:NT Reg Code:112                           , Decompiled      , vValue = X39f0392vv(szSection, szKey, vDefaultValue)
+PCODE:NT Reg Code:113                           , Decompiled      , On Error Resume Next
+PCODE:NT Reg Code:114                           , Decompiled      , RegGetXLInt = CInt(vValue)
+PCODE:NT Reg Code:31                             , StringValue       , SZREGPATH -> "Software\\Microsoft\\Office\\8.0\\Excel\\"
+PCODE:NT Reg Code:31                             , FullEvaluation    , HKEY_CURRENT_USER -> 2147483649
+PCODE:NT Reg Code:31                             , PartialEvaluation , D893SD93V(2147483649, ("Software\\Microsoft\\Office\\8.0\\Excel\\" & szSection), hkeyXL5)
+PCODE:NT Reg Code:36                             , PartialEvaluation , M38b3325Bz(hkeyXL5, szKey, 0, lType, 0, lcbValue)
+PCODE:NT Reg Code:42                             , PartialEvaluation , Space(lcbValue, " ")
+PCODE:NT Reg Code:43                             , PartialEvaluation , CI38X3jb(hkeyXL5, szKey, 0, lType, szValue, lcbValue)
+PCODE:NT Reg Code:48                             , PartialEvaluation , Left(szValue, (lcbValue - 1))
+PCODE:NT Reg Code:51                             , FullEvaluation    , lValue -> 0
+PCODE:NT Reg Code:51                             , PartialEvaluation , R329BXX2(hkeyXL5, szKey, 0, lType, 0, lcbValue)
+PCODE:NT Reg Code:58                             , PartialEvaluation , XX348HJKL(hkeyXL5)
+PCODE:NT Reg Code:72                             , FullEvaluation    , HKEY_CURRENT_USER -> 2147483649
+PCODE:NT Reg Code:72                             , PartialEvaluation , Z38B15G(2147483649, ("Software\\Microsoft\\Office\\8.0\\Excel\\" & szSection), hkeyXL5)
+PCODE:NT Reg Code:82                             , FullEvaluation    , lType -> 1
+PCODE:NT Reg Code:82                             , PartialEvaluation , VC839NBmC(hkeyXL5, szKey, 0, 1, CStr(Value), lcbValue)
+PCODE:NT Reg Code:88                             , FullEvaluation    , lType -> 4
+PCODE:NT Reg Code:88                             , FullEvaluation    , lcbValue -> 4
+PCODE:NT Reg Code:88                             , PartialEvaluation , B3139Jsx2(hkeyXL5, szKey, 0, 4, lValue, 4)
+PCODE:NT Reg Code:94                             , FullEvaluation    , lType -> 1
+PCODE:NT Reg Code:94                             , PartialEvaluation , VC839NBmC(hkeyXL5, szKey, 0, 1, CStr(Value), lcbValue)
+PCODE:NT Reg Code:103                            , PartialEvaluation , XX348HJKL(hkeyXL5)
+PCODE:NT Reg Code:112                            , CallEvaluation    , X39f0392vv(szSection, szKey, vDefaultValue)

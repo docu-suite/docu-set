@@ -1,0 +1,16 @@
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/AutoOpen.bas:2::AutoOpen , FullEvaluation    , AutoOpen()
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:18::LPPrintDoc , FullEvaluation    , LPPrintDoc()
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:29::LPPrintDoc , FullEvaluation    , sDefaultPrinterName = ""
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:32::LPPrintDoc , FullEvaluation    , LPPrintDoc = ""
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:34::LPPrintDoc , FullEvaluation    , Application.ScreenUpdating = false
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:35::LPPrintDoc , FullEvaluation    , Application.DisplayAlerts = false
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:37::LPPrintDoc , PartialEvaluation , IF ActiveWindow.View.SplitSpecial = wdPaneNone -> ActiveWindow.View.SplitSpecial = wdPaneNone
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:43::LPPrintDoc , FullEvaluation    , sPrintPages = ""
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:44::LPPrintDoc , FullEvaluation    , bManualPrintTwoSides = false
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:46::LPPrintDoc , PartialEvaluation , FOR bounds unresolved
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:183::PrintRange , FullEvaluation    , PrintRange()
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:188::PrintRange , FullEvaluation    , PrintRange = ""
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:174::LPPrintDoc , FullEvaluation    , LPPrintDoc = ""
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:177::LPPrintDoc , FullEvaluation    , ActivePrinter = ""
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/LpPrint.bas:179::LPPrintDoc , FullEvaluation    , Application.ScreenUpdating = true
+VBA:08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831/AutoOpen.bas:5::AutoOpen , FullEvaluation    , Object(ThisDocument.ActiveWindow).Close(Empty)

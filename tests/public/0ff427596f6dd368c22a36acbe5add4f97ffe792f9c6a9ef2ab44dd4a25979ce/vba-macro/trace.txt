@@ -1,0 +1,5 @@
+VBA:xl/vbaProject.bin/ThisWorkbook.cls:9::Workbook_Open , FullEvaluation    , Workbook_Open()
+VBA:xl/vbaProject.bin/ThisWorkbook.cls:10::Workbook_Open , EnvEmulation      , Environ("allusersprofile") -> "C:\\ProgramData"
+VBA:xl/vbaProject.bin/ThisWorkbook.cls:10::Workbook_Open , PartialEvaluation , Object(ActiveWorkbook).Sheets("Macro1")
+VBA:xl/vbaProject.bin/ThisWorkbook.cls:10::Workbook_Open , PartialEvaluation , Object(ActiveWorkbook).Sheets("Macro1").Range("A1")
+VBA:xl/vbaProject.bin/ThisWorkbook.cls:10::Workbook_Open , FullEvaluation    , ActiveWorkbook.Sheets("Macro1").Range("A1").Value = "C:\\ProgramData\\NKtieMEFYtpS.sct"

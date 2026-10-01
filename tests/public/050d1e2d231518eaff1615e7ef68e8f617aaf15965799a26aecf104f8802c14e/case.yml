@@ -1,0 +1,5 @@
+sha256: "050d1e2d231518eaff1615e7ef68e8f617aaf15965799a26aecf104f8802c14e"
+format: "xlsb"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/103"
+description: "XLSB formula-table edge case with short sheet names, high-bit function indexes, and bounds-checked iftab handling."

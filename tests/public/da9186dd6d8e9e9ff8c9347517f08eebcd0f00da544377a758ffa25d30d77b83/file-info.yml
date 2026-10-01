@@ -1,0 +1,157 @@
+file:
+  name: da9186dd6d8e9e9ff8c9347517f08eebcd0f00da544377a758ffa25d30d77b83
+  sha256: da9186dd6d8e9e9ff8c9347517f08eebcd0f00da544377a758ffa25d30d77b83
+  size: 95232
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1251
+    author: '1'
+    last_saved_by: '1'
+    company: Home
+    application: Microsoft Excel
+    created: 23.11.2015 07:00:21 UTC
+    modified: 25.11.2015 07:58:27 UTC
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 2
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 18
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 102
+      sha256: 324b868a93eddb577c4d49a9cdea3ff6e34858a667cbe4ba717a4d79793442dc
+    - path: /Workbook
+      type: stream
+      size: 14042
+      sha256: a700bc95b1726d562ea73fd6bf394efd87202c1c7ce1a6d63ef28a3e8b5f437c
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 575
+      sha256: 819ef81df6060f3ba2ff71c0a62bfa730d819345df92cff1cbe3ecb905ba607f
+    - path: /_VBA_PROJECT_CUR/VBA/Лист1
+      type: stream
+      size: 976
+      sha256: a2045bddc9122d81358ee2c72428bb3392e845918143e44be33d9e26ae646c89
+    - path: /_VBA_PROJECT_CUR/VBA/Лист2
+      type: stream
+      size: 976
+      sha256: dd26abb4c02133bf0dc55ea0fba578daffada05339c450d7f854d9bf46650c90
+    - path: /_VBA_PROJECT_CUR/VBA/Лист3
+      type: stream
+      size: 976
+      sha256: 0f61257669a52641760d84455160835fedde37baf08799dee6992cbe2bc3be6b
+    - path: /_VBA_PROJECT_CUR/VBA/Module2
+      type: stream
+      size: 15981
+      sha256: d923f4e7066f8a58ccaca2362fbd496008bc647c3537796bf8f382c0b61f112a
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 165
+      sha256: 6d439d364b7d87c6b0a20de2ccebf0b117e1757bd26ebf9a69c11ee4fd10ec21
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 986
+      sha256: 1509b2cb91edeb293e8ac13736715b7c0f6fed3273ba9a96dfee9ee15b29179f
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 3405
+      sha256: 47c7e4200dbb7ff9af2a43be45c6b845f8763f61d843f8e8dc1ba0e60a251cb4
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_4
+      type: stream
+      size: 478
+      sha256: 1022ac1d5999000cdb3312c928fe2ac0fcdc01714d8bbef71d91bf7853e38135
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_5
+      type: stream
+      size: 1638
+      sha256: 22dfb34f34cbd1e46b60362ca782329ca405bfcf0797cd1061caafbb3349436f
+    - path: /_VBA_PROJECT_CUR/VBA/ЭтаКнига
+      type: stream
+      size: 1647
+      sha256: 30efdebbed86617131471ff7f15159dae56a8f42fadc81f8aacf291098538a42
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 8568
+      sha256: 42c278273d66a5c8b067f9569c525028976cc32eb7baac53707f5903ba0c2380
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 561
+      sha256: ef735be2569fafc9bcaf8b78ed5140decb7f59974da5cd70e53d9dc24a48dde6
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 107
+      sha256: 054655ea036db9b1f3662d73492248e09d95922119662e13973bc3618c84ca4e
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 200
+      sha256: 2510378c4a09a72b6ad4585edbf543387d647dc376c63fd9eb74625077eeb071
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 260
+      sha256: 9b5a2c95ac6634ef0690a498eb0fae6b9e1537be2faac57d173f819725cad0dd
+  vba_projects:
+  - source: da9186dd6d8e9e9ff8c9347517f08eebcd0f00da544377a758ffa25d30d77b83
+    source_sha256: da9186dd6d8e9e9ff8c9347517f08eebcd0f00da544377a758ffa25d30d77b83
+    codepage: 1251
+    name: VBAProject
+    id: '{AF5F88C8-A12B-42D7-8D6E-742E0F7ABABE}'
+    protected: true
+    protection:
+      cmg_len: 28
+      dpb_len: 18
+      gc_len: 22
+    entries:
+    - kind: document
+      name: ЭтаКнига
+      raw_value: ЭтаКнига/&H00000000
+    - kind: document
+      name: Лист1
+      raw_value: Лист1/&H00000000
+    - kind: document
+      name: Лист2
+      raw_value: Лист2/&H00000000
+    - kind: document
+      name: Лист3
+      raw_value: Лист3/&H00000000
+    - kind: module
+      name: Module2
+      raw_value: Module2
+    modules:
+    - name: ЭтаКнига
+      kind: document_or_class
+      stream: ЭтаКнига
+      sha256: 03394b1198784497b771dc2b7ab4f67e686452854aa732b03432cddc4c527a01
+      stream_size: 1647
+      stream_sha256: 30efdebbed86617131471ff7f15159dae56a8f42fadc81f8aacf291098538a42
+      source_offset: 1377
+    - name: Module2
+      kind: procedural
+      stream: Module2
+      sha256: 6c08d14097dc61fdb6725cf131b5e0a1e7bc14a000955b2011f7a9228d63f6d0
+      stream_size: 15981
+      stream_sha256: d923f4e7066f8a58ccaca2362fbd496008bc647c3537796bf8f382c0b61f112a
+      source_offset: 13452
+    warnings:
+    - 'dir stream decompression failed: invalid input: invalid VBA compression chunk signature in header 0x0000'
+    - recovered orphan VBA source from "/_VBA_PROJECT_CUR/VBA/ЭтаКнига" at offset 1377
+    - recovered orphan VBA source from "/_VBA_PROJECT_CUR/VBA/Module2" at offset 13452

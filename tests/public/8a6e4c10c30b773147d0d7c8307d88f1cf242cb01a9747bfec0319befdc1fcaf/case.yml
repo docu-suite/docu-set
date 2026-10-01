@@ -1,0 +1,6 @@
+sha256: "8a6e4c10c30b773147d0d7c8307d88f1cf242cb01a9747bfec0319befdc1fcaf"
+format: "xlsx"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/12"
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/13"
+description: "XLSX FORMULA.FILL string-builder chain with long mixed literal/CHAR fragments; useful for checking construction-boundary rendering."

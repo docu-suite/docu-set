@@ -1,0 +1,126 @@
+case: 607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05
+modules:
+- path: scripts/607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05/DieseArbeitsmappe.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"DieseArbeitsmappe"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020819-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05/Modul1.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Modul1"'
+    - type: procedure
+      procedure:
+        line: 2
+        end_line: 4
+        name: Auto_Open
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 3
+          kind:
+            type: call
+            callee:
+              source: MsgBox
+              kind:
+                type: identifier
+                name: MsgBox
+            args:
+            - source: '"Hello World"'
+              kind:
+                type: literal
+                literal: string
+                value: Hello World
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 3
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 3
+    context: call.arg
+    expression:
+      source: '"Hello World"'
+      kind:
+        type: literal
+        literal: string
+        value: Hello World
+- path: scripts/607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05/Tabelle1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Tabelle1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []

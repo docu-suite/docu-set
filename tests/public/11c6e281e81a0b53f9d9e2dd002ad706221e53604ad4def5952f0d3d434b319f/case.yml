@@ -1,0 +1,7 @@
+sha256: "11c6e281e81a0b53f9d9e2dd002ad706221e53604ad4def5952f0d3d434b319f"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/26"
+description: "Issue #26 macro-detection sample with date-sensitive control flow; day 5 reaches generated FORMULA.FILL cells, URLDownloadToFileA calls, ALERT, and ShellExecuteA."
+environment:
+  day: 5

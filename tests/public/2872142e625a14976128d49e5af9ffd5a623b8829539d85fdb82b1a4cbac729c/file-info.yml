@@ -1,0 +1,298 @@
+file:
+  name: 2872142e625a14976128d49e5af9ffd5a623b8829539d85fdb82b1a4cbac729c
+  sha256: 2872142e625a14976128d49e5af9ffd5a623b8829539d85fdb82b1a4cbac729c
+  size: 42806
+  container: ooxml_zip
+  format: xlsm
+  office_family: excel
+  metadata:
+    application: Microsoft Excel
+    created: 2020-01-28T19:47:00Z
+    modified: 2023-01-22T12:03:00Z
+  features:
+    vba_project: true
+    external_relationships: true
+  inherited_features:
+    vba_project: true
+    external_relationships: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  - id: rId4
+    type: custom-properties
+    target: docProps/custom.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: e5a41fa8c457a7046d6a38743694e850a0e47e30f90b6a2a9c204765072e017c
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 8b1a702ca085beba0f9ed15ff7a5d90f872eb537271208ad8eed99c8dd1cf945
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/_rels/item1.xml.rels
+    sha256: 04dbfa168cb2c88d843912a75a583f09c0baba1e714cf143717439d88f8ce7fc
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/_rels/item2.xml.rels
+    sha256: 738807afcd829bfcade28b1d05425a5acbe6ed224fa944bc878ba76be6f1218c
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/_rels/item3.xml.rels
+    sha256: 8d09e2298ccc3d4ff0041169fcfa5b87ad934f3b192f3b55e4d5001968caca89
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/item1.xml
+    sha256: 5efcaf9ad70d9c29f406ee438f8f428b021a881d2c5afff0e53b00b1f67ae51e
+    content_type: application/xml
+    part_kind: xml
+    relationships:
+    - id: rId1
+      type: customXmlProps
+      role: custom_xml
+      target: customXml/itemProps1.xml
+  - path: customXml/item2.xml
+    sha256: fb448bb65e5630d10fc11186bf8a75f87f5e45781aa1faa9e35c72ff6ff373b6
+    content_type: application/xml
+    part_kind: xml
+    relationships:
+    - id: rId1
+      type: customXmlProps
+      role: custom_xml
+      target: customXml/itemProps2.xml
+  - path: customXml/item3.xml
+    sha256: 7db8a5a4b2d6b464fa1c44def3339cc9e5fe55468c2dbdf69e1e916f766a03ee
+    content_type: application/xml
+    part_kind: xml
+    relationships:
+    - id: rId1
+      type: customXmlProps
+      role: custom_xml
+      target: customXml/itemProps3.xml
+  - path: customXml/itemProps1.xml
+    sha256: 4bd0fa67eeef62589b85a6a03d0d5c7699e4faada2497ad0def07992d4282521
+    content_type: application/vnd.openxmlformats-officedocument.customXmlProperties+xml
+    part_kind: custom_xml
+  - path: customXml/itemProps2.xml
+    sha256: 7074ec7b1574b4513deae95a70fc51bb8724c8265087429b9ec9b7b63cbbe344
+    content_type: application/vnd.openxmlformats-officedocument.customXmlProperties+xml
+    part_kind: custom_xml
+  - path: customXml/itemProps3.xml
+    sha256: 555262da8d58dcdf7422b81ddcb9eb3e7a5e79f3dd85d2ecd5dbb845d888b505
+    content_type: application/vnd.openxmlformats-officedocument.customXmlProperties+xml
+    part_kind: custom_xml
+  - path: docProps/app.xml
+    sha256: 84fdbf42a33f9ab943ef0408fe1133044767100677842b8741da55ece0e27be1
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 3a7d8fd70edb8a1d4ef07b35cf17f35e40330221f3f43904adb1cfad317e73ee
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: docProps/custom.xml
+    sha256: 6b0782bae4104f0a38f3e938aa202643b95d16c884752a13c1e30fd509d4b667
+    content_type: application/vnd.openxmlformats-officedocument.custom-properties+xml
+    part_kind: custom_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: 12c98bbe47e900dec7831c423916708d7d28a5f94744c692ac299ee255e9eba2
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/drawing1.xml.rels
+    sha256: e493327278b6281322cd78c18f4a8360878b309ed0030b56eba8e7f820e39d42
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/drawing2.xml.rels
+    sha256: 839db0922161229ed16df87a71398e90651bd0eba853f862df618d67d58b09b5
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/drawing1.xml
+    sha256: 098a411d009e7a81a75cc3fe9124fc18578180a679983379cda71eff066e2b41
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image1.png
+  - path: xl/drawings/drawing2.xml
+    sha256: 009823ec44338ba0cccd2eeb3b580f69c656111edeee79823b121e03138f52a1
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image2.PNG
+    - id: rId2
+      type: hyperlink
+      target: http://go.microsoft.com/fwlink/?LinkId=846285
+      target_mode: External
+    - id: rId3
+      type: hyperlink
+      target: http://go.microsoft.com/fwlink/?LinkId=844969
+      target_mode: External
+    - id: rId4
+      type: hyperlink
+      target: http://go.microsoft.com/fwlink/?LinkId=846286
+      target_mode: External
+    - id: rId5
+      type: image
+      target: xl/media/image3.png
+    - id: rId6
+      type: image
+      target: xl/media/image4.png
+    - id: rId7
+      type: image
+      target: xl/media/image5.png
+    - id: rId8
+      type: image
+      target: xl/media/image6.svg
+  - path: xl/media/image1.png
+    sha256: 3b116ccc3e7545cb3c5f94f50633c25726526699b269f8161a9645ff450da599
+    content_type: image/png
+    part_kind: image
+  - path: xl/media/image2.PNG
+    sha256: 3299022e9b846236a2a6a77ded8227c744bd2e573d193e4ba4bc2cc16364e484
+    content_type: image/png
+    part_kind: image
+  - path: xl/media/image3.png
+    sha256: e1266d9b1e8bfc0ac49e89a4177ae1c1d52c968a766b37d4b009a7e78f915132
+    content_type: image/png
+    part_kind: image
+  - path: xl/media/image4.png
+    sha256: 00369f408d72cc5304320a7f5b4d676d35025be58f9d1580acfabcb4c765dddd
+    content_type: image/png
+    part_kind: image
+  - path: xl/media/image5.png
+    sha256: 27e34b827d4511eb1707872981098588846fa280b4d51de7bfc7d4659e7ee384
+    content_type: image/png
+    part_kind: image
+  - path: xl/media/image6.svg
+    sha256: a26db9e498cca790683e4acee2c8fa1b93fdcd258fc97e615cb892ebbf1d2cc0
+    content_type: image/svg+xml
+    part_kind: image
+  - path: xl/sharedStrings.xml
+    sha256: 708495a6b92cbacad7cdb857ef3c17fffb4a3f6c8fdf2f7a67d9012651cbb70b
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+    part_kind: shared_strings
+  - path: xl/styles.xml
+    sha256: a0c4f3d0b931c9492321a8f33199f861df9814d17d64780418690eea28ca57a1
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: 4ba814f1ce3749bcd70938547c4c212f85b2c4c1fd4a1851a6521c9a7b7078b8
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/vbaProject.bin
+    sha256: 2cf527edc95c82b63a84629456a441d5a25049246eb34bfc7ff9ab624459a135
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+  - path: xl/workbook.xml
+    sha256: 3d4359a9d60eb86fe851d2ce976f7f42b0253826dd57acb02698a8191cce84a8
+    content_type: application/vnd.ms-excel.sheet.macroEnabled.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+    - id: rId10
+      type: vbaProject
+      target: xl/vbaProject.bin
+    - id: rId2
+      type: worksheet
+      target: xl/worksheets/sheet2.xml
+    - id: rId3
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId4
+      type: styles
+      target: xl/styles.xml
+    - id: rId6
+      type: customXml
+      target: customXml/item1.xml
+    - id: rId7
+      type: customXml
+      target: customXml/item2.xml
+    - id: rId8
+      type: customXml
+      target: customXml/item3.xml
+    - id: rId9
+      type: sharedStrings
+      target: xl/sharedStrings.xml
+  - path: xl/worksheets/_rels/sheet1.xml.rels
+    sha256: 582493835812507980a4e40a99fd63b2453664aeb48af5d400504015af848d9c
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/_rels/sheet2.xml.rels
+    sha256: 10786a5217fedf2d6ddb31d8ab94a391b6b3326b892263183d5faab4384bf60a
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/sheet1.xml
+    sha256: 1702562b2a711d6df5e8357ddcc69f4475ca648e5d59cf1439aa496c322b20d6
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+    relationships:
+    - id: rId2
+      type: drawing
+      target: xl/drawings/drawing1.xml
+  - path: xl/worksheets/sheet2.xml
+    sha256: 7035a055a09e04eeabb0d582d2e81d638fa08bb9f04603519ee446bfa65f9175
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+    relationships:
+    - id: rId4
+      type: drawing
+      target: xl/drawings/drawing2.xml
+    - id: rId5
+      type: hyperlink
+      target: http://go.microsoft.com/fwlink/?LinkId=846285
+      target_mode: External
+    - id: rId6
+      type: hyperlink
+      target: http://go.microsoft.com/fwlink/?LinkId=844969
+      target_mode: External
+    - id: rId7
+      type: hyperlink
+      target: http://go.microsoft.com/fwlink/?LinkId=846286
+      target_mode: External
+  vba_projects:
+  - source: xl/vbaProject.bin
+    source_sha256: 2cf527edc95c82b63a84629456a441d5a25049246eb34bfc7ff9ab624459a135
+    codepage: 1252
+    name: VBAProject
+    id: '{00000000-0000-0000-0000-000000000000}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 76
+      gc_len: 20
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: Start
+      raw_value: Start/&H00000000
+    - kind: document
+      name: Learn more
+      raw_value: Learn more/&H00000000
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 978d1e056b7d751a23f9d6a395c8557ee09033335c7860a214b7b47e3c3ec9a4
+      stream_size: 633
+      stream_sha256: 3f64a0d021240cedcdd1baa74d5dbd813e0d62b98181c37338c35bcc30041f10
+      source_offset: 0
+    - name: Learn more
+      kind: document_or_class
+      stream: Learn more
+      sha256: 2380e2dde43ac164775a1f948b2978d862e3023d0899fcbf0b5d5c0d0660adb1
+      stream_size: 173
+      stream_sha256: b8a639244ab1f6baeb0508e8c1ad01fc019b2b2d31abfce09620ea6d3791b20f
+      source_offset: 0

@@ -1,0 +1,193 @@
+file:
+  name: 57b64a1ef1b04819ca9473e1bb74e1cf4be76b89b144e030dc1ef48f446ff95b
+  sha256: 57b64a1ef1b04819ca9473e1bb74e1cf4be76b89b144e030dc1ef48f446ff95b
+  size: 51022
+  container: ooxml_zip
+  format: docx
+  office_family: word
+  metadata:
+    author: KONNO NARICHIKA
+    last_saved_by: TAKAHASHI TSUYOSHI
+    company: 外務省
+    application: Microsoft Office Word
+    created: 2023-05-18T05:09:00Z
+    modified: 2023-05-18T05:09:00Z
+  features:
+    external_relationships: true
+  inherited_features:
+    external_relationships: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  - id: rId4
+    type: custom-properties
+    target: docProps/custom.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 7c0e35ee7b6831cb6f17edca37532dae0a2ea9d50e0af7bf3a4ff56d08eac754
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: c30fe099dbcfed4ecc4ae544ccf82f432c8d3bb665e2a301df283738b196d803
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/_rels/item1.xml.rels
+    sha256: 80482f86e196171d66001e0e74d1900408a3aaf2463e54005d251b5f2db9a0b0
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: customXml/item1.xml
+    sha256: 6484d95a7eb59c4beac874cc1fae10b7f7f4cfb7caeb09dfc375ad3ac4ad6ba0
+    content_type: application/xml
+    part_kind: xml
+    relationships:
+    - id: rId1
+      type: customXmlProps
+      role: custom_xml
+      target: customXml/itemProps1.xml
+  - path: customXml/itemProps1.xml
+    sha256: c19cb5f4577fefe4111f979bf95013bb908311394dc394b9d034120839288437
+    content_type: application/vnd.openxmlformats-officedocument.customXmlProperties+xml
+    part_kind: custom_xml
+  - path: docProps/app.xml
+    sha256: bb70e3c3d4345f8c00393f9d1a8d11454825cede42dd1a56d28541465868200e
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 0eef2ed1847a13ccdf03db173061754ca2795f5dd63bb580c5c099997afeffce
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: docProps/custom.xml
+    sha256: 41c12b72157cd7b3950a0f5b9dff87b68190ab66a79af4c52d6ae66208cc81ff
+    content_type: application/vnd.openxmlformats-officedocument.custom-properties+xml
+    part_kind: custom_properties
+  - path: word/_rels/document.xml.rels
+    sha256: 1da0e03f994e8d1479943ecbc8ef8d1984e50b669f9015b3de3d73b50d5bf9ca
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/header1.xml.rels
+    sha256: 40754a3c4a19b37e2054fb3896b7729382a64868957252784ff6aa5f57c7a5bb
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/settings.xml.rels
+    sha256: 705f4dcd35ae4fa692fa34f5e71e92ac1288e00567e800bb0b5e3a70f7b230ea
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: fd37ff910ad978627d06177582bdc68f7b94ff51fe7a77ea5070d78783b6547b
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: customXml
+      target: customXml/item1.xml
+    - id: rId10
+      type: footer
+      role: header_footer
+      target: word/footer2.xml
+    - id: rId11
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId12
+      type: people
+      target: word/people.xml
+    - id: rId13
+      type: theme
+      target: word/theme/theme1.xml
+    - id: rId2
+      type: numbering
+      target: word/numbering.xml
+    - id: rId3
+      type: styles
+      target: word/styles.xml
+    - id: rId4
+      type: settings
+      target: word/settings.xml
+    - id: rId5
+      type: webSettings
+      role: settings
+      target: word/webSettings.xml
+    - id: rId6
+      type: footnotes
+      role: header_footer
+      target: word/footnotes.xml
+    - id: rId7
+      type: endnotes
+      role: header_footer
+      target: word/endnotes.xml
+    - id: rId8
+      type: header
+      role: header_footer
+      target: word/header1.xml
+    - id: rId9
+      type: footer
+      role: header_footer
+      target: word/footer1.xml
+  - path: word/endnotes.xml
+    sha256: 0f2ff77b13f73aa065042c2c7d3ab8a85d2f4aede85c29b570f9efaa236871f1
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml
+    part_kind: header_footer
+  - path: word/fontTable.xml
+    sha256: 13258ee8c90dd5eaf3c02a313036d1210ae02e20633af39fbe6857e7349e9824
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+    part_kind: font_table
+  - path: word/footer1.xml
+    sha256: 2d35a03ee0b06549478c337b457abf52b0e8340320b6924f729e584cc4bb3d0d
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml
+    part_kind: header_footer
+  - path: word/footer2.xml
+    sha256: 79985efa1b2acd37752261b434c1796cdb2490562035b555ef2af986cb5893e9
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml
+    part_kind: header_footer
+  - path: word/footnotes.xml
+    sha256: cf215212aa94591bbf8ed365c1ebfa3856833700bccf9d74b32aca42e263d4c9
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml
+    part_kind: header_footer
+  - path: word/header1.xml
+    sha256: 7fa8a2eb5c7b674ea1f35861a295e61c3620cd75f15392527f20d57d4099ddc6
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+    relationships:
+    - id: rId1
+      type: image
+      target: word/media/image1.jpg
+  - path: word/media/image1.jpg
+    sha256: d172c606868d1b112fcfddebd0be9605bf51d76b66fda8e3a925f680559cc906
+    content_type: image/jpeg
+    part_kind: image
+  - path: word/numbering.xml
+    sha256: f4e69164fc02fd66ccbd613a2165d7ec729d0c4f8fccc08dbb02db01c06f3b8c
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml
+    part_kind: numbering
+  - path: word/people.xml
+    sha256: 82e54c5ee3636f3e1f5d1f7bb0ebf478178ccd272be2bfc0f5d533650cc6ae5e
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.people+xml
+    part_kind: people
+  - path: word/settings.xml
+    sha256: 9e311e2692f3e79d55dd3f4940a3dc02b022986fe0bb03fd50ec8d68e28c60bc
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+    relationships:
+    - id: rId7423
+      type: attachedTemplate
+      role: settings
+      target: http://13.236.189.80:8000/res/translate.res
+      target_mode: External
+  - path: word/styles.xml
+    sha256: 6a1275143c72b5bef722c1f485baf6a4ba74f3a08352cb481002c13f6b1978a7
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+    part_kind: styles
+  - path: word/theme/theme1.xml
+    sha256: 0fb3b6142706ad0365ccc7704865710f260ff32916dac1d957b8d1cf8b0a56da
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: word/webSettings.xml
+    sha256: c3aedbdfae31a389ce9c3c94a1eab3475104f2df95e7dbfeb5b19057f779d3e7
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+    part_kind: settings

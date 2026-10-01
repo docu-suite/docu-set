@@ -1,0 +1,5 @@
+sha256: "7095724f5d80a968bcb7c0495f1689abaed255db80f12c9915dfa4b5414941b9"
+format: "xlsb"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/61"
+description: "XLSB parser regression with unexpected __ANON_0 token."

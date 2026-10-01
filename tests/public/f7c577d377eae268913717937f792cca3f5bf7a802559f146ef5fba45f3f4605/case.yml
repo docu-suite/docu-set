@@ -1,0 +1,5 @@
+sha256: "f7c577d377eae268913717937f792cca3f5bf7a802559f146ef5fba45f3f4605"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/54"
+description: "WHILE-loop no-progress guard fixture; row-walking loops should reach sentinels while stuck conditions stop before the global cap."

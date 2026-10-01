@@ -1,0 +1,175 @@
+file:
+  name: e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f
+  sha256: e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f
+  size: 71168
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    title: Autoguardar
+    author: (C) 1995-1998 Microsoft Corporation
+    last_saved_by: Microsoft Corporation
+    company: Microsoft Corporation
+    application: Microsoft Excel
+    created: 06.08.1996 15:23:33 UTC
+    modified: 01.03.1999 16:25:11 UTC
+  features:
+    vba_project: true
+    xlm_macros: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 2
+    first_directory_sector: 2
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 16
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 102
+      sha256: 6127333ed6158ab2307d66450bf25d8104d511c0f93b47e4decd86ab4476a9cc
+    - path: /Workbook
+      type: stream
+      size: 40098
+      sha256: 379f67a1b064e97488f55bbec76654c08fe11c9c993289f483631933ada1d009
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 650
+      sha256: d92066401fdc01ca631d3e5bacf9b8036e4d3014528808f5244768c063215c2d
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 2555
+      sha256: 9d39de33f6ac96cd45cf9a572c450f686d30921bd890d89646514e89c12aece7
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 368
+      sha256: 97ead8d92a14e6c39771d48d27eac087024302f94835b5efb3adac23f9d4eac9
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 1756
+      sha256: a71efb3137d96a73b5410b51b1af71bd5c41a4c26be44f28e86e6bf1b36bc26c
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 909
+      sha256: b3e505cc82baec310395ccfb37531ed4ac2fdc9d4834b0320de400b2b9a0914a
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_4
+      type: stream
+      size: 272
+      sha256: 0e60e8cd3cb691f37b3aff65ded4e9aac9705aa0a7f7146fe623b6d42d3d6d1f
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_5
+      type: stream
+      size: 66
+      sha256: 09a97b8ecb008573225c10b21b410e39189565dd2d9effd7af252bd9c84e7b39
+    - path: /_VBA_PROJECT_CUR/VBA/NT Reg Code
+      type: stream
+      size: 10758
+      sha256: 891530198e6570c3e80330ca7f7fe75cb6ecae3f77965136d8b9ef1e187e2a71
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 1158
+      sha256: eb6843fe8427427be89c08c0eb547cdf92ac99c8662f83992180ca7646f9337b
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 3566
+      sha256: 6faa2fc98d576e81d4b9e240fd7aa81f98a50fe6900bed3ffe33666469c9dbd9
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 464
+      sha256: f8cb2d9b62cb67f248246df3798128d479dcaac8517e6b7d7e7ddab271aefaf0
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 77
+      sha256: 208774077298fd41bf7022ea7628d4febd80ae422f75e280a91fad73bdf31c38
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 380
+      sha256: 99af6c35cb8ae6262fc66ee38269abe21020294e6f0f45c85e6b0d4778636385
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 340
+      sha256: 9390b35a38969c7f56f5262a1e84f3eeeb4faa61db571822571fe1a5483c053e
+  vba_projects:
+  - source: e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f
+    source_sha256: e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f
+    codepage: 1252
+    name: AUTOGUAR.XLS
+    id: '{CC79A8EF-FCE1-11CF-89AB-00AA00BCC112}'
+    protected: true
+    protection:
+      cmg_len: 28
+      dpb_len: 46
+      gc_len: 22
+    entries:
+    - kind: module
+      name: NT Reg Code
+      raw_value: NT Reg Code
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\STANDALONE\3206\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\STANDALONE\3206\stdole2.tlb
+      description: OLE Automation
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\WINDOWS\SYSTEM\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\WINDOWS\SYSTEM\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 14de0425a62586687c3d59b7d3d7dc60268f989ab7e07a61403525064d98502a
+      stream_size: 1158
+      stream_sha256: eb6843fe8427427be89c08c0eb547cdf92ac99c8662f83992180ca7646f9337b
+      source_offset: 978
+      pcode:
+        compiled_sha256: 712e2cb5bd0a93786e4ee26717efcf855cfa6202212862f5c44033d307d8bf13
+        version: 109
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 948
+        pcode_start: 964
+    - name: NT Reg Code
+      kind: procedural
+      stream: NT Reg Code
+      sha256: 7203689f645edc8208d3d3650d8c7fae1b4e67d86483d3b1dba9df560baa351e
+      stream_size: 10758
+      stream_sha256: 891530198e6570c3e80330ca7f7fe75cb6ecae3f77965136d8b9ef1e187e2a71
+      source_offset: 8815
+      pcode:
+        compiled_sha256: d988d890165faf68fda706a7911184823edbc0a5e59462c0b2027aa80c3bcf96
+        version: 109
+        vba_version: 6
+        line_count: 117
+        line_table_offset: 5709
+        pcode_start: 7129
+        warnings:
+        - module recovered from PROJECT entry without dir MODULEOFFSET; recovered orphan compressed source at offset 8815
+    warnings:
+    - module "NT Reg Code" recovered from PROJECT entry without dir MODULEOFFSET using orphan compressed source at offset 8815

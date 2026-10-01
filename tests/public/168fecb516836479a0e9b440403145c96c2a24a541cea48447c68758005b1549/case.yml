@@ -1,0 +1,7 @@
+sha256: "168fecb516836479a0e9b440403145c96c2a24a541cea48447c68758005b1549"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/dde-test-encrypt-standardpassword.xlsx"
+passwords:
+  168fecb516836479a0e9b440403145c96c2a24a541cea48447c68758005b1549: "VelvetSweatshop"
+description: "Encrypted XLSX package using the transparent Excel password; covers OOXML wrapper decryption and DDE indicator extraction."

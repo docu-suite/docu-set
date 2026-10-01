@@ -1,0 +1,22 @@
+file:
+  name: 77598f8588e152d36ef1343a513bc7fc781f63124bb3f736bbe71aecb1a1173e
+  sha256: 77598f8588e152d36ef1343a513bc7fc781f63124bb3f736bbe71aecb1a1173e
+  size: 226
+  container: unknown
+  format: shell_link
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2026-21510
+    location: shell-link
+    evidence:
+    - Shell Link LinkTargetIDList contains Control Panel root, All Control Panel Items, and an _IDCONTROLW CPL entry with a UNC module path, matching the CVE-2026-21510/CVE-2026-32202 Control Panel CPL path
+    - '_IDCONTROLW module path: \\192.0.2.10\share\payload.cpl'
+  - cve: CVE-2026-32202
+    location: shell-link
+    evidence:
+    - Shell Link LinkTargetIDList contains Control Panel root, All Control Panel Items, and an _IDCONTROLW CPL entry with a UNC module path, matching the CVE-2026-21510/CVE-2026-32202 Control Panel CPL path
+    - '_IDCONTROLW module path: \\192.0.2.10\share\payload.cpl'

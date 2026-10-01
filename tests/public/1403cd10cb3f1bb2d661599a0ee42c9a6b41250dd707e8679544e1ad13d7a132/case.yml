@@ -1,0 +1,6 @@
+sha256: "1403cd10cb3f1bb2d661599a0ee42c9a6b41250dd707e8679544e1ad13d7a132"
+format: "pptx"
+references:
+  - "https://www.exploit-db.com/exploits/41706"
+  - "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/office_ole_multiple_dll_hijack.rb"
+description: "Generated CVE-2016-0100 Office OLE DLL sideload sample with a Windows Mail Find People CLSID object and embedded Package payload named wab32res.dll."

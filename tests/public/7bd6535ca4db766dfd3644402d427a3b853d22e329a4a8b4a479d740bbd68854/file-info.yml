@@ -1,0 +1,204 @@
+file:
+  name: 7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854
+  sha256: 7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854
+  size: 68608
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    author: Ron Coderre
+    last_saved_by: Debra Dalgleish
+    application: Microsoft Excel
+    created: 27.08.2007 02:31:36 UTC
+    modified: 17.06.2010 22:59:55 UTC
+  features:
+    vba_project: true
+    exploit_indicators: true
+  inherited_features:
+    vba_project: true
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2010-0822
+    location: cfb/Workbook
+    evidence:
+    - BIFF OBJ record 0x005d at offset 0x0082bb has picture FtCmo object id 0x00c1
+    - FtCmo.unused8 contains Office XP exploit pointer 0x307de5ac used by public CVE-2010-0822 samples
+  cfb:
+    sector_size: 512
+    fat_sector_count: 2
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 17
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: 67e84247aa56fc6cb4735058bb59260c84a96df6e87ba9aa5aea57a06144871b
+    - path: /Workbook
+      type: stream
+      size: 44301
+      sha256: ca3707771185393308a93bd8b7178caff8a0307328fa73295e47396eee24f5a6
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 843
+      sha256: 799999411210b80ac3b1a71c10e6e9a7766268736b6e9d0d6d61b032b90268ce
+    - path: /_VBA_PROJECT_CUR/VBA/Sheet1
+      type: stream
+      size: 3203
+      sha256: 4f65274d0a440db9d8fc9b1f16f43d36082e535db2834f504ab9811b80c10d5a
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 1872
+      sha256: 595b6235c826a5c9a265a85d4bba8050f63664761feafd051f8cfc140d7931b9
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 240
+      sha256: 71bae52628c5988b12c80e54ae2fd521520f64b0bf9591482754e0c74460a4ca
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 720
+      sha256: 43f66088493cedca81eec91698df39020ebf78dc4976b7bfb377aa4c7a0bb9a8
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 120
+      sha256: 8042477c9b561ef4516e536c0a6c7c7faaefd28883b46234c166534638776e59
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_4
+      type: stream
+      size: 136
+      sha256: cc856a7bb382b231c73b85d86b21431eb4b25caf7f6e00d4242878d2bcfda1f3
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_5
+      type: stream
+      size: 147
+      sha256: 6bf964ff2ca302f951d2a002677130e9b34153599d5be3e8166e3ca2603576d6
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 1045
+      sha256: 9327b46dbe109b4b4ccf1998c5b4eb51e6f9c58f28899585c69d21406e1aa2c4
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 3562
+      sha256: 0277696e3696dc0e05236b64170526b5e3d834a4fccd721d519c7a14e0f5c98e
+    - path: /_VBA_PROJECT_CUR/VBA/modShowFilePics
+      type: stream
+      size: 3441
+      sha256: 5af736d285d64722c8d9258776dc80aaa85bd6583b7a911b6fecfbf7d7215d16
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 569
+      sha256: c5b2562c8ec439609005c6f255626aa98b87eb0d75c681f0cecebfc751c316a3
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 110
+      sha256: bac5453470a46890826c462240b5c0edd8d8cf1afa18b9521cf08eb9751e53d5
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 220
+      sha256: ca3f6d2824f0bc94ea5f8324d0b81a9e9ab6ecc30b2e4c8075f3ac877950d52b
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 1552
+      sha256: 62a41b18b775f54cacaaef4e086a2530aed7aef8c7c7d1f3630ede9aacc98ce9
+  vba_projects:
+  - source: 7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854
+    source_sha256: 7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854
+    codepage: 1252
+    name: VBAProject
+    id: '{764F7508-6934-41DA-8F96-AA6FF8029F02}'
+    protected: true
+    protection:
+      cmg_len: 28
+      dpb_len: 22
+      gc_len: 16
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: module
+      name: modShowFilePics
+      raw_value: modShowFilePics
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\WINDOWS\system32\STDOLE2.TLB#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\WINDOWS\system32\STDOLE2.TLB
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE12\MSO.DLL#Microsoft Office 11.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE12\MSO.DLL
+      description: Microsoft Office 11.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\WINDOWS\system32\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '2'
+      path: C:\WINDOWS\system32\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 642b2fcaea4d00ef75c3782453d9a5efeffb1f155f68653cd03e29cc1971b18b
+      stream_size: 1045
+      stream_sha256: 9327b46dbe109b4b4ccf1998c5b4eb51e6f9c58f28899585c69d21406e1aa2c4
+      source_offset: 845
+      pcode:
+        compiled_sha256: b6099d7d24ea819fa70efa9ef0285f8bf338aa78fcddfb224946a24f67ca979a
+        version: 136
+        vba_version: 6
+        line_count: 2
+        line_table_offset: 783
+        pcode_start: 823
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: 0e0a368d1951db1505bb3c40a7304938fe8522862a6e06a7ed9242607a15731e
+      stream_size: 3203
+      stream_sha256: 4f65274d0a440db9d8fc9b1f16f43d36082e535db2834f504ab9811b80c10d5a
+      source_offset: 2712
+      pcode:
+        compiled_sha256: abee86548fb2f9014ba9a6ff64ec84467b1fd9633506dbd6ce3212c49a869b02
+        version: 136
+        vba_version: 6
+        line_count: 8
+        line_table_offset: 2338
+        pcode_start: 2450
+    - name: modShowFilePics
+      kind: procedural
+      stream: modShowFilePics
+      sha256: 41c95087b238cdafc8dcb33983e8a0c25120c31f982435d6a73514a7608e17e7
+      stream_size: 3441
+      stream_sha256: 5af736d285d64722c8d9258776dc80aaa85bd6583b7a911b6fecfbf7d7215d16
+      source_offset: 2515
+      pcode:
+        compiled_sha256: 77e32445c5b54dd0ccb63b46be6197d48cf052495dd48a2d847e62f516c08394
+        version: 136
+        vba_version: 6
+        line_count: 38
+        line_table_offset: 1029
+        pcode_start: 1501

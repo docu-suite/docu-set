@@ -1,0 +1,5 @@
+sha256: "9b1c03b0cca23a94f2d6988c66eb0d246ec2648623765e83dbf20548ac874837"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/84"
+description: "Trickbot/EtterSilent sample with future-function padding; nested CALL/EXEC side effects and user-defined function rendering must stay visible."

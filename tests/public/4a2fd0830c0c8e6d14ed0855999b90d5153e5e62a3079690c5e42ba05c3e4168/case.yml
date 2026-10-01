@@ -1,0 +1,5 @@
+sha256: "4a2fd0830c0c8e6d14ed0855999b90d5153e5e62a3079690c5e42ba05c3e4168"
+format: "eml"
+references:
+  - "https://github.com/duy-31/CVE-2023-35636"
+description: "Generated CVE-2023-35636 Outlook sharing email sample based on public PoC headers, with Content-Class Sharing and x-sharing-config-url pointing to a remote ICS calendar over UNC."

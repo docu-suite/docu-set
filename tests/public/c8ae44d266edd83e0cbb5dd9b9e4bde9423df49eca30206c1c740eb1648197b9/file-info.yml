@@ -1,0 +1,18 @@
+file:
+  name: c8ae44d266edd83e0cbb5dd9b9e4bde9423df49eca30206c1c740eb1648197b9
+  sha256: c8ae44d266edd83e0cbb5dd9b9e4bde9423df49eca30206c1c740eb1648197b9
+  size: 133
+  container: text
+  format: internet_shortcut
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2019-0801
+    location: internet-shortcut
+    evidence:
+    - Internet Shortcut URL uses an Office URI document target with query-string path traversal
+    - 'office document target: http://example.com/SomePath/SomeBook.xlsx'
+    - 'traversal target: \..\..\..\Windows\Start Menu\Programs\Startup\w00t'

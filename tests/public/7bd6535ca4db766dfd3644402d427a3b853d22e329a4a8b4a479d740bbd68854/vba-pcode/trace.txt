@@ -1,0 +1,46 @@
+PCODE:project                                    , Decode          , project=1 source=7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854
+PCODE:ThisWorkbook                              , Decode          , compiled_size=845, body_size=22, lines=2, instructions=1
+PCODE:Sheet1                                    , Decode          , compiled_size=2712, body_size=262, lines=8, instructions=26
+PCODE:Sheet1:1                                  , Decompiled      , comment " Downloaded from www.contextures.com"
+PCODE:Sheet1:Worksheet_Change:2                 , Decompiled      , Sub Worksheet_Change
+PCODE:Sheet1:Worksheet_Change:3                 , Decompiled      , If (not (Intersect(Target, Range("rngDisplayName")) is nothing)) Then
+PCODE:Sheet1:Worksheet_Change:4                 , Decompiled      , InsertPicFromFile(<omitted>, rDestCells: Range("rngPicDisplayCells", strFileLoc: Range("rngFileLocation").Value), blnFitInDestHeight: true, strPicName: "MyDVPic")
+PCODE:Sheet1:Worksheet_Change:5                 , Decompiled      , End If
+PCODE:Sheet1:Worksheet_Change:6                 , Decompiled      , End Sub
+PCODE:Sheet1:Worksheet_Change:4                  , PartialEvaluation , InsertPicFromFile(<omitted>, rDestCells: Range("rngPicDisplayCells", strFileLoc: Range("rngFileLocation").Value), blnFitInDestHeight: true, strPicName: "MyDVPic")
+PCODE:modShowFilePics                           , Decode          , compiled_size=2515, body_size=1014, lines=38, instructions=91
+PCODE:modShowFilePics:1                         , Decompiled      , comment " Downloaded from www.contextures.com"
+PCODE:modShowFilePics:2                         , Decompiled      , comment "******************************"
+PCODE:modShowFilePics:3                         , Decompiled      , comment "* InserPicFromFile           *"
+PCODE:modShowFilePics:4                         , Decompiled      , comment "* Programmer: Ron Coderre    *"
+PCODE:modShowFilePics:5                         , Decompiled      , comment "* Last Update: 20-SEP-2007   *"
+PCODE:modShowFilePics:6                         , Decompiled      , comment "******************************"
+PCODE:modShowFilePics:InsertPicFromFile:7       , Decompiled      , Sub InsertPicFromFile
+PCODE:modShowFilePics:InsertPicFromFile:9       , Declaration     , oNewPic As Shape
+PCODE:modShowFilePics:InsertPicFromFile:10      , Declaration     , shtWS As Worksheet
+PCODE:modShowFilePics:InsertPicFromFile:12      , Decompiled      , shtWS = rDestCells.Parent
+PCODE:modShowFilePics:InsertPicFromFile:14      , Decompiled      , On Error Resume Next
+PCODE:modShowFilePics:InsertPicFromFile:15      , Decompiled      , comment "Delete the named picture (if it already exists)"
+PCODE:modShowFilePics:InsertPicFromFile:16      , Decompiled      , shtWS.Shapes(strPicName).Delete
+PCODE:modShowFilePics:InsertPicFromFile:18      , Decompiled      , On Error Resume Next
+PCODE:modShowFilePics:InsertPicFromFile:19      , Decompiled      , With rDestCells
+PCODE:modShowFilePics:InsertPicFromFile:20      , Decompiled      , comment "Create the new picture"
+PCODE:modShowFilePics:InsertPicFromFile:21      , Decompiled      , comment "(arbitrarily sized as a square that is the height of the rDestCells)"
+PCODE:modShowFilePics:InsertPicFromFile:22      , Decompiled      , oNewPic = shtWS.Shapes.AddPicture(Filename: strFileLoc, LinkToFile: msoFalse, SaveWithDocument: msoTrue, named_arg(0x00dc: (Left + 1)), Top: (Top + 1), named_arg(0x0180: (Height - 1)), Height: (Height - 1))
+PCODE:modShowFilePics:InsertPicFromFile:24      , Decompiled      , comment "Maintain original aspect ratio and set to full size"
+PCODE:modShowFilePics:InsertPicFromFile:25      , Decompiled      , oNewPic.LockAspectRatio = msoTrue
+PCODE:modShowFilePics:InsertPicFromFile:26      , Decompiled      , oNewPic.ScaleHeight(Factor: 1, RelativeToOriginalSize: msoTrue)
+PCODE:modShowFilePics:InsertPicFromFile:27      , Decompiled      , oNewPic.ScaleWidth(Factor: 1, RelativeToOriginalSize: msoTrue)
+PCODE:modShowFilePics:InsertPicFromFile:29      , Decompiled      , If (blnFitInDestHeight = true) Then
+PCODE:modShowFilePics:InsertPicFromFile:30      , Decompiled      , comment "Resize the picture to fit in the destination cells"
+PCODE:modShowFilePics:InsertPicFromFile:31      , Decompiled      , oNewPic.Height = (Height - 1)
+PCODE:modShowFilePics:InsertPicFromFile:32      , Decompiled      , End If
+PCODE:modShowFilePics:InsertPicFromFile:34      , Decompiled      , comment "Assign the desired name to the picture"
+PCODE:modShowFilePics:InsertPicFromFile:35      , Decompiled      , oNewPic.Name = strPicName
+PCODE:modShowFilePics:InsertPicFromFile:36      , Decompiled      , End With
+PCODE:modShowFilePics:InsertPicFromFile:36      , Decompiled      , comment "rCellDest"
+PCODE:modShowFilePics:InsertPicFromFile:37      , Decompiled      , End Sub
+PCODE:modShowFilePics:InsertPicFromFile:16       , PartialEvaluation , shtWS.Shapes(strPicName).Delete
+PCODE:modShowFilePics:InsertPicFromFile:22       , PartialEvaluation , shtWS.Shapes.AddPicture(Filename: strFileLoc, LinkToFile: msoFalse, SaveWithDocument: msoTrue, named_arg(0x00dc: (Left + 1)), Top: (Top + 1), named_arg(0x0180: (Height - 1)), Height: (Height - 1))
+PCODE:modShowFilePics:InsertPicFromFile:26       , PartialEvaluation , oNewPic.ScaleHeight(Factor: 1, RelativeToOriginalSize: msoTrue)
+PCODE:modShowFilePics:InsertPicFromFile:27       , PartialEvaluation , oNewPic.ScaleWidth(Factor: 1, RelativeToOriginalSize: msoTrue)

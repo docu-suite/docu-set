@@ -1,0 +1,47 @@
+file:
+  name: 886db147a75288845b0f29706d8ada5ab270253a590bcc6bb8de7b5a71768c51
+  sha256: 886db147a75288845b0f29706d8ada5ab270253a590bcc6bb8de7b5a71768c51
+  size: 11652837
+  container: cfb
+  format: unknown
+  office_family: unknown
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  warnings:
+  - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 26631 entries, but file has only 22759 sectors)'
+  cfb:
+    sector_size: 512
+    fat_sector_count: 209
+    first_directory_sector: 1
+    root_clsid: 0003000C-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: OLE Package Object
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+      notes:
+      - may contain and run an embedded file
+    stream_count: 2
+    storage_count: 1
+    warnings:
+    - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 26631 entries, but file has only 22759 sectors)'
+    entries:
+    - path: /Root Entry
+      type: root_storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 76
+      sha256: d577d58b8f8ce1931079a4317f443fab52d260270896208ecee22cd16dfcd6ff
+    - path: "/\x01Ole10Native"
+      type: stream
+      size: 13526012
+      sha256: c4f55c1089b2209f0eaf9c15cf86573032a6c2262e7b464feac77b2f270c8120
+    package:
+      stream: "/\x01Ole10Native"
+      native_data_size: 859408
+      filename: sysvolinfo.exe
+      source_path: C:\sysvolinfo.exe
+      temp_path: C:\Users\AAAAAAA\AppData\Local\Temp\sysvolinfo.exe
+      sha256: 770f78c2633530293f6966d0c50b58dddc50e7d0a7522b06c1f4e4784cd40e97
+      size: 11543167

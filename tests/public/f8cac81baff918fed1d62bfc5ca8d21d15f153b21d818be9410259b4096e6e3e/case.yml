@@ -1,0 +1,7 @@
+sha256: "f8cac81baff918fed1d62bfc5ca8d21d15f153b21d818be9410259b4096e6e3e"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/54"
+passwords:
+  f8cac81baff918fed1d62bfc5ca8d21d15f153b21d818be9410259b4096e6e3e: "inps"
+description: "Infinite-loop guard regression for while-loop emulation; the corpus file also contains a BIFF FilePass CryptoAPI encryption header protected with workbook password inps."

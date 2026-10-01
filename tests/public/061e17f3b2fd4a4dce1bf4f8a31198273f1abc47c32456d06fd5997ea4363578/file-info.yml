@@ -1,0 +1,87 @@
+file:
+  name: 061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578
+  sha256: 061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578
+  size: 12616
+  container: ooxml_zip
+  format: ppam
+  office_family: power_point
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 8c55ae8a06055417bb7e90179ffba7a501d65b493dbb742e06e6e7b530da72f5
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 5812e6dd4fcd6622ccd749d3031e6daf125985386b16e8d450768e1e556b5d24
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/_rels/presentation.xml.rels
+    sha256: 3f1565540637bd045d8566fca603b134b56a7aaf7b0e560d2a1fcb8f22759aec
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/presentation.xml
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    content_type: application/vnd.ms-powerpoint.addin.macroEnabled.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: vbaProject
+      target: ppt/vbaProject.bin
+  - path: ppt/vbaProject.bin
+    sha256: 187457c7d3c02437c732d3836d550b3b4cd1cd25470f6341d9bb6f44c15caf6b
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+  vba_projects:
+  - source: ppt/vbaProject.bin
+    source_sha256: 187457c7d3c02437c732d3836d550b3b4cd1cd25470f6341d9bb6f44c15caf6b
+    codepage: 949
+    name: VBAProject
+    id: '{00000000-0000-0000-0000-000000000000}'
+    protected: true
+    protection:
+      cmg_len: 28
+      dpb_len: 76
+      gc_len: 18
+    entries:
+    - kind: module
+      name: Module1
+      raw_value: Module1
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    modules:
+    - name: Module1
+      kind: procedural
+      stream: Module1
+      sha256: cb8e18d93e7c096cbe3c3660f148389d82c49e1ed0b8923c468fbab781542eac
+      stream_size: 6561
+      stream_sha256: b3dc5d93588790460e9acb6ed1a95f6dcb063dc5d05d29e6e13cae16c9decf80
+      source_offset: 4833
+      pcode:
+        compiled_sha256: 088f9558ba2c14055e98c92a2f163afefa5f29bdc8c7107b99f3f82ba002209a
+        version: 175
+        vba_version: 7
+        line_count: 32
+        line_table_offset: 1755
+        pcode_start: 2155

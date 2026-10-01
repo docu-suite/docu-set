@@ -1,0 +1,82 @@
+file:
+  name: 4ceb1c5dc27c454c489f3d7de5e863d62172e61260d89b689b64ba1cff47df6d
+  sha256: 4ceb1c5dc27c454c489f3d7de5e863d62172e61260d89b689b64ba1cff47df6d
+  size: 8912
+  container: ooxml_zip
+  format: xltm
+  office_family: excel
+  metadata:
+    author: user
+    last_saved_by: Philippe Lagadec
+    application: Microsoft Excel
+    created: 2019-01-20T07:17:53Z
+    modified: 2021-10-11T21:02:41Z
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 624596d3589185d442220ad619f6f35d161c40d110c83fe3716c95fe672f948d
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 8fa664c94f8e2cc9139eb2723eb3542299f6e707d7c3640cdd07068086348813
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 44cdc65b168c9b8d7e5ac91fb07af28e74d608cb59a4563d5129655797a0b72a
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: 13c0dc56f0ef072ef60e02bfab8b06d3e2700de0184c4dbda08a722dfa1aa03b
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/macrosheets/sheet1.xml
+    sha256: d6e1486abf1fa67e140d28f3917fb2fd003ee72fbdb300f4f6ffd15f351cf09f
+    content_type: application/vnd.ms-excel.macrosheet+xml
+    part_kind: macro_sheet
+  - path: xl/styles.xml
+    sha256: 02e6380738d05fcaa8da0b4f78a2fe96d15560970a37e96e5768e94fde516e09
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: e6029ab4958414b8bb862b17ffed3a708d1513e61a07d88e966071cca31d1bd4
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/workbook.xml
+    sha256: c17124a9cc399998f66fd4d573b341052a733fff4a3246bbdff2475ba929dbfb
+    content_type: application/vnd.ms-excel.template.macroEnabled.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: xlMacrosheet
+      role: macro_sheet
+      target: xl/macrosheets/sheet1.xml
+    - id: rId2
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+    - id: rId3
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId4
+      type: styles
+      target: xl/styles.xml
+  - path: xl/worksheets/sheet1.xml
+    sha256: 5020e6487c544f745a7f374575e7b34cac0757fcbdcbfe6a7ebd73c259748179
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet

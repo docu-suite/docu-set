@@ -1,0 +1,153 @@
+file:
+  name: b7b5cda9a7c5c4db61dc5e41aeb18c67684cdb173b781e381fa2259547d70c7c
+  sha256: b7b5cda9a7c5c4db61dc5e41aeb18c67684cdb173b781e381fa2259547d70c7c
+  size: 9029
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2017-8570
+    location: rtf/objdata[1]
+    evidence:
+    - "OLE2Link embedded CFB; Composite Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+    - File Moniker GUID at offset 0x30; New Moniker GUID at offset 0xb4
+    - 'scriptlet target path: %TMP%\V2BRUIICCL75CPT.sct'
+  warnings:
+  - RTF header uses truncated `{\rt` prefix; treating as RTF because `\object` and `\objdata` destinations were recovered
+  rtf:
+    object_groups: 2
+    objdata_groups: 2
+    objects:
+    - id: 0
+      index: 00000054h
+      sha256: ac47bca48b025598d568c6390f3abc5a7493b10cbd229b8eca996cfb092dc9a0
+      size: 1779
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 1739
+        data_sha256: eb82d9d283445ec8afa53cb5565aeb24dcccc589780a36363465881b717f22ec
+        package:
+          filename: V2BRUIICCL75CPT.sct
+          source_path: C:\fakepath\V2BRUIICCL75CPT.sct
+          temp_path: C:\fakepath\V2BRUIICCL75CPT.sct
+          sha256: 3788eb8ecd48ff886656df76cf3211763a3b428c5d689a87ec497816c131ab86
+          size: 1467
+          file:
+            name: V2BRUIICCL75CPT.sct
+            sha256: 3788eb8ecd48ff886656df76cf3211763a3b428c5d689a87ec497816c131ab86
+            size: 1467
+            container: xml
+            format: unknown
+            office_family: unknown
+    - id: 1
+      index: 00000EAFh
+      sha256: 322b69e2986a07b6b061b45804d3603a4280cdb3689e3d86f60818bcb1b94997
+      size: 2633
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: OLE2Link
+        class_clsid: 00000300-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        data_size: 2560
+        data_sha256: bebb9af9b766d95fdb47047cc4090592043a521926dbd77c5009881de838e932
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00000300-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        stream_count: 3
+        storage_count: 1
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: failed to fill whole buffer'
+        entries:
+        - path: /Root Entry
+          type: root_storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 272
+          sha256: 59e6edcdf3839c1efdf8987a4c55a6af1742a4ef3acf084649170ed2827e921d
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 433ce8677e1a77ab1eb4f88d1c12ad8fe8e011aa0d239e0ba203fbf12f70e5d8
+        - path: "/\x03LinkInfo"
+          type: stream
+          size: 183
+          sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba
+      file:
+        sha256: bebb9af9b766d95fdb47047cc4090592043a521926dbd77c5009881de838e932
+        size: 2560
+        container: cfb
+        format: unknown
+        office_family: unknown
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2017-8570
+          location: cfb
+          evidence:
+          - "StdOleLink CFB byte stream; Composite Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+          - File Moniker GUID at offset 0x30; New Moniker GUID at offset 0xb4
+          - 'scriptlet target path: %TMP%\V2BRUIICCL75CPT.sct'
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 00000300-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: StdOleLink
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+            notes:
+            - embedded OLE object
+          stream_count: 3
+          storage_count: 1
+          warnings:
+          - 'CFB strict reader rejected input; using tolerant directory recovery: failed to fill whole buffer'
+          entries:
+          - path: /Root Entry
+            type: root_storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 272
+            sha256: 59e6edcdf3839c1efdf8987a4c55a6af1742a4ef3acf084649170ed2827e921d
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 433ce8677e1a77ab1eb4f88d1c12ad8fe8e011aa0d239e0ba203fbf12f70e5d8
+          - path: "/\x03LinkInfo"
+            type: stream
+            size: 183
+            sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba

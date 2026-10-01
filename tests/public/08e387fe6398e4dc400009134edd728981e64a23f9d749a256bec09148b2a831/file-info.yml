@@ -1,0 +1,294 @@
+file:
+  name: 08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831
+  sha256: 08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831
+  size: 126976
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1200
+    author: eldar.avzalov
+    last_saved_by: Avzalov Eldar
+    company: CROC Inc.
+    application: Microsoft Office Word
+    created: 08.04.2022 14:34:00 UTC
+    modified: 08.04.2022 14:34:00 UTC
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 2
+    first_directory_sector: 238
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 20
+    storage_count: 5
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 3023
+      sha256: a9429346900d0666c8c93925e782a9a5712b660f584c2e458f48a1ddfd390866
+    - path: /1Table
+      type: stream
+      size: 4874
+      sha256: 5666e9d927a4e9c6925c553c62acb89eef9e720b1c3197944a3d0fbea2aa57c9
+    - path: /Macros
+      type: storage
+    - path: /Macros/VBA
+      type: storage
+    - path: /Macros/VBA/dir
+      type: stream
+      size: 850
+      sha256: e82f43f39d08c20848e43f1e1da0266fd33965a26b48d58dc3ecbc07cc75a37f
+    - path: /Macros/VBA/Details
+      type: stream
+      size: 16469
+      sha256: 96448af4947f5092f41fa1012ba4746ea891c4032e53ebaf3e9296e217585115
+    - path: /Macros/VBA/LpPrint
+      type: stream
+      size: 11090
+      sha256: 0c575493632cf4f750fceb58f742b446ddfcec53baf0a2c201f01efc9c44a3c0
+    - path: /Macros/VBA/AutoOpen
+      type: stream
+      size: 1396
+      sha256: bb50b7686f07db2b4028008e8fca11c7a31eb592780a9e1584199c7a35e68cb5
+    - path: /Macros/VBA/Printers
+      type: stream
+      size: 13426
+      sha256: d06ea005f1ce866fc09d8f6bb5b2fd9a3ca9a9b672b85b99c4ec41d588b026c0
+    - path: /Macros/VBA/EventClass
+      type: stream
+      size: 1646
+      sha256: 12abc76461bfa85e0ace454b9a03036edb529ab4bc09e5b9361d15409328f668
+    - path: /Macros/VBA/Properties
+      type: stream
+      size: 22669
+      sha256: ab3827d79c01c7f2aaf0325cdeab173e000411eafe281efa73e9cb6e5e692d0e
+    - path: /Macros/VBA/ThisDocument
+      type: stream
+      size: 924
+      sha256: 13ebd7e637c7dfb331a5ab98a82101181ab829fee112a35de72962762dcfb193
+    - path: /Macros/VBA/_VBA_PROJECT
+      type: stream
+      size: 10324
+      sha256: 972d57321ff6c3fa5f9136287ee738d36f2c9325808da9ba8b02e8129f62ab5f
+    - path: /Macros/VBA/DefaultPrinter
+      type: stream
+      size: 20902
+      sha256: 5c5b7734087be15a3f0fe7efa33bb14216980a6c3a24d3af278d4e5acbb37149
+    - path: /Macros/PROJECT
+      type: stream
+      size: 721
+      sha256: 5b776c04ecfa4b60d2db43c1a6b4c9eb9b96742c8afc9589217573039e4952e5
+    - path: /Macros/PROJECTwm
+      type: stream
+      size: 254
+      sha256: 28e55941d974037f374210faa0e5889ea03ca693437dc2fcea169916203e5819
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: f70fe384c672865fff4bb8ab60d73098bc751e8f2aa915b8aff2e2085648b428
+    - path: /MsoDataStore
+      type: storage
+    - path: /MsoDataStore/cxds0
+      type: storage
+    - path: /MsoDataStore/cxds0/Item
+      type: stream
+      size: 254
+      sha256: 55e0165f5d947e7f753d6007e4216e98ea81a6bab2fcd1fee48cc699ddc1c19d
+    - path: /MsoDataStore/cxds0/Properties
+      type: stream
+      size: 344
+      sha256: 10b9b752d066bfc6727326eec4ae52413b80d1480b08653463a7adf26cb6d496
+    - path: /WordDocument
+      type: stream
+      size: 7732
+      sha256: ea1f276ed137713fb52a6c38706ec705ac60d0812056fe904709cf6d07c39f56
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 476
+      sha256: e4fd4c0fcd7878fa7e3837c8a9d0de09c6fc60ab4a0e4f5c6427f56036e50a33
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 316
+      sha256: a9f90a3a9135b91989494235baa265d047f7d1d0ae06fb05c86314bf9fad3b0f
+  vba_projects:
+  - source: 08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831
+    source_sha256: 08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831
+    codepage: 1251
+    name: Project
+    id: '{F42A9D01-2AC3-4B06-B216-6E9B1FCAF735}'
+    protected: true
+    protection:
+      cmg_len: 24
+      dpb_len: 22
+      gc_len: 16
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: module
+      name: Properties
+      raw_value: Properties
+    - kind: module
+      name: Details
+      raw_value: Details
+    - kind: module
+      name: DefaultPrinter
+      raw_value: DefaultPrinter
+    - kind: module
+      name: Printers
+      raw_value: Printers
+    - kind: module
+      name: LPPrint
+      raw_value: LPPrint
+    - kind: class
+      name: EventClass
+      raw_value: EventClass
+    - kind: module
+      name: AutoOpen
+      raw_value: AutoOpen
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1682779459.12'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE15\MSO.DLL#Microsoft Office 15.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE15\MSO.DLL
+      description: Microsoft Office 15.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 76f615001478cc8d4cce6fe76f75b2ca62880736645e205dfce15fc20f92e650
+      stream_size: 924
+      stream_sha256: 13ebd7e637c7dfb331a5ab98a82101181ab829fee112a35de72962762dcfb193
+      source_offset: 767
+      pcode:
+        compiled_sha256: 5ce9972bbfc61a0942ca9fed033f25bc3051626e6619e58dec1472d3133236de
+        version: 163
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 737
+        pcode_start: 753
+    - name: Details
+      kind: procedural
+      stream: Details
+      sha256: 4104a799d787dbef664e39cbc17e5d617dd7de953ceef9d2df762100c831c985
+      stream_size: 16469
+      stream_sha256: 96448af4947f5092f41fa1012ba4746ea891c4032e53ebaf3e9296e217585115
+      source_offset: 12615
+      pcode:
+        compiled_sha256: 42263be72c4e26fa705c506250857b428a0e372b6119d70d320278d0ac7569e5
+        version: 163
+        vba_version: 7
+        line_count: 244
+        line_table_offset: 5977
+        pcode_start: 8921
+    - name: Properties
+      kind: procedural
+      stream: Properties
+      sha256: 9497205869e8cfe275f5a147f296f410e27d7556060f9fa69ea9f2088b0120ff
+      stream_size: 22669
+      stream_sha256: ab3827d79c01c7f2aaf0325cdeab173e000411eafe281efa73e9cb6e5e692d0e
+      source_offset: 17108
+      pcode:
+        compiled_sha256: 256099d883994ac93e2aa46882b20131726d056114f2a283239e0b34999c90bc
+        version: 163
+        vba_version: 7
+        line_count: 345
+        line_table_offset: 6810
+        pcode_start: 10966
+    - name: Printers
+      kind: procedural
+      stream: Printers
+      sha256: 7470d64579049aa51284927a3cd947393e64846b4dfc89e226492dcc82ead2c7
+      stream_size: 13426
+      stream_sha256: d06ea005f1ce866fc09d8f6bb5b2fd9a3ca9a9b672b85b99c4ec41d588b026c0
+      source_offset: 10397
+      pcode:
+        compiled_sha256: 3b75234e45e9bd690314c2b1bb002eb205360f1fdabe795ec53a0a1a25210807
+        version: 163
+        vba_version: 7
+        line_count: 210
+        line_table_offset: 3607
+        pcode_start: 6143
+    - name: DefaultPrinter
+      kind: procedural
+      stream: DefaultPrinter
+      sha256: 9b70247de2415f7c8185ff322b4594ff3fc8b1ae294dbacbac038bcb73bce7c4
+      stream_size: 20902
+      stream_sha256: 5c5b7734087be15a3f0fe7efa33bb14216980a6c3a24d3af278d4e5acbb37149
+      source_offset: 15714
+      pcode:
+        compiled_sha256: 6b7d3ce6786eaa96f86f33bc16598cf7301ad2865385532a22fa5bb7091b84b5
+        version: 163
+        vba_version: 7
+        line_count: 247
+        line_table_offset: 7824
+        pcode_start: 10804
+    - name: LpPrint
+      kind: procedural
+      stream: LpPrint
+      sha256: ef25e0cc0dc8ffa0ee65a2df12e3631b65741e7c2bf94dc1bed967e3d89873a8
+      stream_size: 11090
+      stream_sha256: 0c575493632cf4f750fceb58f742b446ddfcec53baf0a2c201f01efc9c44a3c0
+      source_offset: 7812
+      pcode:
+        compiled_sha256: 71a4d63ea72bbb133a2c413d05b3565b0bdf2b11bf8053cb65e5657d9474dd60
+        version: 163
+        vba_version: 7
+        line_count: 247
+        line_table_offset: 1578
+        pcode_start: 4558
+    - name: EventClass
+      kind: document_or_class
+      stream: EventClass
+      sha256: b7f4cc1277866ebf3748c6a5b69f18d97f8b5fe4014bc15bfc988a6c8ecf9aa5
+      stream_size: 1646
+      stream_sha256: 12abc76461bfa85e0ace454b9a03036edb529ab4bc09e5b9361d15409328f668
+      source_offset: 1259
+      pcode:
+        compiled_sha256: 325cc925b8d8f7d0f9b1c1f3d41897105bf99b1bb449d87c6f69096a9c176a73
+        version: 163
+        vba_version: 7
+        line_count: 11
+        line_table_offset: 1025
+        pcode_start: 1173
+    - name: AutoOpen
+      kind: procedural
+      stream: AutoOpen
+      sha256: dbe297c99fad437171008bdd67fd6e73618df397b26a6bcc15701eddbedeeaea
+      stream_size: 1396
+      stream_sha256: bb50b7686f07db2b4028008e8fca11c7a31eb592780a9e1584199c7a35e68cb5
+      source_offset: 1169
+      pcode:
+        compiled_sha256: 844134c7636368e6f80ac8ac1d8d0b67a65f8fe6b94d8807f341d6a098635ab2
+        version: 163
+        vba_version: 7
+        line_count: 13
+        line_table_offset: 839
+        pcode_start: 1011

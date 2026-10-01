@@ -1,0 +1,93 @@
+file:
+  name: 0c626c82fa9649ae39a8958383008d6eef15d87f63efafdb1127fe6065975aa1
+  sha256: 0c626c82fa9649ae39a8958383008d6eef15d87f63efafdb1127fe6065975aa1
+  size: 20480
+  container: cfb
+  format: outlook_msg
+  office_family: outlook
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2023-23397
+    location: cfb
+    evidence:
+    - MSG named property maps PSETID_Common/LID 0x851F to /__substg1.0_8000001F
+    - PidLidReminderFileParameter UNC target \\192.0.2.123\share\reminder.wav
+  cfb:
+    minor_version: 62
+    major_version: 4
+    byte_order: 65534
+    sector_shift: 12
+    sector_size: 4096
+    mini_sector_shift: 6
+    mini_sector_size: 64
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00020D0B-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Outlook 97-2003 Item
+      references:
+      - https://learn.microsoft.com/en-us/answers/questions/1922694/distinguish-compound-file-binary-format
+      - https://learn.microsoft.com/en-us/openspecs/exchange_server_protocols/ms-oxmsg/
+      - https://stackoverflow.com/questions/7957827/is-there-a-difference-between-the-outlook-msg-and-oft-file-formats
+      notes:
+      - MSG CFB root CLSID
+    stream_count: 7
+    storage_count: 2
+    entries:
+    - path: /
+      type: storage
+    - path: /__nameid_version1.0
+      type: storage
+    - path: /__nameid_version1.0/__substg1.0_00020102
+      type: stream
+      size: 16
+      sha256: ba18600c63ea50527a276eb95ec6b22c564a871b35e7f82cbe6aa4e0c99010a8
+    - path: /__nameid_version1.0/__substg1.0_00030102
+      type: stream
+      size: 8
+      sha256: 3a089046f411d544118669a08c1e528390b3f72f675540cc6074461be80bd841
+    - path: /__nameid_version1.0/__substg1.0_10040102
+      type: stream
+      size: 8
+      sha256: 3a089046f411d544118669a08c1e528390b3f72f675540cc6074461be80bd841
+    - path: /__substg1.0_001A001F
+      type: stream
+      size: 32
+      sha256: 03cf2d7103abd0f4c9d63c61d1650babfbae7f1abacff33fc1f42142ea34e8f1
+    - path: /__substg1.0_0037001F
+      type: stream
+      size: 92
+      sha256: 3b433f1afe6753bcabef783e8e8fa2576fae1bc3396ae6799e876f0684b46948
+    - path: /__substg1.0_8000001F
+      type: stream
+      size: 66
+      sha256: 81354dc1ebf9da93f19620b33c43c3b8a98d70ee915cc1fa7b65fa87f7ce1586
+    - path: /__properties_version1.0
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    outlook_message:
+      properties:
+      - stream: /__substg1.0_001A001F
+        property_id: '0x001A'
+        property_type: '0x001F'
+        name: PidTagMessageClass
+        value:
+          type: string
+          value: IPM.Appointment
+      - stream: /__substg1.0_0037001F
+        property_id: '0x0037'
+        property_type: '0x001F'
+        name: PidTagSubject
+        value:
+          type: string
+          value: Generated CVE-2023-23397 reminder UNC fixture
+      - stream: /__substg1.0_8000001F
+        property_id: '0x8000'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: \\192.0.2.123\share\reminder.wav

@@ -1,0 +1,44 @@
+file:
+  name: 9b1c03b0cca23a94f2d6988c66eb0d246ec2648623765e83dbf20548ac874837
+  sha256: 9b1c03b0cca23a94f2d6988c66eb0d246ec2648623765e83dbf20548ac874837
+  size: 480256
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1251
+    application: Microsoft Excel
+    created: 16.09.2006 00:00:00 UTC
+    modified: 29.03.2021 14:48:09 UTC
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 8
+    first_directory_sector: 936
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 466504
+      sha256: 1742068e8b8645a06b00fdab28ea3570a0372fe873d67b36ac2bf6b881f00f2f
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 2d3c85dad36470f6bd3ac1ae65aa76b41fc61e1da253ef7b047c903e45951bf6
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 2732c86b653abbe430321dd2ca98008a0b74f3ce715fbad4e1fb9de2ccbbe2a8

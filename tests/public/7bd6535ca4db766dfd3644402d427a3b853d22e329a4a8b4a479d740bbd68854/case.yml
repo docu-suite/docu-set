@@ -1,0 +1,5 @@
+sha256: "7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854"
+format: "xls"
+references:
+  - "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/ms10_038_excel_obj_bof.rb"
+description: "Excel 97-2003 workbook matching the public CVE-2010-0822 malformed OBJ record exploit shape: BIFF OBJ FtCmo.unused8 contains the Office XP SP3 target pointer used by the public Metasploit module."

@@ -1,0 +1,6 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!A1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!A1
+XLM:A1                                           , HostAction        , EXEC("calc")
+XLM:A2                                           , FullEvaluation    , 6
+XLM:A3                                           , End               , HALT()

@@ -1,0 +1,7 @@
+sha256: "e64763d05790dfd592318d1739bca32689518848077cc072b3bc59fd5e2636b4"
+description: "Sample with Word VBA string staging through Replace, Chr, Environ, file writes/copy/delete, CreateObject, and CallByName Run."
+codepage: 1252
+vba_entrypoints:
+  - "Lopt_OnDisconnected"
+references:
+  - "https://github.com/decalage2/oletools/files/6415832/sample.zip"

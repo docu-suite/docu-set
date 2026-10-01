@@ -1,0 +1,5 @@
+sha256: "7a99e0ff0d7f0951c53a21dfabc03fb9e06d1c585de62cc71d962c1c4dde4190"
+format: "xlsx"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/109"
+description: "XLSX generated-formula downloader where string fragments must unwrap into URLDownloadToFileA and regsvr32 execution lines."

@@ -1,0 +1,542 @@
+file:
+  name: 254a6bb528a75351ff897f626f95aa1f2e10427c586422525622fe2406e4da61
+  sha256: 254a6bb528a75351ff897f626f95aa1f2e10427c586422525622fe2406e4da61
+  size: 1229824
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 936
+    last_saved_by: Administrator
+    company: 富士電機株式会社
+    application: Microsoft Excel
+    created: 21.05.1996 10:55:51 UTC
+    modified: 21.03.2019 00:36:51 UTC
+  features:
+    vba_project: true
+    xlm_macros: true
+    embedded_objects: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 19
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 31
+    storage_count: 5
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 1037678
+      sha256: 5fa710015425e0ab1281445b75d362aa3c615b1f62964d417124d4a99a342ec8
+      embedded_documents:
+      - offset: 970932
+        sha256: 5b35372aa4ce0ef0be43d2c5abf028205bc51af186bfd4decb457b81c6f0d39e
+        size: 3326
+        file:
+          sha256: 5b35372aa4ce0ef0be43d2c5abf028205bc51af186bfd4decb457b81c6f0d39e
+          size: 3326
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 9261727e109769db72752d53cca7ce3b271bff872f1a92b28e7f11b242a3aae9
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: e6511707b674e66ae27f9e69abcb969f1fdca202bde52a9cd917a24645c0e01a
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+      - offset: 1020678
+        sha256: 4301772a861a441eadf6af28393553b75fc415887aa83851617746c23724186d
+        size: 2086
+        file:
+          sha256: 4301772a861a441eadf6af28393553b75fc415887aa83851617746c23724186d
+          size: 2086
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: c0ea58783e4af7e7aff54cadb58a9250361608be877a3f3ac4bc030002c8b8fb
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: 39483e0a5d63079c82756361a3893debb43e30964be587864c05556f824aa0e2
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 8e3513289d4086bbd9e24ca3386e88cdea29d513c10f95e65fa5c39a1315d1fb
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 1023021
+        sha256: f5065f63ccd20d2b3b0e72441b2f7f6b821fac82e35899240d15dcd600b85798
+        size: 1822
+        file:
+          sha256: f5065f63ccd20d2b3b0e72441b2f7f6b821fac82e35899240d15dcd600b85798
+          size: 1822
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: c0ea58783e4af7e7aff54cadb58a9250361608be877a3f3ac4bc030002c8b8fb
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: f6aa4770f63c1c2d0c49ef8e864c6f7ca945c2fe8bf8240fbe936e68aa39a0d7
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 352bcc3e5f26e39aa6a45241fad26f8509cb784f668767fd99aae43e78863c36
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 1025277
+        sha256: 22ad74d6776b6a4d847e8a801c77478f2a3937c8d355fe965ce4fecc537e2a98
+        size: 2177
+        file:
+          sha256: 22ad74d6776b6a4d847e8a801c77478f2a3937c8d355fe965ce4fecc537e2a98
+          size: 2177
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: c0ea58783e4af7e7aff54cadb58a9250361608be877a3f3ac4bc030002c8b8fb
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: 86e5efa1b4be1fc4d7343128b60f148da08b4232385025ae067c7af107622948
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: f4c6b6def86c309dfb0fb5d3200e0e1dca71c8d32820170a18402f6427143a0e
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 1028219
+        sha256: c6f760c2e46caf3f5061a146743d699dbf87ad4b7afa3ee36d9186cd409caeca
+        size: 2154
+        file:
+          sha256: c6f760c2e46caf3f5061a146743d699dbf87ad4b7afa3ee36d9186cd409caeca
+          size: 2154
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: c0ea58783e4af7e7aff54cadb58a9250361608be877a3f3ac4bc030002c8b8fb
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: 22e799d91b0c9181790c9a662f7d1671dc9bea916a50ccb6073a5ab9e2e2fd36
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: f80a423f3e30e760f75989923a76de93cec4be99b8ebc79929af0452fbd306f3
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 1031154
+        sha256: f9cfac91e965030602e420258c0bb948cfbc6844d7acbefe0c9542bd467c3de9
+        size: 2142
+        file:
+          sha256: f9cfac91e965030602e420258c0bb948cfbc6844d7acbefe0c9542bd467c3de9
+          size: 2142
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: c0ea58783e4af7e7aff54cadb58a9250361608be877a3f3ac4bc030002c8b8fb
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: 9f658fb18c518e537942a9662faec80305b140878d104b765aaa7bd045da12f1
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 6a4f4da9a0ae79e4560a4658ed5de40b7bc72edea85d5639ec6e771c44c80838
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+      - offset: 1034047
+        sha256: ff2790658c6afc6fd4e8e355f770eb1cc587961253423fdfb47e15ef9127d6ac
+        size: 2123
+        file:
+          sha256: ff2790658c6afc6fd4e8e355f770eb1cc587961253423fdfb47e15ef9127d6ac
+          size: 2123
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: c0ea58783e4af7e7aff54cadb58a9250361608be877a3f3ac4bc030002c8b8fb
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: 3fa5a6049a77fb3daddd3069c1db811c1f2397ad0e4b4b339039597726ab5276
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: 0e0e4446b0c763ff3ac28a37405d19e17a6994202acb30875cfa579fc7ed9976
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+    - path: /MBD002704BC
+      type: storage
+    - path: "/MBD002704BC/\x01Ole"
+      type: stream
+      size: 20
+      sha256: a83263af2752ad5d5dcda47f7f2c395379f176fa81d8f7976e9437423acdb925
+    - path: "/MBD002704BC/\x01CompObj"
+      type: stream
+      size: 111
+      sha256: 4b040d18f664c9fbe3c1c3fc0f3db79172c347fc0f58dce6882c58dd00c32fb1
+    - path: /MBD002704BC/Workbook
+      type: stream
+      size: 49460
+      sha256: a1f77760a5c7e93a23b0e908b6d54c651dc781ac6f3dbc802103e44f78281e7e
+    - path: "/MBD002704BC/\x05SummaryInformation"
+      type: stream
+      size: 232
+      sha256: d92432284a0a4600aa52ccb2f7405ab939a38bf4c66d6210d556d725c221e0f1
+    - path: "/MBD002704BC/\x05DocumentSummaryInformation"
+      type: stream
+      size: 476
+      sha256: 018f153729e5f88576c4d94dea22b1a7b19edf15f385e3f3ae3e7c31cd1830c1
+    - path: /MBD002704BF
+      type: storage
+    - path: "/MBD002704BF/\x01Ole"
+      type: stream
+      size: 20
+      sha256: a83263af2752ad5d5dcda47f7f2c395379f176fa81d8f7976e9437423acdb925
+    - path: "/MBD002704BF/\x01CompObj"
+      type: stream
+      size: 111
+      sha256: 4b040d18f664c9fbe3c1c3fc0f3db79172c347fc0f58dce6882c58dd00c32fb1
+    - path: /MBD002704BF/Workbook
+      type: stream
+      size: 21245
+      sha256: 476a900f4dd4cbb0993d730719c94ad2e0aaafa07ea6b5888bbf837ced14261f
+    - path: "/MBD002704BF/\x05SummaryInformation"
+      type: stream
+      size: 212
+      sha256: 3894d8dfde7da8c285c8eb3792c8895b4790f1229ac62def5db54328781a9432
+    - path: "/MBD002704BF/\x05DocumentSummaryInformation"
+      type: stream
+      size: 256
+      sha256: 9ec1ef010b6eeb635de5a12ef0db7274e2b52a89c56ced648dcb5f714b3ec476
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 697
+      sha256: 7216587624f99c0747baac58501b5a3c404c7853065893ab7b87816d34648d47
+    - path: /_VBA_PROJECT_CUR/VBA/Sheet1
+      type: stream
+      size: 1726
+      sha256: 79def0fc429aa63db5767f7168dfab7a9139eef48fed0728f1f0736af927ad18
+    - path: /_VBA_PROJECT_CUR/VBA/Sheet2
+      type: stream
+      size: 1726
+      sha256: a5b1efc3661647b0520d078417579825f69a1b05228ad2067b55a7c9d2560a7d
+    - path: /_VBA_PROJECT_CUR/VBA/ToDOLE
+      type: stream
+      size: 57314
+      sha256: 9f2b06704bdb3c2c6f5c533b72a4044bf05751de807f536817e2e2791208021d
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 19539
+      sha256: 8cf769f65985ab194f17c92fbd1881cc65f40d98469a37ba92b7a08bd6614c73
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 966
+      sha256: b15e55a8b851e504ec31d386c4ccb84b3511fe6a725be25447ce1d7db5ffc220
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 832
+      sha256: d0cf9e30b605bcce4fa5b1866da179c9c6a69c4f476ab91639c7f4cb4abc738e
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 196
+      sha256: d5d0f795e0dfbf40e5a00e3fbd882076b8d2f2ca4a8b6fc84a461b9a961ded95
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_4
+      type: stream
+      size: 3838
+      sha256: bfa78689c5cf1c354fb237b7ca59bddcc8f99785a16c66a19e65a0d7c47220e7
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_5
+      type: stream
+      size: 1107
+      sha256: 1e7b2d13405f35573447dc17e38aa31c84b0ed55992e938ff96da4051b0d1893
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_6
+      type: stream
+      size: 228
+      sha256: 378784c40f06d77bc847bd5679e7c45911be4f9f214a8a01aeeb073ea9b1a9d4
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_7
+      type: stream
+      size: 66
+      sha256: 48ffccede846c2ef72358fb022d4992f269ae47d2d55c218fa051dedf4a527ab
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_8
+      type: stream
+      size: 228
+      sha256: daa2a8148c7f18afbb468c93254de05b06689d9d51d94f666903e20545c3e7d9
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_9
+      type: stream
+      size: 66
+      sha256: a2f378d0bf3cfa426ee6e86498045a55e5a1527210c02ae98ba797d7cccfa0f3
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 5415
+      sha256: 43a2bff87987aa92ae68e5cbde04dd906893d3dca8f8a4be41881c9f9bb751f4
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 6216
+      sha256: abc8a7bf65b4e9b1007232967ba11e493bc3a6af9df93764a98e274f497eee6d
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 509
+      sha256: d4722acebaa51f8a1ae9066418fac20e45ec14e9799be44069016f351b52450c
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 104
+      sha256: fb947882066ef7f1fb440d65b635e1f8e3e9de8aa3f0d2213f0fff9733446e53
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 232
+      sha256: 0d516fc041dbbf857833534cb4d8014ab43a3184debcefa1cd65ea89ac6f2b10
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 276
+      sha256: 3ffd136d809f07baf4721e5de3577d6fef5f1a3c86b8e77ce14ee96c18b0bfc0
+    ole_objects:
+    - storage: /MBD002704BC
+      clsid: 00020820-0000-0000-C000-000000000046
+      clsid_info:
+        name: Microsoft Excel 97-2003 Worksheet
+        references:
+        - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+        notes:
+        - 'ProgID: Excel.Sheet.8'
+    - storage: /MBD002704BF
+      clsid: 00020820-0000-0000-C000-000000000046
+      clsid_info:
+        name: Microsoft Excel 97-2003 Worksheet
+        references:
+        - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+        notes:
+        - 'ProgID: Excel.Sheet.8'
+  vba_projects:
+  - source: 254a6bb528a75351ff897f626f95aa1f2e10427c586422525622fe2406e4da61
+    source_sha256: 254a6bb528a75351ff897f626f95aa1f2e10427c586422525622fe2406e4da61
+    codepage: 936
+    name: VBAProject
+    id: '{E4D48581-F47F-41E5-A85A-696B910B27EC}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 18
+      gc_len: 22
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    - kind: document
+      name: Sheet2
+      raw_value: Sheet2/&H00000000
+    - kind: module
+      name: ToDOLE
+      raw_value: ToDOLE
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\system32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\system32\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE12\MSO.DLL#Microsoft Office 12.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE12\MSO.DLL
+      description: Microsoft Office 12.0 Object Library
+    - kind: registered
+      name: VBIDE
+      raw_value: '*\G{0002E157-0000-0000-C000-000000000046}#5.3#0#C:\Program Files\Common Files\Microsoft Shared\VBA\VBA6\VBE6EXT.OLB#Microsoft Visual Basic for Applications Extensibility 5.3'
+      guid: 0002E157-0000-0000-C000-000000000046
+      version: '5.3'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\VBA\VBA6\VBE6EXT.OLB
+      description: Microsoft Visual Basic for Applications Extensibility 5.3
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 1ba8552cd6bb45d8e11210f87d1720eeab3b6ffadf15e247e83f9a7c752cf4ce
+      stream_size: 5415
+      stream_sha256: 43a2bff87987aa92ae68e5cbde04dd906893d3dca8f8a4be41881c9f9bb751f4
+      source_offset: 4917
+      pcode:
+        compiled_sha256: 72ed11d9e34b7da59727773347f33868027e8c4d60becdd2849ed3fb4be77630
+        version: 133
+        vba_version: 6
+        line_count: 16
+        line_table_offset: 4431
+        pcode_start: 4639
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: 8e442a8e542ca01c7d87af7e9ad015863e0a19232a647712a6e31b3911beb372
+      stream_size: 1726
+      stream_sha256: 79def0fc429aa63db5767f7168dfab7a9139eef48fed0728f1f0736af927ad18
+      source_offset: 1554
+      pcode:
+        compiled_sha256: 3a640df16411c044faeb818271143c8f21f732fb423d3f7cc8f763f0ccac9882
+        version: 133
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 1524
+        pcode_start: 1540
+    - name: Sheet2
+      kind: document_or_class
+      stream: Sheet2
+      sha256: 8105e1362a2256083c87650bf3f402ea18553abb1bdab2f08f7649859dd02312
+      stream_size: 1726
+      stream_sha256: a5b1efc3661647b0520d078417579825f69a1b05228ad2067b55a7c9d2560a7d
+      source_offset: 1554
+      pcode:
+        compiled_sha256: 9e190dc8738d43017b3bb0916c4b7e0de46602f98aab9a3c60d64aab5ddea8da
+        version: 133
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 1524
+        pcode_start: 1540
+    - name: ToDOLE
+      kind: procedural
+      stream: ToDOLE
+      sha256: 6bcd1e6adbd66d081011803580173405a3863f9b20efd0973dba0b10630a4985
+      stream_size: 57314
+      stream_sha256: 9f2b06704bdb3c2c6f5c533b72a4044bf05751de807f536817e2e2791208021d
+      source_offset: 46056
+      pcode:
+        compiled_sha256: fc3762db241b7bd875803376537aa5614af2d27d22216213bca116ddb6aaa247
+        version: 133
+        vba_version: 6
+        line_count: 701
+        line_table_offset: 17934
+        pcode_start: 26362

@@ -1,0 +1,5 @@
+sha256: "1c6a12ed08fe4c992fa7231da6cacd6c47e85a4e5528d37245bd4918bab65221"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/28"
+description: "BIFF macro-chain fixture with R1C1 control-flow jumps, registry export commands, and file API simulation."

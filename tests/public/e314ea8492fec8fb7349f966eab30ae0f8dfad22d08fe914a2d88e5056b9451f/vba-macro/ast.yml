@@ -1,0 +1,3703 @@
+case: e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f
+modules:
+- path: scripts/e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f/NT_Reg_Code.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"NT Reg Code"'
+    - type: statement
+      line: 5
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: SZREGPATH
+          dimensions: null
+          with_events: false
+          new: false
+          typ: String
+          value:
+            source: '"Software\Microsoft\Office\8.0\Excel\"'
+            kind:
+              type: literal
+              literal: string
+              value: Software\Microsoft\Office\8.0\Excel\
+    - type: statement
+      line: 7
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: HKEY_CLASSES_ROOT
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: '&H80000000'
+            kind:
+              type: literal
+              literal: number
+              value: '&H80000000'
+    - type: statement
+      line: 8
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: HKEY_CURRENT_USER
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: '&H80000001'
+            kind:
+              type: literal
+              literal: number
+              value: '&H80000001'
+    - type: statement
+      line: 9
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: HKEY_LOCAL_MACHINE
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: '&H80000002'
+            kind:
+              type: literal
+              literal: number
+              value: '&H80000002'
+    - type: statement
+      line: 10
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: HKEY_USERS
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: '&H80000003'
+            kind:
+              type: literal
+              literal: number
+              value: '&H80000003'
+    - type: statement
+      line: 12
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: ERROR_SUCCESS
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+    - type: statement
+      line: 13
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: ERROR_FILE_NOT_FOUND
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: 2&
+            kind:
+              type: literal
+              literal: number
+              value: 2&
+    - type: statement
+      line: 14
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: ERROR_INVALID_HANDLE
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: 6&
+            kind:
+              type: literal
+              literal: number
+              value: 6&
+    - type: statement
+      line: 15
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: ERROR_NO_ACCESS
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: 998&
+            kind:
+              type: literal
+              literal: number
+              value: 998&
+    - type: statement
+      line: 17
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: REG_SZ
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: 1&
+            kind:
+              type: literal
+              literal: number
+              value: 1&
+    - type: statement
+      line: 18
+      kind:
+        type: declaration
+        visibility: default
+        keyword: const
+        declarators:
+        - name: REG_DWORD
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value:
+            source: 4&
+            kind:
+              type: literal
+              literal: number
+              value: 4&
+    - type: statement
+      line: 20
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: D893SD93V&
+        lib: ADVAPI32
+        alias: RegOpenKeyA
+        parameters:
+        - name: hkeyOpen&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szSubKey$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: hkeyResult&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: statement
+      line: 21
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: Z38B15G&
+        lib: ADVAPI32
+        alias: RegCreateKeyA
+        parameters:
+        - name: hkeyOpen&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szSubKey$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: hkeyResult&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: statement
+      line: 22
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: CI38X3jb&
+        lib: ADVAPI32
+        alias: RegQueryValueExA
+        parameters:
+        - name: hkey&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szValueName$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lReserved&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lType&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: sValue$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lcbData&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: statement
+      line: 23
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: R329BXX2&
+        lib: ADVAPI32
+        alias: RegQueryValueExA
+        parameters:
+        - name: hkey&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szValueName$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lReserved&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lType&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lValue&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lcbData&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: statement
+      line: 24
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: M38b3325Bz&
+        lib: ADVAPI32
+        alias: RegQueryValueExA
+        parameters:
+        - name: hkey&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szValueName$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lReserved&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lType&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: vNull
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: Any
+          default: null
+        - name: lcbData&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: statement
+      line: 25
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: XX348HJKL&
+        lib: ADVAPI32
+        alias: RegCloseKey
+        parameters:
+        - name: hkey&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: statement
+      line: 26
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: VC839NBmC&
+        lib: ADVAPI32
+        alias: RegSetValueExA
+        parameters:
+        - name: hkey&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szValueName$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: dwReserved&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lType&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: sValue$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lcbData&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: statement
+      line: 27
+      kind:
+        type: declare
+        visibility: private
+        ptr_safe: false
+        kind: function
+        name: B3139Jsx2&
+        lib: ADVAPI32
+        alias: RegSetValueExA
+        parameters:
+        - name: hkey&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szValueName$
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: dwReserved&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lType&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lValue&
+          dimensions: null
+          mode: by_ref
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: lcbData&
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: null
+    - type: procedure
+      procedure:
+        line: 29
+        end_line: 68
+        name: X39f0392vv
+        kind: function
+        visibility: private
+        is_static: false
+        parameters:
+        - name: szSection$
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szKey$
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: vDefaultValue
+          dimensions: null
+          mode: null
+          optional: true
+          param_array: false
+          typ: Variant
+          default: null
+        return_type: Variant
+        body:
+        - line: 30
+          kind:
+            type: on_error
+            mode:
+              type: go_to
+              target: lbl_Error
+        - line: 31
+          kind:
+            type: if_single_line
+            condition:
+              source: IsMissing(vDefaultValue)
+              kind:
+                type: call
+                callee:
+                  source: IsMissing
+                  kind:
+                    type: identifier
+                    name: IsMissing
+                args:
+                - name: null
+                  value:
+                    source: vDefaultValue
+                    kind:
+                      type: identifier
+                      name: vDefaultValue
+            then_branch:
+            - line: 31
+              kind:
+                type: assignment
+                target:
+                  source: vDefaultValue
+                  kind:
+                    type: identifier
+                    name: vDefaultValue
+                value:
+                  source: CVErr(xlErrNA)
+                  kind:
+                    type: call
+                    callee:
+                      source: CVErr
+                      kind:
+                        type: identifier
+                        name: CVErr
+                    args:
+                    - name: null
+                      value:
+                        source: xlErrNA
+                        kind:
+                          type: identifier
+                          name: xlErrNA
+                set: false
+                explicit_let: false
+            else_branch: []
+        - line: 32
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: hkey&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: lResult&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: lcbValue&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: szValue$
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: lValue&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 33
+          kind:
+            type: assignment
+            target:
+              source: lResult&
+              kind:
+                type: identifier
+                name: lResult&
+            value:
+              source: D893SD93V&(HKEY_CURRENT_USER, SZREGPATH & szSection$, hkeyXL5&)
+              kind:
+                type: call
+                callee:
+                  source: D893SD93V&
+                  kind:
+                    type: identifier
+                    name: D893SD93V&
+                args:
+                - name: null
+                  value:
+                    source: HKEY_CURRENT_USER
+                    kind:
+                      type: identifier
+                      name: HKEY_CURRENT_USER
+                - name: null
+                  value:
+                    source: SZREGPATH & szSection$
+                    kind:
+                      type: binary
+                      operator: '&'
+                      left:
+                        source: SZREGPATH
+                        kind:
+                          type: identifier
+                          name: SZREGPATH
+                      right:
+                        source: szSection$
+                        kind:
+                          type: identifier
+                          name: szSection$
+                - name: null
+                  value:
+                    source: hkeyXL5&
+                    kind:
+                      type: identifier
+                      name: hkeyXL5&
+            set: false
+            explicit_let: false
+        - line: 34
+          kind:
+            type: if_block
+            condition:
+              source: lResult& <> ERROR_SUCCESS
+              kind:
+                type: binary
+                operator: <>
+                left:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                right:
+                  source: ERROR_SUCCESS
+                  kind:
+                    type: identifier
+                    name: ERROR_SUCCESS
+            then_branch:
+            - line: 35
+              kind:
+                type: assignment
+                target:
+                  source: RegGetXLValue
+                  kind:
+                    type: identifier
+                    name: RegGetXLValue
+                value:
+                  source: vDefaultValue
+                  kind:
+                    type: identifier
+                    name: vDefaultValue
+                set: false
+                explicit_let: false
+            - line: 36
+              kind:
+                type: exit
+                target: Function
+            else_if_branches: []
+            else_branch: []
+        - line: 38
+          kind:
+            type: assignment
+            target:
+              source: lResult&
+              kind:
+                type: identifier
+                name: lResult&
+            value:
+              source: M38b3325Bz&(hkeyXL5&, szKey$, 0&, lType&, 0&, lcbValue&)
+              kind:
+                type: call
+                callee:
+                  source: M38b3325Bz&
+                  kind:
+                    type: identifier
+                    name: M38b3325Bz&
+                args:
+                - name: null
+                  value:
+                    source: hkeyXL5&
+                    kind:
+                      type: identifier
+                      name: hkeyXL5&
+                - name: null
+                  value:
+                    source: szKey$
+                    kind:
+                      type: identifier
+                      name: szKey$
+                - name: null
+                  value:
+                    source: 0&
+                    kind:
+                      type: literal
+                      literal: number
+                      value: 0&
+                - name: null
+                  value:
+                    source: lType&
+                    kind:
+                      type: identifier
+                      name: lType&
+                - name: null
+                  value:
+                    source: 0&
+                    kind:
+                      type: literal
+                      literal: number
+                      value: 0&
+                - name: null
+                  value:
+                    source: lcbValue&
+                    kind:
+                      type: identifier
+                      name: lcbValue&
+            set: false
+            explicit_let: false
+        - line: 39
+          kind:
+            type: if_block
+            condition:
+              source: lResult& <> ERROR_SUCCESS
+              kind:
+                type: binary
+                operator: <>
+                left:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                right:
+                  source: ERROR_SUCCESS
+                  kind:
+                    type: identifier
+                    name: ERROR_SUCCESS
+            then_branch:
+            - line: 40
+              kind:
+                type: assignment
+                target:
+                  source: RegGetXLValue
+                  kind:
+                    type: identifier
+                    name: RegGetXLValue
+                value:
+                  source: vDefaultValue
+                  kind:
+                    type: identifier
+                    name: vDefaultValue
+                set: false
+                explicit_let: false
+            - line: 41
+              kind:
+                type: exit
+                target: Function
+            else_if_branches: []
+            else_branch: []
+        - line: 43
+          kind:
+            type: if_block
+            condition:
+              source: lType& = REG_SZ
+              kind:
+                type: binary
+                operator: =
+                left:
+                  source: lType&
+                  kind:
+                    type: identifier
+                    name: lType&
+                right:
+                  source: REG_SZ
+                  kind:
+                    type: identifier
+                    name: REG_SZ
+            then_branch:
+            - line: 44
+              kind:
+                type: assignment
+                target:
+                  source: szValue$
+                  kind:
+                    type: identifier
+                    name: szValue$
+                value:
+                  source: String$(lcbValue&, " ")
+                  kind:
+                    type: call
+                    callee:
+                      source: String$
+                      kind:
+                        type: identifier
+                        name: String$
+                    args:
+                    - name: null
+                      value:
+                        source: lcbValue&
+                        kind:
+                          type: identifier
+                          name: lcbValue&
+                    - name: null
+                      value:
+                        source: '" "'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: ' '
+                set: false
+                explicit_let: false
+            - line: 45
+              kind:
+                type: assignment
+                target:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                value:
+                  source: CI38X3jb&(hkeyXL5&, szKey$, 0&, lType&, szValue$, lcbValue&)
+                  kind:
+                    type: call
+                    callee:
+                      source: CI38X3jb&
+                      kind:
+                        type: identifier
+                        name: CI38X3jb&
+                    args:
+                    - name: null
+                      value:
+                        source: hkeyXL5&
+                        kind:
+                          type: identifier
+                          name: hkeyXL5&
+                    - name: null
+                      value:
+                        source: szKey$
+                        kind:
+                          type: identifier
+                          name: szKey$
+                    - name: null
+                      value:
+                        source: 0&
+                        kind:
+                          type: literal
+                          literal: number
+                          value: 0&
+                    - name: null
+                      value:
+                        source: lType&
+                        kind:
+                          type: identifier
+                          name: lType&
+                    - name: null
+                      value:
+                        source: szValue$
+                        kind:
+                          type: identifier
+                          name: szValue$
+                    - name: null
+                      value:
+                        source: lcbValue&
+                        kind:
+                          type: identifier
+                          name: lcbValue&
+                set: false
+                explicit_let: false
+            - line: 46
+              kind:
+                type: if_block
+                condition:
+                  source: lResult& <> ERROR_SUCCESS
+                  kind:
+                    type: binary
+                    operator: <>
+                    left:
+                      source: lResult&
+                      kind:
+                        type: identifier
+                        name: lResult&
+                    right:
+                      source: ERROR_SUCCESS
+                      kind:
+                        type: identifier
+                        name: ERROR_SUCCESS
+                then_branch:
+                - line: 47
+                  kind:
+                    type: assignment
+                    target:
+                      source: RegGetXLValue
+                      kind:
+                        type: identifier
+                        name: RegGetXLValue
+                    value:
+                      source: vDefaultValue
+                      kind:
+                        type: identifier
+                        name: vDefaultValue
+                    set: false
+                    explicit_let: false
+                - line: 48
+                  kind:
+                    type: exit
+                    target: Function
+                else_if_branches: []
+                else_branch: []
+            - line: 50
+              kind:
+                type: assignment
+                target:
+                  source: RegGetXLValue
+                  kind:
+                    type: identifier
+                    name: RegGetXLValue
+                value:
+                  source: Left$(szValue$, lcbValue& - 1)
+                  kind:
+                    type: call
+                    callee:
+                      source: Left$
+                      kind:
+                        type: identifier
+                        name: Left$
+                    args:
+                    - name: null
+                      value:
+                        source: szValue$
+                        kind:
+                          type: identifier
+                          name: szValue$
+                    - name: null
+                      value:
+                        source: lcbValue& - 1
+                        kind:
+                          type: binary
+                          operator: '-'
+                          left:
+                            source: lcbValue&
+                            kind:
+                              type: identifier
+                              name: lcbValue&
+                          right:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+                set: false
+                explicit_let: false
+            else_if_branches:
+            - line: 51
+              condition:
+                source: lType& = REG_DWORD
+                kind:
+                  type: binary
+                  operator: =
+                  left:
+                    source: lType&
+                    kind:
+                      type: identifier
+                      name: lType&
+                  right:
+                    source: REG_DWORD
+                    kind:
+                      type: identifier
+                      name: REG_DWORD
+              body:
+              - line: 52
+                kind:
+                  type: assignment
+                  target:
+                    source: lValue&
+                    kind:
+                      type: identifier
+                      name: lValue&
+                  value:
+                    source: '0'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '0'
+                  set: false
+                  explicit_let: false
+              - line: 53
+                kind:
+                  type: assignment
+                  target:
+                    source: lResult&
+                    kind:
+                      type: identifier
+                      name: lResult&
+                  value:
+                    source: R329BXX2&(hkeyXL5&, szKey$, 0&, lType&, lValue&, lcbValue&)
+                    kind:
+                      type: call
+                      callee:
+                        source: R329BXX2&
+                        kind:
+                          type: identifier
+                          name: R329BXX2&
+                      args:
+                      - name: null
+                        value:
+                          source: hkeyXL5&
+                          kind:
+                            type: identifier
+                            name: hkeyXL5&
+                      - name: null
+                        value:
+                          source: szKey$
+                          kind:
+                            type: identifier
+                            name: szKey$
+                      - name: null
+                        value:
+                          source: 0&
+                          kind:
+                            type: literal
+                            literal: number
+                            value: 0&
+                      - name: null
+                        value:
+                          source: lType&
+                          kind:
+                            type: identifier
+                            name: lType&
+                      - name: null
+                        value:
+                          source: lValue&
+                          kind:
+                            type: identifier
+                            name: lValue&
+                      - name: null
+                        value:
+                          source: lcbValue&
+                          kind:
+                            type: identifier
+                            name: lcbValue&
+                  set: false
+                  explicit_let: false
+              - line: 54
+                kind:
+                  type: if_block
+                  condition:
+                    source: lResult& <> ERROR_SUCCESS
+                    kind:
+                      type: binary
+                      operator: <>
+                      left:
+                        source: lResult&
+                        kind:
+                          type: identifier
+                          name: lResult&
+                      right:
+                        source: ERROR_SUCCESS
+                        kind:
+                          type: identifier
+                          name: ERROR_SUCCESS
+                  then_branch:
+                  - line: 55
+                    kind:
+                      type: assignment
+                      target:
+                        source: RegGetXLValue
+                        kind:
+                          type: identifier
+                          name: RegGetXLValue
+                      value:
+                        source: vDefaultValue
+                        kind:
+                          type: identifier
+                          name: vDefaultValue
+                      set: false
+                      explicit_let: false
+                  - line: 56
+                    kind:
+                      type: exit
+                      target: Function
+                  else_if_branches: []
+                  else_branch: []
+              - line: 58
+                kind:
+                  type: assignment
+                  target:
+                    source: RegGetXLValue
+                    kind:
+                      type: identifier
+                      name: RegGetXLValue
+                  value:
+                    source: lValue&
+                    kind:
+                      type: identifier
+                      name: lValue&
+                  set: false
+                  explicit_let: false
+            else_branch: []
+        - line: 60
+          kind:
+            type: assignment
+            target:
+              source: lResult&
+              kind:
+                type: identifier
+                name: lResult&
+            value:
+              source: XX348HJKL&(hkeyXL5&)
+              kind:
+                type: call
+                callee:
+                  source: XX348HJKL&
+                  kind:
+                    type: identifier
+                    name: XX348HJKL&
+                args:
+                - name: null
+                  value:
+                    source: hkeyXL5&
+                    kind:
+                      type: identifier
+                      name: hkeyXL5&
+            set: false
+            explicit_let: false
+        - line: 61
+          kind:
+            type: if_block
+            condition:
+              source: lResult& <> ERROR_SUCCESS
+              kind:
+                type: binary
+                operator: <>
+                left:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                right:
+                  source: ERROR_SUCCESS
+                  kind:
+                    type: identifier
+                    name: ERROR_SUCCESS
+            then_branch:
+            - line: 62
+              kind:
+                type: assignment
+                target:
+                  source: RegGetXLValue
+                  kind:
+                    type: identifier
+                    name: RegGetXLValue
+                value:
+                  source: vDefaultValue
+                  kind:
+                    type: identifier
+                    name: vDefaultValue
+                set: false
+                explicit_let: false
+            - line: 63
+              kind:
+                type: exit
+                target: Function
+            else_if_branches: []
+            else_branch: []
+        - line: 65
+          kind:
+            type: exit
+            target: Function
+        - line: 66
+          kind:
+            type: label
+            name: lbl_Error
+        - line: 67
+          kind:
+            type: assignment
+            target:
+              source: RegGetXLValue
+              kind:
+                type: identifier
+                name: RegGetXLValue
+            value:
+              source: vDefaultValue
+              kind:
+                type: identifier
+                name: vDefaultValue
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 70
+        end_line: 110
+        name: zRg12583927
+        kind: function
+        visibility: private
+        is_static: false
+        parameters:
+        - name: szSection$
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szKey$
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: Value
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Variant
+          default: null
+        return_type: Variant
+        body:
+        - line: 71
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: hkey&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: lResult&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: lcbValue&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: szValue$
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: lValue&
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 74
+          kind:
+            type: assignment
+            target:
+              source: lResult&
+              kind:
+                type: identifier
+                name: lResult&
+            value:
+              source: Z38B15G&(HKEY_CURRENT_USER, SZREGPATH & szSection$, hkeyXL5&)
+              kind:
+                type: call
+                callee:
+                  source: Z38B15G&
+                  kind:
+                    type: identifier
+                    name: Z38B15G&
+                args:
+                - name: null
+                  value:
+                    source: HKEY_CURRENT_USER
+                    kind:
+                      type: identifier
+                      name: HKEY_CURRENT_USER
+                - name: null
+                  value:
+                    source: SZREGPATH & szSection$
+                    kind:
+                      type: binary
+                      operator: '&'
+                      left:
+                        source: SZREGPATH
+                        kind:
+                          type: identifier
+                          name: SZREGPATH
+                      right:
+                        source: szSection$
+                        kind:
+                          type: identifier
+                          name: szSection$
+                - name: null
+                  value:
+                    source: hkeyXL5&
+                    kind:
+                      type: identifier
+                      name: hkeyXL5&
+            set: false
+            explicit_let: false
+        - line: 75
+          kind:
+            type: if_block
+            condition:
+              source: lResult& <> ERROR_SUCCESS
+              kind:
+                type: binary
+                operator: <>
+                left:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                right:
+                  source: ERROR_SUCCESS
+                  kind:
+                    type: identifier
+                    name: ERROR_SUCCESS
+            then_branch:
+            - line: 76
+              kind:
+                type: assignment
+                target:
+                  source: zRg12583927
+                  kind:
+                    type: identifier
+                    name: zRg12583927
+                value:
+                  source: CVErr(xlErrNA)
+                  kind:
+                    type: call
+                    callee:
+                      source: CVErr
+                      kind:
+                        type: identifier
+                        name: CVErr
+                    args:
+                    - name: null
+                      value:
+                        source: xlErrNA
+                        kind:
+                          type: identifier
+                          name: xlErrNA
+                set: false
+                explicit_let: false
+            - line: 77
+              kind:
+                type: exit
+                target: Function
+            else_if_branches: []
+            else_branch: []
+        - line: 80
+          kind:
+            type: if_block
+            condition:
+              source: TypeName(Value) = "String"
+              kind:
+                type: binary
+                operator: =
+                left:
+                  source: TypeName(Value)
+                  kind:
+                    type: call
+                    callee:
+                      source: TypeName
+                      kind:
+                        type: identifier
+                        name: TypeName
+                    args:
+                    - name: null
+                      value:
+                        source: Value
+                        kind:
+                          type: identifier
+                          name: Value
+                right:
+                  source: '"String"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: String
+            then_branch:
+            - line: 81
+              kind:
+                type: assignment
+                target:
+                  source: lType&
+                  kind:
+                    type: identifier
+                    name: lType&
+                value:
+                  source: REG_SZ
+                  kind:
+                    type: identifier
+                    name: REG_SZ
+                set: false
+                explicit_let: false
+            - line: 82
+              kind:
+                type: assignment
+                target:
+                  source: Value
+                  kind:
+                    type: identifier
+                    name: Value
+                value:
+                  source: Value & Chr$(0)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: Value
+                      kind:
+                        type: identifier
+                        name: Value
+                    right:
+                      source: Chr$(0)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr$
+                          kind:
+                            type: identifier
+                            name: Chr$
+                        args:
+                        - name: null
+                          value:
+                            source: '0'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '0'
+                set: false
+                explicit_let: false
+            - line: 83
+              kind:
+                type: assignment
+                target:
+                  source: lcbValue&
+                  kind:
+                    type: identifier
+                    name: lcbValue&
+                value:
+                  source: Len(Value)
+                  kind:
+                    type: call
+                    callee:
+                      source: Len
+                      kind:
+                        type: identifier
+                        name: Len
+                    args:
+                    - name: null
+                      value:
+                        source: Value
+                        kind:
+                          type: identifier
+                          name: Value
+                set: false
+                explicit_let: false
+            - line: 84
+              kind:
+                type: assignment
+                target:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                value:
+                  source: VC839NBmC&(hkeyXL5&, szKey$, 0&, lType&, CStr(Value), lcbValue&)
+                  kind:
+                    type: call
+                    callee:
+                      source: VC839NBmC&
+                      kind:
+                        type: identifier
+                        name: VC839NBmC&
+                    args:
+                    - name: null
+                      value:
+                        source: hkeyXL5&
+                        kind:
+                          type: identifier
+                          name: hkeyXL5&
+                    - name: null
+                      value:
+                        source: szKey$
+                        kind:
+                          type: identifier
+                          name: szKey$
+                    - name: null
+                      value:
+                        source: 0&
+                        kind:
+                          type: literal
+                          literal: number
+                          value: 0&
+                    - name: null
+                      value:
+                        source: lType&
+                        kind:
+                          type: identifier
+                          name: lType&
+                    - name: null
+                      value:
+                        source: CStr(Value)
+                        kind:
+                          type: call
+                          callee:
+                            source: CStr
+                            kind:
+                              type: identifier
+                              name: CStr
+                          args:
+                          - name: null
+                            value:
+                              source: Value
+                              kind:
+                                type: identifier
+                                name: Value
+                    - name: null
+                      value:
+                        source: lcbValue&
+                        kind:
+                          type: identifier
+                          name: lcbValue&
+                set: false
+                explicit_let: false
+            else_if_branches:
+            - line: 86
+              condition:
+                source: TypeName(Value) = "Integer" Or TypeName(Value) = "Long"
+                kind:
+                  type: binary
+                  operator: Or
+                  left:
+                    source: TypeName(Value) = "Integer"
+                    kind:
+                      type: binary
+                      operator: =
+                      left:
+                        source: TypeName(Value)
+                        kind:
+                          type: call
+                          callee:
+                            source: TypeName
+                            kind:
+                              type: identifier
+                              name: TypeName
+                          args:
+                          - name: null
+                            value:
+                              source: Value
+                              kind:
+                                type: identifier
+                                name: Value
+                      right:
+                        source: '"Integer"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: Integer
+                  right:
+                    source: TypeName(Value) = "Long"
+                    kind:
+                      type: binary
+                      operator: =
+                      left:
+                        source: TypeName(Value)
+                        kind:
+                          type: call
+                          callee:
+                            source: TypeName
+                            kind:
+                              type: identifier
+                              name: TypeName
+                          args:
+                          - name: null
+                            value:
+                              source: Value
+                              kind:
+                                type: identifier
+                                name: Value
+                      right:
+                        source: '"Long"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: Long
+              body:
+              - line: 87
+                kind:
+                  type: assignment
+                  target:
+                    source: lType&
+                    kind:
+                      type: identifier
+                      name: lType&
+                  value:
+                    source: REG_DWORD
+                    kind:
+                      type: identifier
+                      name: REG_DWORD
+                  set: false
+                  explicit_let: false
+              - line: 88
+                kind:
+                  type: assignment
+                  target:
+                    source: lcbValue&
+                    kind:
+                      type: identifier
+                      name: lcbValue&
+                  value:
+                    source: '4'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '4'
+                  set: false
+                  explicit_let: false
+              - line: 89
+                kind:
+                  type: assignment
+                  target:
+                    source: lValue&
+                    kind:
+                      type: identifier
+                      name: lValue&
+                  value:
+                    source: CLng(Value)
+                    kind:
+                      type: call
+                      callee:
+                        source: CLng
+                        kind:
+                          type: identifier
+                          name: CLng
+                      args:
+                      - name: null
+                        value:
+                          source: Value
+                          kind:
+                            type: identifier
+                            name: Value
+                  set: false
+                  explicit_let: false
+              - line: 90
+                kind:
+                  type: assignment
+                  target:
+                    source: lResult&
+                    kind:
+                      type: identifier
+                      name: lResult&
+                  value:
+                    source: B3139Jsx2&(hkeyXL5&, szKey$, 0&, lType&, lValue&, lcbValue&)
+                    kind:
+                      type: call
+                      callee:
+                        source: B3139Jsx2&
+                        kind:
+                          type: identifier
+                          name: B3139Jsx2&
+                      args:
+                      - name: null
+                        value:
+                          source: hkeyXL5&
+                          kind:
+                            type: identifier
+                            name: hkeyXL5&
+                      - name: null
+                        value:
+                          source: szKey$
+                          kind:
+                            type: identifier
+                            name: szKey$
+                      - name: null
+                        value:
+                          source: 0&
+                          kind:
+                            type: literal
+                            literal: number
+                            value: 0&
+                      - name: null
+                        value:
+                          source: lType&
+                          kind:
+                            type: identifier
+                            name: lType&
+                      - name: null
+                        value:
+                          source: lValue&
+                          kind:
+                            type: identifier
+                            name: lValue&
+                      - name: null
+                        value:
+                          source: lcbValue&
+                          kind:
+                            type: identifier
+                            name: lcbValue&
+                  set: false
+                  explicit_let: false
+            else_branch:
+            - line: 92
+              kind:
+                type: assignment
+                target:
+                  source: Value
+                  kind:
+                    type: identifier
+                    name: Value
+                value:
+                  source: CStr(Value)
+                  kind:
+                    type: call
+                    callee:
+                      source: CStr
+                      kind:
+                        type: identifier
+                        name: CStr
+                    args:
+                    - name: null
+                      value:
+                        source: Value
+                        kind:
+                          type: identifier
+                          name: Value
+                set: false
+                explicit_let: false
+            - line: 93
+              kind:
+                type: assignment
+                target:
+                  source: lType&
+                  kind:
+                    type: identifier
+                    name: lType&
+                value:
+                  source: REG_SZ
+                  kind:
+                    type: identifier
+                    name: REG_SZ
+                set: false
+                explicit_let: false
+            - line: 94
+              kind:
+                type: assignment
+                target:
+                  source: Value
+                  kind:
+                    type: identifier
+                    name: Value
+                value:
+                  source: Value & Chr$(0)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: Value
+                      kind:
+                        type: identifier
+                        name: Value
+                    right:
+                      source: Chr$(0)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr$
+                          kind:
+                            type: identifier
+                            name: Chr$
+                        args:
+                        - name: null
+                          value:
+                            source: '0'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '0'
+                set: false
+                explicit_let: false
+            - line: 95
+              kind:
+                type: assignment
+                target:
+                  source: lcbValue&
+                  kind:
+                    type: identifier
+                    name: lcbValue&
+                value:
+                  source: Len(Value)
+                  kind:
+                    type: call
+                    callee:
+                      source: Len
+                      kind:
+                        type: identifier
+                        name: Len
+                    args:
+                    - name: null
+                      value:
+                        source: Value
+                        kind:
+                          type: identifier
+                          name: Value
+                set: false
+                explicit_let: false
+            - line: 96
+              kind:
+                type: assignment
+                target:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                value:
+                  source: VC839NBmC&(hkeyXL5&, szKey$, 0&, lType&, CStr(Value), lcbValue&)
+                  kind:
+                    type: call
+                    callee:
+                      source: VC839NBmC&
+                      kind:
+                        type: identifier
+                        name: VC839NBmC&
+                    args:
+                    - name: null
+                      value:
+                        source: hkeyXL5&
+                        kind:
+                          type: identifier
+                          name: hkeyXL5&
+                    - name: null
+                      value:
+                        source: szKey$
+                        kind:
+                          type: identifier
+                          name: szKey$
+                    - name: null
+                      value:
+                        source: 0&
+                        kind:
+                          type: literal
+                          literal: number
+                          value: 0&
+                    - name: null
+                      value:
+                        source: lType&
+                        kind:
+                          type: identifier
+                          name: lType&
+                    - name: null
+                      value:
+                        source: CStr(Value)
+                        kind:
+                          type: call
+                          callee:
+                            source: CStr
+                            kind:
+                              type: identifier
+                              name: CStr
+                          args:
+                          - name: null
+                            value:
+                              source: Value
+                              kind:
+                                type: identifier
+                                name: Value
+                    - name: null
+                      value:
+                        source: lcbValue&
+                        kind:
+                          type: identifier
+                          name: lcbValue&
+                set: false
+                explicit_let: false
+        - line: 99
+          kind:
+            type: if_block
+            condition:
+              source: lResult& <> ERROR_SUCCESS
+              kind:
+                type: binary
+                operator: <>
+                left:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                right:
+                  source: ERROR_SUCCESS
+                  kind:
+                    type: identifier
+                    name: ERROR_SUCCESS
+            then_branch:
+            - line: 100
+              kind:
+                type: assignment
+                target:
+                  source: zRg12583927
+                  kind:
+                    type: identifier
+                    name: zRg12583927
+                value:
+                  source: CVErr(xlErrNA)
+                  kind:
+                    type: call
+                    callee:
+                      source: CVErr
+                      kind:
+                        type: identifier
+                        name: CVErr
+                    args:
+                    - name: null
+                      value:
+                        source: xlErrNA
+                        kind:
+                          type: identifier
+                          name: xlErrNA
+                set: false
+                explicit_let: false
+            - line: 101
+              kind:
+                type: exit
+                target: Function
+            else_if_branches: []
+            else_branch: []
+        - line: 105
+          kind:
+            type: assignment
+            target:
+              source: lResult&
+              kind:
+                type: identifier
+                name: lResult&
+            value:
+              source: XX348HJKL&(hkeyXL5&)
+              kind:
+                type: call
+                callee:
+                  source: XX348HJKL&
+                  kind:
+                    type: identifier
+                    name: XX348HJKL&
+                args:
+                - name: null
+                  value:
+                    source: hkeyXL5&
+                    kind:
+                      type: identifier
+                      name: hkeyXL5&
+            set: false
+            explicit_let: false
+        - line: 106
+          kind:
+            type: if_block
+            condition:
+              source: lResult& <> ERROR_SUCCESS
+              kind:
+                type: binary
+                operator: <>
+                left:
+                  source: lResult&
+                  kind:
+                    type: identifier
+                    name: lResult&
+                right:
+                  source: ERROR_SUCCESS
+                  kind:
+                    type: identifier
+                    name: ERROR_SUCCESS
+            then_branch:
+            - line: 107
+              kind:
+                type: assignment
+                target:
+                  source: zRg12583927
+                  kind:
+                    type: identifier
+                    name: zRg12583927
+                value:
+                  source: 'False'
+                  kind:
+                    type: literal
+                    literal: boolean
+                    value: 'False'
+                set: false
+                explicit_let: false
+            - line: 108
+              kind:
+                type: exit
+                target: Function
+            else_if_branches: []
+            else_branch: []
+    - type: procedure
+      procedure:
+        line: 112
+        end_line: 117
+        name: RegGetXLInt
+        kind: function
+        visibility: private
+        is_static: false
+        parameters:
+        - name: szSection$
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: szKey$
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: vDefaultValue
+          dimensions: null
+          mode: null
+          optional: true
+          param_array: false
+          typ: null
+          default: null
+        return_type: Integer
+        body:
+        - line: 113
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: vValue
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Variant
+              value: null
+            - name: iValue
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 114
+          kind:
+            type: assignment
+            target:
+              source: vValue
+              kind:
+                type: identifier
+                name: vValue
+            value:
+              source: X39f0392vv(szSection$, szKey$, vDefaultValue)
+              kind:
+                type: call
+                callee:
+                  source: X39f0392vv
+                  kind:
+                    type: identifier
+                    name: X39f0392vv
+                args:
+                - name: null
+                  value:
+                    source: szSection$
+                    kind:
+                      type: identifier
+                      name: szSection$
+                - name: null
+                  value:
+                    source: szKey$
+                    kind:
+                      type: identifier
+                      name: szKey$
+                - name: null
+                  value:
+                    source: vDefaultValue
+                    kind:
+                      type: identifier
+                      name: vDefaultValue
+            set: false
+            explicit_let: false
+        - line: 115
+          kind:
+            type: on_error
+            mode:
+              type: resume_next
+        - line: 116
+          kind:
+            type: assignment
+            target:
+              source: RegGetXLInt
+              kind:
+                type: identifier
+                name: RegGetXLInt
+            value:
+              source: CInt(vValue)
+              kind:
+                type: call
+                callee:
+                  source: CInt
+                  kind:
+                    type: identifier
+                    name: CInt
+                args:
+                - name: null
+                  value:
+                    source: vValue
+                    kind:
+                      type: identifier
+                      name: vValue
+            set: false
+            explicit_let: false
+    diagnostics: []
+  expressions:
+  - line: 5
+    context: declarator.value
+    expression:
+      source: '"Software\Microsoft\Office\8.0\Excel\"'
+      kind:
+        type: literal
+        literal: string
+        value: Software\Microsoft\Office\8.0\Excel\
+  - line: 7
+    context: declarator.value
+    expression:
+      source: '&H80000000'
+      kind:
+        type: literal
+        literal: number
+        value: '&H80000000'
+  - line: 8
+    context: declarator.value
+    expression:
+      source: '&H80000001'
+      kind:
+        type: literal
+        literal: number
+        value: '&H80000001'
+  - line: 9
+    context: declarator.value
+    expression:
+      source: '&H80000002'
+      kind:
+        type: literal
+        literal: number
+        value: '&H80000002'
+  - line: 10
+    context: declarator.value
+    expression:
+      source: '&H80000003'
+      kind:
+        type: literal
+        literal: number
+        value: '&H80000003'
+  - line: 12
+    context: declarator.value
+    expression:
+      source: 0&
+      kind:
+        type: literal
+        literal: number
+        value: 0&
+  - line: 13
+    context: declarator.value
+    expression:
+      source: 2&
+      kind:
+        type: literal
+        literal: number
+        value: 2&
+  - line: 14
+    context: declarator.value
+    expression:
+      source: 6&
+      kind:
+        type: literal
+        literal: number
+        value: 6&
+  - line: 15
+    context: declarator.value
+    expression:
+      source: 998&
+      kind:
+        type: literal
+        literal: number
+        value: 998&
+  - line: 17
+    context: declarator.value
+    expression:
+      source: 1&
+      kind:
+        type: literal
+        literal: number
+        value: 1&
+  - line: 18
+    context: declarator.value
+    expression:
+      source: 4&
+      kind:
+        type: literal
+        literal: number
+        value: 4&
+  - line: 31
+    context: if_single.condition
+    expression:
+      source: IsMissing(vDefaultValue)
+      kind:
+        type: call
+        callee:
+          source: IsMissing
+          kind:
+            type: identifier
+            name: IsMissing
+        args:
+        - name: null
+          value:
+            source: vDefaultValue
+            kind:
+              type: identifier
+              name: vDefaultValue
+  - line: 31
+    context: assignment.target
+    expression:
+      source: vDefaultValue
+      kind:
+        type: identifier
+        name: vDefaultValue
+  - line: 31
+    context: assignment.value
+    expression:
+      source: CVErr(xlErrNA)
+      kind:
+        type: call
+        callee:
+          source: CVErr
+          kind:
+            type: identifier
+            name: CVErr
+        args:
+        - name: null
+          value:
+            source: xlErrNA
+            kind:
+              type: identifier
+              name: xlErrNA
+  - line: 33
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 33
+    context: assignment.value
+    expression:
+      source: D893SD93V&(HKEY_CURRENT_USER, SZREGPATH & szSection$, hkeyXL5&)
+      kind:
+        type: call
+        callee:
+          source: D893SD93V&
+          kind:
+            type: identifier
+            name: D893SD93V&
+        args:
+        - name: null
+          value:
+            source: HKEY_CURRENT_USER
+            kind:
+              type: identifier
+              name: HKEY_CURRENT_USER
+        - name: null
+          value:
+            source: SZREGPATH & szSection$
+            kind:
+              type: binary
+              operator: '&'
+              left:
+                source: SZREGPATH
+                kind:
+                  type: identifier
+                  name: SZREGPATH
+              right:
+                source: szSection$
+                kind:
+                  type: identifier
+                  name: szSection$
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+  - line: 34
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 35
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 35
+    context: assignment.value
+    expression:
+      source: vDefaultValue
+      kind:
+        type: identifier
+        name: vDefaultValue
+  - line: 38
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 38
+    context: assignment.value
+    expression:
+      source: M38b3325Bz&(hkeyXL5&, szKey$, 0&, lType&, 0&, lcbValue&)
+      kind:
+        type: call
+        callee:
+          source: M38b3325Bz&
+          kind:
+            type: identifier
+            name: M38b3325Bz&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+        - name: null
+          value:
+            source: szKey$
+            kind:
+              type: identifier
+              name: szKey$
+        - name: null
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+        - name: null
+          value:
+            source: lType&
+            kind:
+              type: identifier
+              name: lType&
+        - name: null
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+        - name: null
+          value:
+            source: lcbValue&
+            kind:
+              type: identifier
+              name: lcbValue&
+  - line: 39
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 40
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 40
+    context: assignment.value
+    expression:
+      source: vDefaultValue
+      kind:
+        type: identifier
+        name: vDefaultValue
+  - line: 43
+    context: if.condition
+    expression:
+      source: lType& = REG_SZ
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: lType&
+          kind:
+            type: identifier
+            name: lType&
+        right:
+          source: REG_SZ
+          kind:
+            type: identifier
+            name: REG_SZ
+  - line: 44
+    context: assignment.target
+    expression:
+      source: szValue$
+      kind:
+        type: identifier
+        name: szValue$
+  - line: 44
+    context: assignment.value
+    expression:
+      source: String$(lcbValue&, " ")
+      kind:
+        type: call
+        callee:
+          source: String$
+          kind:
+            type: identifier
+            name: String$
+        args:
+        - name: null
+          value:
+            source: lcbValue&
+            kind:
+              type: identifier
+              name: lcbValue&
+        - name: null
+          value:
+            source: '" "'
+            kind:
+              type: literal
+              literal: string
+              value: ' '
+  - line: 45
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 45
+    context: assignment.value
+    expression:
+      source: CI38X3jb&(hkeyXL5&, szKey$, 0&, lType&, szValue$, lcbValue&)
+      kind:
+        type: call
+        callee:
+          source: CI38X3jb&
+          kind:
+            type: identifier
+            name: CI38X3jb&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+        - name: null
+          value:
+            source: szKey$
+            kind:
+              type: identifier
+              name: szKey$
+        - name: null
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+        - name: null
+          value:
+            source: lType&
+            kind:
+              type: identifier
+              name: lType&
+        - name: null
+          value:
+            source: szValue$
+            kind:
+              type: identifier
+              name: szValue$
+        - name: null
+          value:
+            source: lcbValue&
+            kind:
+              type: identifier
+              name: lcbValue&
+  - line: 46
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 47
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 47
+    context: assignment.value
+    expression:
+      source: vDefaultValue
+      kind:
+        type: identifier
+        name: vDefaultValue
+  - line: 50
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 50
+    context: assignment.value
+    expression:
+      source: Left$(szValue$, lcbValue& - 1)
+      kind:
+        type: call
+        callee:
+          source: Left$
+          kind:
+            type: identifier
+            name: Left$
+        args:
+        - name: null
+          value:
+            source: szValue$
+            kind:
+              type: identifier
+              name: szValue$
+        - name: null
+          value:
+            source: lcbValue& - 1
+            kind:
+              type: binary
+              operator: '-'
+              left:
+                source: lcbValue&
+                kind:
+                  type: identifier
+                  name: lcbValue&
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+  - line: 51
+    context: elseif.condition
+    expression:
+      source: lType& = REG_DWORD
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: lType&
+          kind:
+            type: identifier
+            name: lType&
+        right:
+          source: REG_DWORD
+          kind:
+            type: identifier
+            name: REG_DWORD
+  - line: 52
+    context: assignment.target
+    expression:
+      source: lValue&
+      kind:
+        type: identifier
+        name: lValue&
+  - line: 52
+    context: assignment.value
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 53
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 53
+    context: assignment.value
+    expression:
+      source: R329BXX2&(hkeyXL5&, szKey$, 0&, lType&, lValue&, lcbValue&)
+      kind:
+        type: call
+        callee:
+          source: R329BXX2&
+          kind:
+            type: identifier
+            name: R329BXX2&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+        - name: null
+          value:
+            source: szKey$
+            kind:
+              type: identifier
+              name: szKey$
+        - name: null
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+        - name: null
+          value:
+            source: lType&
+            kind:
+              type: identifier
+              name: lType&
+        - name: null
+          value:
+            source: lValue&
+            kind:
+              type: identifier
+              name: lValue&
+        - name: null
+          value:
+            source: lcbValue&
+            kind:
+              type: identifier
+              name: lcbValue&
+  - line: 54
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 55
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 55
+    context: assignment.value
+    expression:
+      source: vDefaultValue
+      kind:
+        type: identifier
+        name: vDefaultValue
+  - line: 58
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 58
+    context: assignment.value
+    expression:
+      source: lValue&
+      kind:
+        type: identifier
+        name: lValue&
+  - line: 60
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 60
+    context: assignment.value
+    expression:
+      source: XX348HJKL&(hkeyXL5&)
+      kind:
+        type: call
+        callee:
+          source: XX348HJKL&
+          kind:
+            type: identifier
+            name: XX348HJKL&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+  - line: 61
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 62
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 62
+    context: assignment.value
+    expression:
+      source: vDefaultValue
+      kind:
+        type: identifier
+        name: vDefaultValue
+  - line: 67
+    context: assignment.target
+    expression:
+      source: RegGetXLValue
+      kind:
+        type: identifier
+        name: RegGetXLValue
+  - line: 67
+    context: assignment.value
+    expression:
+      source: vDefaultValue
+      kind:
+        type: identifier
+        name: vDefaultValue
+  - line: 74
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 74
+    context: assignment.value
+    expression:
+      source: Z38B15G&(HKEY_CURRENT_USER, SZREGPATH & szSection$, hkeyXL5&)
+      kind:
+        type: call
+        callee:
+          source: Z38B15G&
+          kind:
+            type: identifier
+            name: Z38B15G&
+        args:
+        - name: null
+          value:
+            source: HKEY_CURRENT_USER
+            kind:
+              type: identifier
+              name: HKEY_CURRENT_USER
+        - name: null
+          value:
+            source: SZREGPATH & szSection$
+            kind:
+              type: binary
+              operator: '&'
+              left:
+                source: SZREGPATH
+                kind:
+                  type: identifier
+                  name: SZREGPATH
+              right:
+                source: szSection$
+                kind:
+                  type: identifier
+                  name: szSection$
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+  - line: 75
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 76
+    context: assignment.target
+    expression:
+      source: zRg12583927
+      kind:
+        type: identifier
+        name: zRg12583927
+  - line: 76
+    context: assignment.value
+    expression:
+      source: CVErr(xlErrNA)
+      kind:
+        type: call
+        callee:
+          source: CVErr
+          kind:
+            type: identifier
+            name: CVErr
+        args:
+        - name: null
+          value:
+            source: xlErrNA
+            kind:
+              type: identifier
+              name: xlErrNA
+  - line: 80
+    context: if.condition
+    expression:
+      source: TypeName(Value) = "String"
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: TypeName(Value)
+          kind:
+            type: call
+            callee:
+              source: TypeName
+              kind:
+                type: identifier
+                name: TypeName
+            args:
+            - name: null
+              value:
+                source: Value
+                kind:
+                  type: identifier
+                  name: Value
+        right:
+          source: '"String"'
+          kind:
+            type: literal
+            literal: string
+            value: String
+  - line: 81
+    context: assignment.target
+    expression:
+      source: lType&
+      kind:
+        type: identifier
+        name: lType&
+  - line: 81
+    context: assignment.value
+    expression:
+      source: REG_SZ
+      kind:
+        type: identifier
+        name: REG_SZ
+  - line: 82
+    context: assignment.target
+    expression:
+      source: Value
+      kind:
+        type: identifier
+        name: Value
+  - line: 82
+    context: assignment.value
+    expression:
+      source: Value & Chr$(0)
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Value
+          kind:
+            type: identifier
+            name: Value
+        right:
+          source: Chr$(0)
+          kind:
+            type: call
+            callee:
+              source: Chr$
+              kind:
+                type: identifier
+                name: Chr$
+            args:
+            - name: null
+              value:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+  - line: 83
+    context: assignment.target
+    expression:
+      source: lcbValue&
+      kind:
+        type: identifier
+        name: lcbValue&
+  - line: 83
+    context: assignment.value
+    expression:
+      source: Len(Value)
+      kind:
+        type: call
+        callee:
+          source: Len
+          kind:
+            type: identifier
+            name: Len
+        args:
+        - name: null
+          value:
+            source: Value
+            kind:
+              type: identifier
+              name: Value
+  - line: 84
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 84
+    context: assignment.value
+    expression:
+      source: VC839NBmC&(hkeyXL5&, szKey$, 0&, lType&, CStr(Value), lcbValue&)
+      kind:
+        type: call
+        callee:
+          source: VC839NBmC&
+          kind:
+            type: identifier
+            name: VC839NBmC&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+        - name: null
+          value:
+            source: szKey$
+            kind:
+              type: identifier
+              name: szKey$
+        - name: null
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+        - name: null
+          value:
+            source: lType&
+            kind:
+              type: identifier
+              name: lType&
+        - name: null
+          value:
+            source: CStr(Value)
+            kind:
+              type: call
+              callee:
+                source: CStr
+                kind:
+                  type: identifier
+                  name: CStr
+              args:
+              - name: null
+                value:
+                  source: Value
+                  kind:
+                    type: identifier
+                    name: Value
+        - name: null
+          value:
+            source: lcbValue&
+            kind:
+              type: identifier
+              name: lcbValue&
+  - line: 86
+    context: elseif.condition
+    expression:
+      source: TypeName(Value) = "Integer" Or TypeName(Value) = "Long"
+      kind:
+        type: binary
+        operator: Or
+        left:
+          source: TypeName(Value) = "Integer"
+          kind:
+            type: binary
+            operator: =
+            left:
+              source: TypeName(Value)
+              kind:
+                type: call
+                callee:
+                  source: TypeName
+                  kind:
+                    type: identifier
+                    name: TypeName
+                args:
+                - name: null
+                  value:
+                    source: Value
+                    kind:
+                      type: identifier
+                      name: Value
+            right:
+              source: '"Integer"'
+              kind:
+                type: literal
+                literal: string
+                value: Integer
+        right:
+          source: TypeName(Value) = "Long"
+          kind:
+            type: binary
+            operator: =
+            left:
+              source: TypeName(Value)
+              kind:
+                type: call
+                callee:
+                  source: TypeName
+                  kind:
+                    type: identifier
+                    name: TypeName
+                args:
+                - name: null
+                  value:
+                    source: Value
+                    kind:
+                      type: identifier
+                      name: Value
+            right:
+              source: '"Long"'
+              kind:
+                type: literal
+                literal: string
+                value: Long
+  - line: 87
+    context: assignment.target
+    expression:
+      source: lType&
+      kind:
+        type: identifier
+        name: lType&
+  - line: 87
+    context: assignment.value
+    expression:
+      source: REG_DWORD
+      kind:
+        type: identifier
+        name: REG_DWORD
+  - line: 88
+    context: assignment.target
+    expression:
+      source: lcbValue&
+      kind:
+        type: identifier
+        name: lcbValue&
+  - line: 88
+    context: assignment.value
+    expression:
+      source: '4'
+      kind:
+        type: literal
+        literal: number
+        value: '4'
+  - line: 89
+    context: assignment.target
+    expression:
+      source: lValue&
+      kind:
+        type: identifier
+        name: lValue&
+  - line: 89
+    context: assignment.value
+    expression:
+      source: CLng(Value)
+      kind:
+        type: call
+        callee:
+          source: CLng
+          kind:
+            type: identifier
+            name: CLng
+        args:
+        - name: null
+          value:
+            source: Value
+            kind:
+              type: identifier
+              name: Value
+  - line: 90
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 90
+    context: assignment.value
+    expression:
+      source: B3139Jsx2&(hkeyXL5&, szKey$, 0&, lType&, lValue&, lcbValue&)
+      kind:
+        type: call
+        callee:
+          source: B3139Jsx2&
+          kind:
+            type: identifier
+            name: B3139Jsx2&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+        - name: null
+          value:
+            source: szKey$
+            kind:
+              type: identifier
+              name: szKey$
+        - name: null
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+        - name: null
+          value:
+            source: lType&
+            kind:
+              type: identifier
+              name: lType&
+        - name: null
+          value:
+            source: lValue&
+            kind:
+              type: identifier
+              name: lValue&
+        - name: null
+          value:
+            source: lcbValue&
+            kind:
+              type: identifier
+              name: lcbValue&
+  - line: 92
+    context: assignment.target
+    expression:
+      source: Value
+      kind:
+        type: identifier
+        name: Value
+  - line: 92
+    context: assignment.value
+    expression:
+      source: CStr(Value)
+      kind:
+        type: call
+        callee:
+          source: CStr
+          kind:
+            type: identifier
+            name: CStr
+        args:
+        - name: null
+          value:
+            source: Value
+            kind:
+              type: identifier
+              name: Value
+  - line: 93
+    context: assignment.target
+    expression:
+      source: lType&
+      kind:
+        type: identifier
+        name: lType&
+  - line: 93
+    context: assignment.value
+    expression:
+      source: REG_SZ
+      kind:
+        type: identifier
+        name: REG_SZ
+  - line: 94
+    context: assignment.target
+    expression:
+      source: Value
+      kind:
+        type: identifier
+        name: Value
+  - line: 94
+    context: assignment.value
+    expression:
+      source: Value & Chr$(0)
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Value
+          kind:
+            type: identifier
+            name: Value
+        right:
+          source: Chr$(0)
+          kind:
+            type: call
+            callee:
+              source: Chr$
+              kind:
+                type: identifier
+                name: Chr$
+            args:
+            - name: null
+              value:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+  - line: 95
+    context: assignment.target
+    expression:
+      source: lcbValue&
+      kind:
+        type: identifier
+        name: lcbValue&
+  - line: 95
+    context: assignment.value
+    expression:
+      source: Len(Value)
+      kind:
+        type: call
+        callee:
+          source: Len
+          kind:
+            type: identifier
+            name: Len
+        args:
+        - name: null
+          value:
+            source: Value
+            kind:
+              type: identifier
+              name: Value
+  - line: 96
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 96
+    context: assignment.value
+    expression:
+      source: VC839NBmC&(hkeyXL5&, szKey$, 0&, lType&, CStr(Value), lcbValue&)
+      kind:
+        type: call
+        callee:
+          source: VC839NBmC&
+          kind:
+            type: identifier
+            name: VC839NBmC&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+        - name: null
+          value:
+            source: szKey$
+            kind:
+              type: identifier
+              name: szKey$
+        - name: null
+          value:
+            source: 0&
+            kind:
+              type: literal
+              literal: number
+              value: 0&
+        - name: null
+          value:
+            source: lType&
+            kind:
+              type: identifier
+              name: lType&
+        - name: null
+          value:
+            source: CStr(Value)
+            kind:
+              type: call
+              callee:
+                source: CStr
+                kind:
+                  type: identifier
+                  name: CStr
+              args:
+              - name: null
+                value:
+                  source: Value
+                  kind:
+                    type: identifier
+                    name: Value
+        - name: null
+          value:
+            source: lcbValue&
+            kind:
+              type: identifier
+              name: lcbValue&
+  - line: 99
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 100
+    context: assignment.target
+    expression:
+      source: zRg12583927
+      kind:
+        type: identifier
+        name: zRg12583927
+  - line: 100
+    context: assignment.value
+    expression:
+      source: CVErr(xlErrNA)
+      kind:
+        type: call
+        callee:
+          source: CVErr
+          kind:
+            type: identifier
+            name: CVErr
+        args:
+        - name: null
+          value:
+            source: xlErrNA
+            kind:
+              type: identifier
+              name: xlErrNA
+  - line: 105
+    context: assignment.target
+    expression:
+      source: lResult&
+      kind:
+        type: identifier
+        name: lResult&
+  - line: 105
+    context: assignment.value
+    expression:
+      source: XX348HJKL&(hkeyXL5&)
+      kind:
+        type: call
+        callee:
+          source: XX348HJKL&
+          kind:
+            type: identifier
+            name: XX348HJKL&
+        args:
+        - name: null
+          value:
+            source: hkeyXL5&
+            kind:
+              type: identifier
+              name: hkeyXL5&
+  - line: 106
+    context: if.condition
+    expression:
+      source: lResult& <> ERROR_SUCCESS
+      kind:
+        type: binary
+        operator: <>
+        left:
+          source: lResult&
+          kind:
+            type: identifier
+            name: lResult&
+        right:
+          source: ERROR_SUCCESS
+          kind:
+            type: identifier
+            name: ERROR_SUCCESS
+  - line: 107
+    context: assignment.target
+    expression:
+      source: zRg12583927
+      kind:
+        type: identifier
+        name: zRg12583927
+  - line: 107
+    context: assignment.value
+    expression:
+      source: 'False'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'False'
+  - line: 114
+    context: assignment.target
+    expression:
+      source: vValue
+      kind:
+        type: identifier
+        name: vValue
+  - line: 114
+    context: assignment.value
+    expression:
+      source: X39f0392vv(szSection$, szKey$, vDefaultValue)
+      kind:
+        type: call
+        callee:
+          source: X39f0392vv
+          kind:
+            type: identifier
+            name: X39f0392vv
+        args:
+        - name: null
+          value:
+            source: szSection$
+            kind:
+              type: identifier
+              name: szSection$
+        - name: null
+          value:
+            source: szKey$
+            kind:
+              type: identifier
+              name: szKey$
+        - name: null
+          value:
+            source: vDefaultValue
+            kind:
+              type: identifier
+              name: vDefaultValue
+  - line: 116
+    context: assignment.target
+    expression:
+      source: RegGetXLInt
+      kind:
+        type: identifier
+        name: RegGetXLInt
+  - line: 116
+    context: assignment.value
+    expression:
+      source: CInt(vValue)
+      kind:
+        type: call
+        callee:
+          source: CInt
+          kind:
+            type: identifier
+            name: CInt
+        args:
+        - name: null
+          value:
+            source: vValue
+            kind:
+              type: identifier
+              name: vValue
+- path: scripts/e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f/ThisWorkbook.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisWorkbook"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020819-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []

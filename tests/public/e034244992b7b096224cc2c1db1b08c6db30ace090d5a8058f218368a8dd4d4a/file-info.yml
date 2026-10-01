@@ -1,0 +1,138 @@
+file:
+  name: e034244992b7b096224cc2c1db1b08c6db30ace090d5a8058f218368a8dd4d4a
+  sha256: e034244992b7b096224cc2c1db1b08c6db30ace090d5a8058f218368a8dd4d4a
+  size: 2169
+  container: ooxml_zip
+  format: ppsx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2014-6352
+    location: ppt/embeddings
+    evidence:
+    - PowerPoint embedded Packager ppt/embeddings/oleObject1.bin carries Ole10Native payload file tabnanny.py
+    - sibling embedded Packager ppt/embeddings/oleObject2.bin carries Python trigger file abcd.py
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 2bdb353cb0496ad30d93336e03a86f336680cddca899d09471c895f9540ab37d
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 5a5fe38cb27d3740c442634ba5c23c8d095bff4bacdeefe550d9a868d64a143c
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/_rels/presentation.xml.rels
+    sha256: 28852f8c12aef805de047d1d91a78b78bc61e59ad556334e4128aa635b199520
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: 5d75151a3da71b7578258f5c87e48b4a590c65aa5c21e7584e229e50f2ec0401
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: 5d75151a3da71b7578258f5c87e48b4a590c65aa5c21e7584e229e50f2ec0401
+      size: 20480
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        minor_version: 62
+        major_version: 4
+        byte_order: 65534
+        sector_shift: 12
+        sector_size: 4096
+        mini_sector_shift: 6
+        mini_sector_size: 64
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0003000C-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01OLE10Native"
+          type: stream
+          size: 90
+          sha256: ed71dd35207368baa6c22d58ed1184332cafa4dcce2dfb7835a543a30fbdc01d
+        package:
+          stream: "/\x01OLE10Native"
+          native_data_size: 86
+          filename: tabnanny.py
+          source_path: tabnanny.py
+          temp_path: tabnanny.py
+          sha256: 5a9066df4e082f8194b2496e9e8bd97c9252d252c637001074788540fb19991d
+          size: 36
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: a99196554e77f64053f2719121636b76b8a0cff897fa9900ce726e5058122f09
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: a99196554e77f64053f2719121636b76b8a0cff897fa9900ce726e5058122f09
+      size: 20480
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        minor_version: 62
+        major_version: 4
+        byte_order: 65534
+        sector_shift: 12
+        sector_size: 4096
+        mini_sector_shift: 6
+        mini_sector_size: 64
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0003000C-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01OLE10Native"
+          type: stream
+          size: 47
+          sha256: f6baf4885ad8eb79a4ad88bc1b3028781b2f27c8f08bb55e93f022a145876243
+        package:
+          stream: "/\x01OLE10Native"
+          native_data_size: 43
+          filename: abcd.py
+          source_path: abcd.py
+          temp_path: abcd.py
+          sha256: 9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2
+          size: 5
+  - path: ppt/presentation.xml
+    sha256: 13d4db4c6618cde6e0640cfb4e5703cc0111809a46de2eaa626d70a7910bac3a
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: slide
+      target: ppt/slides/slide1.xml
+  - path: ppt/slides/slide1.xml
+    sha256: b8cfa146354e2216f9152abe214bad8e891051cf5608726bd2dcbcbc61ce2a06
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slide+xml
+    part_kind: slide

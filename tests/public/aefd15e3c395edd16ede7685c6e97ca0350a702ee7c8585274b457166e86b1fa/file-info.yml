@@ -1,0 +1,18 @@
+file:
+  name: aefd15e3c395edd16ede7685c6e97ca0350a702ee7c8585274b457166e86b1fa
+  sha256: aefd15e3c395edd16ede7685c6e97ca0350a702ee7c8585274b457166e86b1fa
+  size: 1648
+  container: unknown
+  format: shell_link
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2026-21513
+    location: shell-link
+    evidence:
+    - Shell Link has an appended HTML/MSHTML payload after the ExtraData terminal block, matching the CVE-2026-21513 in-the-wild LNK shape
+    - 'appended payload offset: 0x134'
+    - 'payload snippet: ActiveXObject(''htmlfile'');h.open();h.write(''<object type=text/html data=?hf=1></object>'');}} "></img><body onload=fx()><div id=d></div><iframe src=?f=1></iframe'

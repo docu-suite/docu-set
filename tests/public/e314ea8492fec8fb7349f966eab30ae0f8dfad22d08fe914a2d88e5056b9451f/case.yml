@@ -1,0 +1,5 @@
+sha256: "e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/51"
+description: "BIFF parser/evaluator fixture for leading PtgAttrSpace, LEFT/RIGHT workspace checks that gate branch exploration, and declared external registry-helper callbacks."

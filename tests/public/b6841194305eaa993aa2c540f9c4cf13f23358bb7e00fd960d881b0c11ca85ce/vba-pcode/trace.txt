@@ -1,0 +1,1177 @@
+PCODE:project                                    , Decode          , project=1 source=b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce
+PCODE:Program                                   , Decode          , compiled_size=34597, body_size=18990, lines=778, instructions=2866
+PCODE:Program:thongbao:1                        , Decompiled      , Function thongbao
+PCODE:Program:thongbao:2                        , Decompiled      , thongbao = MsgBox(ltb, loaibt, "Du Toan ACITT")
+PCODE:Program:thongbao:3                        , Decompiled      , End Function
+PCODE:Program:5                                 , Decompiled      , comment "------------------------------"
+PCODE:Program:Tool_Dutoan2000:7                 , Decompiled      , Sub Tool_Dutoan2000
+PCODE:Program:Tool_Dutoan2000:9                 , Decompiled      , Application.ScreenUpdating = false
+PCODE:Program:Tool_Dutoan2000:10                , Decompiled      , Toolbars.Add(Name: "Du Toan 2012")
+PCODE:Program:Tool_Dutoan2000:11                , Decompiled      , Toolbars("Du Toan 2012").Visible = true
+PCODE:Program:Tool_Dutoan2000:12                , Decompiled      , Toolbars("Du Toan 2012").Width = 1527
+PCODE:Program:Tool_Dutoan2000:13                , Decompiled      , With Application
+PCODE:Program:Tool_Dutoan2000:14                , Decompiled      , ShowToolTips = true
+PCODE:Program:Tool_Dutoan2000:15                , Decompiled      , LargeButtons = false
+PCODE:Program:Tool_Dutoan2000:16                , Decompiled      , ColorButtons = true
+PCODE:Program:Tool_Dutoan2000:17                , Decompiled      , End With
+PCODE:Program:Tool_Dutoan2000:18                , Decompiled      , Toolbars("Du Toan 2012", Button: 9, Before: 1).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:19                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(1).OnAction = "NewHangmuc"
+PCODE:Program:Tool_Dutoan2000:20                , Decompiled      , Toolbars("Du Toan 2012", Button: 1, Before: 2).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:21                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(2).OnAction = "Openfiledutoan"
+PCODE:Program:Tool_Dutoan2000:22                , Decompiled      , Toolbars("Du Toan 2012", Button: 2, Before: 3).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:23                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(3).OnAction = ""
+PCODE:Program:Tool_Dutoan2000:25                , Decompiled      , Toolbars("Du Toan 2012", Button: 160, Before: 4).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:26                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(4).OnAction = "Danhsach_DBF"
+PCODE:Program:Tool_Dutoan2000:27                , Decompiled      , Toolbars("Du Toan 2012", Button: 0, Before: 4).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:27                , Decompiled      , comment "5"
+PCODE:Program:Tool_Dutoan2000:28                , Decompiled      , Toolbars("Du Toan 2012", Button: 172, Before: 6).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:29                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(6).OnAction = "TraDBF"
+PCODE:Program:Tool_Dutoan2000:30                , Decompiled      , Toolbars("Du Toan 2012", Button: 237, Before: 7).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:31                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(7).OnAction = "Ketquadiengiai"
+PCODE:Program:Tool_Dutoan2000:33                , Decompiled      , Toolbars("Du Toan 2012", Button: 238, Before: 8).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:34                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(8).OnAction = "Phantichvattu"
+PCODE:Program:Tool_Dutoan2000:35                , Decompiled      , Toolbars("Du Toan 2012", Button: 0, Before: 8).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:35                , Decompiled      , comment "9"
+PCODE:Program:Tool_Dutoan2000:36                , Decompiled      , Toolbars("Du Toan 2012", Button: 244, Before: 10).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:37                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(10).OnAction = "Tonghopvattu"
+PCODE:Program:Tool_Dutoan2000:38                , Decompiled      , Toolbars("Du Toan 2012", Button: 245, Before: 11).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:39                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(11).OnAction = "Giatrivattu"
+PCODE:Program:Tool_Dutoan2000:40                , Decompiled      , Toolbars("Du Toan 2012", Button: 7, Before: 12).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:41                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(12).OnAction = "Chenhlechvattu"
+PCODE:Program:Tool_Dutoan2000:42                , Decompiled      , Toolbars("Du Toan 2012", Button: 229, Before: 13).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:43                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(13).OnAction = "Chiphivanchuyen"
+PCODE:Program:Tool_Dutoan2000:44                , Decompiled      , Toolbars("Du Toan 2012", Button: 137, Before: 14).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:45                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(14).OnAction = "Dongiachitiet"
+PCODE:Program:Tool_Dutoan2000:46                , Decompiled      , Toolbars("Du Toan 2012", Button: 120, Before: 15).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:47                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(15).OnAction = "Duthau"
+PCODE:Program:Tool_Dutoan2000:48                , Decompiled      , Toolbars("Du Toan 2012", Button: 121, Before: 16).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:49                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(16).OnAction = "Phantichtiendothicong"
+PCODE:Program:Tool_Dutoan2000:51                , Decompiled      , Toolbars("Du Toan 2012", Button: 173, Before: 17).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:52                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(17).OnAction = "Tudong_tradongia"
+PCODE:Program:Tool_Dutoan2000:53                , Decompiled      , Toolbars("Du Toan 2012", Button: 0, Before: 17).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:53                , Decompiled      , comment "18"
+PCODE:Program:Tool_Dutoan2000:54                , Decompiled      , Toolbars("Du Toan 2012", Button: 221, Before: 19).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:55                , Decompiled      , chuongtrinh_DT = ""
+PCODE:Program:Tool_Dutoan2000:56                , Decompiled      , comment "chuongtrinh_DT = \"BINHDUONG\""
+PCODE:Program:Tool_Dutoan2000:58                , Decompiled      , If (chuongtrinh_DT = "BINHDUONG") Then
+PCODE:Program:Tool_Dutoan2000:59                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(19).OnAction = ""
+PCODE:Program:Tool_Dutoan2000:60                , Decompiled      , Else
+PCODE:Program:Tool_Dutoan2000:61                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(19).OnAction = "Tienluong"
+PCODE:Program:Tool_Dutoan2000:62                , Decompiled      , End If
+PCODE:Program:Tool_Dutoan2000:63                , Decompiled      , Toolbars("Du Toan 2012", Button: 62, Before: 20).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:64                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(20).OnAction = "OpenfiledinhmucUSER"
+PCODE:Program:Tool_Dutoan2000:65                , Decompiled      , Toolbars("Du Toan 2012", Button: 15, Before: 21).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:66                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(21).OnAction = "Hien_DMTHEP"
+PCODE:Program:Tool_Dutoan2000:67                , Decompiled      , Toolbars("Du Toan 2012", Button: 211, Before: 22).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:68                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(22).OnAction = "TUDONG_TRATENCV"
+PCODE:Program:Tool_Dutoan2000:69                , Decompiled      , Toolbars("Du Toan 2012", Button: 22, Before: 23).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:70                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(23).OnAction = "Them_Chiphi"
+PCODE:Program:Tool_Dutoan2000:73                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(1).Name = " Tao moi hang muc "
+PCODE:Program:Tool_Dutoan2000:74                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(2).Name = " Mo du toan "
+PCODE:Program:Tool_Dutoan2000:75                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(3).Name = " Ghi du toan "
+PCODE:Program:Tool_Dutoan2000:76                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(5).Name = " Danh sach DBF "
+PCODE:Program:Tool_Dutoan2000:77                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(6).Name = " Tra DBF (Ctrl+T) "
+PCODE:Program:Tool_Dutoan2000:78                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(7).Name = " Tinh toan dien giai (Ctrl+E) "
+PCODE:Program:Tool_Dutoan2000:79                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(9).Name = " Phan tich vat tu "
+PCODE:Program:Tool_Dutoan2000:80                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(10).Name = " Tong hop vat tu "
+PCODE:Program:Tool_Dutoan2000:81                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(11).Name = " Gia tri vat tu "
+PCODE:Program:Tool_Dutoan2000:82                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(12).Name = " Chenh lech vat tu "
+PCODE:Program:Tool_Dutoan2000:83                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(13).Name = " Chi phi van chuyen "
+PCODE:Program:Tool_Dutoan2000:84                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(14).Name = " Don gia chi tiet "
+PCODE:Program:Tool_Dutoan2000:85                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(15).Name = " Du toan du thau "
+PCODE:Program:Tool_Dutoan2000:86                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(16).Name = " Tien do thi cong "
+PCODE:Program:Tool_Dutoan2000:87                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(18).Name = " Tra cuu lai don gia (Ctrl+Shift+T) "
+PCODE:Program:Tool_Dutoan2000:88                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(19).Name = " Hien an bang tien luong (Ctrl+Shift+H) "
+PCODE:Program:Tool_Dutoan2000:89                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(20).Name = " Sua va them dinh muc (Ctrl+Shift+N) "
+PCODE:Program:Tool_Dutoan2000:90                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(21).Name = " Danh muc thep (Alt+Down) "
+PCODE:Program:Tool_Dutoan2000:91                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(22).Name = " Tu dong tra Ma cong viec (Ctrl+Shift+E) "
+PCODE:Program:Tool_Dutoan2000:92                , Decompiled      , Toolbars("Du Toan 2012").ToolbarButtons(23).Name = " Them Chi phi trong bang DGCT (Ctrl+Shift+I) "
+PCODE:Program:Tool_Dutoan2000:93                , Decompiled      , Toolbars("Du Toan 2012").Width = 150
+PCODE:Program:Tool_Dutoan2000:94                , Decompiled      , With Toolbars("Du Toan 2012")
+PCODE:Program:Tool_Dutoan2000:95                , Decompiled      , Position = xlTop
+PCODE:Program:Tool_Dutoan2000:96                , Decompiled      , End With
+PCODE:Program:Tool_Dutoan2000:98                , Decompiled      , End Sub
+PCODE:Program:AnOK:99                           , Decompiled      , Sub AnOK
+PCODE:Program:AnOK:101                          , Decompiled      , Columns("K:K").Select
+PCODE:Program:AnOK:102                          , Decompiled      , Selection.EntireColumn.Hidden = true
+PCODE:Program:AnOK:103                          , Decompiled      , End Sub
+PCODE:Program:105                               , Decompiled      , comment "------------------------------------"
+PCODE:Program:MainDutoanOpen082003:107          , Decompiled      , Sub MainDutoanOpen082003
+PCODE:Program:MainDutoanOpen082003:108          , Declaration     , IDthongbao As Integer
+PCODE:Program:MainDutoanOpen082003:109          , Decompiled      , If (((ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),4)") <> ".") or (ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),3)") <> ","))) Then
+PCODE:Program:MainDutoanOpen082003:110          , Decompiled      , IDthongbao = MsgBox((((((((((("Ch\u{b9}y CONTROLPANEL - REGIONAL SETTINGS PROPERTIES" & Chr(13)) & "\u{a7}\u{c6}t l\u{b9}i c\u{b8}c ch\u{d5} \u{ae}\u{e9} :") & Chr(13)) & "REGIONAL SETTINGS - ENGLISH (UNITED STATES)") & Chr(13)) & "NUMBER - DECCIMAL SYMBOL l\u{b5} d\u{ca}u Ph\u{c8}y \",\"") & Chr(13)) & "DIGIT GROUPING SYMBOL l\u{b5} d\u{ca}u Ch\u{ca}m \".\"") & Chr(13)) & "LIST SEPARATOR l\u{b5} d\u{ca}u Ph\u{c8}y \",\""), 16, "Du Toan 2012")
+PCODE:Program:MainDutoanOpen082003:111          , Decompiled      , End If
+PCODE:Program:MainDutoanOpen082003:112          , Decompiled      , Application.Run(Macro: "dt972000.xla!MainDutoan")
+PCODE:Program:MainDutoanOpen082003:113          , Decompiled      , End Sub
+PCODE:Program:Auto_Close:115                    , Decompiled      , Sub Auto_Close
+PCODE:Program:Auto_Close:116                    , Decompiled      , On Error GoTo clearerror
+PCODE:Program:Auto_Close:117                    , Decompiled      , Toolbars("Du Toan 2012").Delete
+PCODE:Program:Auto_Close:118                    , Decompiled      , Application.Run(Macro: "dt972000.xla!ExitDutoan")
+PCODE:Program:Auto_Close:119                    , Decompiled      , Exit Sub
+PCODE:Program:Auto_Close:120                    , Decompiled      , clearerror:
+PCODE:Program:Auto_Close:121                    , Decompiled      , Exit Sub
+PCODE:Program:Auto_Close:122                    , Decompiled      , End Sub
+PCODE:Program:124                               , Decompiled      , comment "------------------------------------"
+PCODE:Program:ViewStatusBar:126                 , Decompiled      , Function ViewStatusBar
+PCODE:Program:ViewStatusBar:127                 , Decompiled      , oldStatusBar = Application.DisplayStatusBar
+PCODE:Program:ViewStatusBar:128                 , Decompiled      , Application.DisplayStatusBar = true
+PCODE:Program:ViewStatusBar:129                 , Decompiled      , If (LoaiStatusBar = 1) Then
+PCODE:Program:ViewStatusBar:130                 , Decompiled      , Application.StatusBar = ((Chuthongbao & Sobanghi) & "%")
+PCODE:Program:ViewStatusBar:131                 , Decompiled      , ElseIf (LoaiStatusBar = 2) Then
+PCODE:Program:ViewStatusBar:132                 , Decompiled      , Application.StatusBar = Chuthongbao
+PCODE:Program:ViewStatusBar:133                 , Decompiled      , Else
+PCODE:Program:ViewStatusBar:134                 , Decompiled      , GT = "I"
+PCODE:Program:ViewStatusBar:135                 , Decompiled      , For counter = 1 To 100
+PCODE:Program:ViewStatusBar:136                 , Decompiled      , Application.StatusBar = (Chuthongbao & GT)
+PCODE:Program:ViewStatusBar:137                 , Decompiled      , GT = (GT & "I")
+PCODE:Program:ViewStatusBar:138                 , Decompiled      , Next
+PCODE:Program:ViewStatusBar:139                 , Decompiled      , End If
+PCODE:Program:ViewStatusBar:140                 , Decompiled      , ViewStatusBar = oldStatusBar
+PCODE:Program:ViewStatusBar:141                 , Decompiled      , End Function
+PCODE:Program:HideStatusBar:143                 , Decompiled      , Function HideStatusBar
+PCODE:Program:HideStatusBar:144                 , Decompiled      , Application.StatusBar = false
+PCODE:Program:HideStatusBar:145                 , Decompiled      , Application.DisplayStatusBar = thongbaoStatusBar
+PCODE:Program:HideStatusBar:146                 , Decompiled      , End Function
+PCODE:Program:148                               , Decompiled      , comment "------------------------------------"
+PCODE:Program:doisothanhchu:149                 , Decompiled      , Function doisothanhchu
+PCODE:Program:doisothanhchu:150                 , Declaration     , SOVAO1 As Double
+PCODE:Program:doisothanhchu:151                 , Declaration     , SOVAO2 As Double
+PCODE:Program:doisothanhchu:153                 , Decompiled      , If (SOVAO >= 1000000000) Then
+PCODE:Program:doisothanhchu:154                 , Decompiled      , SOVAO1 = Val(Right(Str(SOVAO), 9))
+PCODE:Program:doisothanhchu:155                 , Decompiled      , SOVAO2 = Val(Left(Str(SOVAO), (((len Str(SOVAO)) - 9))))
+PCODE:Program:doisothanhchu:157                 , Decompiled      , If (Mid(Right(Str(SOVAO), 9), 4, 1) <> "0") Then
+PCODE:Program:doisothanhchu:158                 , Decompiled      , If (((Left(Right(Str(SOVAO), 9), 1) = "0") and (((Mid(Right(Str(SOVAO), 9), 2, 1) = "0") and (Mid(Right(Str(SOVAO), 9), 3, 1) <> "0"))))) Then
+PCODE:Program:doisothanhchu:159                 , Decompiled      , doisothanhchu = (((doiso_chu(SOVAO2) & "t\u{fb} kh\u{ab}ng tr\u{a8}m linh ") & doiso_chu(SOVAO1)) & "\u{ae}\u{e5}ng")
+PCODE:Program:doisothanhchu:160                 , Decompiled      , doisothanhchu = (UCase(Left(doisothanhchu, 1)) & Mid(doisothanhchu, 2))
+PCODE:Program:doisothanhchu:161                 , Decompiled      , Else
+PCODE:Program:doisothanhchu:162                 , Decompiled      , If (((Left(Right(Str(SOVAO), 9), 1) = "0") and (((Mid(Right(Str(SOVAO), 9), 2, 1) <> "0") and (Mid(Right(Str(SOVAO), 9), 3, 1) <> "0"))))) Then
+PCODE:Program:doisothanhchu:163                 , Decompiled      , doisothanhchu = (((doiso_chu(SOVAO2) & "t\u{fb} kh\u{ab}ng tr\u{a8}m ") & doiso_chu(SOVAO1)) & "\u{ae}\u{e5}ng")
+PCODE:Program:doisothanhchu:164                 , Decompiled      , doisothanhchu = (UCase(Left(doisothanhchu, 1)) & Mid(doisothanhchu, 2))
+PCODE:Program:doisothanhchu:165                 , Decompiled      , Else
+PCODE:Program:doisothanhchu:166                 , Decompiled      , doisothanhchu = (((doiso_chu(SOVAO2) & "t\u{fb} ") & doiso_chu(SOVAO1)) & "\u{ae}\u{e5}ng")
+PCODE:Program:doisothanhchu:167                 , Decompiled      , doisothanhchu = (UCase(Left(doisothanhchu, 1)) & Mid(doisothanhchu, 2))
+PCODE:Program:doisothanhchu:168                 , Decompiled      , End If
+PCODE:Program:doisothanhchu:169                 , Decompiled      , End If
+PCODE:Program:doisothanhchu:170                 , Decompiled      , End If
+PCODE:Program:doisothanhchu:171                 , Decompiled      , If (Mid(Right(Str(SOVAO), 9), 4, 1) = "0") Then
+PCODE:Program:doisothanhchu:172                 , Decompiled      , doisothanhchu = (((doiso_chu(SOVAO2) & "t\u{fb} ") & doiso_chu(SOVAO1)) & "\u{ae}\u{e5}ng")
+PCODE:Program:doisothanhchu:173                 , Decompiled      , doisothanhchu = (UCase(Left(doisothanhchu, 1)) & Mid(doisothanhchu, 2))
+PCODE:Program:doisothanhchu:174                 , Decompiled      , End If
+PCODE:Program:doisothanhchu:175                 , Decompiled      , Else
+PCODE:Program:doisothanhchu:176                 , Decompiled      , doisothanhchu = (doiso_chu(SOVAO) & "\u{ae}\u{e5}ng")
+PCODE:Program:doisothanhchu:177                 , Decompiled      , doisothanhchu = (UCase(Left(doisothanhchu, 1)) & Mid(doisothanhchu, 2))
+PCODE:Program:doisothanhchu:178                 , Decompiled      , End If
+PCODE:Program:doisothanhchu:179                 , Decompiled      , End Function
+PCODE:Program:doiso_chu:181                     , Decompiled      , Function doiso_chu
+PCODE:Program:doiso_chu:182                     , Declaration     , SO1 As Double
+PCODE:Program:doiso_chu:183                     , Declaration     , i As Integer
+PCODE:Program:doiso_chu:184                     , Declaration     , CHU As String
+PCODE:Program:doiso_chu:185                     , Declaration     , TERM As String dimensions=[9]
+PCODE:Program:doiso_chu:186                     , Declaration     , LOP As Integer dimensions=[6]
+PCODE:Program:doiso_chu:187                     , Declaration     , TLOP As String dimensions=[5]
+PCODE:Program:doiso_chu:188                     , Decompiled      , TERM(1) = "m\u{e9}t "
+PCODE:Program:doiso_chu:189                     , Decompiled      , TERM(2) = "hai "
+PCODE:Program:doiso_chu:190                     , Decompiled      , TERM(3) = "ba "
+PCODE:Program:doiso_chu:191                     , Decompiled      , TERM(4) = "b\u{e8}n "
+PCODE:Program:doiso_chu:192                     , Decompiled      , TERM(5) = "n\u{a8}m "
+PCODE:Program:doiso_chu:193                     , Decompiled      , TERM(6) = "s\u{b8}u "
+PCODE:Program:doiso_chu:194                     , Decompiled      , TERM(7) = "b\u{c8}y "
+PCODE:Program:doiso_chu:195                     , Decompiled      , TERM(8) = "t\u{b8}m "
+PCODE:Program:doiso_chu:196                     , Decompiled      , TERM(9) = "ch\u{dd}n "
+PCODE:Program:doiso_chu:198                     , Decompiled      , TLOP(1) = ""
+PCODE:Program:doiso_chu:199                     , Decompiled      , TLOP(2) = "ngh\u{d7}n "
+PCODE:Program:doiso_chu:200                     , Decompiled      , TLOP(3) = "tri\u{d6}u "
+PCODE:Program:doiso_chu:201                     , Decompiled      , TLOP(4) = "t\u{fb} "
+PCODE:Program:doiso_chu:202                     , Decompiled      , TLOP(5) = "ngh\u{d7}n "
+PCODE:Program:doiso_chu:204                     , Decompiled      , SO1 = SO
+PCODE:Program:doiso_chu:205                     , Decompiled      , i = 1
+PCODE:Program:doiso_chu:207                     , Decompiled      , Do While (SO1 > 0)
+PCODE:Program:doiso_chu:208                     , Decompiled      , LOP(i) = (SO1 mod 1000)
+PCODE:Program:doiso_chu:209                     , Decompiled      , SO1 = (int (SO1 / 1000))
+PCODE:Program:doiso_chu:210                     , Decompiled      , i = (i + 1)
+PCODE:Program:doiso_chu:211                     , Decompiled      , Loop
+PCODE:Program:doiso_chu:212                     , Decompiled      , i = (i - 1)
+PCODE:Program:doiso_chu:214                     , Decompiled      , CHU = ""
+PCODE:Program:doiso_chu:215                     , Decompiled      , Do While (i > 0)
+PCODE:Program:doiso_chu:216                     , Decompiled      , SO1 = LOP(i)
+PCODE:Program:doiso_chu:217                     , Decompiled      , If (SO1 > 0) Then
+PCODE:Program:doiso_chu:218                     , Decompiled      , HGTRAM = (int (SO1 / 100))
+PCODE:Program:doiso_chu:219                     , Decompiled      , HGCHUC = (int (((SO1 - (HGTRAM * 100))) / 10))
+PCODE:Program:doiso_chu:220                     , Decompiled      , HGDONVI = ((SO1 mod 10))
+PCODE:Program:doiso_chu:222                     , Decompiled      , If (HGTRAM > 0) Then
+PCODE:Program:doiso_chu:223                     , Decompiled      , CHU = ((CHU & TERM(HGTRAM)) & "tr\u{a8}m ")
+PCODE:Program:doiso_chu:224                     , Decompiled      , End If
+PCODE:Program:doiso_chu:225                     , Decompiled      , If ((((HGTRAM = 0)) and ((CHU <> "")))) Then
+PCODE:Program:doiso_chu:226                     , Decompiled      , CHU = (CHU & "kh\u{ab}ng tr\u{a8}m ")
+PCODE:Program:doiso_chu:227                     , Decompiled      , End If
+PCODE:Program:doiso_chu:228                     , Decompiled      , Select Case HGCHUC
+PCODE:Program:doiso_chu:229                     , Decompiled      , CaseGt 1
+PCODE:Program:doiso_chu:229                     , Decompiled      , CHU = ((CHU & TERM(HGCHUC)) & "m\u{ad}\u{ac}i ")
+PCODE:Program:doiso_chu:230                     , Decompiled      , CaseEq 1
+PCODE:Program:doiso_chu:230                     , Decompiled      , CHU = (CHU & "m\u{ad}\u{ea}i ")
+PCODE:Program:doiso_chu:231                     , Decompiled      , CaseEq 0
+PCODE:Program:doiso_chu:232                     , Decompiled      , If ((((SO1 > 100)) and ((HGDONVI <> 0)))) Then
+PCODE:Program:doiso_chu:233                     , Decompiled      , CHU = (CHU & "linh ")
+PCODE:Program:doiso_chu:234                     , Decompiled      , End If
+PCODE:Program:doiso_chu:235                     , Decompiled      , If ((((SO1 < 10)) and ((((HGDONVI <> 0)) and ((CHU <> "")))))) Then
+PCODE:Program:doiso_chu:236                     , Decompiled      , CHU = (CHU & "linh ")
+PCODE:Program:doiso_chu:237                     , Decompiled      , End If
+PCODE:Program:doiso_chu:239                     , Decompiled      , End Select
+PCODE:Program:doiso_chu:240                     , Decompiled      , Select Case HGDONVI
+PCODE:Program:doiso_chu:241                     , Decompiled      , CaseNe 5
+PCODE:Program:doiso_chu:242                     , Decompiled      , If ((HGDONVI <> 0)) Then
+PCODE:Program:doiso_chu:243                     , Decompiled      , If ((HGCHUC > 1)) Then
+PCODE:Program:doiso_chu:244                     , Decompiled      , If ((HGDONVI = 1)) Then
+PCODE:Program:doiso_chu:245                     , Decompiled      , CHU = (CHU & "m\u{e8}t ")
+PCODE:Program:doiso_chu:246                     , Decompiled      , End If
+PCODE:Program:doiso_chu:248                     , Decompiled      , If ((HGDONVI = 2)) Then
+PCODE:Program:doiso_chu:249                     , Decompiled      , CHU = (CHU & "hai ")
+PCODE:Program:doiso_chu:250                     , Decompiled      , End If
+PCODE:Program:doiso_chu:252                     , Decompiled      , If ((HGDONVI = 3)) Then
+PCODE:Program:doiso_chu:253                     , Decompiled      , CHU = (CHU & "ba ")
+PCODE:Program:doiso_chu:254                     , Decompiled      , End If
+PCODE:Program:doiso_chu:256                     , Decompiled      , If ((HGDONVI = 4)) Then
+PCODE:Program:doiso_chu:257                     , Decompiled      , CHU = (CHU & "b\u{e8}n ")
+PCODE:Program:doiso_chu:258                     , Decompiled      , End If
+PCODE:Program:doiso_chu:260                     , Decompiled      , If ((HGDONVI = 6)) Then
+PCODE:Program:doiso_chu:261                     , Decompiled      , CHU = (CHU & "s\u{b8}u ")
+PCODE:Program:doiso_chu:262                     , Decompiled      , End If
+PCODE:Program:doiso_chu:264                     , Decompiled      , If ((HGDONVI = 7)) Then
+PCODE:Program:doiso_chu:265                     , Decompiled      , CHU = (CHU & "b\u{c8}y ")
+PCODE:Program:doiso_chu:266                     , Decompiled      , End If
+PCODE:Program:doiso_chu:268                     , Decompiled      , If ((HGDONVI = 8)) Then
+PCODE:Program:doiso_chu:269                     , Decompiled      , CHU = (CHU & "t\u{b8}m ")
+PCODE:Program:doiso_chu:270                     , Decompiled      , End If
+PCODE:Program:doiso_chu:272                     , Decompiled      , If ((HGDONVI = 9)) Then
+PCODE:Program:doiso_chu:273                     , Decompiled      , CHU = (CHU & "ch\u{dd}n ")
+PCODE:Program:doiso_chu:274                     , Decompiled      , End If
+PCODE:Program:doiso_chu:275                     , Decompiled      , Else
+PCODE:Program:doiso_chu:276                     , Decompiled      , CHU = (CHU & TERM(HGDONVI))
+PCODE:Program:doiso_chu:277                     , Decompiled      , End If
+PCODE:Program:doiso_chu:278                     , Decompiled      , End If
+PCODE:Program:doiso_chu:279                     , Decompiled      , CaseEq 5
+PCODE:Program:doiso_chu:280                     , Decompiled      , If ((HGCHUC <> 0)) Then
+PCODE:Program:doiso_chu:281                     , Decompiled      , CHU = (CHU & "l\u{a8}m ")
+PCODE:Program:doiso_chu:282                     , Decompiled      , ElseIf (HGCHUC = 0) Then
+PCODE:Program:doiso_chu:283                     , Decompiled      , CHU = (CHU & "n\u{a8}m ")
+PCODE:Program:doiso_chu:284                     , Decompiled      , End If
+PCODE:Program:doiso_chu:285                     , Decompiled      , End Select
+PCODE:Program:doiso_chu:287                     , Decompiled      , CHU = (CHU & TLOP(i))
+PCODE:Program:doiso_chu:288                     , Decompiled      , End If
+PCODE:Program:doiso_chu:289                     , Decompiled      , i = (i - 1)
+PCODE:Program:doiso_chu:290                     , Decompiled      , Loop
+PCODE:Program:doiso_chu:291                     , Decompiled      , doiso_chu = CHU
+PCODE:Program:doiso_chu:292                     , Decompiled      , End Function
+PCODE:Program:293                               , Decompiled      , comment "------------------------------------"
+PCODE:Program:doisothanhchu_vni:294             , Decompiled      , Function doisothanhchu_vni
+PCODE:Program:doisothanhchu_vni:295             , Declaration     , SOVAO1 As Double
+PCODE:Program:doisothanhchu_vni:296             , Declaration     , SOVAO2 As Double
+PCODE:Program:doisothanhchu_vni:298             , Decompiled      , If (SOVAO >= 1000000000) Then
+PCODE:Program:doisothanhchu_vni:299             , Decompiled      , SOVAO1 = Val(Right(Str(SOVAO), 9))
+PCODE:Program:doisothanhchu_vni:300             , Decompiled      , SOVAO2 = Val(Left(Str(SOVAO), (((len Str(SOVAO)) - 9))))
+PCODE:Program:doisothanhchu_vni:302             , Decompiled      , If (Mid(Right(Str(SOVAO), 9), 4, 1) <> "0") Then
+PCODE:Program:doisothanhchu_vni:303             , Decompiled      , If (((Left(Right(Str(SOVAO), 9), 1) = "0") and (((Mid(Right(Str(SOVAO), 9), 2, 1) = "0") and (Mid(Right(Str(SOVAO), 9), 3, 1) <> "0"))))) Then
+PCODE:Program:doisothanhchu_vni:304             , Decompiled      , doisothanhchu_vni = (((doiso_chu_vni(SOVAO2) & "ty\u{fb} kho\u{e2}ng tra\u{ea}m linh ") & doiso_chu_vni(SOVAO1)) & "\u{f1}o\u{e0}ng")
+PCODE:Program:doisothanhchu_vni:305             , Decompiled      , doisothanhchu_vni = (UCase(Left(doisothanhchu_vni, 1)) & Mid(doisothanhchu_vni, 2))
+PCODE:Program:doisothanhchu_vni:306             , Decompiled      , Else
+PCODE:Program:doisothanhchu_vni:307             , Decompiled      , If (((Left(Right(Str(SOVAO), 9), 1) = "0") and (((Mid(Right(Str(SOVAO), 9), 2, 1) <> "0") and (Mid(Right(Str(SOVAO), 9), 3, 1) <> "0"))))) Then
+PCODE:Program:doisothanhchu_vni:308             , Decompiled      , doisothanhchu_vni = (((doiso_chu_vni(SOVAO2) & "ty\u{fb} kho\u{e2}ng tra\u{ea}m ") & doiso_chu_vni(SOVAO1)) & "\u{f1}o\u{e0}ng")
+PCODE:Program:doisothanhchu_vni:309             , Decompiled      , doisothanhchu_vni = (UCase(Left(doisothanhchu_vni, 1)) & Mid(doisothanhchu_vni, 2))
+PCODE:Program:doisothanhchu_vni:310             , Decompiled      , Else
+PCODE:Program:doisothanhchu_vni:311             , Decompiled      , doisothanhchu_vni = (((doiso_chu_vni(SOVAO2) & "ty\u{fb} ") & doiso_chu_vni(SOVAO1)) & "\u{f1}o\u{e0}ng")
+PCODE:Program:doisothanhchu_vni:312             , Decompiled      , doisothanhchu_vni = (UCase(Left(doisothanhchu_vni, 1)) & Mid(doisothanhchu_vni, 2))
+PCODE:Program:doisothanhchu_vni:313             , Decompiled      , End If
+PCODE:Program:doisothanhchu_vni:314             , Decompiled      , End If
+PCODE:Program:doisothanhchu_vni:315             , Decompiled      , End If
+PCODE:Program:doisothanhchu_vni:316             , Decompiled      , If (Mid(Right(Str(SOVAO), 9), 4, 1) = "0") Then
+PCODE:Program:doisothanhchu_vni:317             , Decompiled      , doisothanhchu_vni = (((doiso_chu_vni(SOVAO2) & "ty\u{fb} ") & doiso_chu(SOVAO1)) & "\u{f1}o\u{e0}ng")
+PCODE:Program:doisothanhchu_vni:318             , Decompiled      , doisothanhchu_vni = (UCase(Left(doisothanhchu_vni, 1)) & Mid(doisothanhchu_vni, 2))
+PCODE:Program:doisothanhchu_vni:319             , Decompiled      , End If
+PCODE:Program:doisothanhchu_vni:320             , Decompiled      , Else
+PCODE:Program:doisothanhchu_vni:321             , Decompiled      , doisothanhchu_vni = (doiso_chu_vni(SOVAO) & "\u{f1}o\u{e0}ng")
+PCODE:Program:doisothanhchu_vni:322             , Decompiled      , doisothanhchu_vni = (UCase(Left(doisothanhchu_vni, 1)) & Mid(doisothanhchu_vni, 2))
+PCODE:Program:doisothanhchu_vni:323             , Decompiled      , End If
+PCODE:Program:doisothanhchu_vni:324             , Decompiled      , End Function
+PCODE:Program:doiso_chu_vni:326                 , Decompiled      , Function doiso_chu_vni
+PCODE:Program:doiso_chu_vni:327                 , Declaration     , SO1 As Double
+PCODE:Program:doiso_chu_vni:328                 , Declaration     , i As Integer
+PCODE:Program:doiso_chu_vni:329                 , Declaration     , CHU As String
+PCODE:Program:doiso_chu_vni:330                 , Declaration     , TERM As String dimensions=[9]
+PCODE:Program:doiso_chu_vni:331                 , Declaration     , LOP As Integer dimensions=[6]
+PCODE:Program:doiso_chu_vni:332                 , Declaration     , TLOP As String dimensions=[5]
+PCODE:Program:doiso_chu_vni:333                 , Decompiled      , TERM(1) = "mo\u{e4}t "
+PCODE:Program:doiso_chu_vni:334                 , Decompiled      , TERM(2) = "hai "
+PCODE:Program:doiso_chu_vni:335                 , Decompiled      , TERM(3) = "ba "
+PCODE:Program:doiso_chu_vni:336                 , Decompiled      , TERM(4) = "bo\u{e1}n "
+PCODE:Program:doiso_chu_vni:337                 , Decompiled      , TERM(5) = "na\u{ea}m "
+PCODE:Program:doiso_chu_vni:338                 , Decompiled      , TERM(6) = "sa\u{f9}u "
+PCODE:Program:doiso_chu_vni:339                 , Decompiled      , TERM(7) = "ba\u{e5}y "
+PCODE:Program:doiso_chu_vni:340                 , Decompiled      , TERM(8) = "ta\u{f9}m "
+PCODE:Program:doiso_chu_vni:341                 , Decompiled      , TERM(9) = "ch\u{ed}n "
+PCODE:Program:doiso_chu_vni:343                 , Decompiled      , TLOP(1) = ""
+PCODE:Program:doiso_chu_vni:344                 , Decompiled      , TLOP(2) = "ngh\u{ec}n "
+PCODE:Program:doiso_chu_vni:345                 , Decompiled      , TLOP(3) = "trie\u{e4}u "
+PCODE:Program:doiso_chu_vni:346                 , Decompiled      , TLOP(4) = "ty\u{fb} "
+PCODE:Program:doiso_chu_vni:347                 , Decompiled      , TLOP(5) = "ngh\u{ec}n "
+PCODE:Program:doiso_chu_vni:349                 , Decompiled      , SO1 = SO
+PCODE:Program:doiso_chu_vni:350                 , Decompiled      , i = 1
+PCODE:Program:doiso_chu_vni:352                 , Decompiled      , Do While (SO1 > 0)
+PCODE:Program:doiso_chu_vni:353                 , Decompiled      , LOP(i) = (SO1 mod 1000)
+PCODE:Program:doiso_chu_vni:354                 , Decompiled      , SO1 = (int (SO1 / 1000))
+PCODE:Program:doiso_chu_vni:355                 , Decompiled      , i = (i + 1)
+PCODE:Program:doiso_chu_vni:356                 , Decompiled      , Loop
+PCODE:Program:doiso_chu_vni:357                 , Decompiled      , i = (i - 1)
+PCODE:Program:doiso_chu_vni:359                 , Decompiled      , CHU = ""
+PCODE:Program:doiso_chu_vni:360                 , Decompiled      , Do While (i > 0)
+PCODE:Program:doiso_chu_vni:361                 , Decompiled      , SO1 = LOP(i)
+PCODE:Program:doiso_chu_vni:362                 , Decompiled      , If (SO1 > 0) Then
+PCODE:Program:doiso_chu_vni:363                 , Decompiled      , HGTRAM = (int (SO1 / 100))
+PCODE:Program:doiso_chu_vni:364                 , Decompiled      , HGCHUC = (int (((SO1 - (HGTRAM * 100))) / 10))
+PCODE:Program:doiso_chu_vni:365                 , Decompiled      , HGDONVI = ((SO1 mod 10))
+PCODE:Program:doiso_chu_vni:367                 , Decompiled      , If (HGTRAM > 0) Then
+PCODE:Program:doiso_chu_vni:368                 , Decompiled      , CHU = ((CHU & TERM(HGTRAM)) & "tra\u{ea}m ")
+PCODE:Program:doiso_chu_vni:369                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:370                 , Decompiled      , If ((((HGTRAM = 0)) and ((CHU <> "")))) Then
+PCODE:Program:doiso_chu_vni:371                 , Decompiled      , CHU = (CHU & "kho\u{e2}ng tra\u{ea}m ")
+PCODE:Program:doiso_chu_vni:372                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:373                 , Decompiled      , Select Case HGCHUC
+PCODE:Program:doiso_chu_vni:374                 , Decompiled      , CaseGt 1
+PCODE:Program:doiso_chu_vni:374                 , Decompiled      , CHU = ((CHU & TERM(HGCHUC)) & "m\u{f6}\u{f4}i ")
+PCODE:Program:doiso_chu_vni:375                 , Decompiled      , CaseEq 1
+PCODE:Program:doiso_chu_vni:375                 , Decompiled      , CHU = (CHU & "m\u{f6}\u{f4}\u{f8}i ")
+PCODE:Program:doiso_chu_vni:376                 , Decompiled      , CaseEq 0
+PCODE:Program:doiso_chu_vni:377                 , Decompiled      , If ((((SO1 > 100)) and ((HGDONVI <> 0)))) Then
+PCODE:Program:doiso_chu_vni:378                 , Decompiled      , CHU = (CHU & "linh ")
+PCODE:Program:doiso_chu_vni:379                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:380                 , Decompiled      , If ((((SO1 < 10)) and ((((HGDONVI <> 0)) and ((CHU <> "")))))) Then
+PCODE:Program:doiso_chu_vni:381                 , Decompiled      , CHU = (CHU & "linh ")
+PCODE:Program:doiso_chu_vni:382                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:384                 , Decompiled      , End Select
+PCODE:Program:doiso_chu_vni:385                 , Decompiled      , Select Case HGDONVI
+PCODE:Program:doiso_chu_vni:386                 , Decompiled      , CaseNe 5
+PCODE:Program:doiso_chu_vni:387                 , Decompiled      , If ((HGDONVI <> 0)) Then
+PCODE:Program:doiso_chu_vni:388                 , Decompiled      , If ((HGCHUC > 1)) Then
+PCODE:Program:doiso_chu_vni:389                 , Decompiled      , If ((HGDONVI = 1)) Then
+PCODE:Program:doiso_chu_vni:390                 , Decompiled      , CHU = (CHU & "mo\u{e1}t ")
+PCODE:Program:doiso_chu_vni:391                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:393                 , Decompiled      , If ((HGDONVI = 2)) Then
+PCODE:Program:doiso_chu_vni:394                 , Decompiled      , CHU = (CHU & "hai ")
+PCODE:Program:doiso_chu_vni:395                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:397                 , Decompiled      , If ((HGDONVI = 3)) Then
+PCODE:Program:doiso_chu_vni:398                 , Decompiled      , CHU = (CHU & "ba ")
+PCODE:Program:doiso_chu_vni:399                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:401                 , Decompiled      , If ((HGDONVI = 4)) Then
+PCODE:Program:doiso_chu_vni:402                 , Decompiled      , CHU = (CHU & "bo\u{e1}n ")
+PCODE:Program:doiso_chu_vni:403                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:405                 , Decompiled      , If ((HGDONVI = 6)) Then
+PCODE:Program:doiso_chu_vni:406                 , Decompiled      , CHU = (CHU & "sa\u{f9}u ")
+PCODE:Program:doiso_chu_vni:407                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:409                 , Decompiled      , If ((HGDONVI = 7)) Then
+PCODE:Program:doiso_chu_vni:410                 , Decompiled      , CHU = (CHU & "ba\u{e5}y ")
+PCODE:Program:doiso_chu_vni:411                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:413                 , Decompiled      , If ((HGDONVI = 8)) Then
+PCODE:Program:doiso_chu_vni:414                 , Decompiled      , CHU = (CHU & "ta\u{f9}m ")
+PCODE:Program:doiso_chu_vni:415                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:417                 , Decompiled      , If ((HGDONVI = 9)) Then
+PCODE:Program:doiso_chu_vni:418                 , Decompiled      , CHU = (CHU & "ch\u{ed}n ")
+PCODE:Program:doiso_chu_vni:419                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:420                 , Decompiled      , Else
+PCODE:Program:doiso_chu_vni:421                 , Decompiled      , CHU = (CHU & TERM(HGDONVI))
+PCODE:Program:doiso_chu_vni:422                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:423                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:424                 , Decompiled      , CaseEq 5
+PCODE:Program:doiso_chu_vni:425                 , Decompiled      , If ((HGCHUC <> 0)) Then
+PCODE:Program:doiso_chu_vni:426                 , Decompiled      , CHU = (CHU & "la\u{ea}m ")
+PCODE:Program:doiso_chu_vni:427                 , Decompiled      , ElseIf (HGCHUC = 0) Then
+PCODE:Program:doiso_chu_vni:428                 , Decompiled      , CHU = (CHU & "na\u{ea}m ")
+PCODE:Program:doiso_chu_vni:429                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:430                 , Decompiled      , End Select
+PCODE:Program:doiso_chu_vni:432                 , Decompiled      , CHU = (CHU & TLOP(i))
+PCODE:Program:doiso_chu_vni:433                 , Decompiled      , End If
+PCODE:Program:doiso_chu_vni:434                 , Decompiled      , i = (i - 1)
+PCODE:Program:doiso_chu_vni:435                 , Decompiled      , Loop
+PCODE:Program:doiso_chu_vni:436                 , Decompiled      , doiso_chu_vni = CHU
+PCODE:Program:doiso_chu_vni:437                 , Decompiled      , End Function
+PCODE:Program:440                               , Decompiled      , comment "------------------------------------------------------------------------------"
+PCODE:Program:Hien_DMTHEP:441                   , Decompiled      , Sub Hien_DMTHEP
+PCODE:Program:Hien_DMTHEP:442                   , Decompiled      , On Error GoTo KetthucSUB
+PCODE:Program:Hien_DMTHEP:443                   , Decompiled      , If (ExecuteExcel4Macro("WINDOWS()") = "") Then
+PCODE:Program:Hien_DMTHEP:444                   , Decompiled      , Exit Sub
+PCODE:Program:Hien_DMTHEP:445                   , Decompiled      , End If
+PCODE:Program:Hien_DMTHEP:446                   , Decompiled      , If (Val(Application.Version) < 8) Then
+PCODE:Program:Hien_DMTHEP:448                   , Decompiled      , On Error GoTo InputErrHandler
+PCODE:Program:Hien_DMTHEP:449                   , Declaration     , lbMenus
+PCODE:Program:Hien_DMTHEP:450                   , Declaration     , i
+PCODE:Program:Hien_DMTHEP:450                   , Declaration     , VLROW
+PCODE:Program:Hien_DMTHEP:450                   , Declaration     , SDONG
+PCODE:Program:Hien_DMTHEP:450                   , Declaration     , SCOT As Integer
+PCODE:Program:Hien_DMTHEP:451                   , Decompiled      , comment "    Dim KCROW, KCROW1 As Double"
+PCODE:Program:Hien_DMTHEP:453                   , Decompiled      , InputErrHandler10:
+PCODE:Program:Hien_DMTHEP:455                   , Decompiled      , ExecuteExcel4Macro(("ECHO(FALSE)"))
+PCODE:Program:Hien_DMTHEP:456                   , Decompiled      , If (ExecuteExcel4Macro("GET.NOTE(\"R1C1\")") = "Du toan") Then
+PCODE:Program:Hien_DMTHEP:458                   , Decompiled      , SCOT = ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:459                   , Decompiled      , If (SCOT = 5) Then
+PCODE:Program:Hien_DMTHEP:460                   , Decompiled      , SDONG = ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:461                   , Decompiled      , comment "    Range(\"E\" & SDONG).Select"
+PCODE:Program:Hien_DMTHEP:462                   , Decompiled      , comment "    KCROW1 = ExecuteExcel4Macro(\"GET.CELL(45)\")"
+PCODE:Program:Hien_DMTHEP:463                   , Decompiled      , comment "    KCROW = 0"
+PCODE:Program:Hien_DMTHEP:464                   , Decompiled      , comment "    For i = 1 To SDONG"
+PCODE:Program:Hien_DMTHEP:465                   , Decompiled      , comment "           Range(\"E\" & i).Select"
+PCODE:Program:Hien_DMTHEP:466                   , Decompiled      , comment "        KCROW = KCROW + ExecuteExcel4Macro(\"GET.CELL(17)\")"
+PCODE:Program:Hien_DMTHEP:467                   , Decompiled      , comment "    Next"
+PCODE:Program:Hien_DMTHEP:469                   , Decompiled      , ActiveSheet.ListBoxes.Add(0, 0, 120, 110).Select
+PCODE:Program:Hien_DMTHEP:470                   , Decompiled      , With Selection
+PCODE:Program:Hien_DMTHEP:471                   , Decompiled      , PrintObject = false
+PCODE:Program:Hien_DMTHEP:472                   , Decompiled      , Display3DShading = true
+PCODE:Program:Hien_DMTHEP:473                   , Decompiled      , End With
+PCODE:Program:Hien_DMTHEP:475                   , Decompiled      , Selection.Name = "List Box"
+PCODE:Program:Hien_DMTHEP:476                   , Decompiled      , Selection.OnAction = "An_DMTHEP"
+PCODE:Program:Hien_DMTHEP:478                   , Decompiled      , If (Val(Application.Version) > 7) Then
+PCODE:Program:Hien_DMTHEP:479                   , Decompiled      , ActiveWindow.ScrollRow = 1
+PCODE:Program:Hien_DMTHEP:480                   , Decompiled      , Range("A1").Select
+PCODE:Program:Hien_DMTHEP:481                   , Decompiled      , Range("A7").Select
+PCODE:Program:Hien_DMTHEP:482                   , Decompiled      , ActiveWindow.FreezePanes = true
+PCODE:Program:Hien_DMTHEP:483                   , Decompiled      , Else
+PCODE:Program:Hien_DMTHEP:484                   , Decompiled      , Range("A1").Select
+PCODE:Program:Hien_DMTHEP:485                   , Decompiled      , Range("A7").Select
+PCODE:Program:Hien_DMTHEP:486                   , Decompiled      , ActiveWindow.FreezePanes = true
+PCODE:Program:Hien_DMTHEP:487                   , Decompiled      , End If
+PCODE:Program:Hien_DMTHEP:489                   , Decompiled      , ExecuteExcel4Macro(("ECHO(FALSE)"))
+PCODE:Program:Hien_DMTHEP:490                   , Decompiled      , ExecuteExcel4Macro(("SELECT(\"RC5\")"))
+PCODE:Program:Hien_DMTHEP:491                   , Decompiled      , lbMenus = ActiveSheet.ListBoxes("list Box")
+PCODE:Program:Hien_DMTHEP:492                   , Decompiled      , lbMenus.RemoveAllItems
+PCODE:Program:Hien_DMTHEP:493                   , Decompiled      , Sheets("Config").Select
+PCODE:Program:Hien_DMTHEP:494                   , Decompiled      , Range("G1").Select
+PCODE:Program:Hien_DMTHEP:495                   , Decompiled      , VLROW = 1
+PCODE:Program:Hien_DMTHEP:496                   , Decompiled      , While (ExecuteExcel4Macro((("GET.FORMULA(\"R" & VLROW) & "C7\")")) <> "")
+PCODE:Program:Hien_DMTHEP:497                   , Decompiled      , lbMenus.AddItem(ExecuteExcel4Macro((("GET.FORMULA(\"R" & VLROW) & "C7\")")))
+PCODE:Program:Hien_DMTHEP:498                   , Decompiled      , VLROW = (VLROW + 1)
+PCODE:Program:Hien_DMTHEP:499                   , Decompiled      , Wend
+PCODE:Program:Hien_DMTHEP:501                   , Decompiled      , Sheets("Du toan").Select
+PCODE:Program:Hien_DMTHEP:502                   , Decompiled      , comment "    KCROW1 = (KCROW - KCROW1)"
+PCODE:Program:Hien_DMTHEP:503                   , Decompiled      , comment "    i = 0"
+PCODE:Program:Hien_DMTHEP:504                   , Decompiled      , comment "    While KCROW1 >= -5"
+PCODE:Program:Hien_DMTHEP:505                   , Decompiled      , comment "        ExecuteExcel4Macro (\"SELECT(\"\"R\" & i & \"C\" & SCOT & \"\"\")\")"
+PCODE:Program:Hien_DMTHEP:506                   , Decompiled      , comment "        KCROW1 = KCROW1 - ExecuteExcel4Macro(\"GET.CELL(17)\")"
+PCODE:Program:Hien_DMTHEP:507                   , Decompiled      , comment "        i = i + 1"
+PCODE:Program:Hien_DMTHEP:508                   , Decompiled      , comment "    Wend"
+PCODE:Program:Hien_DMTHEP:509                   , Decompiled      , comment "        i = i + 1"
+PCODE:Program:Hien_DMTHEP:510                   , Decompiled      , comment "    ActiveWindow.ScrollRow = i"
+PCODE:Program:Hien_DMTHEP:511                   , Decompiled      , Range(("E" & SDONG)).Select
+PCODE:Program:Hien_DMTHEP:512                   , Decompiled      , End If
+PCODE:Program:Hien_DMTHEP:513                   , Decompiled      , Exit Sub
+PCODE:Program:Hien_DMTHEP:514                   , Decompiled      , End If
+PCODE:Program:Hien_DMTHEP:516                   , Decompiled      , Else
+PCODE:Program:Hien_DMTHEP:517                   , Decompiled      , On Error GoTo InputErrHandler10
+PCODE:Program:Hien_DMTHEP:519                   , Decompiled      , ExecuteExcel4Macro(("ECHO(FALSE)"))
+PCODE:Program:Hien_DMTHEP:521                   , Decompiled      , SCOT = ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:522                   , Decompiled      , SDONG = ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:524                   , Decompiled      , ActiveSheet.Shapes("List Box").Select
+PCODE:Program:Hien_DMTHEP:525                   , Decompiled      , Selection.Delete
+PCODE:Program:Hien_DMTHEP:527                   , Decompiled      , ActiveWindow.ScrollRow = 1
+PCODE:Program:Hien_DMTHEP:528                   , Decompiled      , Range("A1").Select
+PCODE:Program:Hien_DMTHEP:529                   , Decompiled      , ActiveWindow.FreezePanes = false
+PCODE:Program:Hien_DMTHEP:531                   , Decompiled      , Range(("E" & SDONG)).Select
+PCODE:Program:Hien_DMTHEP:533                   , Decompiled      , End If
+PCODE:Program:Hien_DMTHEP:534                   , Decompiled      , Exit Sub
+PCODE:Program:Hien_DMTHEP:535                   , Decompiled      , InputErrHandler:
+PCODE:Program:Hien_DMTHEP:536                   , Decompiled      , Selection.Delete
+PCODE:Program:Hien_DMTHEP:537                   , Decompiled      , ActiveSheet.DrawingObjects("List Box").Select
+PCODE:Program:Hien_DMTHEP:538                   , Decompiled      , Selection.Delete
+PCODE:Program:Hien_DMTHEP:539                   , Decompiled      , Range("A7").Select
+PCODE:Program:Hien_DMTHEP:540                   , Decompiled      , ActiveWindow.FreezePanes = false
+PCODE:Program:Hien_DMTHEP:541                   , Decompiled      , Range(("E" & SDONG)).Select
+PCODE:Program:Hien_DMTHEP:542                   , Decompiled      , Exit Sub
+PCODE:Program:Hien_DMTHEP:543                   , Decompiled      , KetthucSUB:
+PCODE:Program:Hien_DMTHEP:544                   , Decompiled      , End Sub
+PCODE:Program:FAn_DMTHEP:546                    , Decompiled      , Function FAn_DMTHEP
+PCODE:Program:FAn_DMTHEP:547                    , Declaration     , THUTUTHEP
+PCODE:Program:FAn_DMTHEP:547                    , Declaration     , SCOT
+PCODE:Program:FAn_DMTHEP:547                    , Declaration     , SDONG As Integer
+PCODE:Program:FAn_DMTHEP:548                    , Declaration     , lbMenus
+PCODE:Program:FAn_DMTHEP:549                    , Decompiled      , SCOT = ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
+PCODE:Program:FAn_DMTHEP:550                    , Decompiled      , SDONG = ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
+PCODE:Program:FAn_DMTHEP:552                    , Decompiled      , lbMenus = ActiveSheet.ListBoxes("list Box")
+PCODE:Program:FAn_DMTHEP:553                    , Decompiled      , THUTUTHEP = lbMenus.Value
+PCODE:Program:FAn_DMTHEP:554                    , Decompiled      , comment "       If THUTUTHEP = 1 Then"
+PCODE:Program:FAn_DMTHEP:555                    , Decompiled      , comment "          If THUTUTHEP = 1 Then"
+PCODE:Program:FAn_DMTHEP:556                    , Decompiled      , comment "          THUTUTHEP = 0"
+PCODE:Program:FAn_DMTHEP:557                    , Decompiled      , comment "          End If"
+PCODE:Program:FAn_DMTHEP:558                    , Decompiled      , comment "    ActiveSheet.DrawingObjects(\"List Box\").Select"
+PCODE:Program:FAn_DMTHEP:559                    , Decompiled      , comment "    Selection.Delete"
+PCODE:Program:FAn_DMTHEP:560                    , Decompiled      , comment "    Range(\"A7\").Select"
+PCODE:Program:FAn_DMTHEP:561                    , Decompiled      , comment "    ActiveWindow.FreezePanes = False"
+PCODE:Program:FAn_DMTHEP:562                    , Decompiled      , comment "       End If"
+PCODE:Program:FAn_DMTHEP:563                    , Decompiled      , ExecuteExcel4Macro(((((("SELECT(\"R" & SDONG) & "C") & SCOT) & "\")")))
+PCODE:Program:FAn_DMTHEP:564                    , Decompiled      , FAn_DMTHEP = THUTUTHEP
+PCODE:Program:FAn_DMTHEP:565                    , Decompiled      , End Function
+PCODE:Program:GioithieuCT:567                   , Decompiled      , Sub GioithieuCT
+PCODE:Program:GioithieuCT:568                   , Decompiled      , Gioithieu.Show
+PCODE:Program:GioithieuCT:569                   , Decompiled      , End Sub
+PCODE:Program:Khoidong:570                      , Decompiled      , Sub Khoidong
+PCODE:Program:Khoidong:571                      , Decompiled      , On Error Resume Next
+PCODE:Program:Khoidong:572                      , Decompiled      , Shell("C:\\DUTOAN97\\gioithieu", 1)
+PCODE:Program:Khoidong:573                      , Decompiled      , End Sub
+PCODE:Program:DTDuthau:576                      , Decompiled      , Sub DTDuthau
+PCODE:Program:DTDuthau:577                      , Decompiled      , On Error GoTo cuoi
+PCODE:Program:DTDuthau:578                      , Declaration     , TenVL As String
+PCODE:Program:DTDuthau:578                      , Declaration     , TenNC As String
+PCODE:Program:DTDuthau:578                      , Declaration     , Tenmay As String
+PCODE:Program:DTDuthau:579                      , Declaration     , d As String
+PCODE:Program:DTDuthau:580                      , Declaration     , i As Long
+PCODE:Program:DTDuthau:580                      , Declaration     , j As Long
+PCODE:Program:DTDuthau:581                      , Decompiled      , TenNC = "Nh\u{a9}n c\u{ab}ng"
+PCODE:Program:DTDuthau:582                      , Decompiled      , Tenmay = "M\u{b8}y thi c\u{ab}ng"
+PCODE:Program:DTDuthau:583                      , Decompiled      , TenVL = "V\u{cb}t li\u{d6}u"
+PCODE:Program:DTDuthau:584                      , Decompiled      , i = 6
+PCODE:Program:DTDuthau:585                      , Decompiled      , j = 6
+PCODE:Program:DTDuthau:586                      , Decompiled      , Sheets("Du toan du thau").Select
+PCODE:Program:DTDuthau:587                      , Decompiled      , Range("A7:AL1000").Select
+PCODE:Program:DTDuthau:588                      , Decompiled      , Selection.Delete(Shift: xlUp)
+PCODE:Program:DTDuthau:589                      , Decompiled      , Range("A7").Select
+PCODE:Program:DTDuthau:590                      , Decompiled      , Do While (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text <> "")
+PCODE:Program:DTDuthau:591                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("B" & Trim(Str(i)))).Text <> "") Then
+PCODE:Program:DTDuthau:592                      , Decompiled      , j = (j + 1)
+PCODE:Program:DTDuthau:593                      , Decompiled      , Worksheets("Du toan du thau").Range(("A" & Trim(Str(j)))) = (j - 6)
+PCODE:Program:DTDuthau:594                      , Decompiled      , Worksheets("Du toan du thau").Range(("D" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!B" & Trim(Str(i)))
+PCODE:Program:DTDuthau:596                      , Decompiled      , Worksheets("Du toan du thau").Range(("E" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!D" & Trim(Str(i)))
+PCODE:Program:DTDuthau:597                      , Decompiled      , comment " Range(\"E\" & Trim(Str(j))).Select"
+PCODE:Program:DTDuthau:598                      , Decompiled      , Range(("E" & Trim(Str(j)))).NumberFormat = "@"
+PCODE:Program:DTDuthau:599                      , Decompiled      , Worksheets("Du toan du thau").Range(("F" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!E" & Trim(Str(i)))
+PCODE:Program:DTDuthau:600                      , Decompiled      , Worksheets("Du toan du thau").Range(("G" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!F" & Trim(Str(i)))
+PCODE:Program:DTDuthau:601                      , Decompiled      , End If
+PCODE:Program:DTDuthau:602                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = TenVL) Then
+PCODE:Program:DTDuthau:603                      , Decompiled      , Worksheets("Du toan du thau").Range(("H" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:604                      , Decompiled      , Worksheets("Du toan du thau").Range(("L" & Trim(Str(j)))).Formula = ((("=G" & Trim(Str(j))) & "*H") & Trim(Str(j)))
+PCODE:Program:DTDuthau:605                      , Decompiled      , End If
+PCODE:Program:DTDuthau:606                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = TenNC) Then
+PCODE:Program:DTDuthau:607                      , Decompiled      , Worksheets("Du toan du thau").Range(("J" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:608                      , Decompiled      , Worksheets("Du toan du thau").Range(("N" & Trim(Str(j)))).Formula = ((("=G" & Trim(Str(j))) & "*J") & Trim(Str(j)))
+PCODE:Program:DTDuthau:609                      , Decompiled      , End If
+PCODE:Program:DTDuthau:610                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = Tenmay) Then
+PCODE:Program:DTDuthau:611                      , Decompiled      , Worksheets("Du toan du thau").Range(("K" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:612                      , Decompiled      , Worksheets("Du toan du thau").Range(("O" & Trim(Str(j)))).Formula = ((("=G" & Trim(Str(j))) & "*K") & Trim(Str(j)))
+PCODE:Program:DTDuthau:613                      , Decompiled      , End If
+PCODE:Program:DTDuthau:615                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = "Tr\u{f9}c ti\u{d5}p ph\u{dd} kh\u{b8}c") Then
+PCODE:Program:DTDuthau:616                      , Decompiled      , Worksheets("Du toan du thau").Range(("AF" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:617                      , Decompiled      , End If
+PCODE:Program:DTDuthau:619                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = "Chi ph\u{dd} chung") Then
+PCODE:Program:DTDuthau:620                      , Decompiled      , Worksheets("Du toan du thau").Range(("AG" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:621                      , Decompiled      , End If
+PCODE:Program:DTDuthau:622                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = "Thu nh\u{cb}p ch\u{de}u thu\u{d5} t\u{dd}nh tr\u{ad}\u{ed}c") Then
+PCODE:Program:DTDuthau:623                      , Decompiled      , Worksheets("Du toan du thau").Range(("AH" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:624                      , Decompiled      , End If
+PCODE:Program:DTDuthau:627                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = "Gi\u{b8} tr\u{de} d\u{f9} to\u{b8}n x\u{a9}y l\u{be}p tr\u{ad}\u{ed}c thu\u{d5}") Then
+PCODE:Program:DTDuthau:628                      , Decompiled      , Worksheets("Du toan du thau").Range(("AI" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:629                      , Decompiled      , End If
+PCODE:Program:DTDuthau:631                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = "Thu\u{d5} gi\u{b8} tr\u{de} gia t\u{a8}ng \u{ae}\u{c7}u ra") Then
+PCODE:Program:DTDuthau:632                      , Decompiled      , Worksheets("Du toan du thau").Range(("AJ" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:633                      , Decompiled      , End If
+PCODE:Program:DTDuthau:635                      , Decompiled      , If (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text = "Gi\u{b8} tr\u{de} d\u{f9} to\u{b8}n x\u{a9}y l\u{be}p sau thu\u{d5}") Then
+PCODE:Program:DTDuthau:636                      , Decompiled      , Worksheets("Du toan du thau").Range(("AK" & Trim(Str(j)))).Formula = ("=\'Don gia chi tiet\'!K" & Trim(Str(i)))
+PCODE:Program:DTDuthau:637                      , Decompiled      , End If
+PCODE:Program:DTDuthau:638                      , Decompiled      , Worksheets("Du toan du thau").Range(("AL" & Trim(Str(j)))).Formula = ((("=AK" & Trim(Str(j))) & "*G") & Trim(Str(j)))
+PCODE:Program:DTDuthau:639                      , Decompiled      , i = (i + 1)
+PCODE:Program:DTDuthau:640                      , Decompiled      , Loop
+PCODE:Program:DTDuthau:641                      , Decompiled      , j = (j + 1)
+PCODE:Program:DTDuthau:642                      , Decompiled      , Range(("E" & Trim(Str(j)))).Select
+PCODE:Program:DTDuthau:644                      , Decompiled      , With Selection.Font
+PCODE:Program:DTDuthau:645                      , Decompiled      , Name = ".VnArialH"
+PCODE:Program:DTDuthau:646                      , Decompiled      , Size = 9
+PCODE:Program:DTDuthau:647                      , Decompiled      , Strikethrough = false
+PCODE:Program:DTDuthau:648                      , Decompiled      , Superscript = false
+PCODE:Program:DTDuthau:649                      , Decompiled      , Subscript = false
+PCODE:Program:DTDuthau:650                      , Decompiled      , OutlineFont = false
+PCODE:Program:DTDuthau:651                      , Decompiled      , Shadow = false
+PCODE:Program:DTDuthau:652                      , Decompiled      , Underline = xlUnderlineStyleNone
+PCODE:Program:DTDuthau:653                      , Decompiled      , ColorIndex = xlAutomatic
+PCODE:Program:DTDuthau:654                      , Decompiled      , End With
+PCODE:Program:DTDuthau:655                      , Decompiled      , With Selection
+PCODE:Program:DTDuthau:656                      , Decompiled      , HorizontalAlignment = xlCenter
+PCODE:Program:DTDuthau:657                      , Decompiled      , VerticalAlignment = xlTop
+PCODE:Program:DTDuthau:658                      , Decompiled      , WrapText = true
+PCODE:Program:DTDuthau:659                      , Decompiled      , Orientation = 0
+PCODE:Program:DTDuthau:660                      , Decompiled      , AddIndent = false
+PCODE:Program:DTDuthau:661                      , Decompiled      , ShrinkToFit = false
+PCODE:Program:DTDuthau:662                      , Decompiled      , MergeCells = false
+PCODE:Program:DTDuthau:663                      , Decompiled      , End With
+PCODE:Program:DTDuthau:664                      , Decompiled      , ActiveCell.FormulaR1C1 = "T\u{e6}ng c\u{e9}ng"
+PCODE:Program:DTDuthau:665                      , Decompiled      , With ActiveCell.Characters(Start: 1, Length: 9).Font
+PCODE:Program:DTDuthau:666                      , Decompiled      , Name = ".VnArialH"
+PCODE:Program:DTDuthau:667                      , Decompiled      , FontStyle = "Regular"
+PCODE:Program:DTDuthau:668                      , Decompiled      , Size = 9
+PCODE:Program:DTDuthau:669                      , Decompiled      , Bold = true
+PCODE:Program:DTDuthau:670                      , Decompiled      , Strikethrough = false
+PCODE:Program:DTDuthau:671                      , Decompiled      , Superscript = false
+PCODE:Program:DTDuthau:672                      , Decompiled      , Subscript = false
+PCODE:Program:DTDuthau:673                      , Decompiled      , OutlineFont = false
+PCODE:Program:DTDuthau:674                      , Decompiled      , Shadow = false
+PCODE:Program:DTDuthau:675                      , Decompiled      , Underline = xlUnderlineStyleSingle
+PCODE:Program:DTDuthau:676                      , Decompiled      , ColorIndex = xlAutomatic
+PCODE:Program:DTDuthau:677                      , Decompiled      , End With
+PCODE:Program:DTDuthau:679                      , Decompiled      , Worksheets("Du toan du thau").Range(("L" & Trim(Str(j)))).Formula = (("=Sum(L7:L" & Trim(Str((j - 1)))) & ")")
+PCODE:Program:DTDuthau:680                      , Decompiled      , Worksheets("Du toan du thau").Range(("N" & Trim(Str(j)))).Formula = (("=Sum(N7:N" & Trim(Str((j - 1)))) & ")")
+PCODE:Program:DTDuthau:681                      , Decompiled      , Worksheets("Du toan du thau").Range(("O" & Trim(Str(j)))).Formula = (("=Sum(O7:O" & Trim(Str((j - 1)))) & ")")
+PCODE:Program:DTDuthau:682                      , Decompiled      , Worksheets("Du toan du thau").Range(("AL" & Trim(Str(j)))).Formula = (("=Sum(AL7:AL" & Trim(Str((j - 1)))) & ")")
+PCODE:Program:DTDuthau:684                      , Decompiled      , Range(((("L" & Trim(Str(j))) & ":AL") & Trim(Str(j)))).Select
+PCODE:Program:DTDuthau:685                      , Decompiled      , With Selection.Font
+PCODE:Program:DTDuthau:686                      , Decompiled      , Name = ".VnArial"
+PCODE:Program:DTDuthau:687                      , Decompiled      , Size = 9
+PCODE:Program:DTDuthau:688                      , Decompiled      , Strikethrough = false
+PCODE:Program:DTDuthau:689                      , Decompiled      , Superscript = false
+PCODE:Program:DTDuthau:690                      , Decompiled      , Subscript = false
+PCODE:Program:DTDuthau:691                      , Decompiled      , OutlineFont = false
+PCODE:Program:DTDuthau:692                      , Decompiled      , Shadow = false
+PCODE:Program:DTDuthau:693                      , Decompiled      , Underline = xlUnderlineStyleSingle
+PCODE:Program:DTDuthau:694                      , Decompiled      , ColorIndex = xlAutomatic
+PCODE:Program:DTDuthau:695                      , Decompiled      , Bold = true
+PCODE:Program:DTDuthau:696                      , Decompiled      , End With
+PCODE:Program:DTDuthau:698                      , Decompiled      , Range(("A7:AL" & Trim(Str(j)))).Select
+PCODE:Program:DTDuthau:699                      , Decompiled      , Selection.Borders(xlDiagonalDown).LineStyle = xlNone
+PCODE:Program:DTDuthau:700                      , Decompiled      , Selection.Borders(xlDiagonalUp).LineStyle = xlNone
+PCODE:Program:DTDuthau:701                      , Decompiled      , With Selection.Borders(xlEdgeLeft)
+PCODE:Program:DTDuthau:702                      , Decompiled      , LineStyle = xlContinuous
+PCODE:Program:DTDuthau:703                      , Decompiled      , Weight = xlHairline
+PCODE:Program:DTDuthau:704                      , Decompiled      , ColorIndex = xlAutomatic
+PCODE:Program:DTDuthau:705                      , Decompiled      , End With
+PCODE:Program:DTDuthau:706                      , Decompiled      , With Selection.Borders(xlEdgeBottom)
+PCODE:Program:DTDuthau:707                      , Decompiled      , LineStyle = xlContinuous
+PCODE:Program:DTDuthau:708                      , Decompiled      , Weight = xlHairline
+PCODE:Program:DTDuthau:709                      , Decompiled      , ColorIndex = xlAutomatic
+PCODE:Program:DTDuthau:710                      , Decompiled      , End With
+PCODE:Program:DTDuthau:711                      , Decompiled      , With Selection.Borders(xlEdgeRight)
+PCODE:Program:DTDuthau:712                      , Decompiled      , LineStyle = xlContinuous
+PCODE:Program:DTDuthau:713                      , Decompiled      , Weight = xlHairline
+PCODE:Program:DTDuthau:714                      , Decompiled      , ColorIndex = xlAutomatic
+PCODE:Program:DTDuthau:715                      , Decompiled      , End With
+PCODE:Program:DTDuthau:716                      , Decompiled      , With Selection.Borders(xlInsideVertical)
+PCODE:Program:DTDuthau:717                      , Decompiled      , LineStyle = xlContinuous
+PCODE:Program:DTDuthau:718                      , Decompiled      , Weight = xlHairline
+PCODE:Program:DTDuthau:719                      , Decompiled      , ColorIndex = xlAutomatic
+PCODE:Program:DTDuthau:720                      , Decompiled      , End With
+PCODE:Program:DTDuthau:721                      , Decompiled      , Selection.Borders(xlInsideHorizontal).LineStyle = xlNone
+PCODE:Program:DTDuthau:722                      , Decompiled      , Range("A7").Select
+PCODE:Program:DTDuthau:723                      , Decompiled      , GoTo cuoi1
+PCODE:Program:DTDuthau:724                      , Decompiled      , cuoi:
+PCODE:Program:DTDuthau:725                      , Decompiled      , MsgBox("C\u{e3} l\u{e7}i")
+PCODE:Program:DTDuthau:726                      , Decompiled      , cuoi1:
+PCODE:Program:DTDuthau:727                      , Decompiled      , End Sub
+PCODE:Program:ANCONGTTP:731                     , Decompiled      , Sub ANCONGTTP
+PCODE:Program:ANCONGTTP:732                     , Decompiled      , comment ""
+PCODE:Program:ANCONGTTP:733                     , Decompiled      , comment " Macro1 Macro"
+PCODE:Program:ANCONGTTP:734                     , Decompiled      , comment " Macro recorded 05/27/2005 by Microsoft Cop."
+PCODE:Program:ANCONGTTP:735                     , Declaration     , i As Integer
+PCODE:Program:ANCONGTTP:735                     , Declaration     , j As Integer
+PCODE:Program:ANCONGTTP:736                     , Decompiled      , i = 6
+PCODE:Program:ANCONGTTP:737                     , Decompiled      , Worksheets("Don gia chi tiet").Select
+PCODE:Program:ANCONGTTP:738                     , Decompiled      , Do While (Worksheets("Don gia chi tiet").Range(("D" & Trim(Str(i)))).Text <> "")
+PCODE:Program:ANCONGTTP:739                     , Decompiled      , If (Range(("B" & Trim(Str(i)))).Text <> "") Then
+PCODE:Program:ANCONGTTP:740                     , Decompiled      , Range(("K" & Trim(Str(i)))).Select
+PCODE:Program:ANCONGTTP:741                     , Decompiled      , With Selection.Font
+PCODE:Program:ANCONGTTP:742                     , Decompiled      , ColorIndex = 0
+PCODE:Program:ANCONGTTP:743                     , Decompiled      , End With
+PCODE:Program:ANCONGTTP:744                     , Decompiled      , End If
+PCODE:Program:ANCONGTTP:748                     , Decompiled      , If (Range(("D" & Trim(Str(i)))).Text = "C\u{e9}ng chi ph? tr\u{f9}c ti?p") Then
+PCODE:Program:ANCONGTTP:749                     , Decompiled      , Rows(((Trim(Str(i)) & ":") & Trim(Str(i)))).Select
+PCODE:Program:ANCONGTTP:750                     , Decompiled      , Selection.EntireRow.Hidden = true
+PCODE:Program:ANCONGTTP:751                     , Decompiled      , End If
+PCODE:Program:ANCONGTTP:753                     , Decompiled      , i = (i + 1)
+PCODE:Program:ANCONGTTP:754                     , Decompiled      , Loop
+PCODE:Program:ANCONGTTP:755                     , Decompiled      , End Sub
+PCODE:Program:THHM:758                          , Decompiled      , Sub THHM
+PCODE:Program:THHM:759                          , Decompiled      , Gop.Show
+PCODE:Program:THHM:760                          , Decompiled      , End Sub
+PCODE:Program:PhantichCM:762                    , Decompiled      , Sub PhantichCM
+PCODE:Program:PhantichCM:763                    , Decompiled      , Application.Run(("DT97.xla!Phantichcamay"))
+PCODE:Program:PhantichCM:764                    , Decompiled      , End Sub
+PCODE:Program:ChenhlechCM:766                   , Decompiled      , Sub ChenhlechCM
+PCODE:Program:ChenhlechCM:767                   , Decompiled      , Application.Run(("DT97.xla!ChenhlechVTCM"))
+PCODE:Program:ChenhlechCM:768                   , Decompiled      , End Sub
+PCODE:Program:ChiettinhCM:770                   , Decompiled      , Sub ChiettinhCM
+PCODE:Program:ChiettinhCM:771                   , Decompiled      , Application.Run(("DT97.xla!ChiettinhDGCM"))
+PCODE:Program:ChiettinhCM:772                   , Decompiled      , End Sub
+PCODE:Program:Dutoanchiettinh:774               , Decompiled      , Sub Dutoanchiettinh
+PCODE:Program:Dutoanchiettinh:775               , Decompiled      , Application.Run(("DT97.xla!DuaDGCTsangbangDutoan"))
+PCODE:Program:Dutoanchiettinh:776               , Decompiled      , End Sub
+PCODE:Program:thongbao:2                         , HostAction        , MsgBox(ltb, loaibt, "Du Toan ACITT")
+PCODE:Program:Tool_Dutoan2000:10                 , HostAction        , Toolbars.Add(Name: "Du Toan 2012")
+PCODE:Program:Tool_Dutoan2000:18                 , HostAction        , Toolbars("Du Toan 2012", Button: 9, Before: 1).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:20                 , HostAction        , Toolbars("Du Toan 2012", Button: 1, Before: 2).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:22                 , HostAction        , Toolbars("Du Toan 2012", Button: 2, Before: 3).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:25                 , HostAction        , Toolbars("Du Toan 2012", Button: 160, Before: 4).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:27                 , HostAction        , Toolbars("Du Toan 2012", Button: 0, Before: 4).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:28                 , HostAction        , Toolbars("Du Toan 2012", Button: 172, Before: 6).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:30                 , HostAction        , Toolbars("Du Toan 2012", Button: 237, Before: 7).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:33                 , HostAction        , Toolbars("Du Toan 2012", Button: 238, Before: 8).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:35                 , HostAction        , Toolbars("Du Toan 2012", Button: 0, Before: 8).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:36                 , HostAction        , Toolbars("Du Toan 2012", Button: 244, Before: 10).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:38                 , HostAction        , Toolbars("Du Toan 2012", Button: 245, Before: 11).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:40                 , HostAction        , Toolbars("Du Toan 2012", Button: 7, Before: 12).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:42                 , HostAction        , Toolbars("Du Toan 2012", Button: 229, Before: 13).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:44                 , HostAction        , Toolbars("Du Toan 2012", Button: 137, Before: 14).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:46                 , HostAction        , Toolbars("Du Toan 2012", Button: 120, Before: 15).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:48                 , HostAction        , Toolbars("Du Toan 2012", Button: 121, Before: 16).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:51                 , HostAction        , Toolbars("Du Toan 2012", Button: 173, Before: 17).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:53                 , HostAction        , Toolbars("Du Toan 2012", Button: 0, Before: 17).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:54                 , HostAction        , Toolbars("Du Toan 2012", Button: 221, Before: 19).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:63                 , HostAction        , Toolbars("Du Toan 2012", Button: 62, Before: 20).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:65                 , HostAction        , Toolbars("Du Toan 2012", Button: 15, Before: 21).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:67                 , HostAction        , Toolbars("Du Toan 2012", Button: 211, Before: 22).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:Tool_Dutoan2000:69                 , HostAction        , Toolbars("Du Toan 2012", Button: 22, Before: 23).ToolbarButtons.Add(<omitted>, <omitted>)
+PCODE:Program:AnOK:101                           , HostAction        , Columns("K:K").Select
+PCODE:Program:MainDutoanOpen082003:110           , HostAction        , MsgBox("Ch\u{b9}y CONTROLPANEL - REGIONAL SETTINGS PROPERTIES\r\u{a7}\u{c6}t l\u{b9}i c\u{b8}c ch\u{d5} \u{ae}\u{e9} :\rREGIONAL SETTINGS - ENGLISH (UNITED STATES)\rNUMBER - DECCIMAL SYMBOL l\u{b5} d\u{ca}u Ph\u{c8}y \", \"\rDIGIT GROUPING SYMBOL l\u{b5} d\u{ca}u Ch\u{ca}m \".\"\rLIST SEPARATOR l\u{b5} d\u{ca}u Ph\u{c8}y \", \"", 16, "Du Toan 2012")
+PCODE:Program:MainDutoanOpen082003:112           , HostAction        , Application.Run(Macro: "dt972000.xla!MainDutoan")
+PCODE:Program:Auto_Close:117                     , HostAction        , Toolbars("Du Toan 2012").Delete
+PCODE:Program:Auto_Close:118                     , HostAction        , Application.Run(Macro: "dt972000.xla!ExitDutoan")
+PCODE:Program:ViewStatusBar:135                  , FullEvaluation    , counter -> 1
+PCODE:Program:doisothanhchu:154                  , PartialEvaluation , Val(Right(Str(SOVAO), 9))
+PCODE:Program:doisothanhchu:154                  , PartialEvaluation , Right(Str(SOVAO), 9)
+PCODE:Program:doisothanhchu:154                  , PartialEvaluation , Str(SOVAO)
+PCODE:Program:doisothanhchu:155                  , PartialEvaluation , Val(Left(Str(SOVAO), (((len Str(SOVAO)) - 9))))
+PCODE:Program:doisothanhchu:155                  , PartialEvaluation , Left(Str(SOVAO), (((len Str(SOVAO)) - 9)))
+PCODE:Program:doisothanhchu:155                  , PartialEvaluation , Str(SOVAO)
+PCODE:Program:doisothanhchu:155                  , PartialEvaluation , Str(SOVAO)
+PCODE:Program:doisothanhchu:159                  , CallEvaluation    , doiso_chu(SOVAO2)
+PCODE:Program:doisothanhchu:159                  , CallEvaluation    , doiso_chu(SOVAO1)
+PCODE:Program:doisothanhchu:160                  , PartialEvaluation , UCase(Left(doisothanhchu, 1))
+PCODE:Program:doisothanhchu:160                  , PartialEvaluation , Left(doisothanhchu, 1)
+PCODE:Program:doisothanhchu:160                  , PartialEvaluation , Mid(doisothanhchu, 2)
+PCODE:Program:doisothanhchu:163                  , CallEvaluation    , doiso_chu(SOVAO2)
+PCODE:Program:doisothanhchu:163                  , CallEvaluation    , doiso_chu(SOVAO1)
+PCODE:Program:doisothanhchu:164                  , PartialEvaluation , UCase(Left(doisothanhchu, 1))
+PCODE:Program:doisothanhchu:164                  , PartialEvaluation , Left(doisothanhchu, 1)
+PCODE:Program:doisothanhchu:164                  , PartialEvaluation , Mid(doisothanhchu, 2)
+PCODE:Program:doisothanhchu:166                  , CallEvaluation    , doiso_chu(SOVAO2)
+PCODE:Program:doisothanhchu:166                  , CallEvaluation    , doiso_chu(SOVAO1)
+PCODE:Program:doisothanhchu:167                  , PartialEvaluation , UCase(Left(doisothanhchu, 1))
+PCODE:Program:doisothanhchu:167                  , PartialEvaluation , Left(doisothanhchu, 1)
+PCODE:Program:doisothanhchu:167                  , PartialEvaluation , Mid(doisothanhchu, 2)
+PCODE:Program:doisothanhchu:172                  , CallEvaluation    , doiso_chu(SOVAO2)
+PCODE:Program:doisothanhchu:172                  , CallEvaluation    , doiso_chu(SOVAO1)
+PCODE:Program:doisothanhchu:173                  , PartialEvaluation , UCase(Left(doisothanhchu, 1))
+PCODE:Program:doisothanhchu:173                  , PartialEvaluation , Left(doisothanhchu, 1)
+PCODE:Program:doisothanhchu:173                  , PartialEvaluation , Mid(doisothanhchu, 2)
+PCODE:Program:doisothanhchu:176                  , CallEvaluation    , doiso_chu(SOVAO)
+PCODE:Program:doisothanhchu:177                  , PartialEvaluation , UCase(Left(doisothanhchu, 1))
+PCODE:Program:doisothanhchu:177                  , PartialEvaluation , Left(doisothanhchu, 1)
+PCODE:Program:doisothanhchu:177                  , PartialEvaluation , Mid(doisothanhchu, 2)
+PCODE:Program:doiso_chu:216                      , FullEvaluation    , i -> 1
+PCODE:Program:doiso_chu:216                      , PartialEvaluation , LOP(1)
+PCODE:Program:doiso_chu:223                      , PartialEvaluation , TERM(HGTRAM)
+PCODE:Program:doiso_chu:229                      , PartialEvaluation , TERM(HGCHUC)
+PCODE:Program:doiso_chu:276                      , PartialEvaluation , TERM(HGDONVI)
+PCODE:Program:doisothanhchu_vni:299              , PartialEvaluation , Val(Right(Str(SOVAO), 9))
+PCODE:Program:doisothanhchu_vni:299              , PartialEvaluation , Right(Str(SOVAO), 9)
+PCODE:Program:doisothanhchu_vni:299              , PartialEvaluation , Str(SOVAO)
+PCODE:Program:doisothanhchu_vni:300              , PartialEvaluation , Val(Left(Str(SOVAO), (((len Str(SOVAO)) - 9))))
+PCODE:Program:doisothanhchu_vni:300              , PartialEvaluation , Left(Str(SOVAO), (((len Str(SOVAO)) - 9)))
+PCODE:Program:doisothanhchu_vni:300              , PartialEvaluation , Str(SOVAO)
+PCODE:Program:doisothanhchu_vni:300              , PartialEvaluation , Str(SOVAO)
+PCODE:Program:doisothanhchu_vni:304              , CallEvaluation    , doiso_chu_vni(SOVAO2)
+PCODE:Program:doisothanhchu_vni:304              , CallEvaluation    , doiso_chu_vni(SOVAO1)
+PCODE:Program:doisothanhchu_vni:305              , PartialEvaluation , UCase(Left(doisothanhchu_vni, 1))
+PCODE:Program:doisothanhchu_vni:305              , PartialEvaluation , Left(doisothanhchu_vni, 1)
+PCODE:Program:doisothanhchu_vni:305              , PartialEvaluation , Mid(doisothanhchu_vni, 2)
+PCODE:Program:doisothanhchu_vni:308              , CallEvaluation    , doiso_chu_vni(SOVAO2)
+PCODE:Program:doisothanhchu_vni:308              , CallEvaluation    , doiso_chu_vni(SOVAO1)
+PCODE:Program:doisothanhchu_vni:309              , PartialEvaluation , UCase(Left(doisothanhchu_vni, 1))
+PCODE:Program:doisothanhchu_vni:309              , PartialEvaluation , Left(doisothanhchu_vni, 1)
+PCODE:Program:doisothanhchu_vni:309              , PartialEvaluation , Mid(doisothanhchu_vni, 2)
+PCODE:Program:doisothanhchu_vni:311              , CallEvaluation    , doiso_chu_vni(SOVAO2)
+PCODE:Program:doisothanhchu_vni:311              , CallEvaluation    , doiso_chu_vni(SOVAO1)
+PCODE:Program:doisothanhchu_vni:312              , PartialEvaluation , UCase(Left(doisothanhchu_vni, 1))
+PCODE:Program:doisothanhchu_vni:312              , PartialEvaluation , Left(doisothanhchu_vni, 1)
+PCODE:Program:doisothanhchu_vni:312              , PartialEvaluation , Mid(doisothanhchu_vni, 2)
+PCODE:Program:doisothanhchu_vni:317              , CallEvaluation    , doiso_chu_vni(SOVAO2)
+PCODE:Program:doisothanhchu_vni:317              , CallEvaluation    , doiso_chu(SOVAO1)
+PCODE:Program:doisothanhchu_vni:318              , PartialEvaluation , UCase(Left(doisothanhchu_vni, 1))
+PCODE:Program:doisothanhchu_vni:318              , PartialEvaluation , Left(doisothanhchu_vni, 1)
+PCODE:Program:doisothanhchu_vni:318              , PartialEvaluation , Mid(doisothanhchu_vni, 2)
+PCODE:Program:doisothanhchu_vni:321              , CallEvaluation    , doiso_chu_vni(SOVAO)
+PCODE:Program:doisothanhchu_vni:322              , PartialEvaluation , UCase(Left(doisothanhchu_vni, 1))
+PCODE:Program:doisothanhchu_vni:322              , PartialEvaluation , Left(doisothanhchu_vni, 1)
+PCODE:Program:doisothanhchu_vni:322              , PartialEvaluation , Mid(doisothanhchu_vni, 2)
+PCODE:Program:doiso_chu_vni:361                  , FullEvaluation    , i -> 1
+PCODE:Program:doiso_chu_vni:361                  , PartialEvaluation , LOP(1)
+PCODE:Program:doiso_chu_vni:368                  , PartialEvaluation , TERM(HGTRAM)
+PCODE:Program:doiso_chu_vni:374                  , PartialEvaluation , TERM(HGCHUC)
+PCODE:Program:doiso_chu_vni:421                  , PartialEvaluation , TERM(HGDONVI)
+PCODE:Program:Hien_DMTHEP:455                    , HostAction        , ExecuteExcel4Macro("ECHO(FALSE)")
+PCODE:Program:Hien_DMTHEP:458                    , HostAction        , ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:460                    , HostAction        , ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:469                    , HostAction        , ActiveSheet.ListBoxes.Add(0, 0, 120, 110).Select
+PCODE:Program:Hien_DMTHEP:480                    , PartialEvaluation , "5".Select
+PCODE:Program:Hien_DMTHEP:481                    , HostAction        , Range("A7").Select
+PCODE:Program:Hien_DMTHEP:484                    , PartialEvaluation , "5".Select
+PCODE:Program:Hien_DMTHEP:485                    , HostAction        , Range("A7").Select
+PCODE:Program:Hien_DMTHEP:489                    , HostAction        , ExecuteExcel4Macro("ECHO(FALSE)")
+PCODE:Program:Hien_DMTHEP:490                    , HostAction        , ExecuteExcel4Macro("SELECT(\"\"RC5\"\")")
+PCODE:Program:Hien_DMTHEP:491                    , PartialEvaluation , ActiveSheet.ListBoxes("list Box")
+PCODE:Program:Hien_DMTHEP:492                    , PartialEvaluation , lbMenus.RemoveAllItems
+PCODE:Program:Hien_DMTHEP:493                    , HostAction        , Sheets("Config").Select
+PCODE:Program:Hien_DMTHEP:494                    , HostAction        , Range("G1").Select
+PCODE:Program:Hien_DMTHEP:497                    , FullEvaluation    , VLROW -> 1
+PCODE:Program:Hien_DMTHEP:497                    , PartialEvaluation , lbMenus.AddItem(ExecuteExcel4Macro((("GET.FORMULA(\"R" & 1) & "C7\")")))
+PCODE:Program:Hien_DMTHEP:501                    , HostAction        , Sheets("Du toan").Select
+PCODE:Program:Hien_DMTHEP:511                    , UnresolvedValue   , SDONG <- ExecuteExcel4Macro("ROW(ACTIVE.CELL())"); using symbolic name
+PCODE:Program:Hien_DMTHEP:511                    , HostAction        , Range(("E" & SDONG)).Select
+PCODE:Program:Hien_DMTHEP:519                    , HostAction        , ExecuteExcel4Macro("ECHO(FALSE)")
+PCODE:Program:Hien_DMTHEP:521                    , HostAction        , ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:522                    , HostAction        , ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
+PCODE:Program:Hien_DMTHEP:524                    , HostAction        , ActiveSheet.Shapes("List Box").Select
+PCODE:Program:Hien_DMTHEP:525                    , HostAction        , Selection.Delete
+PCODE:Program:Hien_DMTHEP:528                    , PartialEvaluation , "5".Select
+PCODE:Program:Hien_DMTHEP:531                    , UnresolvedValue   , SDONG <- ExecuteExcel4Macro("ROW(ACTIVE.CELL())"); using symbolic name
+PCODE:Program:Hien_DMTHEP:531                    , HostAction        , Range(("E" & SDONG)).Select
+PCODE:Program:Hien_DMTHEP:536                    , HostAction        , Selection.Delete
+PCODE:Program:Hien_DMTHEP:537                    , HostAction        , ActiveSheet.DrawingObjects("List Box").Select
+PCODE:Program:Hien_DMTHEP:538                    , HostAction        , Selection.Delete
+PCODE:Program:Hien_DMTHEP:539                    , HostAction        , Range("A7").Select
+PCODE:Program:Hien_DMTHEP:541                    , HostAction        , Range(("E" & SDONG)).Select
+PCODE:Program:FAn_DMTHEP:549                     , HostAction        , ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
+PCODE:Program:FAn_DMTHEP:550                     , HostAction        , ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
+PCODE:Program:FAn_DMTHEP:552                     , PartialEvaluation , ActiveSheet.ListBoxes("list Box")
+PCODE:Program:FAn_DMTHEP:563                     , UnresolvedValue   , SDONG <- ExecuteExcel4Macro("ROW(ACTIVE.CELL())"); using symbolic name
+PCODE:Program:FAn_DMTHEP:563                     , UnresolvedValue   , SCOT <- ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())"); using symbolic name
+PCODE:Program:FAn_DMTHEP:563                     , HostAction        , ExecuteExcel4Macro(((((("SELECT(\"R" & SDONG) & "C") & SCOT) & "\")")))
+PCODE:Program:GioithieuCT:568                    , PartialEvaluation , Gioithieu.Show
+PCODE:Program:Khoidong:572                       , HostAction        , Shell("C:\\DUTOAN97\\gioithieu", 1)
+PCODE:Program:DTDuthau:586                       , HostAction        , Sheets("Du toan du thau").Select
+PCODE:Program:DTDuthau:587                       , HostAction        , Range("A7:AL1000").Select
+PCODE:Program:DTDuthau:588                       , HostAction        , Selection.Delete(Shift: xlUp)
+PCODE:Program:DTDuthau:589                       , HostAction        , Range("A7").Select
+PCODE:Program:DTDuthau:642                       , FullEvaluation    , j -> 8
+PCODE:Program:DTDuthau:642                       , HostAction        , Range(("E" & Trim(Str(j)))).Select
+PCODE:Program:DTDuthau:684                       , HostAction        , Range(((("L" & Trim(Str(j))) & ":AL") & Trim(Str(j)))).Select
+PCODE:Program:DTDuthau:698                       , HostAction        , Range(("A7:AL" & Trim(Str(j)))).Select
+PCODE:Program:DTDuthau:722                       , HostAction        , Range("A7").Select
+PCODE:Program:DTDuthau:725                       , HostAction        , MsgBox("C\u{e3} l\u{e7}i")
+PCODE:Program:ANCONGTTP:737                      , HostAction        , Worksheets("Don gia chi tiet").Select
+PCODE:Program:ANCONGTTP:740                      , FullEvaluation    , i -> 6
+PCODE:Program:ANCONGTTP:740                      , PartialEvaluation , "true".Select
+PCODE:Program:THHM:759                           , PartialEvaluation , Gop.Show
+PCODE:Program:PhantichCM:763                     , HostAction        , Application.Run("DT97.xla!Phantichcamay")
+PCODE:Program:ChenhlechCM:767                    , HostAction        , Application.Run("DT97.xla!ChenhlechVTCM")
+PCODE:Program:ChiettinhCM:771                    , HostAction        , Application.Run("DT97.xla!ChiettinhDGCM")
+PCODE:Program:Dutoanchiettinh:775                , HostAction        , Application.Run("DT97.xla!DuaDGCTsangbangDutoan")
+PCODE:Module1                                   , Decode          , compiled_size=11305, body_size=3750, lines=186, instructions=787
+PCODE:Module1:4                                 , Declaration     , Serial As String
+PCODE:Module1:5                                 , Declaration     , ret As Integer
+PCODE:Module1:6                                 , Decompiled      , Serial = Space(256)
+PCODE:Module1:7                                 , Decompiled      , ret = GetMeID(Serial)
+PCODE:Module1:8                                 , Decompiled      , If (SOHDDSR = 13971) Then
+PCODE:Module1:9                                 , Decompiled      , ThongtinKTXD = Serial
+PCODE:Module1:10                                , Decompiled      , ThongtinKTXD = Trim(ThongtinKTXD)
+PCODE:Module1:11                                , Decompiled      , Else
+PCODE:Module1:12                                , Decompiled      , ThongtinKTXD = ""
+PCODE:Module1:13                                , Decompiled      , End If
+PCODE:Module1:17                                , Declaration     , NumberWND As Long
+PCODE:Module1:18                                , Decompiled      , NumberWindow = GetActiveWindow()
+PCODE:Module1:22                                , Decompiled      , Application.Help("C:\\DUTOAN97\\DT2001.HLP")
+PCODE:Module1:27                                , Decompiled      , If (Val(Application.Version) > 7) Then
+PCODE:Module1:28                                , Decompiled      , OPENDIALOG = Application.GetOpenFilename("Du lieu DBF (*.dbf),*.dbf,All Files (*.*),*.*", 1, "Open DBF", "Open")
+PCODE:Module1:29                                , Decompiled      , Else
+PCODE:Module1:30                                , Decompiled      , OPENDIALOG = ExecuteExcel4Macro("OPEN.DIALOG(\"Du lieu DBF,*.dbf,All Files,*.*\",\"Open\",\"Open DBF\",1)")
+PCODE:Module1:31                                , Decompiled      , End If
+PCODE:Module1:35                                , Decompiled      , If (Val(Application.Version) > 7) Then
+PCODE:Module1:36                                , Decompiled      , OPENDIALOGDUTOAN = Application.GetOpenFilename("Du toan 97 - Phien ban 2012 (*.xls),*.xls,Du toan 97 - VKT (*.vkt),*.vkt,All Files (*.*),*.*", 1, "Open Du toan 2012", "Open")
+PCODE:Module1:37                                , Decompiled      , Else
+PCODE:Module1:38                                , Decompiled      , OPENDIALOGDUTOAN = ExecuteExcel4Macro("OPEN.DIALOG(\"Du toan 97 - Phien ban 2012,*.xls,Du toan 97 - VKT,*.vkt,All Files,*.*\",\"Open\",\"Open Du toan 2012\",1)")
+PCODE:Module1:39                                , Decompiled      , End If
+PCODE:Module1:44                                , Decompiled      , On Error Resume Next
+PCODE:Module1:45                                , Decompiled      , Shell("C:\\DUTOAN97\\Progress", 1)
+PCODE:Module1:49                                , Decompiled      , comment "--------------------------------"
+PCODE:Module1:52                                , Decompiled      , Decrypt_dutoan = StrDecode(s, key, salt)
+PCODE:Module1:58                                , Decompiled      , Encrypt_dutoan = StrEncode(s, key, salt)
+PCODE:Module1:65                                , Declaration     , n As Long
+PCODE:Module1:65                                , Declaration     , i As Long
+PCODE:Module1:65                                , Declaration     , ss As String
+PCODE:Module1:66                                , Declaration     , k1 As Long
+PCODE:Module1:66                                , Declaration     , k2 As Long
+PCODE:Module1:66                                , Declaration     , k3 As Long
+PCODE:Module1:66                                , Declaration     , k4 As Long
+PCODE:Module1:66                                , Declaration     , t As Long
+PCODE:Module1:67                                , Declaration     , saltvalue dimensions=[4]
+PCODE:Module1:69                                , Decompiled      , If salt Then
+PCODE:Module1:70                                , Decompiled      , For i = 1 To 4
+PCODE:Module1:71                                , Decompiled      , t = (((100 * ((1 + Asc(Mid(saltvalue, i, 1))))) * Rnd()) * ((Timer + 1)))
+PCODE:Module1:72                                , Decompiled      , Mid Chr((t mod 256)), saltvalue, i, 1
+PCODE:Module1:73                                , Decompiled      , Next
+PCODE:Module1:74                                , Decompiled      , s = ((Mid(saltvalue, 1, 2) & s) & Mid(saltvalue, 3, 2))
+PCODE:Module1:75                                , Decompiled      , End If
+PCODE:Module1:77                                , Decompiled      , n = (len s)
+PCODE:Module1:78                                , Decompiled      , ss = Space(n)
+PCODE:Module1:79                                , Decompiled      , ReDim sn(n) As Single
+PCODE:Module1:81                                , Decompiled      , k1 = (11 + ((key mod 233)))
+PCODE:Module1:81                                , Decompiled      , k2 = (7 + ((key mod 239)))
+PCODE:Module1:82                                , Decompiled      , k3 = (5 + ((key mod 241)))
+PCODE:Module1:82                                , Decompiled      , k4 = (3 + ((key mod 251)))
+PCODE:Module1:84                                , Decompiled      , For i = 1 To n
+PCODE:Module1:84                                , Decompiled      , sn(i) = Asc(Mid(s, i, 1))
+PCODE:Module1:84                                , Decompiled      , Next
+PCODE:Module1:86                                , Decompiled      , For i = 2 To n
+PCODE:Module1:86                                , Decompiled      , sn(i) = ((sn(i) xor sn((i - 1))) xor ((((k1 * sn((i - 1)))) mod 256)))
+PCODE:Module1:86                                , Decompiled      , Next
+PCODE:Module1:87                                , Decompiled      , For i = (n - 1) To 1 Step (-1)
+PCODE:Module1:87                                , Decompiled      , sn(i) = ((sn(i) xor sn((i + 1))) xor (((k2 * sn((i + 1)))) mod 256))
+PCODE:Module1:87                                , Decompiled      , Next
+PCODE:Module1:88                                , Decompiled      , For i = 3 To n
+PCODE:Module1:88                                , Decompiled      , sn(i) = ((sn(i) xor sn((i - 2))) xor (((k3 * sn((i - 1)))) mod 256))
+PCODE:Module1:88                                , Decompiled      , Next
+PCODE:Module1:89                                , Decompiled      , For i = (n - 2) To 1 Step (-1)
+PCODE:Module1:89                                , Decompiled      , sn(i) = ((sn(i) xor sn((i + 2))) xor (((k4 * sn((i + 1)))) mod 256))
+PCODE:Module1:89                                , Decompiled      , Next
+PCODE:Module1:91                                , Decompiled      , For i = 1 To n
+PCODE:Module1:91                                , Decompiled      , Mid Chr(sn(i)), ss, i, 1
+PCODE:Module1:91                                , Decompiled      , Next
+PCODE:Module1:93                                , Decompiled      , StrEncode = ss
+PCODE:Module1:94                                , Decompiled      , saltvalue = Mid(ss, ((len ss) / 2), 4)
+PCODE:Module1:102                               , Declaration     , n As Long
+PCODE:Module1:102                               , Declaration     , i As Long
+PCODE:Module1:102                               , Declaration     , ss As String
+PCODE:Module1:103                               , Declaration     , k1 As Long
+PCODE:Module1:103                               , Declaration     , k2 As Long
+PCODE:Module1:103                               , Declaration     , k3 As Long
+PCODE:Module1:103                               , Declaration     , k4 As Long
+PCODE:Module1:105                               , Decompiled      , n = (len s)
+PCODE:Module1:106                               , Decompiled      , ss = Space(n)
+PCODE:Module1:107                               , Decompiled      , ReDim sn(n) As Single
+PCODE:Module1:109                               , Decompiled      , k1 = (11 + ((key mod 233)))
+PCODE:Module1:109                               , Decompiled      , k2 = (7 + ((key mod 239)))
+PCODE:Module1:110                               , Decompiled      , k3 = (5 + ((key mod 241)))
+PCODE:Module1:110                               , Decompiled      , k4 = (3 + ((key mod 251)))
+PCODE:Module1:112                               , Decompiled      , For i = 1 To n
+PCODE:Module1:112                               , Decompiled      , sn(i) = Asc(Mid(s, i, 1))
+PCODE:Module1:112                               , Decompiled      , Next
+PCODE:Module1:114                               , Decompiled      , For i = 1 To (n - 2)
+PCODE:Module1:114                               , Decompiled      , sn(i) = ((sn(i) xor sn((i + 2))) xor (((k4 * sn((i + 1)))) mod 256))
+PCODE:Module1:114                               , Decompiled      , Next
+PCODE:Module1:115                               , Decompiled      , For i = n To 3 Step (-1)
+PCODE:Module1:115                               , Decompiled      , sn(i) = ((sn(i) xor sn((i - 2))) xor (((k3 * sn((i - 1)))) mod 256))
+PCODE:Module1:115                               , Decompiled      , Next
+PCODE:Module1:116                               , Decompiled      , For i = 1 To (n - 1)
+PCODE:Module1:116                               , Decompiled      , sn(i) = ((sn(i) xor sn((i + 1))) xor (((k2 * sn((i + 1)))) mod 256))
+PCODE:Module1:116                               , Decompiled      , Next
+PCODE:Module1:117                               , Decompiled      , For i = n To 2 Step (-1)
+PCODE:Module1:117                               , Decompiled      , sn(i) = ((sn(i) xor sn((i - 1))) xor (((k1 * sn((i - 1)))) mod 256))
+PCODE:Module1:117                               , Decompiled      , Next
+PCODE:Module1:119                               , Decompiled      , For i = 1 To n
+PCODE:Module1:119                               , Decompiled      , Mid Chr(sn(i)), ss, i, 1
+PCODE:Module1:119                               , Decompiled      , Next
+PCODE:Module1:121                               , Decompiled      , If salt Then
+PCODE:Module1:121                               , Decompiled      , StrDecode = Mid(ss, 3, ((len ss) - 4))
+PCODE:Module1:121                               , Decompiled      , Else
+PCODE:Module1:121                               , Decompiled      , StrDecode = ss
+PCODE:Module1:121                               , Decompiled      , End If
+PCODE:Module1:127                               , Decompiled      , TTfrm.Show
+PCODE:Module1:130                               , Declaration     , dc
+PCODE:Module1:131                               , Declaration     , i As Integer
+PCODE:Module1:132                               , Declaration     , j As Integer
+PCODE:Module1:133                               , Declaration     , s1 = "ABCDEFGHIJKLMNOPQRSTUVXYZW"
+PCODE:Module1:134                               , Declaration     , dau As String
+PCODE:Module1:135                               , Declaration     , st As String
+PCODE:Module1:136                               , Declaration     , st2 As String
+PCODE:Module1:137                               , Declaration     , st3 As String
+PCODE:Module1:138                               , Declaration     , giatrio As Double
+PCODE:Module1:139                               , Declaration     , sheethh As String
+PCODE:Module1:140                               , Declaration     , kq As String
+PCODE:Module1:141                               , Decompiled      , st = ce.Formula
+PCODE:Module1:143                               , Decompiled      , kq = ""
+PCODE:Module1:144                               , Decompiled      , If (Left(st, 1) = "=") Then
+PCODE:Module1:145                               , Decompiled      , st = Right(st, ((len st) - 1))
+PCODE:Module1:146                               , Decompiled      , End If
+PCODE:Module1:148                               , Decompiled      , sheethh = ThisWorkbook.Sheets.Application.ActiveSheet.Name
+PCODE:Module1:151                               , Decompiled      , If ((len st) >= 1) Then
+PCODE:Module1:152                               , Decompiled      , i = 1
+PCODE:Module1:154                               , Decompiled      , Do
+PCODE:Module1:155                               , Decompiled      , j = i
+PCODE:Module1:156                               , Decompiled      , st2 = Mid(st, i, 1)
+PCODE:Module1:156                               , Decompiled      , comment "Kiem tra xem co chu cai khong"
+PCODE:Module1:158                               , Decompiled      , If (InStr(1, s1, st2) <> 0) Then
+PCODE:Module1:160                               , Decompiled      , Do
+PCODE:Module1:161                               , Decompiled      , j = (j + 1)
+PCODE:Module1:162                               , Decompiled      , dau = Mid(st, j, 1)
+PCODE:Module1:163                               , Decompiled      , Loop Until (((((((((j > (len st))) or ((dau = "+"))) or ((dau = "-"))) or ((dau = "*"))) or ((dau = "/"))) or ((dau = "("))) or ((dau = ")"))) or ((dau = "^")))
+PCODE:Module1:164                               , Decompiled      , st3 = Mid(st, i, (j - i))
+PCODE:Module1:165                               , Decompiled      , If (dau = "(") Then
+PCODE:Module1:166                               , Decompiled      , kq = (kq & st3)
+PCODE:Module1:167                               , Decompiled      , Else
+PCODE:Module1:168                               , Decompiled      , giatrio = Worksheets(sheethh).Range(st3).Text
+PCODE:Module1:169                               , Decompiled      , kq = (kq & giatrio)
+PCODE:Module1:170                               , Decompiled      , End If
+PCODE:Module1:171                               , Decompiled      , comment " MsgBox giatrio"
+PCODE:Module1:172                               , Decompiled      , i = j
+PCODE:Module1:173                               , Decompiled      , Else
+PCODE:Module1:175                               , Decompiled      , kq = (kq & Mid(st, i, 1))
+PCODE:Module1:176                               , Decompiled      , i = (i + 1)
+PCODE:Module1:177                               , Decompiled      , End If
+PCODE:Module1:179                               , Decompiled      , Loop Until (i > (len st))
+PCODE:Module1:180                               , Decompiled      , DOICT = (kq & "=")
+PCODE:Module1:181                               , Decompiled      , Else
+PCODE:Module1:183                               , Decompiled      , DOICT = ""
+PCODE:Module1:184                               , Decompiled      , End If
+PCODE:Module1:7                                  , StringValue       , Serial -> "                                                                                                                                                                                                                                                                "
+PCODE:Module1:7                                  , PartialEvaluation , GetMeID("                                                                                                                                                                                                                                                                ")
+PCODE:Module1:18                                 , PartialEvaluation , GetActiveWindow()
+PCODE:Module1:22                                 , PartialEvaluation , Application.Help("C:\\DUTOAN97\\DT2001.HLP")
+PCODE:Module1:28                                 , HostAction        , Application.GetOpenFilename("Du lieu DBF (*.dbf),*.dbf,All Files (*.*),*.*", 1, "Open DBF", "Open")
+PCODE:Module1:30                                 , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du lieu DBF, *.dbf, All Files, *.*\",\"Open\",\"Open DBF\",1)")
+PCODE:Module1:36                                 , HostAction        , Application.GetOpenFilename("Du toan 97 - Phien ban 2012 (*.xls),*.xls,Du toan 97 - VKT (*.vkt),*.vkt,All Files (*.*),*.*", 1, "Open Du toan 2012", "Open")
+PCODE:Module1:38                                 , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du toan 97 - Phien ban 2012, *.xls, Du toan 97 - VKT, *.vkt, All Files, *.*\",\"Open\",\"Open Du toan 2012\",1)")
+PCODE:Module1:45                                 , HostAction        , Shell("C:\\DUTOAN97\\Progress", 1)
+PCODE:Module1:52                                 , CallEvaluation    , StrDecode(s, key, salt)
+PCODE:Module1:58                                 , CallEvaluation    , StrEncode(s, key, salt)
+PCODE:Module1:70                                 , FullEvaluation    , i -> 1
+PCODE:Module1:71                                 , PartialEvaluation , Asc(Mid(saltvalue, 1, 1))
+PCODE:Module1:71                                 , PartialEvaluation , Mid(saltvalue, 1, 1)
+PCODE:Module1:71                                 , PartialEvaluation , Rnd()
+PCODE:Module1:74                                 , PartialEvaluation , Mid(saltvalue, 1, 2)
+PCODE:Module1:74                                 , PartialEvaluation , Mid(saltvalue, 3, 2)
+PCODE:Module1:78                                 , PartialEvaluation , Space(n)
+PCODE:Module1:86                                 , FullEvaluation    , i -> 2
+PCODE:Module1:88                                 , FullEvaluation    , i -> 3
+PCODE:Module1:91                                 , FullEvaluation    , i -> 1
+PCODE:Module1:94                                 , PartialEvaluation , Mid(ss, ((len ss) / 2), 4)
+PCODE:Module1:106                                , PartialEvaluation , Space(n)
+PCODE:Module1:112                                , FullEvaluation    , i -> 1
+PCODE:Module1:121                                , PartialEvaluation , Mid(ss, 3, ((len ss) - 4))
+PCODE:Module1:127                                , PartialEvaluation , TTfrm.Show
+PCODE:Module1:145                                , PartialEvaluation , Right(st, ((len st) - 1))
+PCODE:Module1:156                                , FullEvaluation    , i -> 1
+PCODE:Module1:156                                , PartialEvaluation , Mid(st, 1, 1)
+PCODE:Module1:162                                , FullEvaluation    , j -> 2
+PCODE:Module1:162                                , PartialEvaluation , Mid(st, 2, 1)
+PCODE:Module1:164                                , PartialEvaluation , Mid(st, 1, 1)
+PCODE:Module1:168                                , PartialEvaluation , Worksheets(sheethh).Range(st3)
+PCODE:Module1:168                                , PartialEvaluation , Worksheets(sheethh)
+PCODE:Module1:175                                , FullEvaluation    , i -> 2
+PCODE:Module1:175                                , PartialEvaluation , Mid(st, 2, 1)
+PCODE:ThisWorkbook                              , Decode          , compiled_size=941, body_size=14, lines=1, instructions=1
+PCODE:Sheet1                                    , Decode          , compiled_size=973, body_size=22, lines=2, instructions=1
+PCODE:Gioithieu                                 , Decode          , compiled_size=2642, body_size=182, lines=32, instructions=18
+PCODE:Gioithieu:CommandButton1_Click:1          , Decompiled      , Sub CommandButton1_Click
+PCODE:Gioithieu:CommandButton1_Click:2          , Decompiled      , Unload(Gioithieu)
+PCODE:Gioithieu:CommandButton1_Click:3          , Decompiled      , End Sub
+PCODE:Gioithieu:Label12_Click:5                 , Decompiled      , Sub Label12_Click
+PCODE:Gioithieu:Label12_Click:7                 , Decompiled      , End Sub
+PCODE:Gioithieu:Label14_Click:9                 , Decompiled      , Sub Label14_Click
+PCODE:Gioithieu:Label14_Click:11                , Decompiled      , End Sub
+PCODE:Gioithieu:Label15_Click:13                , Decompiled      , Sub Label15_Click
+PCODE:Gioithieu:Label15_Click:15                , Decompiled      , End Sub
+PCODE:Gioithieu:Label16_Click:17                , Decompiled      , Sub Label16_Click
+PCODE:Gioithieu:Label16_Click:19                , Decompiled      , End Sub
+PCODE:Gioithieu:Label18_Click:21                , Decompiled      , Sub Label18_Click
+PCODE:Gioithieu:Label18_Click:23                , Decompiled      , End Sub
+PCODE:Gioithieu:Label19_Click:25                , Decompiled      , Sub Label19_Click
+PCODE:Gioithieu:Label19_Click:27                , Decompiled      , End Sub
+PCODE:Gioithieu:TextBox2_Change:29              , Decompiled      , Sub TextBox2_Change
+PCODE:Gioithieu:TextBox2_Change:31              , Decompiled      , End Sub
+PCODE:Gioithieu:CommandButton1_Click:2           , HostAction        , Unload(Gioithieu)
+PCODE:TTfrm                                     , Decode          , compiled_size=2102, body_size=350, lines=28, instructions=63
+PCODE:TTfrm:CommandButton1_Click:4              , Decompiled      , Sub CommandButton1_Click
+PCODE:TTfrm:CommandButton1_Click:6              , Declaration     , Text As String
+PCODE:TTfrm:CommandButton1_Click:6              , Declaration     , t1 As String
+PCODE:TTfrm:CommandButton1_Click:6              , Declaration     , t2 As String
+PCODE:TTfrm:CommandButton1_Click:7              , Declaration     , c
+PCODE:TTfrm:CommandButton1_Click:8              , Decompiled      , Text = Text1.Text
+PCODE:TTfrm:CommandButton1_Click:10             , Decompiled      , For Each c In Selection.Cells
+PCODE:TTfrm:CommandButton1_Click:11             , Decompiled      , comment "  MsgBox c.Formula"
+PCODE:TTfrm:CommandButton1_Click:12             , Decompiled      , t1 = c.Formula
+PCODE:TTfrm:CommandButton1_Click:13             , Decompiled      , If (Left(t1, 1) = "=") Then
+PCODE:TTfrm:CommandButton1_Click:14             , Decompiled      , t1 = Right(t1, ((len t1) - 1))
+PCODE:TTfrm:CommandButton1_Click:15             , Decompiled      , t1 = (("(" & t1) & ")")
+PCODE:TTfrm:CommandButton1_Click:16             , Decompiled      , End If
+PCODE:TTfrm:CommandButton1_Click:17             , Decompiled      , t2 = Text
+PCODE:TTfrm:CommandButton1_Click:18             , Decompiled      , t2 = Replace(Text, "zz", t1, 1, <omitted>, vbDatabaseCompare)
+PCODE:TTfrm:CommandButton1_Click:19             , Decompiled      , c.Formula = ("=" & t2)
+PCODE:TTfrm:CommandButton1_Click:20             , Decompiled      , Next
+PCODE:TTfrm:CommandButton1_Click:21             , Decompiled      , End
+PCODE:TTfrm:CommandButton1_Click:22             , Decompiled      , End Sub
+PCODE:TTfrm:CommandButton2_Click:24             , Decompiled      , Sub CommandButton2_Click
+PCODE:TTfrm:CommandButton2_Click:25             , Decompiled      , End
+PCODE:TTfrm:CommandButton2_Click:26             , Decompiled      , End Sub
+PCODE:TTfrm:CommandButton1_Click:14              , PartialEvaluation , Right(t1, ((len t1) - 1))
+PCODE:TTfrm:CommandButton1_Click:18              , PartialEvaluation , Replace(Text, "zz", t1, 1, <omitted>, vbDatabaseCompare)
+PCODE:Gop                                       , Decode          , compiled_size=4528, body_size=1470, lines=75, instructions=221
+PCODE:Gop:0                                     , Declaration     , s As String dimensions=[255]
+PCODE:Gop:1                                     , Declaration     , j As Byte
+PCODE:Gop:CmdAdd_Click:2                        , Decompiled      , Sub CmdAdd_Click
+PCODE:Gop:CmdAdd_Click:3                        , Decompiled      , On Error GoTo cuoi
+PCODE:Gop:CmdAdd_Click:4                        , Declaration     , i As Byte
+PCODE:Gop:CmdAdd_Click:4                        , Declaration     , i1 As Byte
+PCODE:Gop:CmdAdd_Click:5                        , Decompiled      , i = 0
+PCODE:Gop:CmdAdd_Click:6                        , Decompiled      , With CmDialog1
+PCODE:Gop:CmdAdd_Click:7                        , Decompiled      , CancelError = true
+PCODE:Gop:CmdAdd_Click:8                        , Decompiled      , DialogTitle = "Th\u{aa}m File"
+PCODE:Gop:CmdAdd_Click:9                        , Decompiled      , Filter = "Excell (*.xls)|*.xls"
+PCODE:Gop:CmdAdd_Click:10                       , Decompiled      , FilterIndex = 1
+PCODE:Gop:CmdAdd_Click:11                       , Decompiled      , ShowOpen
+PCODE:Gop:CmdAdd_Click:12                       , Decompiled      , ListBox1.AddItem((Filename))
+PCODE:Gop:CmdAdd_Click:13                       , Decompiled      , j = (j + 1)
+PCODE:Gop:CmdAdd_Click:14                       , Decompiled      , s(j) = Filename
+PCODE:Gop:CmdAdd_Click:15                       , Decompiled      , s(j) = (s(j) & "]")
+PCODE:Gop:CmdAdd_Click:16                       , Decompiled      , Do
+PCODE:Gop:CmdAdd_Click:17                       , Decompiled      , i1 = i
+PCODE:Gop:CmdAdd_Click:18                       , Decompiled      , i = InStr((i + 1), s(j), "\\")
+PCODE:Gop:CmdAdd_Click:19                       , Decompiled      , Loop Until (i = 0)
+PCODE:Gop:CmdAdd_Click:20                       , Decompiled      , s(j) = ((Left(s(j), i1) & "[") & Right(s(j), ((len s(j)) - i1)))
+PCODE:Gop:CmdAdd_Click:21                       , Decompiled      , comment "  MsgBox s(1)"
+PCODE:Gop:CmdAdd_Click:22                       , Decompiled      , End With
+PCODE:Gop:CmdAdd_Click:23                       , Decompiled      , cuoi:
+PCODE:Gop:CmdAdd_Click:24                       , Decompiled      , End Sub
+PCODE:Gop:CMDCanCel_Click:26                    , Decompiled      , Sub CMDCanCel_Click
+PCODE:Gop:CMDCanCel_Click:27                    , Decompiled      , Unload(Gop)
+PCODE:Gop:CMDCanCel_Click:28                    , Decompiled      , End Sub
+PCODE:Gop:CMDOK_Click:32                        , Decompiled      , Sub CMDOK_Click
+PCODE:Gop:CMDOK_Click:33                        , Decompiled      , On Error GoTo cuoi
+PCODE:Gop:CMDOK_Click:34                        , Declaration     , i As Byte
+PCODE:Gop:CMDOK_Click:35                        , Declaration     , s1 As String
+PCODE:Gop:CMDOK_Click:36                        , Declaration     , s2 As String
+PCODE:Gop:CMDOK_Click:37                        , Declaration     , s3 As String
+PCODE:Gop:CMDOK_Click:38                        , Declaration     , s4 As String
+PCODE:Gop:CMDOK_Click:39                        , Decompiled      , Gop.Hide
+PCODE:Gop:CMDOK_Click:40                        , Decompiled      , Workbooks.Add(Template: "C:\\Dutoan97\\Tonghop.xlt")
+PCODE:Gop:CMDOK_Click:42                        , Decompiled      , s1 = (("=\'" & s(1)) & "Tong hop kinh phi\'!D7")
+PCODE:Gop:CMDOK_Click:43                        , Decompiled      , s2 = (("=\'" & s(1)) & "Tong hop kinh phi\'!D8")
+PCODE:Gop:CMDOK_Click:44                        , Decompiled      , s3 = (("=\'" & s(1)) & "Tong hop kinh phi\'!D9")
+PCODE:Gop:CMDOK_Click:45                        , Decompiled      , s4 = (("=\'" & s(1)) & "Tong hop kinh phi\'!D10")
+PCODE:Gop:CMDOK_Click:46                        , Decompiled      , s5 = (("=\'" & s(1)) & "Tong hop kinh phi\'!A2")
+PCODE:Gop:CMDOK_Click:47                        , Decompiled      , For i = 2 To j
+PCODE:Gop:CMDOK_Click:49                        , Decompiled      , s1 = (((s1 & "+\'") & s(i)) & "Tong hop kinh phi\'!D7")
+PCODE:Gop:CMDOK_Click:50                        , Decompiled      , s2 = (((s2 & "+\'") & s(i)) & "Tong hop kinh phi\'!D8")
+PCODE:Gop:CMDOK_Click:51                        , Decompiled      , s3 = (((s3 & "+\'") & s(i)) & "Tong hop kinh phi\'!D9")
+PCODE:Gop:CMDOK_Click:52                        , Decompiled      , s4 = (((s4 & "+\'") & s(i)) & "Tong hop kinh phi\'!D10")
+PCODE:Gop:CMDOK_Click:54                        , Decompiled      , Next
+PCODE:Gop:CMDOK_Click:56                        , Decompiled      , Worksheets("Tong hop kinh phi").Range("D7").Formula = s1
+PCODE:Gop:CMDOK_Click:57                        , Decompiled      , Worksheets("Tong hop kinh phi").Range("D8").Formula = s2
+PCODE:Gop:CMDOK_Click:58                        , Decompiled      , Worksheets("Tong hop kinh phi").Range("D9").Formula = s3
+PCODE:Gop:CMDOK_Click:59                        , Decompiled      , Worksheets("Tong hop kinh phi").Range("D10").Formula = s4
+PCODE:Gop:CMDOK_Click:60                        , Decompiled      , Worksheets("Tong hop kinh phi").Range("A2").Formula = s5
+PCODE:Gop:CMDOK_Click:61                        , Decompiled      , Unload(Gop)
+PCODE:Gop:CMDOK_Click:62                        , Decompiled      , GoTo cuoi1
+PCODE:Gop:CMDOK_Click:63                        , Decompiled      , cuoi:
+PCODE:Gop:CMDOK_Click:64                        , Decompiled      , MsgBox("C\u{e3} l\u{e7}i")
+PCODE:Gop:CMDOK_Click:65                        , Decompiled      , cuoi1:
+PCODE:Gop:CMDOK_Click:66                        , Decompiled      , End Sub
+PCODE:Gop:UserForm_Click:68                     , Decompiled      , Sub UserForm_Click
+PCODE:Gop:UserForm_Click:70                     , Decompiled      , End Sub
+PCODE:Gop:UserForm_Error:72                     , Decompiled      , Sub UserForm_Error
+PCODE:Gop:UserForm_Error:74                     , Decompiled      , End Sub
+PCODE:Gop:CmdAdd_Click:11                        , PartialEvaluation , CmDialog1.ShowOpen()
+PCODE:Gop:CmdAdd_Click:12                        , PartialEvaluation , ListBox1.AddItem((Filename))
+PCODE:Gop:CmdAdd_Click:18                        , PartialEvaluation , s(j)
+PCODE:Gop:CMDCanCel_Click:27                     , HostAction        , Unload(Gop)
+PCODE:Gop:CMDOK_Click:39                         , PartialEvaluation , Gop.Hide
+PCODE:Gop:CMDOK_Click:40                         , HostAction        , Workbooks.Add(Template: "C:\\Dutoan97\\Tonghop.xlt")
+PCODE:Gop:CMDOK_Click:42                         , PartialEvaluation , s(1)
+PCODE:Gop:CMDOK_Click:43                         , PartialEvaluation , s(1)
+PCODE:Gop:CMDOK_Click:44                         , PartialEvaluation , s(1)
+PCODE:Gop:CMDOK_Click:45                         , PartialEvaluation , s(1)
+PCODE:Gop:CMDOK_Click:46                         , PartialEvaluation , s(1)
+PCODE:Gop:CMDOK_Click:47                         , FullEvaluation    , i -> 2
+PCODE:Gop:CMDOK_Click:49                         , PartialEvaluation , s(2)
+PCODE:Gop:CMDOK_Click:50                         , PartialEvaluation , s(2)
+PCODE:Gop:CMDOK_Click:51                         , PartialEvaluation , s(2)
+PCODE:Gop:CMDOK_Click:52                         , PartialEvaluation , s(2)
+PCODE:Gop:CMDOK_Click:61                         , HostAction        , Unload(Gop)
+PCODE:Gop:CMDOK_Click:64                         , HostAction        , MsgBox("C\u{e3} l\u{e7}i")

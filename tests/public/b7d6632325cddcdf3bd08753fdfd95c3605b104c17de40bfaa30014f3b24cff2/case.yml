@@ -1,0 +1,5 @@
+sha256: "b7d6632325cddcdf3bd08753fdfd95c3605b104c17de40bfaa30014f3b24cff2"
+format: "xls"
+environment:
+  get_workspace.1: "Microsoft Excel for Windows (32-bit)"
+description: "XLM shellcode loader that decodes Base64 chunks through CryptStringToBinaryA before starting a thread."

@@ -1,0 +1,475 @@
+file:
+  name: b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce
+  sha256: b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce
+  size: 1801728
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 65001
+    author: Pham Quoc Toan - Phi Manh Hoan
+    last_saved_by: Dự toán XLS
+    company: Pham Quoc Toan - Phi Manh Hoan
+    application: Microsoft Excel
+    created: 02.05.2000 12:01:22 UTC
+    modified: 25.08.2012 01:55:58 UTC
+  features:
+    vba_project: true
+    xlm_macros: true
+    embedded_objects: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 28
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 37
+    storage_count: 7
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 109
+      sha256: e05f930d6e198610c6c4705b6bed602c8b42a98887337e0a469573bff9252c2f
+    - path: /Workbook
+      type: stream
+      size: 1609753
+      sha256: 5acdfa8a2dcecc0d5fdd908d8cff2970a6149c9ee2200cf9e830e047f1a2815b
+    - path: /MBD00040EED
+      type: storage
+    - path: "/MBD00040EED/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/MBD00040EED/\x01CompObj"
+      type: stream
+      size: 77
+      sha256: 62148dec069e963bcac0fef49ac324c86caafb20f0c6cfe4fc5e2f21812070f7
+    - path: "/MBD00040EED/\x01Ole10Native"
+      type: stream
+      size: 69572
+      sha256: 0823dada47768c3bc5e0170015ff256fae5adae80944ef398aea0e657b483a68
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Gop
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Gop/f
+      type: stream
+      size: 311
+      sha256: 93185ffe903eb145c3a76b95e1f719514a8ea39c68d3312fa64c6a3d560510d6
+    - path: /_VBA_PROJECT_CUR/Gop/o
+      type: stream
+      size: 292
+      sha256: 675b9f9d4d31973b75dbf9b49a52157d8262feb5b70a10271b72ca8f9b4b0e25
+    - path: "/_VBA_PROJECT_CUR/Gop/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/Gop/\x03VBFrame"
+      type: stream
+      size: 307
+      sha256: e07f5cf514adc3ff49e7ac42e252ac0101b919df4200225972a4855e1431153c
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 852
+      sha256: 0755737dc0dc5ef844e946ad9f2678aa399e40aa37ee7a28de3b4aced3804d08
+    - path: /_VBA_PROJECT_CUR/VBA/Gop
+      type: stream
+      size: 5694
+      sha256: 58d590f739c959737ee41aa72fbbb29ea007f9871e22bde2602a2c77c4863961
+    - path: /_VBA_PROJECT_CUR/VBA/TTfrm
+      type: stream
+      size: 2672
+      sha256: c366c4749c741420d603094793d5820eef43a345ce043b79c09382bc5830a0c1
+    - path: /_VBA_PROJECT_CUR/VBA/Sheet1
+      type: stream
+      size: 1165
+      sha256: ac4e2f805fd25c9bf011328a1abe202b8328ae3a88e1aa59e45575475a473102
+    - path: /_VBA_PROJECT_CUR/VBA/Module1
+      type: stream
+      size: 13834
+      sha256: d94573e5ce699c25a747ea2c7a4ad82da34e609502de5db2b41fbf4a3f021d1a
+    - path: /_VBA_PROJECT_CUR/VBA/Program
+      type: stream
+      size: 44302
+      sha256: a5157f2cae69517984b565c50d885450c98ff870f4485719bfb6cc4ccfd40c41
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 4239
+      sha256: 067f813134183ea480f60048a05a3c42420f517cf48110d5ce3e56c4db2dde72
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 462
+      sha256: 1e76ab3c2676cdc61fe79ed22626f99d788487aa8a0300d9579679d1a71cf447
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 2034
+      sha256: 910b7c8e86436a90c42061b2c09de5a2d7788e59d3cded3a40cf2681cf6001a2
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 780
+      sha256: fbe06e9cd8d38e3adfa31b76c3f5d1d08ae3dc5fb96f5997acb871cebc6fd713
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_4
+      type: stream
+      size: 1438
+      sha256: bcb5b9dbfe8c26392900e67480e6510417d77918af080cbe2b26026d84f49e32
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_5
+      type: stream
+      size: 1022
+      sha256: 69c625ad86a830c030f1ffed98151599ab621131e6169abe514b217c09d0a5e7
+    - path: /_VBA_PROJECT_CUR/VBA/Gioithieu
+      type: stream
+      size: 2987
+      sha256: f4b82a24d4c70aa35b3ec0d94249756f733eddf4d596dca90b6a81de34080885
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 1121
+      sha256: f5d5afbbcee8d850fdbc3cc51e5be886fc401e2c06b5c5eb3414881945fbe1a1
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 7707
+      sha256: b46e22088c677d4740e8c61f78a841d529c99e682947d0f3b2401fe454aca38b
+    - path: /_VBA_PROJECT_CUR/TTfrm
+      type: storage
+    - path: /_VBA_PROJECT_CUR/TTfrm/f
+      type: stream
+      size: 287
+      sha256: 4239e07890dbfbc6a3bbe1ca3a9c3eb36c47a8faf123638e9dbdcedda3d84e11
+    - path: /_VBA_PROJECT_CUR/TTfrm/o
+      type: stream
+      size: 224
+      sha256: 569418c33aea3147f1d101ec5dfbaad586f34c9d0a0e161d2bc8d13c87ccd76a
+    - path: "/_VBA_PROJECT_CUR/TTfrm/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/TTfrm/\x03VBFrame"
+      type: stream
+      size: 287
+      sha256: 55852cde6bd8cf127b9c22e651b6c3aaa634466b5db0ea9948e08cac57448821
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 812
+      sha256: b32c7f7ba0e5d797398e53e6db856ea21a3c7ca1b70f936e27ca2db65676e7d2
+    - path: /_VBA_PROJECT_CUR/Gioithieu
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Gioithieu/f
+      type: stream
+      size: 594
+      sha256: e935ae7476e0c305e6064c52ff4eacdef999c0e4882adb4a90e3bcf2999b1ed7
+    - path: /_VBA_PROJECT_CUR/Gioithieu/o
+      type: stream
+      size: 1456
+      sha256: d86b48cc3e546b572dadeb8bfa98bc7069cf5aca6a13a9916c6d19a35e8488e4
+    - path: "/_VBA_PROJECT_CUR/Gioithieu/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/Gioithieu/\x03VBFrame"
+      type: stream
+      size: 306
+      sha256: baedceea6f47af49f5f7c0066e2aab3748c0b26a3b1ac02715cbc6d92936e1a0
+    - path: /_VBA_PROJECT_CUR/PROJECTlk
+      type: stream
+      size: 102
+      sha256: f38df8b8407506dc0892183fb794f3a5cb4f011edd7bed99ccacc35407435752
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 170
+      sha256: 9893749291916d1fe61c79d8933dd8f860143704759207f3087c071a7b99e5c9
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 260
+      sha256: abfaf55a82b07eb1d5cdd19efac40c0a115755cbdb78ace5687deb7254c3a3f9
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 428
+      sha256: fc8e6a88ecef55be74d5ea265d99783b56b41d2ce0336787641391ad3bfc88a7
+    ole_objects:
+    - storage: /MBD00040EED
+      clsid: 0003000A-0000-0000-C000-000000000046
+      native_streams:
+      - stream: "/MBD00040EED/\x01Ole10Native"
+        size: 69572
+        sha256: 0823dada47768c3bc5e0170015ff256fae5adae80944ef398aea0e657b483a68
+  vba_projects:
+  - source: b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce
+    source_sha256: b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce
+    codepage: 1252
+    name: DT972000.xla
+    id: '{00000000-0000-0000-0000-000000000000}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 72
+      gc_len: 22
+    entries:
+    - kind: module
+      name: Program
+      raw_value: Program
+    - kind: module
+      name: Module1
+      raw_value: Module1
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    - kind: package
+      name: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+      raw_value: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+    - kind: base_class
+      name: Gioithieu
+      raw_value: Gioithieu
+    - kind: base_class
+      name: TTfrm
+      raw_value: TTfrm
+    - kind: base_class
+      name: Gop
+      raw_value: Gop
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\WINDOWS\System32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\WINDOWS\System32\stdole2.tlb
+      description: OLE Automation
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\WINDOWS\System32\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\WINDOWS\System32\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: Program
+      kind: procedural
+      stream: Program
+      sha256: f2ea2240b316f62b74e1fa41371660709f765a64309dd0ff226adbe35d93c52d
+      stream_size: 44302
+      stream_sha256: a5157f2cae69517984b565c50d885450c98ff870f4485719bfb6cc4ccfd40c41
+      source_offset: 34597
+      pcode:
+        compiled_sha256: 1c099c5798144c228ced7b3d6a9297f55f1b81127e5f353bba96aeed3d1e08f7
+        version: 121
+        vba_version: 6
+        line_count: 778
+        line_table_offset: 6255
+        pcode_start: 15607
+    - name: Module1
+      kind: procedural
+      stream: Module1
+      sha256: 3bc301272854ba8fe25406a3c7b43786471583ed36d001a28bdd22671614fb5a
+      stream_size: 13834
+      stream_sha256: d94573e5ce699c25a747ea2c7a4ad82da34e609502de5db2b41fbf4a3f021d1a
+      source_offset: 11305
+      pcode:
+        compiled_sha256: c1312ee2088fa79713f50f2c4fdac094704827599cf5325d65a9594fca603a7c
+        version: 121
+        vba_version: 6
+        line_count: 186
+        line_table_offset: 5307
+        pcode_start: 7555
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 14de0425a62586687c3d59b7d3d7dc60268f989ab7e07a61403525064d98502a
+      stream_size: 1121
+      stream_sha256: f5d5afbbcee8d850fdbc3cc51e5be886fc401e2c06b5c5eb3414881945fbe1a1
+      source_offset: 941
+      pcode:
+        compiled_sha256: d9ce0ff4971c1ac42cebfcded9fc1b1e0b97a972253b1238c5b65454ff5d72dc
+        version: 121
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 911
+        pcode_start: 927
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: e9dc339c3ad931b2b0ab29bbc9bbf2c62a72c263b354982910f8d9631c14aa1b
+      stream_size: 1165
+      stream_sha256: ac4e2f805fd25c9bf011328a1abe202b8328ae3a88e1aa59e45575475a473102
+      source_offset: 973
+      pcode:
+        compiled_sha256: 3fc41196846da3417c147c6c8d4e93bae482c5af56881ce69a57b5bebcf2bf7b
+        version: 121
+        vba_version: 6
+        line_count: 2
+        line_table_offset: 911
+        pcode_start: 951
+    - name: Gioithieu
+      kind: document_or_class
+      stream: Gioithieu
+      sha256: 98dc729227421e9dce6fc8a76a5270712d657f26ae894b769b7a46cf459d9c43
+      stream_size: 2987
+      stream_sha256: f4b82a24d4c70aa35b3ec0d94249756f733eddf4d596dca90b6a81de34080885
+      source_offset: 2642
+      pcode:
+        compiled_sha256: 95469a342052c4071c85a12becc707c4d1654f488aaaf86c17465e89d46ead39
+        version: 121
+        vba_version: 6
+        line_count: 32
+        line_table_offset: 2060
+        pcode_start: 2460
+    - name: TTfrm
+      kind: document_or_class
+      stream: TTfrm
+      sha256: 99745eac19f34c89ec87e2b8483b53b6254cd9f7653a499496b8ea3097054962
+      stream_size: 2672
+      stream_sha256: c366c4749c741420d603094793d5820eef43a345ce043b79c09382bc5830a0c1
+      source_offset: 2102
+      pcode:
+        compiled_sha256: e72144f2c6900e946293c5bb16d547e645ba4a19c493f6b076666e107d077b6f
+        version: 121
+        vba_version: 6
+        line_count: 28
+        line_table_offset: 1400
+        pcode_start: 1752
+    - name: Gop
+      kind: document_or_class
+      stream: Gop
+      sha256: e157f65891e5376d01e1f2ee16ee910b73c0ba5d70d1ad00776a2dd72aa06079
+      stream_size: 5694
+      stream_sha256: 58d590f739c959737ee41aa72fbbb29ea007f9871e22bde2602a2c77c4863961
+      source_offset: 4528
+      pcode:
+        compiled_sha256: e1d47aa86e66f948f5637034126fb9f6a6198c530ccba8ef829f3c361b5b6c95
+        version: 121
+        vba_version: 6
+        line_count: 75
+        line_table_offset: 2142
+        pcode_start: 3058
+    form_properties:
+    - form: Gop
+      property: Caption
+      value: Tæng hîp kinh phÝ c¸c h¹ng môc
+    - form: TTfrm
+      property: Caption
+      value: TÝnh to¸n
+    - form: Gioithieu
+      property: Caption
+      value: Gioi thieu chuong trinh
+    form_strings:
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 0
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 1
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 2
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 3
+      value: '    + Ph'
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 4
+      value: n t
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 5
+      value: ch nhi
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 6
+      value: n li
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 7
+      value: u, nh
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 8
+      value: n c
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 9
+      value: ng ca m
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 10
+      value: y...
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 11
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 12
+      value: OKnT
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 13
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 14
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 15
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 16
+      value: Du toan ACITT-2013
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 17
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gioithieu
+      index: 18
+      value: .VnTime
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 0
+      value: m h
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 1
+      value: ng m
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 2
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 3
+      value: 'ng '
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 4
+      value: 03D
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 5
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 6
+      value: 03q
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 7
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 8
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/Gop
+      index: 9
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/TTfrm
+      index: 0
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/TTfrm
+      index: 1
+      value: OKho
+    - form: _VBA_PROJECT_CUR/TTfrm
+      index: 2
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/TTfrm
+      index: 3
+      value: Cancel03
+    - form: _VBA_PROJECT_CUR/TTfrm
+      index: 4
+      value: Tahoma03
+    - form: _VBA_PROJECT_CUR/TTfrm
+      index: 5
+      value: ':  3*zz+5*zz-16'

@@ -1,0 +1,8 @@
+sha256: "0ce94b23e5b18fb2363393d70e7d20192e5fd3ded6523354b0997edddc330fd6"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/issues/662"
+  - "https://github.com/decalage2/oletools/files/6009671/malware-sample.zip"
+passwords:
+  0ce94b23e5b18fb2363393d70e7d20192e5fd3ded6523354b0997edddc330fd6: "VelvetSweatshop"
+description: "BIFF5 XLS using legacy four-byte XOR FilePass and pre-BIFF8 XLM downloader formulas."

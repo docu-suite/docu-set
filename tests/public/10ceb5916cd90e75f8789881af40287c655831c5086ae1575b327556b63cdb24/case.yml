@@ -1,0 +1,5 @@
+sha256: "10ceb5916cd90e75f8789881af40287c655831c5086ae1575b327556b63cdb24"
+format: "rtf"
+references:
+  - "https://securelist.com/root-cause-analysis-of-cve-2018-8174/85486/"
+description: "RTF delivery document from the CVE-2018-8174 investigation. An OLE URL Moniker references the separate HTML/VBScript exploit; the trigger is not contained in this RTF and must not be inferred from the delivery mechanism."

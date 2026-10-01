@@ -1,0 +1,25 @@
+file:
+  name: b39b0863a1af0b1a1b1223c45b7a05deff5f0b605135fb2e0d4035286cc85245
+  sha256: b39b0863a1af0b1a1b1223c45b7a05deff5f0b605135fb2e0d4035286cc85245
+  size: 3505
+  container: xml
+  format: spreadsheet_xml2003
+  office_family: excel
+  features:
+    dde_indicators: true
+  inherited_features:
+    dde_indicators: true
+  dde:
+  - format: spreadsheet_xml
+    location: ExcelWorkbook/SupBook/Path
+    kind: path
+    target: cmd|/c calc.exe
+    application: cmd
+    topic: /c calc.exe
+  - format: spreadsheet_xml
+    location: Cell
+    kind: formula
+    expression: =cmd|'/c calc.exe'!A1
+    application: cmd
+    topic: /c calc.exe
+    item: A1

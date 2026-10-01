@@ -1,0 +1,274 @@
+file:
+  name: 25a473ec43acfe80182d3fd6cd9cf87ac362a18b78a554bf1dda8d9dc05bee08
+  sha256: 25a473ec43acfe80182d3fd6cd9cf87ac362a18b78a554bf1dda8d9dc05bee08
+  size: 3071238
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2018-0802
+    location: rtf/objdata[1]/Equation Native
+    evidence:
+    - OLE byte stream; embedded CFB; recovered CFB stream /Equation Native; MTEF version 3 at payload offset 0x1c
+    - BlackTech CVE-2018-0802 FONT record at payload offset 0x22 has tface=0x00, style=0x01
+    - font-name shellcode at payload offset 0x25 contains cmd /c %tmp%\DAT9689.tmp launch marker
+  - cve: CVE-2017-11882
+    location: rtf/objdata[2]/Equation Native
+    evidence:
+    - OLE byte stream; embedded CFB; recovered CFB stream /Equation Native; MTEF version 3 at payload offset 0x1c
+    - FONT record at payload offset 0x22 has tface=0x02, style=0x81
+    - 40-byte font-name buffer at payload offset 0x25 is not NUL-terminated and contains process-launch payload text
+  - cve: CVE-2017-11882
+    location: rtf/objdata[2]
+    evidence:
+    - OLE byte stream; malformed Equation CFB raw body; MTEF version 3 at payload offset 0xd5c
+    - FONT record at payload offset 0xd62 has tface=0x02, style=0x81
+    - 40-byte font-name buffer at payload offset 0xd65 is not NUL-terminated and contains process-launch payload text
+  rtf:
+    object_groups: 3
+    objdata_groups: 3
+    objects:
+    - id: 0
+      index: 002C45A4h
+      sha256: ccf6bdf767965ff2069a3e8a93ccd53f1eadaf69ddc270faa2b7dc45468f08be
+      size: 69968
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 69928
+        data_sha256: 2d76b329032b9b2b5ecf6c837291de159e4d9834abba7ca70a8b68e6a7054f54
+    - id: 1
+      index: 002E949Fh
+      sha256: 513e09301aa69f6e6e8d276bf7bcda9a3e7bf2211a3c478bb6deeefd17580d31
+      size: 3980
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Equation.3
+        class_clsid: 0002CE02-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        data_size: 3584
+        data_sha256: 283713b228d65ecdf2e9228affc8c189138e0fe1c8a7cbe086e9b6b6e2ee5632
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0002CE02-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        stream_count: 6
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/\x01CompObj"
+          type: stream
+          size: 102
+          sha256: 5263a92fb446185787c179263934f9bb37e4205c4b8067d3c147620916aea7a0
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 382
+          sha256: cb9cecec087f4a4b319ebe7f9ceddca8347d3e30acffe07fd90f640b5c1a940f
+        - path: /RichEditFlags
+          type: stream
+          size: 12
+          sha256: d05796eb3a889d209cc6e6e6a1429bbd9d218df2b58146a51be1fcafc3164042
+        - path: /Equation Native
+          type: stream
+          size: 197
+          sha256: 18a785304cd11ddf21132afc935363a74aa3597ad75a1fe52c49a5aae76e8182
+      file:
+        sha256: 283713b228d65ecdf2e9228affc8c189138e0fe1c8a7cbe086e9b6b6e2ee5632
+        size: 3584
+        container: cfb
+        format: unknown
+        office_family: unknown
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2018-0802
+          location: cfb/Equation Native
+          evidence:
+          - CFB byte stream; recovered CFB stream /Equation Native; MTEF version 3 at payload offset 0x1c
+          - BlackTech CVE-2018-0802 FONT record at payload offset 0x22 has tface=0x00, style=0x01
+          - font-name shellcode at payload offset 0x25 contains cmd /c %tmp%\DAT9689.tmp launch marker
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 0002CE02-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Equation 3.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+          stream_count: 6
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/\x01CompObj"
+            type: stream
+            size: 102
+            sha256: 5263a92fb446185787c179263934f9bb37e4205c4b8067d3c147620916aea7a0
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 2a28fd2343a5d14da03ba37ac840cbb0ae87ea4c491a579c07498896f1e46676
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 382
+            sha256: cb9cecec087f4a4b319ebe7f9ceddca8347d3e30acffe07fd90f640b5c1a940f
+          - path: /RichEditFlags
+            type: stream
+            size: 12
+            sha256: d05796eb3a889d209cc6e6e6a1429bbd9d218df2b58146a51be1fcafc3164042
+          - path: /Equation Native
+            type: stream
+            size: 197
+            sha256: 18a785304cd11ddf21132afc935363a74aa3597ad75a1fe52c49a5aae76e8182
+    - id: 2
+      index: 002EB7F7h
+      sha256: 316adc7289403244b3eaf7fd37f67c442e347d6e34a7ea994e8a30036180ded8
+      size: 4110
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Equation.3
+        class_clsid: 0002CE02-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        data_size: 3584
+        data_sha256: b85afd1733e130f4928155c85ff1aaf249ed52e20ebb93fe7f9392db79650547
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0002CE02-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        stream_count: 6
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/\x01CompObj"
+          type: stream
+          size: 105
+          sha256: bb03894137705839d13b6293683f29cf47d2bdd858f1fa60cc156f98205e22f8
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: c76d13c663d06a97039cc7f187cdd40ef626e4dd7c9e2b10f0ee104e9473c515
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 512
+          sha256: 3a60134002eeb11996c6dfae6723648d9016076003ff885307bae639bb88e54e
+        - path: /RichEditFlags
+          type: stream
+          size: 12
+          sha256: d05796eb3a889d209cc6e6e6a1429bbd9d218df2b58146a51be1fcafc3164042
+        - path: /Equation Native
+          type: stream
+          size: 127
+          sha256: 59d10953fc2d668ea2d2510c3c0e969fcb8ba0f8941baf3da0d27adf23e16db6
+      file:
+        sha256: b85afd1733e130f4928155c85ff1aaf249ed52e20ebb93fe7f9392db79650547
+        size: 3584
+        container: cfb
+        format: unknown
+        office_family: unknown
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2017-11882
+          location: cfb/Equation Native
+          evidence:
+          - CFB byte stream; recovered CFB stream /Equation Native; MTEF version 3 at payload offset 0x1c
+          - FONT record at payload offset 0x22 has tface=0x02, style=0x81
+          - 40-byte font-name buffer at payload offset 0x25 is not NUL-terminated and contains process-launch payload text
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 0002CE02-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Equation 3.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+          stream_count: 6
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/\x01CompObj"
+            type: stream
+            size: 105
+            sha256: bb03894137705839d13b6293683f29cf47d2bdd858f1fa60cc156f98205e22f8
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: c76d13c663d06a97039cc7f187cdd40ef626e4dd7c9e2b10f0ee104e9473c515
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 512
+            sha256: 3a60134002eeb11996c6dfae6723648d9016076003ff885307bae639bb88e54e
+          - path: /RichEditFlags
+            type: stream
+            size: 12
+            sha256: d05796eb3a889d209cc6e6e6a1429bbd9d218df2b58146a51be1fcafc3164042
+          - path: /Equation Native
+            type: stream
+            size: 127
+            sha256: 59d10953fc2d668ea2d2510c3c0e969fcb8ba0f8941baf3da0d27adf23e16db6

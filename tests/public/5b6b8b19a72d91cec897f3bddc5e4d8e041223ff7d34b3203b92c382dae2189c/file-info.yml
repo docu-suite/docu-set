@@ -1,0 +1,17 @@
+file:
+  name: 5b6b8b19a72d91cec897f3bddc5e4d8e041223ff7d34b3203b92c382dae2189c
+  sha256: 5b6b8b19a72d91cec897f3bddc5e4d8e041223ff7d34b3203b92c382dae2189c
+  size: 246
+  container: unknown
+  format: shell_link
+  office_family: unknown
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2017-8464
+    location: shell-link
+    evidence:
+    - Shell Link IDList contains a Control Panel applet payload path and a CSIDL_CONTROLS SpecialFolderDataBlock, matching CVE-2017-8464
+    - 'Control Panel applet payload path: D:\FlashPlayerCPLApp.cpl'

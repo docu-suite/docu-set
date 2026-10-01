@@ -1,0 +1,8 @@
+sha256: 276d36bc461df0aa487b55f21c51926e1586063059408f96fa79a713b2225282
+format: xls
+passwords:
+  276d36bc461df0aa487b55f21c51926e1586063059408f96fa79a713b2225282: VelvetSweatshop
+references:
+  - https://github.com/michaelweber/Macrome/blob/06af79d0f2fa007315d9d80183576de0920325bb/UnitTests/TestDocs/xorobfuscated_doc.xls
+  - https://github.com/michaelweber/Macrome/blob/06af79d0f2fa007315d9d80183576de0920325bb/UnitTests/EncryptionTest.cs
+description: "Legacy BIFF8 XOR-obfuscated workbook; verifies FilePass XOR decryption and loader retry when encrypted bytes look like a bogus codepage."

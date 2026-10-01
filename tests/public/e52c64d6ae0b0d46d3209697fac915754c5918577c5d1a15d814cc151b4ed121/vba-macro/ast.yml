@@ -1,0 +1,94 @@
+case: e52c64d6ae0b0d46d3209697fac915754c5918577c5d1a15d814cc151b4ed121
+modules:
+- path: scripts/word/vbaProject.bin/NewMacros.bas
+  ast:
+    items:
+    - type: procedure
+      procedure:
+        line: 1
+        end_line: 3
+        name: AutoOpen
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 2
+          kind:
+            type: call
+            callee:
+              source: MsgBox
+              kind:
+                type: identifier
+                name: MsgBox
+            args:
+            - source: '"Fake, fake, so fake!"'
+              kind:
+                type: literal
+                literal: string
+                value: Fake, fake, so fake!
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 2
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 2
+    context: call.arg
+    expression:
+      source: '"Fake, fake, so fake!"'
+      kind:
+        type: literal
+        literal: string
+        value: Fake, fake, so fake!
+- path: scripts/word/vbaProject.bin/ThisDocument.cls
+  ast:
+    items:
+    - type: procedure
+      procedure:
+        line: 1
+        end_line: 3
+        name: AutoOpen
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 2
+          kind:
+            type: call
+            callee:
+              source: MsgBox
+              kind:
+                type: identifier
+                name: MsgBox
+            args:
+            - source: '"Fake, fake, so fake!"'
+              kind:
+                type: literal
+                literal: string
+                value: Fake, fake, so fake!
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 2
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 2
+    context: call.arg
+    expression:
+      source: '"Fake, fake, so fake!"'
+      kind:
+        type: literal
+        literal: string
+        value: Fake, fake, so fake!

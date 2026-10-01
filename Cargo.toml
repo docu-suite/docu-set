@@ -1,0 +1,25 @@
+[package]
+name = "docu-set"
+version = "0.1.0"
+description = "Companion public corpus and corpus tooling for the docu suite"
+edition = "2024"
+license = "Apache-2.0"
+repository = "https://github.com/docu-suite/docu-set"
+rust-version = "1.99"
+publish = false
+
+[workspace]
+
+[dependencies]
+base64 = "0.22"
+cfb = "0.14"
+docu = { version = "0.1.0", path = "../docu" }
+docu-core = { version = "0.1.0", path = "../docu-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+sha2 = "0.10"
+vba-macro = { version = "0.1.0", path = "../vba-macro" }
+vba-pcode = { version = "0.1.0", path = "../vba-pcode" }
+xlm-macro = { version = "0.1.0", path = "../xlm-macro" }
+zip = { version = "2", default-features = false, features = ["deflate"] }

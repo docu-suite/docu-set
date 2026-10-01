@@ -1,0 +1,5 @@
+sha256: "306433cdeddadf922a7849ab12431fbdb1f1f7f23dc4de1c2e378dcf9a05ca8a"
+format: "xlsb"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/106"
+description: "Issue #106 XLSB generated-formula chain; catches 3D-reference column flag masking and quote-preserving concatenation needed to recover CALL/EXEC payload lines."

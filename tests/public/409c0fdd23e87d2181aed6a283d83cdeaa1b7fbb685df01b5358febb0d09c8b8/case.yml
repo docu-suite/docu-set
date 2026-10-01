@@ -1,0 +1,5 @@
+sha256: "409c0fdd23e87d2181aed6a283d83cdeaa1b7fbb685df01b5358febb0d09c8b8"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/85"
+description: "Zloader sample triggering int(None) conversion failure."

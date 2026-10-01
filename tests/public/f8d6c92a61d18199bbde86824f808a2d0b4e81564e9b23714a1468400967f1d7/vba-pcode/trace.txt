@@ -1,0 +1,27 @@
+PCODE:project                                    , Decode          , project=1 source=xl/vbaProject.bin
+PCODE:ThisWorkbook                              , Decode          , compiled_size=817, body_size=14, lines=1, instructions=0
+PCODE:Sheet1                                    , Decode          , compiled_size=805, body_size=14, lines=1, instructions=1
+PCODE:Module1                                   , Decode          , compiled_size=1161, body_size=262, lines=17, instructions=38
+PCODE:Module1:自動分頁:0                            , Decompiled      , Sub 自動分頁
+PCODE:Module1:自動分頁:1                            , Decompiled      , 行數 = 40
+PCODE:Module1:自動分頁:2                            , Decompiled      , 次數 = 1
+PCODE:Module1:自動分頁:3                            , Decompiled      , comment "\u{ad}\u{ab}\u{b3}]\u{a4}\u{c0}\u{ad}\u{b6}\u{bd}u"
+PCODE:Module1:自動分頁:4                            , Decompiled      , Cells.Select
+PCODE:Module1:自動分頁:5                            , Decompiled      , Range("A229").Activate
+PCODE:Module1:自動分頁:6                            , Decompiled      , ActiveSheet.ResetAllPageBreaks
+PCODE:Module1:自動分頁:7                            , Decompiled      , comment "\u{b0}_\u{a9}l\u{a6}C"
+PCODE:Module1:自動分頁:8                            , Decompiled      , Rows("9:9").Select
+PCODE:Module1:自動分頁:9                            , Decompiled      , comment "\u{b6}}\u{a9}l\u{a4}\u{c0}\u{ad}\u{b6}"
+PCODE:Module1:自動分頁:10                           , Decompiled      , For 次數 = 1 To 6
+PCODE:Module1:自動分頁:11                           , Decompiled      , Selection.Offset(行數, 0).Select
+PCODE:Module1:自動分頁:12                           , Decompiled      , ActiveWindow.SelectedSheets.HPageBreaks.Add(Before: ActiveCell)
+PCODE:Module1:自動分頁:13                           , Decompiled      , Next
+PCODE:Module1:自動分頁:15                           , Decompiled      , End Sub
+PCODE:Module1:自動分頁:4                             , HostAction        , Cells.Select
+PCODE:Module1:自動分頁:5                             , HostAction        , Range("A229").Activate
+PCODE:Module1:自動分頁:6                             , PartialEvaluation , ActiveSheet.ResetAllPageBreaks
+PCODE:Module1:自動分頁:8                             , HostAction        , Rows("9:9").Select
+PCODE:Module1:自動分頁:10                            , FullEvaluation    , 次數 -> 1
+PCODE:Module1:自動分頁:11                            , FullEvaluation    , 行數 -> 40
+PCODE:Module1:自動分頁:11                            , PartialEvaluation , Selection.Offset(行數, 0).Select
+PCODE:Module1:自動分頁:12                            , PartialEvaluation , ActiveWindow.SelectedSheets.HPageBreaks.Add(Before: ActiveCell)

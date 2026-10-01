@@ -1,0 +1,85 @@
+file:
+  name: fa391403aa028fa7b42a9f3491908f6f25414c35bfd104f8cf186220fb3b4f83
+  sha256: fa391403aa028fa7b42a9f3491908f6f25414c35bfd104f8cf186220fb3b4f83
+  size: 251904
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1251
+    author: Админ
+    last_saved_by: Админ
+    application: Microsoft Excel
+    created: 05.06.2015 18:19:34 UTC
+    modified: 13.10.2021 08:23:54 UTC
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 4
+    first_directory_sector: 490
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 240295
+      sha256: bf47ea63c7acea3855c76b947a42a5cb0c89832e25983cd7ad73beab978df46f
+      embedded_documents:
+      - offset: 207689
+        sha256: ab8ce8af7371eb11809e9d5c05f2f3af80b38649166575fe497587949a178865
+        size: 2932
+        file:
+          sha256: ab8ce8af7371eb11809e9d5c05f2f3af80b38649166575fe497587949a178865
+          size: 2932
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: d43a7ac9944fc766ae5eb95e8f3c99a4074a392411cfb9133ca49700a5766efb
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 6a1df56309bf95c918a880cbfc9c85b718f26a672399cb3acedbcd40fdff281f
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 1d7cae9a2b28f24366b74a2f5e26ce971814a93d88a65577fa15f38b9a248fe2

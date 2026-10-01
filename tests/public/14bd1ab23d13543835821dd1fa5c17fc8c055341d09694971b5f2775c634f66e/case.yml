@@ -1,0 +1,5 @@
+sha256: "14bd1ab23d13543835821dd1fa5c17fc8c055341d09694971b5f2775c634f66e"
+format: "docx"
+references:
+  - "https://blog.gigamon.com/2018/12/05/adobe-flash-zero-day-exploited-in-the-wild/"
+description: "Word document with embedded Flash ActiveX. Parsed AVM2 links Metadata.setObject temporary keys, a same-class LocalConnection collection helper, and reads from the same keySet, establishing CVE-2018-15982."

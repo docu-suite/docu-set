@@ -1,0 +1,301 @@
+file:
+  name: 055b347321cd4f49e250c4c7c400e880c8aa5b4037f54ff49437c21e64192f96
+  sha256: 055b347321cd4f49e250c4c7c400e880c8aa5b4037f54ff49437c21e64192f96
+  size: 34936
+  container: ooxml_zip
+  format: docm
+  office_family: word
+  metadata:
+    author: '1'
+    last_saved_by: Microsoft Office
+    created: 2016-07-05T09:52:00Z
+    modified: 2016-07-05T09:52:00Z
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  warnings:
+  - ZIP entry docProps/app.xml failed checksum validation; recovered streamed bytes
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 271a41658fdd7f567b133f154ad77a7fbd291f1c1ca282a4dcfe92136263ead6
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: fb59932fb7edcee1896b975851be195285675660d105b491b1ece509a7f9131f
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: a6abeb8bb3d4a3fdf60247a594b375f05ceb14e56863365916a2d63576002b7d
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: word/_rels/document.xml.rels
+    sha256: 49d2bc305daf1fcca84d6a282e52d1dfd2d79e9ca9f96a3a435d058ae2d8f755
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/vbaProject.bin.rels
+    sha256: c97833e6456aa2bfe9be614f9c3ae41a8ef764b1cc3af92c6a6f273c62309122
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: 9ccfef92eb6db5ce0a08d2b49a6059c680438e18cd85f7bed92bca6b2daf0e31
+    content_type: application/vnd.ms-word.document.macroEnabled.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: vbaProject
+      target: word/vbaProject.bin
+    - id: rId2
+      type: styles
+      target: word/styles.xml
+    - id: rId3
+      type: settings
+      target: word/settings.xml
+    - id: rId4
+      type: webSettings
+      role: settings
+      target: word/webSettings.xml
+    - id: rId5
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId6
+      type: theme
+      target: word/theme/theme1.xml
+  - path: word/fontTable.xml
+    sha256: 1209e59b4f5d008ef443c26d80bde394c029bba249db1942ffe04eaf80ce502e
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+    part_kind: font_table
+  - path: word/settings.xml
+    sha256: c0e003c684448fe9eaf072a4f199707e816506e8b07fca6c053a2a4417a1160c
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+  - path: word/styles.xml
+    sha256: 8d23376d0964101ddf308e11b62f77689dc459c537da0f73b7c482a5fb37b3f2
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+    part_kind: styles
+  - path: word/theme/theme1.xml
+    sha256: bf4992e3fa7832e5c68fdbc4ec5189c8e5d347fef03c5ba2522ad704bde5078f
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: word/vbaData.xml
+    sha256: 9001a6c8b580cfa7732ab21a03aaf66f7977f125e27e9bb815209da145d2895f
+    content_type: application/vnd.ms-word.vbaData+xml
+    part_kind: vba_data
+  - path: word/vbaProject.bin
+    sha256: e1ba1a5344f2ecf6a3fd043c719d80f8d14c4ca6daf00b6d66ae261413d265ef
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+    relationships:
+    - id: rId1
+      type: wordVbaData
+      target: word/vbaData.xml
+  - path: word/webSettings.xml
+    sha256: 42449c850e7ccd952b19728a3ea334769b17e5fe7b0b3a09e8963422aaebc8c0
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+    part_kind: settings
+  vba_projects:
+  - source: word/vbaProject.bin
+    source_sha256: e1ba1a5344f2ecf6a3fd043c719d80f8d14c4ca6daf00b6d66ae261413d265ef
+    codepage: 1251
+    name: Project
+    id: '{FF07881E-27A0-4E1E-A174-E7DADF96EF3D}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 16
+      gc_len: 20
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: package
+      name: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+      raw_value: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+    - kind: base_class
+      name: UserForm1
+      raw_value: UserForm1
+    - kind: module
+      name: Module1
+      raw_value: Module1
+    - kind: module
+      name: Module7
+      raw_value: Module7
+    - kind: module
+      name: Module8
+      raw_value: Module8
+    - kind: module
+      name: Module4
+      raw_value: Module4
+    - kind: module
+      name: Module2
+      raw_value: Module2
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1497702799.4'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE11\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE11\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\Windows\SysWOW64\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\Windows\SysWOW64\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 3b2bb485d465564661b73bc94df9f91e85722b06d21defa9765d3b2cefd7a229
+      stream_size: 2095
+      stream_sha256: 44d752ba60dc763aab89301e27f119300e90301ee394593b38526eb84f77951e
+      source_offset: 1656
+      pcode:
+        compiled_sha256: f61c78dc14d008b1d7cc8a63654556bacd48cd78e9b7aa469a46ba2ca1785e81
+        version: 121
+        vba_version: 6
+        line_count: 21
+        line_table_offset: 1198
+        pcode_start: 1466
+    - name: UserForm1
+      kind: document_or_class
+      stream: UserForm1
+      sha256: d838d9655c802ea19ddf357385c3544153f27dbfffa0538237afb4a2e5589f09
+      stream_size: 1160
+      stream_sha256: 21e294bb48e7cdd69db7e4e752d06b46d8239cfe7caa6eb584152397c8dd99c3
+      source_offset: 929
+      pcode:
+        compiled_sha256: 04ad7460971f66778f487d25650a20003b8ea527c6f75beaf96320fd278cd28c
+        version: 121
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 899
+        pcode_start: 915
+    - name: Module4
+      kind: procedural
+      stream: Module4
+      sha256: c3a81882de4980c5b952dd33ec2d92f60c24214ddda7f9cb93d19a944ed5427b
+      stream_size: 10204
+      stream_sha256: f9c002e24746b45fc0a022aa32178c7bb9ec361e1484d4f3acd52225fbb1bbb6
+      source_offset: 8034
+      pcode:
+        compiled_sha256: 00dc1bdceb83fe52b2df6611d5c7ec121c0fd87b8a4f6d6e2bee0213c598a76a
+        version: 121
+        vba_version: 6
+        line_count: 279
+        line_table_offset: 2192
+        pcode_start: 5556
+    - name: Module1
+      kind: procedural
+      stream: Module1
+      sha256: 6f5b2cbbf0284a5e80fc03961864661238e61904f3ab82e1dbfe221398eda041
+      stream_size: 10089
+      stream_sha256: 0b808adffcbdc0fa16b035349f6df80bd535f4753a651c6598c8f463c25d1951
+      source_offset: 7610
+      pcode:
+        compiled_sha256: 79610afef45f556c984412e93084b5ced0418abebf495dac7e040fca32a5e2b7
+        version: 121
+        vba_version: 6
+        line_count: 199
+        line_table_offset: 1848
+        pcode_start: 4252
+    - name: Module2
+      kind: procedural
+      stream: Module2
+      sha256: 492f263dd3bd089b279329db04bad1486417d921d7e7d173ef705a5bf380d9a2
+      stream_size: 2197
+      stream_sha256: 90ed9f08f7ea174c4bade682b9f738e18f2ee5c6c8877197f4b7266ab8473879
+      source_offset: 1633
+      pcode:
+        compiled_sha256: 9021daef3a056254051cd27bc2770d2f86206e1b334d0cae4085f381af883b8e
+        version: 121
+        vba_version: 6
+        line_count: 29
+        line_table_offset: 727
+        pcode_start: 1091
+    - name: Module8
+      kind: procedural
+      stream: Module8
+      sha256: c11544bbcdfd07bfa502af0beca8e336d0fa951d7b434bb6bdd3688e0e2ae088
+      stream_size: 2284
+      stream_sha256: d2c77e23c21a759dcad9c172b4989ce0d5e2f3aff74488e57c763338497dd1fd
+      source_offset: 1709
+      pcode:
+        compiled_sha256: f3845db0b4a95ac49ad10633df321de41ee6c7c49f7206bcce9022b6867864d9
+        version: 121
+        vba_version: 6
+        line_count: 34
+        line_table_offset: 775
+        pcode_start: 1199
+    - name: Module7
+      kind: procedural
+      stream: Module7
+      sha256: 25415321a6c691e7a360cfc767fcad91fac2963fa0470bdf6091f0f110c73018
+      stream_size: 6337
+      stream_sha256: 8e4441eed9195998aa77e2d390d4e02bf034c42f4059662c219fb869c85f730e
+      source_offset: 5029
+      pcode:
+        compiled_sha256: 7ba95c23b28313515200c15a5a6fff460b95b3a12dcaf64c86b2a13fcff9fac7
+        version: 121
+        vba_version: 6
+        line_count: 118
+        line_table_offset: 1231
+        pcode_start: 2663
+    form_properties:
+    - form: UserForm1
+      property: Caption
+      value: UserForm1
+    form_strings:
+    - form: UserForm1
+      index: 0
+      value: Tahoma#
+    - form: UserForm1
+      index: 1
+      value: CommandButton1
+    - form: UserForm1
+      index: 2
+      value: Tahoma#
+    - form: UserForm1
+      index: 3
+      value: CommandButton2
+    - form: UserForm1
+      index: 4
+      value: Tahoma#
+    - form: UserForm1
+      index: 5
+      value: CommandButton3
+    - form: UserForm1
+      index: 6
+      value: Tahoma#

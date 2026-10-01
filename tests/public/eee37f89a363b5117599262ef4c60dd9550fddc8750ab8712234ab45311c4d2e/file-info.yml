@@ -1,0 +1,108 @@
+file:
+  name: eee37f89a363b5117599262ef4c60dd9550fddc8750ab8712234ab45311c4d2e
+  sha256: eee37f89a363b5117599262ef4c60dd9550fddc8750ab8712234ab45311c4d2e
+  size: 23552
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1252
+    title: This is a dde test file
+    author: user
+    last_saved_by: user
+    application: Microsoft Office Word
+    created: 26.10.2017 08:07:00 UTC
+    modified: 26.10.2017 08:07:00 UTC
+  features:
+    dde_indicators: true
+  inherited_features:
+    dde_indicators: true
+  dde:
+  - format: cfb
+    location: /WordDocument#field@49
+    kind: field
+    expression: DDEAUTO c:\\windows\\system32\\cmd.exe "/k calc.exe"
+    application: c:\\windows\\system32\\cmd.exe
+    topic: /k calc.exe
+    auto: true
+  - format: cfb
+    location: /WordDocument#field@165
+    kind: field
+    expression: DDE c:\\windows\\system32\\cmd.exe "/k calc.exe"
+    application: c:\\windows\\system32\\cmd.exe
+    topic: /k calc.exe
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 41
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 5
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /1Table
+      type: stream
+      size: 7424
+      sha256: f538111298017638ad8a08ec47efbed86b31746f8afe37ecb20bc20a5fd73834
+      embedded_documents:
+      - offset: 1860
+        sha256: 99461df75a17d84c02f62339abb5bdb50e2ff273468dd5a901feb1f7cfe9db7e
+        size: 3338
+        file:
+          sha256: 99461df75a17d84c02f62339abb5bdb50e2ff273468dd5a901feb1f7cfe9db7e
+          size: 3338
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: 47157396c43511d1feee4f177c80a0c89a0e203fada830edb09a2a5db6f01969
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: 83cdbde88aa6e02958203c21b71cf359c7564e5377a0ffb9a3c1d94baba49d14
+    - path: /WordDocument
+      type: stream
+      size: 4142
+      sha256: 7ffc198939a96f973784a56db533c47cfec813c1425870ed7078e2ff20bd189d
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: b62ad0ae423d5bc48719e9d445a79ddf9714af7b2682ee9952fd2968ee700871
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 9a4e3dcebbd88d6bb9e13793c2cf3b3b4bbe4bdb085266b94b88569e7f19aa91

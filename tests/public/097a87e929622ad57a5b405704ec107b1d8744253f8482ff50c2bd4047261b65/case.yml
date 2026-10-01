@@ -1,0 +1,5 @@
+sha256: "097a87e929622ad57a5b405704ec107b1d8744253f8482ff50c2bd4047261b65"
+format: "rtf"
+references:
+  - "https://github.com/0vercl0k/CVE-2022-21974"
+description: "Public CVE-2022-21974 RTF PoC with an embedded OLE1 RoamingSecurity.RoamingSecurity.2 object that triggers the RMSRoamingSecurity uninitialized-pointer free path."

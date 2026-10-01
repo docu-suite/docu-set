@@ -1,0 +1,1083 @@
+case: 39eab24dbbcb5bd35a376053b6cc8874f612443ea066ae012e6ecb612711d942
+modules:
+- path: scripts/word/vbaProject.bin/ThisDocument.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisDocument"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"1Normal.ThisDocument"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'True'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: procedure
+      procedure:
+        line: 9
+        end_line: 28
+        name: Oct2Dec
+        kind: function
+        visibility: private
+        is_static: false
+        parameters:
+        - name: Number
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: Integer
+        body:
+        - line: 10
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: I
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 11
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: sLen
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+            - name: sBuffer
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: iNumb
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 12
+          kind:
+            type: assignment
+            target:
+              source: sLen
+              kind:
+                type: identifier
+                name: sLen
+            value:
+              source: Len(Number)
+              kind:
+                type: call
+                callee:
+                  source: Len
+                  kind:
+                    type: identifier
+                    name: Len
+                args:
+                - name: null
+                  value:
+                    source: Number
+                    kind:
+                      type: identifier
+                      name: Number
+            set: false
+            explicit_let: false
+        - line: 16
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: I
+              start:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+              end:
+                source: sLen
+                kind:
+                  type: identifier
+                  name: sLen
+              step: null
+            body:
+            - line: 19
+              kind:
+                type: assignment
+                target:
+                  source: iNumb
+                  kind:
+                    type: identifier
+                    name: iNumb
+                value:
+                  source: Val(Mid(StrReverse(Number), I + 1, 1))
+                  kind:
+                    type: call
+                    callee:
+                      source: Val
+                      kind:
+                        type: identifier
+                        name: Val
+                    args:
+                    - name: null
+                      value:
+                        source: Mid(StrReverse(Number), I + 1, 1)
+                        kind:
+                          type: call
+                          callee:
+                            source: Mid
+                            kind:
+                              type: identifier
+                              name: Mid
+                          args:
+                          - name: null
+                            value:
+                              source: StrReverse(Number)
+                              kind:
+                                type: call
+                                callee:
+                                  source: StrReverse
+                                  kind:
+                                    type: identifier
+                                    name: StrReverse
+                                args:
+                                - name: null
+                                  value:
+                                    source: Number
+                                    kind:
+                                      type: identifier
+                                      name: Number
+                          - name: null
+                            value:
+                              source: I + 1
+                              kind:
+                                type: binary
+                                operator: +
+                                left:
+                                  source: I
+                                  kind:
+                                    type: identifier
+                                    name: I
+                                right:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+                          - name: null
+                            value:
+                              source: '1'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '1'
+                set: false
+                explicit_let: false
+            - line: 23
+              kind:
+                type: assignment
+                target:
+                  source: sBuffer
+                  kind:
+                    type: identifier
+                    name: sBuffer
+                value:
+                  source: sBuffer + ((8 ^ I) * iNumb)
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: sBuffer
+                      kind:
+                        type: identifier
+                        name: sBuffer
+                    right:
+                      source: ((8 ^ I) * iNumb)
+                      kind:
+                        type: parenthesized
+                        expression:
+                          source: (8 ^ I) * iNumb
+                          kind:
+                            type: binary
+                            operator: '*'
+                            left:
+                              source: (8 ^ I)
+                              kind:
+                                type: parenthesized
+                                expression:
+                                  source: 8 ^ I
+                                  kind:
+                                    type: binary
+                                    operator: ^
+                                    left:
+                                      source: '8'
+                                      kind:
+                                        type: literal
+                                        literal: number
+                                        value: '8'
+                                    right:
+                                      source: I
+                                      kind:
+                                        type: identifier
+                                        name: I
+                            right:
+                              source: iNumb
+                              kind:
+                                type: identifier
+                                name: iNumb
+                set: false
+                explicit_let: false
+        - line: 26
+          kind:
+            type: assignment
+            target:
+              source: Oct2Dec
+              kind:
+                type: identifier
+                name: Oct2Dec
+            value:
+              source: sBuffer
+              kind:
+                type: identifier
+                name: sBuffer
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 30
+        end_line: 32
+        name: f1
+        kind: function
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 31
+          kind:
+            type: call
+            callee:
+              source: Debug.Print
+              kind:
+                type: member
+                target:
+                  source: Debug
+                  kind:
+                    type: identifier
+                    name: Debug
+                member: Print
+            args:
+            - source: var1
+              kind:
+                type: identifier
+                name: var1
+            explicit_call: false
+    - type: procedure
+      procedure:
+        line: 34
+        end_line: 38
+        name: f2
+        kind: function
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 35
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: var1
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 36
+          kind:
+            type: assignment
+            target:
+              source: var1
+              kind:
+                type: identifier
+                name: var1
+            value:
+              source: '100'
+              kind:
+                type: literal
+                literal: number
+                value: '100'
+            set: false
+            explicit_let: false
+        - line: 37
+          kind:
+            type: call
+            callee:
+              source: f1
+              kind:
+                type: identifier
+                name: f1
+            args: []
+            explicit_call: false
+    - type: procedure
+      procedure:
+        line: 40
+        end_line: 49
+        name: DecryptEPI
+        kind: function
+        visibility: public
+        is_static: false
+        parameters:
+        - name: sString
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: String
+        body:
+        - line: 41
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: I
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 42
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: sLen
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: sBuffer
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+        - line: 43
+          kind:
+            type: assignment
+            target:
+              source: sLen
+              kind:
+                type: identifier
+                name: sLen
+            value:
+              source: Len(sString)
+              kind:
+                type: call
+                callee:
+                  source: Len
+                  kind:
+                    type: identifier
+                    name: Len
+                args:
+                - name: null
+                  value:
+                    source: sString
+                    kind:
+                      type: identifier
+                      name: sString
+            set: false
+            explicit_let: false
+        - line: 44
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: I
+              start:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+              end:
+                source: sLen
+                kind:
+                  type: identifier
+                  name: sLen
+              step: null
+            body:
+            - line: 45
+              kind:
+                type: call
+                callee:
+                  source: Debug.Print
+                  kind:
+                    type: member
+                    target:
+                      source: Debug
+                      kind:
+                        type: identifier
+                        name: Debug
+                    member: Print
+                args:
+                - source: Asc(Mid(sString, I, 1))
+                  kind:
+                    type: call
+                    callee:
+                      source: Asc
+                      kind:
+                        type: identifier
+                        name: Asc
+                    args:
+                    - name: null
+                      value:
+                        source: Mid(sString, I, 1)
+                        kind:
+                          type: call
+                          callee:
+                            source: Mid
+                            kind:
+                              type: identifier
+                              name: Mid
+                          args:
+                          - name: null
+                            value:
+                              source: sString
+                              kind:
+                                type: identifier
+                                name: sString
+                          - name: null
+                            value:
+                              source: I
+                              kind:
+                                type: identifier
+                                name: I
+                          - name: null
+                            value:
+                              source: '1'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '1'
+                explicit_call: false
+            - line: 46
+              kind:
+                type: assignment
+                target:
+                  source: sBuffer
+                  kind:
+                    type: identifier
+                    name: sBuffer
+                value:
+                  source: sBuffer & Chr(Oct2Dec(Asc(Mid(sString, I, 1))))
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: sBuffer
+                      kind:
+                        type: identifier
+                        name: sBuffer
+                    right:
+                      source: Chr(Oct2Dec(Asc(Mid(sString, I, 1))))
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr
+                          kind:
+                            type: identifier
+                            name: Chr
+                        args:
+                        - name: null
+                          value:
+                            source: Oct2Dec(Asc(Mid(sString, I, 1)))
+                            kind:
+                              type: call
+                              callee:
+                                source: Oct2Dec
+                                kind:
+                                  type: identifier
+                                  name: Oct2Dec
+                              args:
+                              - name: null
+                                value:
+                                  source: Asc(Mid(sString, I, 1))
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Asc
+                                      kind:
+                                        type: identifier
+                                        name: Asc
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: Mid(sString, I, 1)
+                                        kind:
+                                          type: call
+                                          callee:
+                                            source: Mid
+                                            kind:
+                                              type: identifier
+                                              name: Mid
+                                          args:
+                                          - name: null
+                                            value:
+                                              source: sString
+                                              kind:
+                                                type: identifier
+                                                name: sString
+                                          - name: null
+                                            value:
+                                              source: I
+                                              kind:
+                                                type: identifier
+                                                name: I
+                                          - name: null
+                                            value:
+                                              source: '1'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '1'
+                set: false
+                explicit_let: false
+        - line: 48
+          kind:
+            type: assignment
+            target:
+              source: DecryptEPI
+              kind:
+                type: identifier
+                name: DecryptEPI
+            value:
+              source: sBuffer
+              kind:
+                type: identifier
+                name: sBuffer
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 52
+        end_line: 56
+        name: AutoOpen
+        kind: sub
+        visibility: public
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 55
+          kind:
+            type: call
+            callee:
+              source: Debug.Print
+              kind:
+                type: member
+                target:
+                  source: Debug
+                  kind:
+                    type: identifier
+                    name: Debug
+                member: Print
+            args:
+            - source: "DecryptEPI(\"\x8Fˆ\")"
+              kind:
+                type: call
+                callee:
+                  source: DecryptEPI
+                  kind:
+                    type: identifier
+                    name: DecryptEPI
+                args:
+                - name: null
+                  value:
+                    source: "\"\x8Fˆ\""
+                    kind:
+                      type: literal
+                      literal: string
+                      value: "\x8Fˆ"
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 12
+    context: assignment.target
+    expression:
+      source: sLen
+      kind:
+        type: identifier
+        name: sLen
+  - line: 12
+    context: assignment.value
+    expression:
+      source: Len(Number)
+      kind:
+        type: call
+        callee:
+          source: Len
+          kind:
+            type: identifier
+            name: Len
+        args:
+        - name: null
+          value:
+            source: Number
+            kind:
+              type: identifier
+              name: Number
+  - line: 16
+    context: for.start
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 16
+    context: for.end
+    expression:
+      source: sLen
+      kind:
+        type: identifier
+        name: sLen
+  - line: 19
+    context: assignment.target
+    expression:
+      source: iNumb
+      kind:
+        type: identifier
+        name: iNumb
+  - line: 19
+    context: assignment.value
+    expression:
+      source: Val(Mid(StrReverse(Number), I + 1, 1))
+      kind:
+        type: call
+        callee:
+          source: Val
+          kind:
+            type: identifier
+            name: Val
+        args:
+        - name: null
+          value:
+            source: Mid(StrReverse(Number), I + 1, 1)
+            kind:
+              type: call
+              callee:
+                source: Mid
+                kind:
+                  type: identifier
+                  name: Mid
+              args:
+              - name: null
+                value:
+                  source: StrReverse(Number)
+                  kind:
+                    type: call
+                    callee:
+                      source: StrReverse
+                      kind:
+                        type: identifier
+                        name: StrReverse
+                    args:
+                    - name: null
+                      value:
+                        source: Number
+                        kind:
+                          type: identifier
+                          name: Number
+              - name: null
+                value:
+                  source: I + 1
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: I
+                      kind:
+                        type: identifier
+                        name: I
+                    right:
+                      source: '1'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '1'
+              - name: null
+                value:
+                  source: '1'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '1'
+  - line: 23
+    context: assignment.target
+    expression:
+      source: sBuffer
+      kind:
+        type: identifier
+        name: sBuffer
+  - line: 23
+    context: assignment.value
+    expression:
+      source: sBuffer + ((8 ^ I) * iNumb)
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: sBuffer
+          kind:
+            type: identifier
+            name: sBuffer
+        right:
+          source: ((8 ^ I) * iNumb)
+          kind:
+            type: parenthesized
+            expression:
+              source: (8 ^ I) * iNumb
+              kind:
+                type: binary
+                operator: '*'
+                left:
+                  source: (8 ^ I)
+                  kind:
+                    type: parenthesized
+                    expression:
+                      source: 8 ^ I
+                      kind:
+                        type: binary
+                        operator: ^
+                        left:
+                          source: '8'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '8'
+                        right:
+                          source: I
+                          kind:
+                            type: identifier
+                            name: I
+                right:
+                  source: iNumb
+                  kind:
+                    type: identifier
+                    name: iNumb
+  - line: 26
+    context: assignment.target
+    expression:
+      source: Oct2Dec
+      kind:
+        type: identifier
+        name: Oct2Dec
+  - line: 26
+    context: assignment.value
+    expression:
+      source: sBuffer
+      kind:
+        type: identifier
+        name: sBuffer
+  - line: 31
+    context: call.callee
+    expression:
+      source: Debug.Print
+      kind:
+        type: member
+        target:
+          source: Debug
+          kind:
+            type: identifier
+            name: Debug
+        member: Print
+  - line: 31
+    context: call.arg
+    expression:
+      source: var1
+      kind:
+        type: identifier
+        name: var1
+  - line: 36
+    context: assignment.target
+    expression:
+      source: var1
+      kind:
+        type: identifier
+        name: var1
+  - line: 36
+    context: assignment.value
+    expression:
+      source: '100'
+      kind:
+        type: literal
+        literal: number
+        value: '100'
+  - line: 37
+    context: call.callee
+    expression:
+      source: f1
+      kind:
+        type: identifier
+        name: f1
+  - line: 43
+    context: assignment.target
+    expression:
+      source: sLen
+      kind:
+        type: identifier
+        name: sLen
+  - line: 43
+    context: assignment.value
+    expression:
+      source: Len(sString)
+      kind:
+        type: call
+        callee:
+          source: Len
+          kind:
+            type: identifier
+            name: Len
+        args:
+        - name: null
+          value:
+            source: sString
+            kind:
+              type: identifier
+              name: sString
+  - line: 44
+    context: for.start
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 44
+    context: for.end
+    expression:
+      source: sLen
+      kind:
+        type: identifier
+        name: sLen
+  - line: 45
+    context: call.callee
+    expression:
+      source: Debug.Print
+      kind:
+        type: member
+        target:
+          source: Debug
+          kind:
+            type: identifier
+            name: Debug
+        member: Print
+  - line: 45
+    context: call.arg
+    expression:
+      source: Asc(Mid(sString, I, 1))
+      kind:
+        type: call
+        callee:
+          source: Asc
+          kind:
+            type: identifier
+            name: Asc
+        args:
+        - name: null
+          value:
+            source: Mid(sString, I, 1)
+            kind:
+              type: call
+              callee:
+                source: Mid
+                kind:
+                  type: identifier
+                  name: Mid
+              args:
+              - name: null
+                value:
+                  source: sString
+                  kind:
+                    type: identifier
+                    name: sString
+              - name: null
+                value:
+                  source: I
+                  kind:
+                    type: identifier
+                    name: I
+              - name: null
+                value:
+                  source: '1'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '1'
+  - line: 46
+    context: assignment.target
+    expression:
+      source: sBuffer
+      kind:
+        type: identifier
+        name: sBuffer
+  - line: 46
+    context: assignment.value
+    expression:
+      source: sBuffer & Chr(Oct2Dec(Asc(Mid(sString, I, 1))))
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: sBuffer
+          kind:
+            type: identifier
+            name: sBuffer
+        right:
+          source: Chr(Oct2Dec(Asc(Mid(sString, I, 1))))
+          kind:
+            type: call
+            callee:
+              source: Chr
+              kind:
+                type: identifier
+                name: Chr
+            args:
+            - name: null
+              value:
+                source: Oct2Dec(Asc(Mid(sString, I, 1)))
+                kind:
+                  type: call
+                  callee:
+                    source: Oct2Dec
+                    kind:
+                      type: identifier
+                      name: Oct2Dec
+                  args:
+                  - name: null
+                    value:
+                      source: Asc(Mid(sString, I, 1))
+                      kind:
+                        type: call
+                        callee:
+                          source: Asc
+                          kind:
+                            type: identifier
+                            name: Asc
+                        args:
+                        - name: null
+                          value:
+                            source: Mid(sString, I, 1)
+                            kind:
+                              type: call
+                              callee:
+                                source: Mid
+                                kind:
+                                  type: identifier
+                                  name: Mid
+                              args:
+                              - name: null
+                                value:
+                                  source: sString
+                                  kind:
+                                    type: identifier
+                                    name: sString
+                              - name: null
+                                value:
+                                  source: I
+                                  kind:
+                                    type: identifier
+                                    name: I
+                              - name: null
+                                value:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+  - line: 48
+    context: assignment.target
+    expression:
+      source: DecryptEPI
+      kind:
+        type: identifier
+        name: DecryptEPI
+  - line: 48
+    context: assignment.value
+    expression:
+      source: sBuffer
+      kind:
+        type: identifier
+        name: sBuffer
+  - line: 55
+    context: call.callee
+    expression:
+      source: Debug.Print
+      kind:
+        type: member
+        target:
+          source: Debug
+          kind:
+            type: identifier
+            name: Debug
+        member: Print
+  - line: 55
+    context: call.arg
+    expression:
+      source: "DecryptEPI(\"\x8Fˆ\")"
+      kind:
+        type: call
+        callee:
+          source: DecryptEPI
+          kind:
+            type: identifier
+            name: DecryptEPI
+        args:
+        - name: null
+          value:
+            source: "\"\x8Fˆ\""
+            kind:
+              type: literal
+              literal: string
+              value: "\x8Fˆ"

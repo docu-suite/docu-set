@@ -1,0 +1,114 @@
+file:
+  name: 9d7025816850a4a9f126c47a611ee9e2ecef863ac55d23db0fb8ffb55194e87e
+  sha256: 9d7025816850a4a9f126c47a611ee9e2ecef863ac55d23db0fb8ffb55194e87e
+  size: 5758
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2017-0199
+    location: rtf/objdata[0]
+    evidence:
+    - "OLE2Link embedded CFB; URL Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+    - 'decoded length-prefixed URL Moniker target: http://127.0.0.1/payload.hta'
+  rtf:
+    object_groups: 1
+    objdata_groups: 1
+    objects:
+    - id: 0
+      index: 000001ABh
+      sha256: 8a46e92cb66e2e099e33a06096ef2284f99d7f0d2170289c2c90d73f434fbd8c
+      size: 2601
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: OLE2Link
+        class_clsid: 00000300-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        data_size: 2560
+        data_sha256: e5cc3025909af6c7bd1bd531d22a3fba7f0e20d31c8651891670d08819f9ecdb
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00000300-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        stream_count: 3
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 240
+          sha256: 2000b7f5438045f0058bab22d25d372b8acd025c87065672b67c2ee6be1ca1a7
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: b47c3ca5d03020d9122bd51ce899a1e382af81e29f5e8e4bce9466e47bba5728
+        - path: "/\x03LinkInfo"
+          type: stream
+          size: 183
+          sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba
+      file:
+        sha256: e5cc3025909af6c7bd1bd531d22a3fba7f0e20d31c8651891670d08819f9ecdb
+        size: 2560
+        container: cfb
+        format: unknown
+        office_family: unknown
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2017-0199
+          location: cfb
+          evidence:
+          - "StdOleLink CFB byte stream; URL Moniker GUID in CFB stream /\x01Ole at offset 0x1c"
+          - 'decoded length-prefixed URL Moniker target: http://127.0.0.1/payload.hta'
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 00000300-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: StdOleLink
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+            notes:
+            - embedded OLE object
+          stream_count: 3
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 240
+            sha256: 2000b7f5438045f0058bab22d25d372b8acd025c87065672b67c2ee6be1ca1a7
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: b47c3ca5d03020d9122bd51ce899a1e382af81e29f5e8e4bce9466e47bba5728
+          - path: "/\x03LinkInfo"
+            type: stream
+            size: 183
+            sha256: f147dfc00bc88266987b75f69065432c7c9730dbece276e2c913b47080c7c0ba

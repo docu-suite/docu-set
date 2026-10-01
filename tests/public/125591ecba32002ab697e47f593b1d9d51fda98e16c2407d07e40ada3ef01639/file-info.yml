@@ -1,0 +1,42 @@
+file:
+  name: 125591ecba32002ab697e47f593b1d9d51fda98e16c2407d07e40ada3ef01639
+  sha256: 125591ecba32002ab697e47f593b1d9d51fda98e16c2407d07e40ada3ef01639
+  size: 158
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2023-36563
+    location: rtf/objdata[0]
+    evidence:
+    - OLE1 LinkedObject class Package uses a remote UNC TopicName
+    - 'linked OLESTREAM target: \\10.10.10.10\share\payload.txt'
+  rtf:
+    object_groups: 1
+    objdata_groups: 1
+    objects:
+    - id: 0
+      index: 0000001Fh
+      sha256: 73e8bb09eef073595f68a143f4df5aae8db30c904433d88538c01886c3ae6630
+      size: 61
+      ole:
+        ole_version: 1281
+        format_id: 1
+        format: linked
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        topic_name: \\10.10.10.10\share\payload.txt
+        data_size: 0
+        data_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

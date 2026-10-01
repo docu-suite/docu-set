@@ -1,0 +1,1171 @@
+PCODE:project                                    , Decode          , project=1 source=08e387fe6398e4dc400009134edd728981e64a23f9d749a256bec09148b2a831
+PCODE:ThisDocument                              , Decode          , compiled_size=767, body_size=14, lines=1, instructions=1
+PCODE:Details                                   , Decode          , compiled_size=12615, body_size=3694, lines=244, instructions=561
+PCODE:Details:1                                 , Decompiled      , #If VBA7 Then
+PCODE:Details:14                                , Decompiled      , #Else
+PCODE:Details:15                                , Decompiled      , comment " Win32 API declares"
+PCODE:Details:28                                , Decompiled      , #End If
+PCODE:Details:30                                , Decompiled      , comment " The data area passed to a system call is too small."
+PCODE:Details:31                                , Declaration     , ERROR_INSUFFICIENT_BUFFER As Long = 122
+PCODE:Details:33                                , Decompiled      , comment " Printer status flags used with PRINTER_INFORMATION_2"
+PCODE:Details:34                                , Declaration     , PRINTER_STATUS_READY As Long = 0
+PCODE:Details:35                                , Declaration     , PRINTER_STATUS_PAUSED As Long = 1
+PCODE:Details:36                                , Declaration     , PRINTER_STATUS_ERROR As Long = 2
+PCODE:Details:37                                , Declaration     , PRINTER_STATUS_PENDING_DELETION As Long = 4
+PCODE:Details:38                                , Declaration     , PRINTER_STATUS_PAPER_JAM As Long = 8
+PCODE:Details:39                                , Declaration     , PRINTER_STATUS_PAPER_OUT As Long = 16
+PCODE:Details:40                                , Declaration     , PRINTER_STATUS_MANUAL_FEED As Long = 32
+PCODE:Details:41                                , Declaration     , PRINTER_STATUS_PAPER_PROBLEM As Long = 64
+PCODE:Details:42                                , Declaration     , PRINTER_STATUS_OFFLINE As Long = 128
+PCODE:Details:43                                , Declaration     , PRINTER_STATUS_IO_ACTIVE As Long = 256
+PCODE:Details:44                                , Declaration     , PRINTER_STATUS_BUSY As Long = 512
+PCODE:Details:45                                , Declaration     , PRINTER_STATUS_PRINTING As Long = 1024
+PCODE:Details:46                                , Declaration     , PRINTER_STATUS_OUTPUT_BIN_FULL As Long = 2048
+PCODE:Details:47                                , Declaration     , PRINTER_STATUS_NOT_AVAILABLE As Long = 4096
+PCODE:Details:48                                , Declaration     , PRINTER_STATUS_WAITING As Long = 8192
+PCODE:Details:49                                , Declaration     , PRINTER_STATUS_PROCESSING As Long = 16384
+PCODE:Details:50                                , Declaration     , PRINTER_STATUS_INITIALIZING As Long = 32768
+PCODE:Details:51                                , Declaration     , PRINTER_STATUS_WARMING_UP As Long = 65536
+PCODE:Details:52                                , Declaration     , PRINTER_STATUS_TONER_LOW As Long = 131072
+PCODE:Details:53                                , Declaration     , PRINTER_STATUS_NO_TONER As Long = 262144
+PCODE:Details:54                                , Declaration     , PRINTER_STATUS_PAGE_PUNT As Long = 524288
+PCODE:Details:55                                , Declaration     , PRINTER_STATUS_USER_INTERVENTION As Long = 1048576
+PCODE:Details:56                                , Declaration     , PRINTER_STATUS_OUT_OF_MEMORY As Long = 2097152
+PCODE:Details:57                                , Declaration     , PRINTER_STATUS_DOOR_OPEN As Long = 4194304
+PCODE:Details:58                                , Declaration     , PRINTER_STATUS_SERVER_UNKNOWN As Long = 8388608
+PCODE:Details:59                                , Declaration     , PRINTER_STATUS_POWER_SAVE As Long = 16777216
+PCODE:Details:61                                , Decompiled      , comment " Used to retrieve last API error text."
+PCODE:Details:62                                , Declaration     , FORMAT_MESSAGE_FROM_SYSTEM As Long = 4096
+PCODE:Details:64                                , Decompiled      , comment " VBA-friendly structure used to return the printer info."
+PCODE:Details:65                                , Decompiled      , Type printerInfo
+PCODE:Details:66                                , Declaration     , ServerName As String
+PCODE:Details:67                                , Declaration     , ShareName As String
+PCODE:Details:68                                , Declaration     , PortName As String
+PCODE:Details:69                                , Declaration     , DriverName As String
+PCODE:Details:70                                , Declaration     , Comment As String
+PCODE:Details:71                                , Declaration     , Location As String
+PCODE:Details:72                                , Declaration     , SepFile As String
+PCODE:Details:73                                , Declaration     , PrintProcessor As String
+PCODE:Details:74                                , Declaration     , Datatype As String
+PCODE:Details:75                                , Declaration     , Parameters As String
+PCODE:Details:76                                , Declaration     , Status As String
+PCODE:Details:77                                , Declaration     , Jobs As Long
+PCODE:Details:78                                , Decompiled      , EndType
+PCODE:Details:80                                , Decompiled      , comment " Structure used to obtain the data from Windows."
+PCODE:Details:81                                , Decompiled      , Type PRINTER_INFO_2
+PCODE:Details:82                                , Declaration     , pServerName As Long
+PCODE:Details:83                                , Declaration     , pPrinterName As Long
+PCODE:Details:84                                , Declaration     , pShareName As Long
+PCODE:Details:85                                , Declaration     , pPortName As Long
+PCODE:Details:86                                , Declaration     , pDriverName As Long
+PCODE:Details:87                                , Declaration     , pComment As Long
+PCODE:Details:88                                , Declaration     , pLocation As Long
+PCODE:Details:89                                , Declaration     , pDevmode As Long
+PCODE:Details:89                                , Decompiled      , comment "DEVMODE"
+PCODE:Details:90                                , Declaration     , pSepFile As Long
+PCODE:Details:91                                , Declaration     , pPrintProcessor As Long
+PCODE:Details:92                                , Declaration     , pDatatype As Long
+PCODE:Details:93                                , Declaration     , pParameters As Long
+PCODE:Details:94                                , Declaration     , pSecurityDescriptor As Long
+PCODE:Details:94                                , Decompiled      , comment "SECURITY_DESCRIPTOR"
+PCODE:Details:95                                , Declaration     , Attributes As Long
+PCODE:Details:96                                , Declaration     , Priority As Long
+PCODE:Details:97                                , Declaration     , DefaultPriority As Long
+PCODE:Details:98                                , Declaration     , StartTime As Long
+PCODE:Details:99                                , Declaration     , UntilTime As Long
+PCODE:Details:100                               , Declaration     , Status As Long
+PCODE:Details:101                               , Declaration     , cJobs As Long
+PCODE:Details:102                               , Declaration     , AveragePPM As Long
+PCODE:Details:103                               , Decompiled      , EndType
+PCODE:Details:106                               , Declaration     , pi2 As PRINTER_INFO_2
+PCODE:Details:107                               , Declaration     , pi2_output
+PCODE:Details:108                               , Declaration     , hPrn As Long
+PCODE:Details:109                               , Declaration     , Buffer As Byte
+PCODE:Details:110                               , Declaration     , BytesNeeded As Long
+PCODE:Details:111                               , Declaration     , BytesUsed As Long
+PCODE:Details:112                               , Declaration     , slash As Long
+PCODE:Details:113                               , Declaration     , DispName As String
+PCODE:Details:114                               , Declaration     , PrinterErrorCode As Long
+PCODE:Details:115                               , Declaration     , StatusCode As Long
+PCODE:Details:117                               , Decompiled      , comment " Get handle to printer."
+PCODE:Details:118                               , Decompiled      , OpenPrinter(PrinterName, hPrn, byval(0))
+PCODE:Details:119                               , Decompiled      , If hPrn Then
+PCODE:Details:120                               , Decompiled      , comment " Call once to get proper buffer size."
+PCODE:Details:121                               , Decompiled      , GetPrinter(hPrn, 2, byval(0), 0, BytesNeeded)
+PCODE:Details:122                               , Decompiled      , If (Err.LastDllError = ERROR_INSUFFICIENT_BUFFER) Then
+PCODE:Details:123                               , Decompiled      , comment " Size buffer and get printer data."
+PCODE:Details:124                               , Decompiled      , ReDim Buffer(0 To (BytesNeeded - 1)) As Null
+PCODE:Details:125                               , Decompiled      , If GetPrinter(hPrn, 2, Buffer(0), BytesNeeded, BytesUsed) Then
+PCODE:Details:126                               , Decompiled      , comment " Fill local structure with data/pointers."
+PCODE:Details:127                               , Decompiled      , CopyMemory(pi2, Buffer(0), (len pi2))
+PCODE:Details:128                               , Decompiled      , comment " Transfer string data to output structure."
+PCODE:Details:129                               , Decompiled      , pi2_output.ServerName = PointerToStringA(pi2.pServerName)
+PCODE:Details:130                               , Decompiled      , pi2_output.ShareName = PointerToStringA(pi2.pShareName)
+PCODE:Details:131                               , Decompiled      , pi2_output.PortName = PointerToStringA(pi2.pPortName)
+PCODE:Details:132                               , Decompiled      , pi2_output.DriverName = PointerToStringA(pi2.pDriverName)
+PCODE:Details:133                               , Decompiled      , pi2_output.Comment = PointerToStringA(pi2.pComment)
+PCODE:Details:134                               , Decompiled      , pi2_output.Location = PointerToStringA(pi2.pLocation)
+PCODE:Details:135                               , Decompiled      , pi2_output.SepFile = PointerToStringA(pi2.pSepFile)
+PCODE:Details:136                               , Decompiled      , pi2_output.PrintProcessor = PointerToStringA(pi2.pPrintProcessor)
+PCODE:Details:137                               , Decompiled      , pi2_output.Datatype = PointerToStringA(pi2.pDatatype)
+PCODE:Details:138                               , Decompiled      , pi2_output.Parameters = PointerToStringA(pi2.pParameters)
+PCODE:Details:139                               , Decompiled      , CopyMemory(StatusCode, Buffer(72), 4)
+PCODE:Details:140                               , Decompiled      , CopyMemory(pi2_output.Jobs, Buffer(76), 4)
+PCODE:Details:141                               , Decompiled      , End If
+PCODE:Details:142                               , Decompiled      , PrinterErrorCode = 0
+PCODE:Details:142                               , Decompiled      , comment "clear error value"
+PCODE:Details:143                               , Decompiled      , Else
+PCODE:Details:144                               , Decompiled      , PrinterErrorCode = Err.LastDllError
+PCODE:Details:145                               , Decompiled      , End If
+PCODE:Details:146                               , Decompiled      , pi2_output.Status = StatusText(StatusCode, PrinterErrorCode)
+PCODE:Details:147                               , Decompiled      , ClosePrinter(hPrn)
+PCODE:Details:148                               , Decompiled      , End If
+PCODE:Details:150                               , Decompiled      , GetPrinterDetails = pi2_output
+PCODE:Details:154                               , Declaration     , Buffer As Byte
+PCODE:Details:155                               , Declaration     , nLen As Long
+PCODE:Details:157                               , Decompiled      , If lpStringA Then
+PCODE:Details:158                               , Decompiled      , nLen = lstrlenA(byval(lpStringA))
+PCODE:Details:159                               , Decompiled      , If nLen Then
+PCODE:Details:160                               , Decompiled      , ReDim Buffer(0 To ((nLen - 1))) As Null
+PCODE:Details:161                               , Decompiled      , CopyMemory(Buffer(0), byval(lpStringA), nLen)
+PCODE:Details:162                               , Decompiled      , PointerToStringA = StrConv(Buffer, vbUnicode)
+PCODE:Details:163                               , Decompiled      , End If
+PCODE:Details:164                               , Decompiled      , End If
+PCODE:Details:168                               , Decompiled      , If ErrorCode Then
+PCODE:Details:169                               , Decompiled      , StatusText = ApiErrorText(ErrorCode)
+PCODE:Details:170                               , Decompiled      , Else
+PCODE:Details:171                               , Decompiled      , Select Case StatusCode
+PCODE:Details:172                               , Decompiled      , Case PRINTER_STATUS_READY
+PCODE:Details:173                               , Decompiled      , StatusText = "Ready"
+PCODE:Details:174                               , Decompiled      , Case PRINTER_STATUS_PAUSED
+PCODE:Details:175                               , Decompiled      , StatusText = "Paused"
+PCODE:Details:176                               , Decompiled      , Case PRINTER_STATUS_ERROR
+PCODE:Details:177                               , Decompiled      , StatusText = "Error"
+PCODE:Details:178                               , Decompiled      , Case PRINTER_STATUS_PENDING_DELETION
+PCODE:Details:179                               , Decompiled      , StatusText = "Deleting..."
+PCODE:Details:180                               , Decompiled      , Case PRINTER_STATUS_PAPER_JAM
+PCODE:Details:181                               , Decompiled      , StatusText = "Paper Jam"
+PCODE:Details:182                               , Decompiled      , Case PRINTER_STATUS_PAPER_OUT
+PCODE:Details:183                               , Decompiled      , StatusText = "Paper Out"
+PCODE:Details:184                               , Decompiled      , Case PRINTER_STATUS_MANUAL_FEED
+PCODE:Details:185                               , Decompiled      , StatusText = "Manual Feed Required"
+PCODE:Details:186                               , Decompiled      , Case PRINTER_STATUS_PAPER_PROBLEM
+PCODE:Details:187                               , Decompiled      , StatusText = "Paper Problem"
+PCODE:Details:188                               , Decompiled      , Case PRINTER_STATUS_OFFLINE
+PCODE:Details:189                               , Decompiled      , StatusText = "Offline"
+PCODE:Details:190                               , Decompiled      , Case PRINTER_STATUS_IO_ACTIVE
+PCODE:Details:191                               , Decompiled      , StatusText = "Downloading Job"
+PCODE:Details:192                               , Decompiled      , Case PRINTER_STATUS_BUSY
+PCODE:Details:193                               , Decompiled      , StatusText = "Busy"
+PCODE:Details:194                               , Decompiled      , Case PRINTER_STATUS_PRINTING
+PCODE:Details:195                               , Decompiled      , StatusText = "Printing"
+PCODE:Details:196                               , Decompiled      , Case PRINTER_STATUS_OUTPUT_BIN_FULL
+PCODE:Details:197                               , Decompiled      , StatusText = "Output Bill Full"
+PCODE:Details:198                               , Decompiled      , Case PRINTER_STATUS_NOT_AVAILABLE
+PCODE:Details:199                               , Decompiled      , StatusText = "Not Available"
+PCODE:Details:200                               , Decompiled      , Case PRINTER_STATUS_WAITING
+PCODE:Details:201                               , Decompiled      , StatusText = "Waiting"
+PCODE:Details:202                               , Decompiled      , Case PRINTER_STATUS_PROCESSING
+PCODE:Details:203                               , Decompiled      , StatusText = "Processing Job"
+PCODE:Details:204                               , Decompiled      , Case PRINTER_STATUS_INITIALIZING
+PCODE:Details:205                               , Decompiled      , StatusText = "Initializing"
+PCODE:Details:206                               , Decompiled      , Case PRINTER_STATUS_WARMING_UP
+PCODE:Details:207                               , Decompiled      , StatusText = "Warming Up"
+PCODE:Details:208                               , Decompiled      , Case PRINTER_STATUS_TONER_LOW
+PCODE:Details:209                               , Decompiled      , StatusText = "Toner Low"
+PCODE:Details:210                               , Decompiled      , Case PRINTER_STATUS_NO_TONER
+PCODE:Details:211                               , Decompiled      , StatusText = "Toner Out"
+PCODE:Details:212                               , Decompiled      , Case PRINTER_STATUS_PAGE_PUNT
+PCODE:Details:213                               , Decompiled      , StatusText = "Page too Complex"
+PCODE:Details:214                               , Decompiled      , Case PRINTER_STATUS_USER_INTERVENTION
+PCODE:Details:215                               , Decompiled      , StatusText = "User Intervention Required"
+PCODE:Details:216                               , Decompiled      , Case PRINTER_STATUS_OUT_OF_MEMORY
+PCODE:Details:217                               , Decompiled      , StatusText = "Out of Memory"
+PCODE:Details:218                               , Decompiled      , Case PRINTER_STATUS_DOOR_OPEN
+PCODE:Details:219                               , Decompiled      , StatusText = "Door Open"
+PCODE:Details:220                               , Decompiled      , Case PRINTER_STATUS_SERVER_UNKNOWN
+PCODE:Details:221                               , Decompiled      , StatusText = "Unable to connect"
+PCODE:Details:222                               , Decompiled      , Case PRINTER_STATUS_POWER_SAVE
+PCODE:Details:223                               , Decompiled      , StatusText = "Power Save Mode"
+PCODE:Details:224                               , Decompiled      , CaseElse
+PCODE:Details:225                               , Decompiled      , StatusText = Hex(StatusCode)
+PCODE:Details:226                               , Decompiled      , End Select
+PCODE:Details:227                               , Decompiled      , End If
+PCODE:Details:231                               , Declaration     , msg As String
+PCODE:Details:232                               , Declaration     , nRet As Long
+PCODE:Details:234                               , Decompiled      , msg = Space(1024)
+PCODE:Details:235                               , Decompiled      , nRet = FormatMessage(FORMAT_MESSAGE_FROM_SYSTEM, byval(0), ErrNum, 0, msg, (len msg), byval(0))
+PCODE:Details:236                               , Decompiled      , If nRet Then
+PCODE:Details:237                               , Decompiled      , ApiErrorText = Left(msg, (nRet - 2))
+PCODE:Details:237                               , Decompiled      , comment " account for Cr/Lf"
+PCODE:Details:238                               , Decompiled      , Else
+PCODE:Details:239                               , Decompiled      , ApiErrorText = (("Error (" & ErrNum) & ") not defined.")
+PCODE:Details:240                               , Decompiled      , End If
+PCODE:Details:118                                , PartialEvaluation , OpenPrinter(PrinterName, hPrn, 0)
+PCODE:Details:121                                , PartialEvaluation , GetPrinter(hPrn, 2, 0, 0, BytesNeeded)
+PCODE:Details:127                                , HostAction        , kernel32!RtlMoveMemory(pi2, Buffer(0), (len pi2))
+PCODE:Details:139                                , HostAction        , kernel32!RtlMoveMemory(StatusCode, Buffer(72), 4)
+PCODE:Details:140                                , HostAction        , kernel32!RtlMoveMemory(pi2_output.Jobs, Buffer(76), 4)
+PCODE:Details:147                                , PartialEvaluation , ClosePrinter(hPrn)
+PCODE:Details:158                                , PartialEvaluation , lstrlenA(byval(lpStringA))
+PCODE:Details:161                                , HostAction        , kernel32!RtlMoveMemory(Buffer(0), byval(lpStringA), nLen)
+PCODE:Details:162                                , PartialEvaluation , StrConv(Buffer, vbUnicode)
+PCODE:Details:169                                , CallEvaluation    , ApiErrorText(ErrorCode)
+PCODE:Details:225                                , PartialEvaluation , Hex(StatusCode)
+PCODE:Details:235                                , StringValue       , msg -> "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "
+PCODE:Details:235                                , PartialEvaluation , FormatMessage(FORMAT_MESSAGE_FROM_SYSTEM, 0, ErrNum, 0, "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ", 1024, 0)
+PCODE:Details:237                                , PartialEvaluation , Left("                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ", (nRet - 2))
+PCODE:Properties                                , Decode          , compiled_size=17108, body_size=6142, lines=345, instructions=730
+PCODE:Properties:0                              , Decompiled      , comment " \u{410}\u{434}\u{430}\u{43f}\u{442}\u{438}\u{440}\u{43e}\u{432}\u{430}\u{43d}\u{43d}\u{44b}\u{439} \u{43a}\u{43e}\u{434}"
+PCODE:Properties:1                              , Decompiled      , comment " \u{418}\u{441}\u{445}\u{43e}\u{434}\u{43d}\u{443}\u{44e} \u{432}\u{435}\u{440}\u{441}\u{438}\u{44e} \u{43c}\u{43e}\u{436}\u{43d}\u{43e} \u{43d}\u{430}\u{439}\u{442}\u{438} \u{43d}\u{430}"
+PCODE:Properties:2                              , Decompiled      , comment " http://pubs.logicalexpressions.com/Pub0009/LPMArticle.asp?ID=116"
+PCODE:Properties:6                              , Decompiled      , Type PRINTER_DEFAULTS
+PCODE:Properties:7                              , Declaration     , pDatatype As Long
+PCODE:Properties:8                              , Declaration     , pDevmode As Long
+PCODE:Properties:9                              , Declaration     , DesiredAccess As Long
+PCODE:Properties:10                             , Decompiled      , EndType
+PCODE:Properties:12                             , Decompiled      , Type PRINTER_INFO_2
+PCODE:Properties:13                             , Declaration     , pServerName As Long
+PCODE:Properties:14                             , Declaration     , pPrinterName As Long
+PCODE:Properties:15                             , Declaration     , pShareName As Long
+PCODE:Properties:16                             , Declaration     , pPortName As Long
+PCODE:Properties:17                             , Declaration     , pDriverName As Long
+PCODE:Properties:18                             , Declaration     , pComment As Long
+PCODE:Properties:19                             , Declaration     , pLocation As Long
+PCODE:Properties:20                             , Declaration     , pDevmode As Long
+PCODE:Properties:20                             , Decompiled      , comment " Pointer to DEVMODE"
+PCODE:Properties:21                             , Declaration     , pSepFile As Long
+PCODE:Properties:22                             , Declaration     , pPrintProcessor As Long
+PCODE:Properties:23                             , Declaration     , pDatatype As Long
+PCODE:Properties:24                             , Declaration     , pParameters As Long
+PCODE:Properties:25                             , Declaration     , pSecurityDescriptor As Long
+PCODE:Properties:25                             , Decompiled      , comment " Pointer to SECURITY_DESCRIPTOR"
+PCODE:Properties:26                             , Declaration     , Attributes As Long
+PCODE:Properties:27                             , Declaration     , Priority As Long
+PCODE:Properties:28                             , Declaration     , DefaultPriority As Long
+PCODE:Properties:29                             , Declaration     , StartTime As Long
+PCODE:Properties:30                             , Declaration     , UntilTime As Long
+PCODE:Properties:31                             , Declaration     , Status As Long
+PCODE:Properties:32                             , Declaration     , cJobs As Long
+PCODE:Properties:33                             , Declaration     , AveragePPM As Long
+PCODE:Properties:34                             , Decompiled      , EndType
+PCODE:Properties:36                             , Decompiled      , Type DEVMODE
+PCODE:Properties:37                             , Declaration     , dmDeviceName dimensions=[32]
+PCODE:Properties:38                             , Declaration     , dmSpecVersion As Integer
+PCODE:Properties:39                             , Declaration     , dmDriverVersion As Integer
+PCODE:Properties:40                             , Declaration     , dmSize As Integer
+PCODE:Properties:41                             , Declaration     , dmDriverExtra As Integer
+PCODE:Properties:42                             , Declaration     , dmFields As Long
+PCODE:Properties:43                             , Declaration     , dmOrientation As Integer
+PCODE:Properties:44                             , Declaration     , dmPaperSize As Integer
+PCODE:Properties:45                             , Declaration     , dmPaperLength As Integer
+PCODE:Properties:46                             , Declaration     , dmPaperWidth As Integer
+PCODE:Properties:47                             , Declaration     , dmScale As Integer
+PCODE:Properties:48                             , Declaration     , dmCopies As Integer
+PCODE:Properties:49                             , Declaration     , dmDefaultSource As Integer
+PCODE:Properties:50                             , Declaration     , dmPrintQuality As Integer
+PCODE:Properties:51                             , Declaration     , dmColor As Integer
+PCODE:Properties:52                             , Declaration     , dmDuplex As Integer
+PCODE:Properties:53                             , Declaration     , dmYResolution As Integer
+PCODE:Properties:54                             , Declaration     , dmTTOption As Integer
+PCODE:Properties:55                             , Declaration     , dmCollate As Integer
+PCODE:Properties:56                             , Declaration     , dmFormName dimensions=[32]
+PCODE:Properties:57                             , Declaration     , dmUnusedPadding As Integer
+PCODE:Properties:58                             , Declaration     , dmBitsPerPel As Integer
+PCODE:Properties:59                             , Declaration     , dmPelsWidth As Long
+PCODE:Properties:60                             , Declaration     , dmPelsHeight As Long
+PCODE:Properties:61                             , Declaration     , dmDisplayFlags As Long
+PCODE:Properties:62                             , Declaration     , dmDisplayFrequency As Long
+PCODE:Properties:63                             , Declaration     , dmICMMethod As Long
+PCODE:Properties:64                             , Declaration     , dmICMIntent As Long
+PCODE:Properties:65                             , Declaration     , dmMediaType As Long
+PCODE:Properties:66                             , Declaration     , dmDitherType As Long
+PCODE:Properties:67                             , Declaration     , dmReserved1 As Long
+PCODE:Properties:68                             , Declaration     , dmReserved2 As Long
+PCODE:Properties:69                             , Decompiled      , EndType
+PCODE:Properties:71                             , Declaration     , DM_ORIENTATION = 1
+PCODE:Properties:72                             , Declaration     , DM_PAPERSIZE = 2
+PCODE:Properties:73                             , Declaration     , DM_PAPERLENGTH = 4
+PCODE:Properties:74                             , Declaration     , DM_PAPERWIDTH = 8
+PCODE:Properties:75                             , Declaration     , DM_DEFAULTSOURCE = 512
+PCODE:Properties:76                             , Declaration     , DM_PRINTQUALITY = 1024
+PCODE:Properties:77                             , Declaration     , DM_COLOR = 2048
+PCODE:Properties:78                             , Declaration     , DM_DUPLEX = 4096
+PCODE:Properties:80                             , Declaration     , DM_IN_BUFFER = 8
+PCODE:Properties:81                             , Declaration     , DM_OUT_BUFFER = 2
+PCODE:Properties:82                             , Declaration     , PRINTER_ACCESS_USE = 8
+PCODE:Properties:83                             , Declaration     , STANDARD_RIGHTS_REQUIRED = 983040
+PCODE:Properties:84                             , Declaration     , PRINTER_NORMAL_ACCESS = ((STANDARD_RIGHTS_REQUIRED or PRINTER_ACCESS_USE))
+PCODE:Properties:86                             , Decompiled      , #If VBA7 Then
+PCODE:Properties:94                             , Decompiled      , #Else
+PCODE:Properties:102                            , Decompiled      , #End If
+PCODE:Properties:105                            , Decompiled      , SetColorMode = SetPrinterProperty(sPrinterName, DM_COLOR, iColorMode)
+PCODE:Properties:109                            , Decompiled      , GetColorMode = GetPrinterProperty(sPrinterName, DM_COLOR)
+PCODE:Properties:113                            , Decompiled      , SetDuplex = SetPrinterProperty(sPrinterName, DM_DUPLEX, iDuplex)
+PCODE:Properties:117                            , Decompiled      , GetDuplex = GetPrinterProperty(sPrinterName, DM_DUPLEX)
+PCODE:Properties:121                            , Decompiled      , SetPrintQuality = SetPrinterProperty(sPrinterName, DM_PRINTQUALITY, iQuality)
+PCODE:Properties:125                            , Decompiled      , GetPrintQuality = GetPrinterProperty(sPrinterName, DM_PRINTQUALITY)
+PCODE:Properties:130                            , Decompiled      , comment "Code adapted from Microsoft KB article Q230743"
+PCODE:Properties:132                            , Declaration     , hPrinter As Long
+PCODE:Properties:132                            , Decompiled      , comment "handle for the current printer"
+PCODE:Properties:133                            , Declaration     , pd
+PCODE:Properties:134                            , Declaration     , pinfo As PRINTER_INFO_2
+PCODE:Properties:135                            , Declaration     , dm As DEVMODE
+PCODE:Properties:137                            , Declaration     , yDevModeData As Byte
+PCODE:Properties:137                            , Decompiled      , comment "Byte array to hold contents"
+PCODE:Properties:138                            , Decompiled      , comment "of DEVMODE structure"
+PCODE:Properties:139                            , Declaration     , yPInfoMemory As Byte
+PCODE:Properties:139                            , Decompiled      , comment "Byte array to hold contents"
+PCODE:Properties:140                            , Decompiled      , comment "of PRINTER_INFO_2 structure"
+PCODE:Properties:141                            , Declaration     , iBytesNeeded As Long
+PCODE:Properties:142                            , Declaration     , iRet As Long
+PCODE:Properties:143                            , Declaration     , iJunk As Long
+PCODE:Properties:144                            , Declaration     , iCount As Long
+PCODE:Properties:146                            , Decompiled      , On Error GoTo cleanup
+PCODE:Properties:148                            , Decompiled      , comment "Get the name of the printer"
+PCODE:Properties:149                            , Decompiled      , sPrinterName = Trim(Left(sPrinterName, InStr(sPrinterName, " on ")))
+PCODE:Properties:151                            , Decompiled      , pd.DesiredAccess = PRINTER_NORMAL_ACCESS
+PCODE:Properties:152                            , Decompiled      , iRet = OpenPrinter(sPrinterName, hPrinter, pd)
+PCODE:Properties:153                            , Decompiled      , If (((iRet = 0)) or ((hPrinter = 0))) Then
+PCODE:Properties:154                            , Decompiled      , pd.DesiredAccess = PRINTER_ACCESS_USE
+PCODE:Properties:155                            , Decompiled      , iRet = OpenPrinter(sPrinterName, hPrinter, pd)
+PCODE:Properties:156                            , Decompiled      , If (((iRet = 0)) or ((hPrinter = 0))) Then
+PCODE:Properties:157                            , Decompiled      , comment "Can\'t access current printer. Bail out doing nothing"
+PCODE:Properties:158                            , Decompiled      , Exit Function
+PCODE:Properties:159                            , Decompiled      , End If
+PCODE:Properties:160                            , Decompiled      , End If
+PCODE:Properties:162                            , Decompiled      , comment "Get the size of the DEVMODE structure to be loaded"
+PCODE:Properties:163                            , Decompiled      , iRet = DocumentProperties(0, hPrinter, sPrinterName, 0, 0, 0)
+PCODE:Properties:164                            , Decompiled      , If ((iRet < 0)) Then
+PCODE:Properties:165                            , Decompiled      , comment "Can\'t access printer properties."
+PCODE:Properties:166                            , Decompiled      , GoTo cleanup
+PCODE:Properties:167                            , Decompiled      , End If
+PCODE:Properties:169                            , Decompiled      , comment "Make sure the byte array is large enough"
+PCODE:Properties:170                            , Decompiled      , comment "Some printer drivers lie about the size of the DEVMODE structure they"
+PCODE:Properties:171                            , Decompiled      , comment "return, so an extra 100 bytes is provided just in case!"
+PCODE:Properties:172                            , Decompiled      , ReDim yDevModeData(0 To (iRet + 100)) As Null
+PCODE:Properties:174                            , Decompiled      , comment "Load the byte array"
+PCODE:Properties:175                            , Decompiled      , iRet = DocumentProperties(0, hPrinter, sPrinterName, VarPtr(yDevModeData(0)), 0, DM_OUT_BUFFER)
+PCODE:Properties:176                            , Decompiled      , If ((iRet < 0)) Then
+PCODE:Properties:177                            , Decompiled      , GoTo cleanup
+PCODE:Properties:178                            , Decompiled      , End If
+PCODE:Properties:180                            , Decompiled      , comment "Copy the byte array into a structure so it can be manipulated"
+PCODE:Properties:181                            , Decompiled      , CopyMemory(dm, yDevModeData(0), (len dm))
+PCODE:Properties:183                            , Decompiled      , If (dm.dmFields and (iPropertyType = 0)) Then
+PCODE:Properties:184                            , Decompiled      , comment "Wanted property not available. Bail out."
+PCODE:Properties:185                            , Decompiled      , GoTo cleanup
+PCODE:Properties:186                            , Decompiled      , End If
+PCODE:Properties:188                            , Decompiled      , comment "Set the property to the appropriate value"
+PCODE:Properties:189                            , Decompiled      , Select Case iPropertyType
+PCODE:Properties:190                            , Decompiled      , Case DM_ORIENTATION
+PCODE:Properties:191                            , Decompiled      , dm.dmOrientation = iPropertyValue
+PCODE:Properties:192                            , Decompiled      , Case DM_PAPERSIZE
+PCODE:Properties:193                            , Decompiled      , dm.dmPaperSize = iPropertyValue
+PCODE:Properties:194                            , Decompiled      , Case DM_PAPERLENGTH
+PCODE:Properties:195                            , Decompiled      , dm.dmPaperLength = iPropertyValue
+PCODE:Properties:196                            , Decompiled      , Case DM_PAPERWIDTH
+PCODE:Properties:197                            , Decompiled      , dm.dmPaperWidth = iPropertyValue
+PCODE:Properties:198                            , Decompiled      , Case DM_DEFAULTSOURCE
+PCODE:Properties:199                            , Decompiled      , dm.dmDefaultSource = iPropertyValue
+PCODE:Properties:200                            , Decompiled      , Case DM_PRINTQUALITY
+PCODE:Properties:201                            , Decompiled      , dm.dmPrintQuality = iPropertyValue
+PCODE:Properties:202                            , Decompiled      , Case DM_COLOR
+PCODE:Properties:203                            , Decompiled      , dm.dmColor = iPropertyValue
+PCODE:Properties:204                            , Decompiled      , Case DM_DUPLEX
+PCODE:Properties:205                            , Decompiled      , dm.dmDuplex = iPropertyValue
+PCODE:Properties:206                            , Decompiled      , End Select
+PCODE:Properties:208                            , Decompiled      , comment "Load the structure back into the byte array"
+PCODE:Properties:209                            , Decompiled      , CopyMemory(yDevModeData(0), dm, (len dm))
+PCODE:Properties:211                            , Decompiled      , comment "Tell the printer about the new property"
+PCODE:Properties:212                            , Decompiled      , iRet = DocumentProperties(0, hPrinter, sPrinterName, VarPtr(yDevModeData(0)), VarPtr(yDevModeData(0)), (DM_IN_BUFFER or DM_OUT_BUFFER))
+PCODE:Properties:214                            , Decompiled      , If ((iRet < 0)) Then
+PCODE:Properties:215                            , Decompiled      , GoTo cleanup
+PCODE:Properties:216                            , Decompiled      , End If
+PCODE:Properties:218                            , Decompiled      , comment "The code above *ought* to be sufficient to set the property"
+PCODE:Properties:219                            , Decompiled      , comment "correctly. Unfortunately some brands of Postscript printer don\'t"
+PCODE:Properties:220                            , Decompiled      , comment "seem to respond correctly. The following code is used to make"
+PCODE:Properties:221                            , Decompiled      , comment "sure they also respond correctly."
+PCODE:Properties:222                            , Decompiled      , GetPrinter(hPrinter, 2, 0, 0, iBytesNeeded)
+PCODE:Properties:223                            , Decompiled      , If ((iBytesNeeded = 0)) Then
+PCODE:Properties:224                            , Decompiled      , comment "Couldn\'t access shared printer settings"
+PCODE:Properties:225                            , Decompiled      , GoTo cleanup
+PCODE:Properties:226                            , Decompiled      , End If
+PCODE:Properties:228                            , Decompiled      , comment "Set byte array large enough for PRINTER_INFO_2 structure"
+PCODE:Properties:229                            , Decompiled      , ReDim yPInfoMemory(0 To (iBytesNeeded + 100)) As Null
+PCODE:Properties:231                            , Decompiled      , comment "Load the PRINTER_INFO_2 structure into byte array"
+PCODE:Properties:232                            , Decompiled      , iRet = GetPrinter(hPrinter, 2, yPInfoMemory(0), iBytesNeeded, iJunk)
+PCODE:Properties:233                            , Decompiled      , If ((iRet = 0)) Then
+PCODE:Properties:234                            , Decompiled      , comment "Couldn\'t access shared printer settings"
+PCODE:Properties:235                            , Decompiled      , GoTo cleanup
+PCODE:Properties:236                            , Decompiled      , End If
+PCODE:Properties:238                            , Decompiled      , comment "Copy byte array into the structured type"
+PCODE:Properties:239                            , Decompiled      , CopyMemory(pinfo, yPInfoMemory(0), (len pinfo))
+PCODE:Properties:241                            , Decompiled      , comment "Load the DEVMODE structure with byte array containing"
+PCODE:Properties:242                            , Decompiled      , comment "the new property value"
+PCODE:Properties:243                            , Decompiled      , pinfo.pDevmode = VarPtr(yDevModeData(0))
+PCODE:Properties:245                            , Decompiled      , comment "Set security descriptor to null"
+PCODE:Properties:246                            , Decompiled      , pinfo.pSecurityDescriptor = 0
+PCODE:Properties:248                            , Decompiled      , comment "Copy the PRINTER_INFO_2 structure back into byte array"
+PCODE:Properties:249                            , Decompiled      , CopyMemory(yPInfoMemory(0), pinfo, (len pinfo))
+PCODE:Properties:251                            , Decompiled      , comment "Send the new details to the printer"
+PCODE:Properties:252                            , Decompiled      , iRet = SetPrinter(hPrinter, 2, yPInfoMemory(0), 0)
+PCODE:Properties:254                            , Decompiled      , comment "Indicate whether it all worked or not!"
+PCODE:Properties:255                            , Decompiled      , SetPrinterProperty = CBool(iRet)
+PCODE:Properties:257                            , Decompiled      , cleanup:
+PCODE:Properties:258                            , Decompiled      , comment "Release the printer handle"
+PCODE:Properties:259                            , Decompiled      , If ((hPrinter <> 0)) Then
+PCODE:Properties:259                            , Decompiled      , ClosePrinter(hPrinter)
+PCODE:Properties:259                            , Decompiled      , End If
+PCODE:Properties:261                            , Decompiled      , comment "Flush the message queue. If you don\'t do this,"
+PCODE:Properties:262                            , Decompiled      , comment "you can get page fault errors when you try to"
+PCODE:Properties:263                            , Decompiled      , comment "print a document immediately after setting a printer property."
+PCODE:Properties:264                            , Decompiled      , For iCount = 1 To 20
+PCODE:Properties:265                            , Decompiled      , DoEvents()
+PCODE:Properties:266                            , Decompiled      , Next
+PCODE:Properties:271                            , Decompiled      , comment "Code adapted from Microsoft KB article Q230743"
+PCODE:Properties:273                            , Declaration     , hPrinter As Long
+PCODE:Properties:274                            , Declaration     , pd
+PCODE:Properties:275                            , Declaration     , dm As DEVMODE
+PCODE:Properties:277                            , Declaration     , yDevModeData As Byte
+PCODE:Properties:278                            , Declaration     , iRet As Long
+PCODE:Properties:280                            , Decompiled      , On Error GoTo cleanup
+PCODE:Properties:282                            , Decompiled      , pd.DesiredAccess = PRINTER_NORMAL_ACCESS
+PCODE:Properties:284                            , Decompiled      , comment "Get the printer handle"
+PCODE:Properties:285                            , Decompiled      , iRet = OpenPrinter(sPrinterName, hPrinter, pd)
+PCODE:Properties:286                            , Decompiled      , If (((iRet = 0)) or ((hPrinter = 0))) Then
+PCODE:Properties:287                            , Decompiled      , comment "Couldn\'t access the printer"
+PCODE:Properties:288                            , Decompiled      , Exit Function
+PCODE:Properties:289                            , Decompiled      , End If
+PCODE:Properties:291                            , Decompiled      , comment "Find out how many bytes needed for the printer properties"
+PCODE:Properties:292                            , Decompiled      , iRet = DocumentProperties(0, hPrinter, sPrinterName, 0, 0, 0)
+PCODE:Properties:293                            , Decompiled      , If ((iRet < 0)) Then
+PCODE:Properties:294                            , Decompiled      , comment "Couldn\'t access printer properties"
+PCODE:Properties:295                            , Decompiled      , GoTo cleanup
+PCODE:Properties:296                            , Decompiled      , End If
+PCODE:Properties:298                            , Decompiled      , comment "Make sure the byte array is large enough, including the"
+PCODE:Properties:299                            , Decompiled      , comment "100 bytes extra in case the printer driver is lying."
+PCODE:Properties:300                            , Decompiled      , ReDim yDevModeData(0 To (iRet + 100)) As Null
+PCODE:Properties:302                            , Decompiled      , comment "Load the printer properties into the byte array"
+PCODE:Properties:303                            , Decompiled      , iRet = DocumentProperties(0, hPrinter, sPrinterName, VarPtr(yDevModeData(0)), 0, DM_OUT_BUFFER)
+PCODE:Properties:304                            , Decompiled      , If ((iRet < 0)) Then
+PCODE:Properties:305                            , Decompiled      , comment "Couldn\'t access printer properties"
+PCODE:Properties:306                            , Decompiled      , GoTo cleanup
+PCODE:Properties:307                            , Decompiled      , End If
+PCODE:Properties:311                            , Decompiled      , comment "Copy the byte array to the DEVMODE structure"
+PCODE:Properties:312                            , Decompiled      , CopyMemory(dm, yDevModeData(0), (len dm))
+PCODE:Properties:314                            , Decompiled      , If ((not dm.dmFields) and (iPropertyType = 0)) Then
+PCODE:Properties:315                            , Decompiled      , comment "Requested property not available on this printer."
+PCODE:Properties:316                            , Decompiled      , GoTo cleanup
+PCODE:Properties:317                            , Decompiled      , End If
+PCODE:Properties:319                            , Decompiled      , comment "Get the value of the requested property"
+PCODE:Properties:320                            , Decompiled      , Select Case iPropertyType
+PCODE:Properties:321                            , Decompiled      , Case DM_ORIENTATION
+PCODE:Properties:322                            , Decompiled      , GetPrinterProperty = dm.dmOrientation
+PCODE:Properties:323                            , Decompiled      , Case DM_PAPERSIZE
+PCODE:Properties:324                            , Decompiled      , GetPrinterProperty = dm.dmPaperSize
+PCODE:Properties:325                            , Decompiled      , Case DM_PAPERLENGTH
+PCODE:Properties:326                            , Decompiled      , GetPrinterProperty = dm.dmPaperLength
+PCODE:Properties:327                            , Decompiled      , Case DM_PAPERWIDTH
+PCODE:Properties:328                            , Decompiled      , GetPrinterProperty = dm.dmPaperWidth
+PCODE:Properties:329                            , Decompiled      , Case DM_DEFAULTSOURCE
+PCODE:Properties:330                            , Decompiled      , GetPrinterProperty = dm.dmDefaultSource
+PCODE:Properties:331                            , Decompiled      , Case DM_PRINTQUALITY
+PCODE:Properties:332                            , Decompiled      , GetPrinterProperty = dm.dmPrintQuality
+PCODE:Properties:333                            , Decompiled      , Case DM_COLOR
+PCODE:Properties:334                            , Decompiled      , GetPrinterProperty = dm.dmColor
+PCODE:Properties:335                            , Decompiled      , Case DM_DUPLEX
+PCODE:Properties:336                            , Decompiled      , GetPrinterProperty = dm.dmDuplex
+PCODE:Properties:337                            , Decompiled      , End Select
+PCODE:Properties:339                            , Decompiled      , cleanup:
+PCODE:Properties:340                            , Decompiled      , comment "Release the printer handle"
+PCODE:Properties:341                            , Decompiled      , If ((hPrinter <> 0)) Then
+PCODE:Properties:341                            , Decompiled      , ClosePrinter(hPrinter)
+PCODE:Properties:341                            , Decompiled      , End If
+PCODE:Properties:105                             , FullEvaluation    , DM_COLOR -> 2048
+PCODE:Properties:105                             , CallEvaluation    , SetPrinterProperty(sPrinterName, 2048, iColorMode)
+PCODE:Properties:109                             , FullEvaluation    , DM_COLOR -> 2048
+PCODE:Properties:109                             , CallEvaluation    , GetPrinterProperty(sPrinterName, 2048)
+PCODE:Properties:113                             , FullEvaluation    , DM_DUPLEX -> 4096
+PCODE:Properties:113                             , CallEvaluation    , SetPrinterProperty(sPrinterName, 4096, iDuplex)
+PCODE:Properties:117                             , FullEvaluation    , DM_DUPLEX -> 4096
+PCODE:Properties:117                             , CallEvaluation    , GetPrinterProperty(sPrinterName, 4096)
+PCODE:Properties:121                             , FullEvaluation    , DM_PRINTQUALITY -> 1024
+PCODE:Properties:121                             , CallEvaluation    , SetPrinterProperty(sPrinterName, 1024, iQuality)
+PCODE:Properties:125                             , FullEvaluation    , DM_PRINTQUALITY -> 1024
+PCODE:Properties:125                             , CallEvaluation    , GetPrinterProperty(sPrinterName, 1024)
+PCODE:Properties:149                             , PartialEvaluation , Trim(Left(sPrinterName, InStr(sPrinterName, " on ")))
+PCODE:Properties:149                             , PartialEvaluation , Left(sPrinterName, InStr(sPrinterName, " on "))
+PCODE:Properties:152                             , PartialEvaluation , OpenPrinter(sPrinterName, hPrinter, pd)
+PCODE:Properties:155                             , PartialEvaluation , OpenPrinter(sPrinterName, hPrinter, pd)
+PCODE:Properties:163                             , PartialEvaluation , DocumentProperties(0, hPrinter, sPrinterName, 0, 0, 0)
+PCODE:Properties:175                             , FullEvaluation    , DM_OUT_BUFFER -> 2
+PCODE:Properties:175                             , PartialEvaluation , DocumentProperties(0, hPrinter, sPrinterName, VarPtr(yDevModeData(0)), 0, 2)
+PCODE:Properties:175                             , PartialEvaluation , VarPtr(yDevModeData(0))
+PCODE:Properties:175                             , PartialEvaluation , yDevModeData(0)
+PCODE:Properties:181                             , HostAction        , kernel32!RtlMoveMemory(dm, yDevModeData(0), (len dm))
+PCODE:Properties:209                             , HostAction        , kernel32!RtlMoveMemory(yDevModeData(0), dm, (len dm))
+PCODE:Properties:212                             , FullEvaluation    , DM_IN_BUFFER -> 8
+PCODE:Properties:212                             , PartialEvaluation , DocumentProperties(0, hPrinter, sPrinterName, VarPtr(yDevModeData(0)), VarPtr(yDevModeData(0)), 10)
+PCODE:Properties:212                             , PartialEvaluation , VarPtr(yDevModeData(0))
+PCODE:Properties:212                             , PartialEvaluation , yDevModeData(0)
+PCODE:Properties:212                             , PartialEvaluation , VarPtr(yDevModeData(0))
+PCODE:Properties:212                             , PartialEvaluation , yDevModeData(0)
+PCODE:Properties:222                             , PartialEvaluation , GetPrinter(hPrinter, 2, 0, 0, iBytesNeeded)
+PCODE:Properties:232                             , PartialEvaluation , GetPrinter(hPrinter, 2, yPInfoMemory(0), iBytesNeeded, iJunk)
+PCODE:Properties:232                             , PartialEvaluation , yPInfoMemory(0)
+PCODE:Properties:239                             , HostAction        , kernel32!RtlMoveMemory(pinfo, yPInfoMemory(0), (len pinfo))
+PCODE:Properties:249                             , HostAction        , kernel32!RtlMoveMemory(yPInfoMemory(0), pinfo, (len pinfo))
+PCODE:Properties:252                             , PartialEvaluation , SetPrinter(hPrinter, 2, yPInfoMemory(0), 0)
+PCODE:Properties:252                             , PartialEvaluation , yPInfoMemory(0)
+PCODE:Properties:259                             , PartialEvaluation , ClosePrinter(hPrinter)
+PCODE:Properties:264                             , FullEvaluation    , iCount -> 1
+PCODE:Properties:265                             , HostAction        , DoEvents()
+PCODE:Properties:285                             , PartialEvaluation , OpenPrinter(sPrinterName, hPrinter, pd)
+PCODE:Properties:292                             , PartialEvaluation , DocumentProperties(0, hPrinter, sPrinterName, 0, 0, 0)
+PCODE:Properties:303                             , FullEvaluation    , DM_OUT_BUFFER -> 2
+PCODE:Properties:303                             , PartialEvaluation , DocumentProperties(0, hPrinter, sPrinterName, VarPtr(yDevModeData(0)), 0, 2)
+PCODE:Properties:303                             , PartialEvaluation , VarPtr(yDevModeData(0))
+PCODE:Properties:303                             , PartialEvaluation , yDevModeData(0)
+PCODE:Properties:312                             , HostAction        , kernel32!RtlMoveMemory(dm, yDevModeData(0), (len dm))
+PCODE:Properties:341                             , PartialEvaluation , ClosePrinter(hPrinter)
+PCODE:Printers                                  , Decode          , compiled_size=10397, body_size=4254, lines=210, instructions=384
+PCODE:Printers:0                                , Decompiled      , comment " \u{410}\u{434}\u{430}\u{43f}\u{442}\u{438}\u{440}\u{43e}\u{432}\u{430}\u{43d}\u{43d}\u{44b}\u{439} \u{43a}\u{43e}\u{434}"
+PCODE:Printers:1                                , Decompiled      , comment " \u{418}\u{441}\u{445}\u{43e}\u{434}\u{43d}\u{443}\u{44e} \u{432}\u{435}\u{440}\u{441}\u{438}\u{44e} \u{43c}\u{43e}\u{436}\u{43d}\u{43e} \u{43d}\u{430}\u{439}\u{442}\u{438} \u{43d}\u{430}"
+PCODE:Printers:2                                , Decompiled      , comment " http://word.mvps.org/FAQs/MacrosVBA/AvailablePrinters.htm"
+PCODE:Printers:3                                , Decompiled      , comment " http://pubs.logicalexpressions.com/pub0009/LPMArticle.asp?ID=101"
+PCODE:Printers:7                                , Decompiled      , comment " \u{41a}\u{43e}\u{43d}\u{441}\u{442}\u{430}\u{43d}\u{442}\u{44b} \u{434}\u{43b}\u{44f} DeviceCapabilities"
+PCODE:Printers:8                                , Decompiled      , comment " \u{41d}\u{43e}\u{43c}\u{435}\u{440} \u{43b}\u{43e}\u{442}\u{43a}\u{430}"
+PCODE:Printers:9                                , Declaration     , DC_BINS = 6
+PCODE:Printers:10                               , Decompiled      , comment " \u{41d}\u{430}\u{437}\u{432}\u{430}\u{43d}\u{438}\u{435} \u{43b}\u{43e}\u{442}\u{43a}\u{430}"
+PCODE:Printers:11                               , Declaration     , DC_BINNAMES = 12
+PCODE:Printers:13                               , Decompiled      , comment " \u{41a}\u{43e}\u{43d}\u{441}\u{442}\u{430}\u{43d}\u{442}\u{44b} \u{434}\u{43b}\u{44f} EnumPrinters"
+PCODE:Printers:14                               , Decompiled      , comment " \u{423}\u{434}\u{430}\u{43b}\u{435}\u{43d}\u{43d}\u{44b}\u{435} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{44b}"
+PCODE:Printers:15                               , Declaration     , PRINTER_ENUM_CONNECTIONS = 4
+PCODE:Printers:16                               , Decompiled      , comment " \u{41b}\u{43e}\u{43a}\u{430}\u{43b}\u{44c}\u{43d}\u{44b}\u{435} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{44b}"
+PCODE:Printers:17                               , Declaration     , PRINTER_ENUM_LOCAL = 2
+PCODE:Printers:19                               , Decompiled      , #If VBA7 Then
+PCODE:Printers:20                               , Decompiled      , comment " \u{41f}\u{43e}\u{434}\u{446}\u{435}\u{43f}\u{438}\u{43c} \u{444}\u{443}\u{43d}\u{43a}\u{446}\u{438}\u{44e} DeviceCapabilities, \u{441} \u{43f}\u{43e}\u{43c}\u{43e}\u{449}\u{44c}\u{44e} \u{431}\u{443}\u{434}\u{435}\u{43c} \u{43f}\u{43e}\u{43b}\u{443}\u{447}\u{430}\u{442}\u{44c} \u{438}\u{43d}\u{444}\u{43e}\u{440}\u{43c}\u{430}\u{446}\u{438}\u{44e} \u{43e} \u{43b}\u{43e}\u{442}\u{43a}\u{430}\u{445}"
+PCODE:Printers:23                               , Decompiled      , comment " \u{41f}\u{43e}\u{434}\u{446}\u{435}\u{43f}\u{438}\u{43c} \u{444}\u{443}\u{43d}\u{43a}\u{446}\u{438}\u{44e} EnumPrinters, \u{441} \u{43f}\u{43e}\u{43c}\u{43e}\u{449}\u{44c}\u{44e} \u{431}\u{443}\u{434}\u{435}\u{43c} \u{43f}\u{43e}\u{43b}\u{443}\u{447}\u{430}\u{442}\u{44c} \u{441}\u{43f}\u{438}\u{441}\u{43e}\u{43a} \u{438}\u{43c}\u{435}\u{43d} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{43e}\u{432}"
+PCODE:Printers:26                               , Decompiled      , comment " \u{41f}\u{43e}\u{434}\u{446}\u{435}\u{43f}\u{438}\u{43c} \u{444}\u{443}\u{43d}\u{43a}\u{446}\u{438}\u{438} \u{434}\u{43b}\u{44f} \u{440}\u{430}\u{431}\u{43e}\u{442}\u{44b} \u{441}\u{43e} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{430}\u{43c}\u{438}"
+PCODE:Printers:27                               , Decompiled      , comment " \u{41a}\u{43e}\u{43f}\u{438}\u{440}\u{43e}\u{432}\u{430}\u{43d}\u{438}\u{435} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{438}"
+PCODE:Printers:30                               , Decompiled      , comment " \u{414}\u{43b}\u{438}\u{43d}\u{430} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{438}"
+PCODE:Printers:32                               , Decompiled      , #Else
+PCODE:Printers:33                               , Decompiled      , comment " \u{41f}\u{43e}\u{434}\u{446}\u{435}\u{43f}\u{438}\u{43c} \u{444}\u{443}\u{43d}\u{43a}\u{446}\u{438}\u{44e} DeviceCapabilities, \u{441} \u{43f}\u{43e}\u{43c}\u{43e}\u{449}\u{44c}\u{44e} \u{431}\u{443}\u{434}\u{435}\u{43c} \u{43f}\u{43e}\u{43b}\u{443}\u{447}\u{430}\u{442}\u{44c} \u{438}\u{43d}\u{444}\u{43e}\u{440}\u{43c}\u{430}\u{446}\u{438}\u{44e} \u{43e} \u{43b}\u{43e}\u{442}\u{43a}\u{430}\u{445}"
+PCODE:Printers:36                               , Decompiled      , comment " \u{41f}\u{43e}\u{434}\u{446}\u{435}\u{43f}\u{438}\u{43c} \u{444}\u{443}\u{43d}\u{43a}\u{446}\u{438}\u{44e} EnumPrinters, \u{441} \u{43f}\u{43e}\u{43c}\u{43e}\u{449}\u{44c}\u{44e} \u{431}\u{443}\u{434}\u{435}\u{43c} \u{43f}\u{43e}\u{43b}\u{443}\u{447}\u{430}\u{442}\u{44c} \u{441}\u{43f}\u{438}\u{441}\u{43e}\u{43a} \u{438}\u{43c}\u{435}\u{43d} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{43e}\u{432}"
+PCODE:Printers:39                               , Decompiled      , comment " \u{41f}\u{43e}\u{434}\u{446}\u{435}\u{43f}\u{438}\u{43c} \u{444}\u{443}\u{43d}\u{43a}\u{446}\u{438}\u{438} \u{434}\u{43b}\u{44f} \u{440}\u{430}\u{431}\u{43e}\u{442}\u{44b} \u{441}\u{43e} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{430}\u{43c}\u{438}"
+PCODE:Printers:40                               , Decompiled      , comment " \u{41a}\u{43e}\u{43f}\u{438}\u{440}\u{43e}\u{432}\u{430}\u{43d}\u{438}\u{435} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{438}"
+PCODE:Printers:43                               , Decompiled      , comment " \u{414}\u{43b}\u{438}\u{43d}\u{430} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{438}"
+PCODE:Printers:45                               , Decompiled      , #End If
+PCODE:Printers:48                               , Decompiled      , comment " \u{412}\u{43e}\u{437}\u{432}\u{440}\u{430}\u{449}\u{430}\u{435}\u{442} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432} \u{441} \u{438}\u{43c}\u{435}\u{43d}\u{430}\u{43c}\u{438} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{43e}\u{432}"
+PCODE:Printers:51                               , Decompiled      , comment " \u{41f}\u{440}\u{438}\u{437}\u{43d}\u{430}\u{43a} \u{443}\u{434}\u{430}\u{447}\u{43d}\u{43e}\u{433}\u{43e} \u{432}\u{44b}\u{43f}\u{43e}\u{43b}\u{43d}\u{435}\u{43d}\u{438}\u{44f}"
+PCODE:Printers:52                               , Declaration     , bSuccess As Boolean
+PCODE:Printers:53                               , Decompiled      , comment " \u{41d}\u{435}\u{43e}\u{431}\u{445}\u{43e}\u{434}\u{438}\u{43c}\u{44b}\u{439} \u{440}\u{430}\u{437}\u{43c}\u{435}\u{440} \u{431}\u{443}\u{444}\u{435}\u{440}\u{430}"
+PCODE:Printers:54                               , Declaration     , iBufferRequired As Long
+PCODE:Printers:55                               , Decompiled      , comment " \u{420}\u{430}\u{437}\u{43c}\u{435}\u{440} \u{431}\u{443}\u{444}\u{435}\u{440}\u{430}"
+PCODE:Printers:56                               , Declaration     , iBufferSize As Long
+PCODE:Printers:57                               , Decompiled      , comment " \u{411}\u{443}\u{444}\u{435}\u{440}"
+PCODE:Printers:58                               , Declaration     , iBuffer As Long
+PCODE:Printers:59                               , Decompiled      , comment " \u{41a}\u{43e}\u{43b}\u{438}\u{447}\u{435}\u{441}\u{442}\u{432}\u{43e} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{43e}\u{432}"
+PCODE:Printers:60                               , Declaration     , iEntries As Long
+PCODE:Printers:61                               , Decompiled      , comment " \u{418}\u{442}\u{435}\u{440}\u{430}\u{442}\u{43e}\u{440}"
+PCODE:Printers:62                               , Declaration     , iIndex As Long
+PCODE:Printers:63                               , Decompiled      , comment " \u{418}\u{43c}\u{44f} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{430}"
+PCODE:Printers:64                               , Declaration     , strPrinterName As String
+PCODE:Printers:65                               , Decompiled      , comment " Dummy"
+PCODE:Printers:66                               , Declaration     , iDummy As Long
+PCODE:Printers:67                               , Decompiled      , comment " \u{41c}\u{430}\u{441}\u{441}\u{438}\u{432} \u{438}\u{43c}\u{435}\u{43d} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{43e}\u{432}"
+PCODE:Printers:68                               , Declaration     , strPrinters As Variant
+PCODE:Printers:70                               , Decompiled      , comment " \u{41d}\u{430}\u{447}\u{430}\u{43b}\u{44c}\u{43d}\u{44b}\u{439} \u{440}\u{430}\u{437}\u{43c}\u{435}\u{440} \u{431}\u{443}\u{444}\u{435}\u{440}\u{430}, \u{43d}\u{435} \u{431}\u{43e}\u{43b}\u{44c}\u{448}\u{43e}\u{439}"
+PCODE:Printers:71                               , Decompiled      , iBufferSize = 3072
+PCODE:Printers:73                               , Decompiled      , ReDim iBuffer((((iBufferSize \ 4)) - 1)) As Single
+PCODE:Printers:75                               , Decompiled      , comment " \u{41f}\u{43e}\u{43f}\u{440}\u{43e}\u{431}\u{443}\u{435}\u{43c} \u{43f}\u{43e}\u{43b}\u{443}\u{447}\u{438}\u{442}\u{44c} \u{438}\u{43c}\u{435}\u{43d}\u{430} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{43e}\u{432}"
+PCODE:Printers:76                               , Decompiled      , bSuccess = EnumPrinters((PRINTER_ENUM_CONNECTIONS or PRINTER_ENUM_LOCAL), vbNullString, 1, iBuffer(0), iBufferSize, iBufferRequired, iEntries)
+PCODE:Printers:78                               , Decompiled      , comment " \u{41d}\u{435} \u{43f}\u{43e}\u{43b}\u{443}\u{447}\u{438}\u{43b}\u{43e}\u{441}\u{44c} - \u{43f}\u{43e}\u{43f}\u{440}\u{43e}\u{431}\u{443}\u{435}\u{43c} \u{443}\u{432}\u{435}\u{43b}\u{438}\u{447}\u{438}\u{442}\u{44c} \u{431}\u{443}\u{444}\u{435}\u{440} \u{438} \u{43f}\u{43e}\u{432}\u{442}\u{43e}\u{440}\u{438}\u{43c}"
+PCODE:Printers:79                               , Decompiled      , If (not bSuccess) Then
+PCODE:Printers:80                               , Decompiled      , If (iBufferRequired > iBufferSize) Then
+PCODE:Printers:81                               , Decompiled      , iBufferSize = iBufferRequired
+PCODE:Printers:82                               , Decompiled      , End If
+PCODE:Printers:83                               , Decompiled      , bSuccess = EnumPrinters((PRINTER_ENUM_CONNECTIONS or PRINTER_ENUM_LOCAL), vbNullString, 1, iBuffer(0), iBufferSize, iBufferRequired, iEntries)
+PCODE:Printers:84                               , Decompiled      , End If
+PCODE:Printers:86                               , Decompiled      , comment " \u{41d}\u{435} \u{43f}\u{43e}\u{43b}\u{443}\u{447}\u{438}\u{43b}\u{43e}\u{441}\u{44c} - \u{432}\u{44b}\u{445}\u{43e}\u{434}\u{438}\u{43c} (?)"
+PCODE:Printers:87                               , Decompiled      , If (not bSuccess) Then
+PCODE:Printers:88                               , Decompiled      , Exit Function
+PCODE:Printers:89                               , Decompiled      , Else
+PCODE:Printers:90                               , Decompiled      , comment " \u{417}\u{430}\u{43f}\u{43e}\u{43b}\u{43d}\u{438}\u{43c} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}"
+PCODE:Printers:91                               , Decompiled      , ReDim strPrinters((iEntries - 1))
+PCODE:Printers:92                               , Decompiled      , For iIndex = 0 To (iEntries - 1)
+PCODE:Printers:93                               , Decompiled      , comment " \u{41f}\u{43e}\u{43b}\u{443}\u{447}\u{438}\u{43c} \u{438}\u{43c}\u{44f} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{430}"
+PCODE:Printers:94                               , Decompiled      , strPrinterName = Space(StrLen(iBuffer(((iIndex * 4) + 2))))
+PCODE:Printers:95                               , Decompiled      , iDummy = PtrToStr(strPrinterName, iBuffer(((iIndex * 4) + 2)))
+PCODE:Printers:96                               , Decompiled      , strPrinters(iIndex) = strPrinterName
+PCODE:Printers:97                               , Decompiled      , Next
+PCODE:Printers:98                               , Decompiled      , End If
+PCODE:Printers:100                              , Decompiled      , comment " \u{412}\u{435}\u{440}\u{43d}\u{435}\u{43c} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}"
+PCODE:Printers:101                              , Decompiled      , ListPrinters = strPrinters
+PCODE:Printers:103                              , Decompiled      , comment " ListPrinters"
+PCODE:Printers:105                              , Decompiled      , comment " \u{412}\u{43e}\u{437}\u{432}\u{440}\u{430}\u{449}\u{430}\u{435}\u{442} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432} \u{43d}\u{43e}\u{43c}\u{435}\u{440}\u{43e}\u{432} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{430}"
+PCODE:Printers:108                              , Decompiled      , comment "Code adapted from Microsoft KB article Q194789"
+PCODE:Printers:109                              , Decompiled      , comment "HOWTO: Determine Available PaperBins with DeviceCapabilities API"
+PCODE:Printers:111                              , Decompiled      , comment " \u{41a}\u{43e}\u{43b}\u{438}\u{447}\u{435}\u{441}\u{442}\u{432}\u{43e} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:112                              , Declaration     , iBins As Long
+PCODE:Printers:113                              , Decompiled      , comment " \u{41c}\u{430}\u{441}\u{441}\u{438}\u{432} \u{43d}\u{43e}\u{43c}\u{435}\u{440}\u{43e}\u{432} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432} (Integer)"
+PCODE:Printers:114                              , Declaration     , iIntegerBinArray As Integer
+PCODE:Printers:115                              , Decompiled      , comment " \u{41c}\u{430}\u{441}\u{441}\u{438}\u{432} \u{43d}\u{43e}\u{43c}\u{435}\u{440}\u{43e}\u{432} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:116                              , Declaration     , iBinArray As Variant
+PCODE:Printers:117                              , Decompiled      , comment " \u{418}\u{43c}\u{44f} \u{43f}\u{43e}\u{440}\u{442}\u{430}"
+PCODE:Printers:118                              , Declaration     , sPort As String
+PCODE:Printers:119                              , Decompiled      , comment " \u{418}\u{442}\u{435}\u{440}\u{430}\u{442}\u{43e}\u{440}"
+PCODE:Printers:120                              , Declaration     , ct As Long
+PCODE:Printers:122                              , Decompiled      , sPort = GetPrinterPort(sPrinterName)
+PCODE:Printers:124                              , Decompiled      , comment " \u{41f}\u{43e}\u{43b}\u{443}\u{447}\u{438}\u{43c} \u{43a}\u{43e}\u{43b}\u{438}\u{447}\u{435}\u{441}\u{442}\u{432}\u{43e} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:125                              , Decompiled      , iBins = DeviceCapabilities(sPrinterName, sPort, DC_BINS, byval(vbNullString), 0)
+PCODE:Printers:127                              , Decompiled      , comment " \u{417}\u{430}\u{434}\u{430}\u{434}\u{438}\u{43c} \u{440}\u{430}\u{437}\u{43c}\u{435}\u{440} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}\u{430} \u{43d}\u{43e}\u{43c}\u{435}\u{440}\u{43e}\u{432} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:129                              , Decompiled      , If (iBins > 0) Then
+PCODE:Printers:131                              , Decompiled      , ReDim iIntegerBinArray(0 To (iBins - 1))
+PCODE:Printers:132                              , Decompiled      , ReDim iBinArray(0 To (iBins - 1))
+PCODE:Printers:134                              , Decompiled      , comment " \u{417}\u{430}\u{43f}\u{43e}\u{43b}\u{43d}\u{438}\u{43c} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}"
+PCODE:Printers:135                              , Decompiled      , iBins = DeviceCapabilities(sPrinterName, sPort, DC_BINS, iIntegerBinArray(0), 0)
+PCODE:Printers:137                              , Decompiled      , For ct = 0 To (iBins - 1)
+PCODE:Printers:138                              , Decompiled      , iBinArray(ct) = iIntegerBinArray(ct)
+PCODE:Printers:139                              , Decompiled      , Next
+PCODE:Printers:140                              , Decompiled      , End If
+PCODE:Printers:142                              , Decompiled      , comment " \u{412}\u{435}\u{440}\u{43d}\u{435}\u{43c} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}"
+PCODE:Printers:143                              , Decompiled      , GetPrinterBinNumbers = iBinArray
+PCODE:Printers:144                              , Decompiled      , comment " GetPrinterBinNumbers"
+PCODE:Printers:146                              , Decompiled      , comment " \u{412}\u{43e}\u{437}\u{432}\u{440}\u{430}\u{449}\u{430}\u{435}\u{442} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432} \u{438}\u{43c}\u{435}\u{43d} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{430}"
+PCODE:Printers:149                              , Decompiled      , comment "Code adapted from Microsoft KB article Q194789"
+PCODE:Printers:150                              , Decompiled      , comment "HOWTO: Determine Available PaperBins with DeviceCapabilities API"
+PCODE:Printers:152                              , Decompiled      , comment " \u{41a}\u{43e}\u{43b}\u{438}\u{447}\u{435}\u{441}\u{442}\u{432}\u{43e} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:153                              , Declaration     , iBins As Long
+PCODE:Printers:154                              , Decompiled      , comment " \u{418}\u{442}\u{435}\u{440}\u{430}\u{442}\u{43e}\u{440}"
+PCODE:Printers:155                              , Declaration     , ct As Long
+PCODE:Printers:156                              , Decompiled      , comment " \u{421}\u{43f}\u{438}\u{441}\u{43e}\u{43a} \u{438}\u{43c}\u{435}\u{43d} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:157                              , Declaration     , sNamesList As String
+PCODE:Printers:158                              , Decompiled      , comment " \u{412}\u{440}\u{435}\u{43c}\u{435}\u{43d}\u{43d}\u{430}\u{44f} \u{43f}\u{435}\u{440}\u{435}\u{43c}\u{435}\u{43d}\u{43d}\u{430}\u{44f} \u{434}\u{43b}\u{44f} \u{438}\u{43c}\u{435}\u{43d}\u{438} \u{43b}\u{43e}\u{442}\u{43a}\u{430}"
+PCODE:Printers:159                              , Declaration     , sNextString As String
+PCODE:Printers:160                              , Decompiled      , comment " \u{41c}\u{430}\u{441}\u{441}\u{438}\u{432} \u{438}\u{43c}\u{435}\u{43d} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:161                              , Declaration     , vBins As Variant
+PCODE:Printers:162                              , Decompiled      , comment " \u{418}\u{43c}\u{44f} \u{43f}\u{43e}\u{440}\u{442}\u{430}"
+PCODE:Printers:163                              , Declaration     , sPort As String
+PCODE:Printers:165                              , Decompiled      , sPort = GetPrinterPort(sPrinterName)
+PCODE:Printers:167                              , Decompiled      , comment " \u{41f}\u{43e}\u{43b}\u{443}\u{447}\u{438}\u{43c} \u{43a}\u{43e}\u{43b}\u{438}\u{447}\u{435}\u{441}\u{442}\u{432}\u{43e} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:168                              , Decompiled      , iBins = DeviceCapabilities(sPrinterName, sPort, DC_BINS, byval(vbNullString), 0)
+PCODE:Printers:170                              , Decompiled      , comment " \u{412}\u{44b}\u{441}\u{442}\u{430}\u{432}\u{438}\u{43c} \u{440}\u{430}\u{437}\u{43c}\u{435}\u{440} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{438}, \u{447}\u{442}\u{43e}\u{431}\u{44b} \u{442}\u{443}\u{434}\u{430} \u{432}\u{43b}\u{435}\u{437}\u{43b}\u{438} \u{432}\u{441}\u{435} \u{43d}\u{430}\u{438}\u{43c}\u{435}\u{43d}\u{43e}\u{432}\u{430}\u{43d}\u{438}\u{44f} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:171                              , Decompiled      , comment " 24 \u{441}\u{438}\u{43c}\u{432}\u{43e}\u{43b}\u{430} \u{43d}\u{430} \u{438}\u{43c}\u{44f},"
+PCODE:Printers:172                              , Decompiled      , sNamesList = Space((24 * iBins), 0)
+PCODE:Printers:174                              , Decompiled      , comment " \u{41f}\u{43e}\u{43b}\u{443}\u{447}\u{438}\u{43c} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{443} \u{441} \u{438}\u{43c}\u{435}\u{43d}\u{430}\u{43c}\u{438} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:175                              , Decompiled      , iBins = DeviceCapabilities(sPrinterName, sPort, DC_BINNAMES, byval(sNamesList), 0)
+PCODE:Printers:177                              , Decompiled      , comment " \u{417}\u{430}\u{434}\u{430}\u{434}\u{438}\u{43c} \u{440}\u{430}\u{437}\u{43c}\u{435}\u{440} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}\u{430} \u{438}\u{43c}\u{435}\u{43d} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432}"
+PCODE:Printers:178                              , Decompiled      , comment " \u{435}\u{441}\u{43b}\u{438} \u{43a}\u{43e}\u{43b}\u{438}\u{447}\u{435}\u{441}\u{442}\u{432}\u{43e} \u{43b}\u{43e}\u{442}\u{43a}\u{43e}\u{432} > 0"
+PCODE:Printers:179                              , Decompiled      , If (iBins > 0) Then
+PCODE:Printers:181                              , Decompiled      , ReDim vBins(0 To (iBins - 1))
+PCODE:Printers:182                              , Decompiled      , comment " \u{420}\u{430}\u{441}\u{43f}\u{430}\u{440}\u{441}\u{438}\u{43c} \u{441}\u{442}\u{440}\u{43e}\u{43a}\u{443} \u{441} \u{438}\u{43c}\u{435}\u{43d}\u{430}\u{43c}\u{438} \u{438} \u{437}\u{430}\u{43f}\u{438}\u{445}\u{43d}\u{435}\u{43c} \u{435}\u{435} \u{432} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}"
+PCODE:Printers:183                              , Decompiled      , For ct = 0 To (iBins - 1)
+PCODE:Printers:184                              , Decompiled      , sNextString = Mid(sNamesList, ((24 * ct) + 1), 24)
+PCODE:Printers:185                              , Decompiled      , vBins(ct) = Left(sNextString, (InStr(1, sNextString, Chr(0)) - 1))
+PCODE:Printers:186                              , Decompiled      , Next
+PCODE:Printers:187                              , Decompiled      , End If
+PCODE:Printers:189                              , Decompiled      , comment " \u{412}\u{435}\u{440}\u{43d}\u{435}\u{43c} \u{43c}\u{430}\u{441}\u{441}\u{438}\u{432}"
+PCODE:Printers:190                              , Decompiled      , GetPrinterBinNames = vBins
+PCODE:Printers:191                              , Decompiled      , comment " GetPrinterBinNames"
+PCODE:Printers:193                              , Decompiled      , comment " \u{412}\u{43e}\u{437}\u{432}\u{440}\u{430}\u{449}\u{430}\u{435}\u{442} \u{43f}\u{43e}\u{440}\u{442} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{430}"
+PCODE:Printers:195                              , Decompiled      , GetPrinterPort = Details.GetPrinterDetails(sPrinterName).PortName
+PCODE:Printers:196                              , Decompiled      , comment " GetPrinterPort"
+PCODE:Printers:198                              , Decompiled      , comment " \u{41a}\u{43e}\u{43d}\u{435}\u{446}"
+PCODE:Printers:76                                , FullEvaluation    , PRINTER_ENUM_CONNECTIONS -> 4
+PCODE:Printers:76                                , FullEvaluation    , PRINTER_ENUM_LOCAL -> 2
+PCODE:Printers:76                                , FullEvaluation    , iBufferSize -> 3072
+PCODE:Printers:76                                , PartialEvaluation , EnumPrinters(6, vbNullString, 1, iBuffer(0), 3072, iBufferRequired, iEntries)
+PCODE:Printers:76                                , PartialEvaluation , iBuffer(0)
+PCODE:Printers:83                                , PartialEvaluation , EnumPrinters(6, vbNullString, 1, iBuffer(0), iBufferSize, iBufferRequired, iEntries)
+PCODE:Printers:83                                , PartialEvaluation , iBuffer(0)
+PCODE:Printers:92                                , FullEvaluation    , iIndex -> 0
+PCODE:Printers:94                                , PartialEvaluation , Space(StrLen(iBuffer(2)))
+PCODE:Printers:94                                , PartialEvaluation , StrLen(iBuffer(2))
+PCODE:Printers:94                                , PartialEvaluation , iBuffer(2)
+PCODE:Printers:95                                , PartialEvaluation , PtrToStr(strPrinterName, iBuffer(2))
+PCODE:Printers:95                                , PartialEvaluation , iBuffer(2)
+PCODE:Printers:122                               , CallEvaluation    , GetPrinterPort(sPrinterName)
+PCODE:Printers:125                               , FullEvaluation    , DC_BINS -> 6
+PCODE:Printers:125                               , PartialEvaluation , DeviceCapabilities(sPrinterName, sPort, 6, byval(vbNullString), 0)
+PCODE:Printers:135                               , PartialEvaluation , DeviceCapabilities(sPrinterName, sPort, 6, iIntegerBinArray(0), 0)
+PCODE:Printers:135                               , PartialEvaluation , iIntegerBinArray(0)
+PCODE:Printers:137                               , FullEvaluation    , ct -> 0
+PCODE:Printers:165                               , CallEvaluation    , GetPrinterPort(sPrinterName)
+PCODE:Printers:168                               , FullEvaluation    , DC_BINS -> 6
+PCODE:Printers:168                               , PartialEvaluation , DeviceCapabilities(sPrinterName, sPort, 6, byval(vbNullString), 0)
+PCODE:Printers:172                               , PartialEvaluation , Space((24 * iBins), 0)
+PCODE:Printers:175                               , FullEvaluation    , DC_BINNAMES -> 12
+PCODE:Printers:175                               , PartialEvaluation , DeviceCapabilities(sPrinterName, sPort, 12, byval(sNamesList), 0)
+PCODE:Printers:183                               , FullEvaluation    , ct -> 0
+PCODE:Printers:184                               , PartialEvaluation , Mid(sNamesList, 1, 24)
+PCODE:Printers:195                               , PartialEvaluation , Details.GetPrinterDetails(sPrinterName)
+PCODE:DefaultPrinter                            , Decode          , compiled_size=15714, body_size=4910, lines=247, instructions=485
+PCODE:DefaultPrinter:2                          , Decompiled      , #If VBA7 Then
+PCODE:DefaultPrinter:3                          , Decompiled      , comment "API functions"
+PCODE:DefaultPrinter:17                         , Decompiled      , #Else
+PCODE:DefaultPrinter:18                         , Decompiled      , comment "API functions"
+PCODE:DefaultPrinter:32                         , Decompiled      , #End If
+PCODE:DefaultPrinter:34                         , Decompiled      , comment "Global variables needed for API functions"
+PCODE:DefaultPrinter:35                         , Declaration     , ERROR_INSUFFICIENT_BUFFER = 122
+PCODE:DefaultPrinter:36                         , Declaration     , PRINTER_ATTRIBUTE_DEFAULT As Long = 4
+PCODE:DefaultPrinter:37                         , Declaration     , HWND_BROADCAST = 65535
+PCODE:DefaultPrinter:38                         , Declaration     , WM_SETTINGCHANGE = 26
+PCODE:DefaultPrinter:39                         , Decompiled      , comment "  SendMessageTimeout values"
+PCODE:DefaultPrinter:40                         , Declaration     , SMTO_NORMAL = 0
+PCODE:DefaultPrinter:41                         , Decompiled      , comment "  dwPlatformId defines:"
+PCODE:DefaultPrinter:42                         , Declaration     , VER_PLATFORM_WIN32s = 0
+PCODE:DefaultPrinter:43                         , Declaration     , VER_PLATFORM_WIN32_WINDOWS = 1
+PCODE:DefaultPrinter:44                         , Declaration     , VER_PLATFORM_WIN32_NT = 2
+PCODE:DefaultPrinter:45                         , Decompiled      , comment " Used to indicate what to enumerate"
+PCODE:DefaultPrinter:46                         , Declaration     , PRINTER_ENUM_DEFAULT As Long = 1
+PCODE:DefaultPrinter:49                         , Decompiled      , comment " Some calls need to know OS version"
+PCODE:DefaultPrinter:50                         , Decompiled      , Type OSVERSIONINFO
+PCODE:DefaultPrinter:51                         , Declaration     , dwOSVersionInfoSize As Long
+PCODE:DefaultPrinter:52                         , Declaration     , dwMajorVersion As Long
+PCODE:DefaultPrinter:53                         , Declaration     , dwMinorVersion As Long
+PCODE:DefaultPrinter:54                         , Declaration     , dwBuildNumber As Long
+PCODE:DefaultPrinter:55                         , Declaration     , dwPlatformId As Long
+PCODE:DefaultPrinter:56                         , Declaration     , szCSDVersion dimensions=[128]
+PCODE:DefaultPrinter:57                         , Decompiled      , EndType
+PCODE:DefaultPrinter:61                         , Declaration     , os
+PCODE:DefaultPrinter:63                         , Decompiled      , comment "m_DevName = NewPrinter \'currently \"HP LaserJet 5M - LPT 3\""
+PCODE:DefaultPrinter:65                         , Decompiled      , comment " Fork based on what OS we\'re running on..."
+PCODE:DefaultPrinter:66                         , Decompiled      , os.dwOSVersionInfoSize = (len os)
+PCODE:DefaultPrinter:67                         , Decompiled      , GetVersionEx(os)
+PCODE:DefaultPrinter:68                         , Decompiled      , Select Case os.dwPlatformId
+PCODE:DefaultPrinter:69                         , Decompiled      , Case VER_PLATFORM_WIN32_WINDOWS
+PCODE:DefaultPrinter:69                         , Decompiled      , comment "95/98/ME"
+PCODE:DefaultPrinter:70                         , Decompiled      , DefaultPrinterSet9x(m_DevName)
+PCODE:DefaultPrinter:71                         , Decompiled      , Case VER_PLATFORM_WIN32_NT
+PCODE:DefaultPrinter:72                         , Decompiled      , DefaultPrinterSetNT(os.dwMajorVersion, m_DevName)
+PCODE:DefaultPrinter:73                         , Decompiled      , End Select
+PCODE:DefaultPrinter:75                         , Decompiled      , comment " Return results based on test in IsDefault."
+PCODE:DefaultPrinter:76                         , Decompiled      , comment "Me.Refresh"
+PCODE:DefaultPrinter:77                         , Decompiled      , ufnSetDefaultPrinter = IsDefault(m_DevName)
+PCODE:DefaultPrinter:82                         , Declaration     , hPrn As Long
+PCODE:DefaultPrinter:83                         , Declaration     , BytesNeeded As Long
+PCODE:DefaultPrinter:84                         , Declaration     , Buffer As Byte
+PCODE:DefaultPrinter:85                         , Declaration     , BytesUsed As Long
+PCODE:DefaultPrinter:86                         , Declaration     , Attributes As Long
+PCODE:DefaultPrinter:88                         , Decompiled      , comment " Get handle to printer."
+PCODE:DefaultPrinter:89                         , Decompiled      , OpenPrinter(m_DevName, hPrn, byval(0))
+PCODE:DefaultPrinter:90                         , Decompiled      , If hPrn Then
+PCODE:DefaultPrinter:91                         , Decompiled      , comment " Call once to get proper buffer size."
+PCODE:DefaultPrinter:92                         , Decompiled      , GetPrinter(hPrn, 2, byval(0), 0, BytesNeeded)
+PCODE:DefaultPrinter:93                         , Decompiled      , If (Err.LastDllError = ERROR_INSUFFICIENT_BUFFER) Then
+PCODE:DefaultPrinter:94                         , Decompiled      , comment " Size buffer and get printer data."
+PCODE:DefaultPrinter:95                         , Decompiled      , ReDim Buffer(0 To (BytesNeeded - 1)) As Null
+PCODE:DefaultPrinter:96                         , Decompiled      , If GetPrinter(hPrn, 2, Buffer(0), BytesNeeded, BytesUsed) Then
+PCODE:DefaultPrinter:97                         , Decompiled      , comment " Set default printer attribute for this printer..."
+PCODE:DefaultPrinter:98                         , Decompiled      , comment " Attributes is the 14th element in structure"
+PCODE:DefaultPrinter:99                         , Declaration     , AttribOffset As Long = (13 * 4)
+PCODE:DefaultPrinter:100                        , Decompiled      , CopyMemory(Attributes, Buffer(AttribOffset), 4)
+PCODE:DefaultPrinter:101                        , Decompiled      , Attributes = (Attributes or PRINTER_ATTRIBUTE_DEFAULT)
+PCODE:DefaultPrinter:102                        , Decompiled      , CopyMemory(Buffer(AttribOffset), Attributes, 4)
+PCODE:DefaultPrinter:103                        , Decompiled      , comment " Send back updated structure."
+PCODE:DefaultPrinter:104                        , Decompiled      , If SetPrinter(hPrn, 2, Buffer(0), 0) Then
+PCODE:DefaultPrinter:105                        , Decompiled      , comment " Alert all other running applications,"
+PCODE:DefaultPrinter:106                        , Decompiled      , comment " giving each 1/2 second to react."
+PCODE:DefaultPrinter:107                        , Decompiled      , SettingChangeAlert(500)
+PCODE:DefaultPrinter:108                        , Decompiled      , End If
+PCODE:DefaultPrinter:109                        , Decompiled      , End If
+PCODE:DefaultPrinter:110                        , Decompiled      , End If
+PCODE:DefaultPrinter:111                        , Decompiled      , ClosePrinter(hPrn)
+PCODE:DefaultPrinter:112                        , Decompiled      , End If
+PCODE:DefaultPrinter:118                        , Declaration     , os
+PCODE:DefaultPrinter:119                        , Declaration     , BufSize As Long
+PCODE:DefaultPrinter:120                        , Declaration     , pPrinterName As Long
+PCODE:DefaultPrinter:121                        , Declaration     , Result As String
+PCODE:DefaultPrinter:122                        , Declaration     , comma As Long
+PCODE:DefaultPrinter:124                        , Decompiled      , comment " Use either SetDefaultPrinter (2k+) or WIN.INI (NT4)."
+PCODE:DefaultPrinter:125                        , Decompiled      , If (MajorVersion >= 5) Then
+PCODE:DefaultPrinter:126                        , Decompiled      , comment " Almost so easy as to be boring. <g>"
+PCODE:DefaultPrinter:127                        , Decompiled      , SetDefaultPrinter(m_DevName)
+PCODE:DefaultPrinter:129                        , Decompiled      , Else
+PCODE:DefaultPrinter:129                        , Decompiled      , comment " (NT4 or less)"
+PCODE:DefaultPrinter:130                        , Decompiled      , comment " Create satisfactory buffer."
+PCODE:DefaultPrinter:131                        , Decompiled      , BufSize = 1024
+PCODE:DefaultPrinter:132                        , Decompiled      , Result = Space(BufSize)
+PCODE:DefaultPrinter:133                        , Decompiled      , comment " In NT, the old WIN.INI [PrinterPorts] section is mapped to"
+PCODE:DefaultPrinter:134                        , Decompiled      , comment " HKCU\\Software\\Microsoft\\Windows NT\\CurrentVersion\\PrinterPorts"
+PCODE:DefaultPrinter:135                        , Decompiled      , comment " and we can just use GetProfileString to extract!"
+PCODE:DefaultPrinter:136                        , Decompiled      , comment " Returns: \"driver name,port,timeout1,timeout2\""
+PCODE:DefaultPrinter:137                        , Decompiled      , If GetProfileString("PrinterPorts", byval(m_DevName), "", Result, BufSize) Then
+PCODE:DefaultPrinter:138                        , Decompiled      , comment " Find 2nd comma and truncate"
+PCODE:DefaultPrinter:139                        , Decompiled      , comma = InStr(Result, ",")
+PCODE:DefaultPrinter:140                        , Decompiled      , comma = InStr((comma + 1), Result, ",")
+PCODE:DefaultPrinter:141                        , Decompiled      , If comma Then
+PCODE:DefaultPrinter:142                        , Decompiled      , Result = Left(Result, (comma - 1))
+PCODE:DefaultPrinter:143                        , Decompiled      , comment " Prepend devname and write to registry."
+PCODE:DefaultPrinter:144                        , Decompiled      , Result = ((m_DevName & ",") & Result)
+PCODE:DefaultPrinter:145                        , Decompiled      , WriteProfileString("Windows", "device", Result)
+PCODE:DefaultPrinter:146                        , Decompiled      , comment " Alert all other running applications,"
+PCODE:DefaultPrinter:147                        , Decompiled      , comment " giving each 1/2 second to react."
+PCODE:DefaultPrinter:148                        , Decompiled      , SettingChangeAlert(500)
+PCODE:DefaultPrinter:149                        , Decompiled      , End If
+PCODE:DefaultPrinter:150                        , Decompiled      , End If
+PCODE:DefaultPrinter:151                        , Decompiled      , End If
+PCODE:DefaultPrinter:155                        , Decompiled      , comment " Send out alert to notify all other running applications"
+PCODE:DefaultPrinter:156                        , Decompiled      , comment " that a system setting has been updated."
+PCODE:DefaultPrinter:157                        , Decompiled      , SendMessageTimeout(HWND_BROADCAST, WM_SETTINGCHANGE, 0, 0, SMTO_NORMAL, Delay, byval(0))
+PCODE:DefaultPrinter:161                        , Declaration     , DefPrn As String
+PCODE:DefaultPrinter:162                        , Decompiled      , comment " PRINTER_ATTRIBUTE_DEFAULT only works to *set* default."
+PCODE:DefaultPrinter:163                        , Decompiled      , DefPrn = DefaultPrinterName
+PCODE:DefaultPrinter:164                        , Decompiled      , IsDefault = ((UCase(DefPrn) = UCase(m_DevName)))
+PCODE:DefaultPrinter:169                        , Decompiled      , comment " HOWTO: Retrieve and Set the Default Printer in Windows"
+PCODE:DefaultPrinter:170                        , Decompiled      , comment " http://support.microsoft.com/support/kb/articles/q246/7/72.asp"
+PCODE:DefaultPrinter:171                        , Decompiled      , comment " HOWTO: Get and Set the Default Printer in Windows"
+PCODE:DefaultPrinter:172                        , Decompiled      , comment " http://support.microsoft.com/support/kb/articles/q135/3/87.asp"
+PCODE:DefaultPrinter:173                        , Declaration     , os
+PCODE:DefaultPrinter:174                        , Declaration     , Buffer As Byte
+PCODE:DefaultPrinter:175                        , Declaration     , BufSize As Long
+PCODE:DefaultPrinter:176                        , Declaration     , pPrinterName As Long
+PCODE:DefaultPrinter:177                        , Declaration     , Returned As Long
+PCODE:DefaultPrinter:178                        , Declaration     , Result As String
+PCODE:DefaultPrinter:180                        , Decompiled      , comment " Get OS version info, so we know which way to fork."
+PCODE:DefaultPrinter:181                        , Decompiled      , os.dwOSVersionInfoSize = (len os)
+PCODE:DefaultPrinter:182                        , Decompiled      , GetVersionEx(os)
+PCODE:DefaultPrinter:184                        , Decompiled      , If (os.dwPlatformId = VER_PLATFORM_WIN32_WINDOWS) Then
+PCODE:DefaultPrinter:184                        , Decompiled      , comment "95/98/ME"
+PCODE:DefaultPrinter:185                        , Decompiled      , comment " Determine how big the buffer needs to be"
+PCODE:DefaultPrinter:186                        , Decompiled      , EnumPrinters(PRINTER_ENUM_DEFAULT, vbNullString, 2, byval(0), 0, BufSize, Returned)
+PCODE:DefaultPrinter:188                        , Decompiled      , If (BufSize > 0) Then
+PCODE:DefaultPrinter:189                        , Decompiled      , comment " Size buffer accordingly"
+PCODE:DefaultPrinter:190                        , Decompiled      , ReDim Buffer(0 To (BufSize - 1)) As Null
+PCODE:DefaultPrinter:191                        , Decompiled      , comment " Call again to retrieve needed info"
+PCODE:DefaultPrinter:192                        , Decompiled      , EnumPrinters(PRINTER_ENUM_DEFAULT, vbNullString, 2, Buffer(0), BufSize, BufSize, Returned)
+PCODE:DefaultPrinter:193                        , Decompiled      , comment " A pointer to the default printer name is"
+PCODE:DefaultPrinter:194                        , Decompiled      , comment " returned at the 5th byte in the buffer."
+PCODE:DefaultPrinter:195                        , Decompiled      , CopyMemory(pPrinterName, Buffer(4), 4)
+PCODE:DefaultPrinter:197                        , Decompiled      , Result = PointerToStringA(pPrinterName)
+PCODE:DefaultPrinter:198                        , Decompiled      , End If
+PCODE:DefaultPrinter:200                        , Decompiled      , ElseIf (os.dwPlatformId = VER_PLATFORM_WIN32_NT) Then
+PCODE:DefaultPrinter:201                        , Decompiled      , comment " Create satisfactory buffer."
+PCODE:DefaultPrinter:202                        , Decompiled      , BufSize = 1024
+PCODE:DefaultPrinter:203                        , Decompiled      , Result = Space(BufSize)
+PCODE:DefaultPrinter:205                        , Decompiled      , comment " Use either GetDefaultPrinter (2k+) or WIN.INI (NT4)."
+PCODE:DefaultPrinter:206                        , Decompiled      , If (os.dwMajorVersion >= 5) Then
+PCODE:DefaultPrinter:207                        , Decompiled      , If GetDefaultPrinter(Result, BufSize) Then
+PCODE:DefaultPrinter:208                        , Decompiled      , comment " Truncate at first NULL"
+PCODE:DefaultPrinter:209                        , Decompiled      , Result = Left(Result, (InStr(Result, vbNullChar) - 1))
+PCODE:DefaultPrinter:210                        , Decompiled      , End If
+PCODE:DefaultPrinter:211                        , Decompiled      , Else
+PCODE:DefaultPrinter:211                        , Decompiled      , comment "NT4 or less"
+PCODE:DefaultPrinter:212                        , Decompiled      , comment " The old WIN.INI [Windows] section is mapped to"
+PCODE:DefaultPrinter:213                        , Decompiled      , comment " HKCU\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Windows"
+PCODE:DefaultPrinter:214                        , Decompiled      , comment " and we can just use GetProfileString to extract!"
+PCODE:DefaultPrinter:215                        , Decompiled      , comment " Returns: \"printer name,driver name,port\""
+PCODE:DefaultPrinter:216                        , Decompiled      , If GetProfileString("Windows", byval("device"), "", Result, BufSize) Then
+PCODE:DefaultPrinter:217                        , Decompiled      , comment " Truncate buffer at end of name."
+PCODE:DefaultPrinter:218                        , Decompiled      , Result = Left(Result, (InStr(Result, ",") - 1))
+PCODE:DefaultPrinter:219                        , Decompiled      , End If
+PCODE:DefaultPrinter:220                        , Decompiled      , End If
+PCODE:DefaultPrinter:221                        , Decompiled      , End If
+PCODE:DefaultPrinter:224                        , Decompiled      , comment " Return default printer name."
+PCODE:DefaultPrinter:225                        , Decompiled      , DefaultPrinterName = Result
+PCODE:DefaultPrinter:231                        , Declaration     , Buffer As Byte
+PCODE:DefaultPrinter:232                        , Declaration     , nLen As Long
+PCODE:DefaultPrinter:234                        , Decompiled      , If lpStringA Then
+PCODE:DefaultPrinter:235                        , Decompiled      , nLen = lstrlenA(byval(lpStringA))
+PCODE:DefaultPrinter:236                        , Decompiled      , If nLen Then
+PCODE:DefaultPrinter:237                        , Decompiled      , ReDim Buffer(0 To ((nLen - 1))) As Null
+PCODE:DefaultPrinter:238                        , Decompiled      , CopyMemory(Buffer(0), byval(lpStringA), nLen)
+PCODE:DefaultPrinter:239                        , Decompiled      , PointerToStringA = StrConv(Buffer, vbUnicode)
+PCODE:DefaultPrinter:240                        , Decompiled      , End If
+PCODE:DefaultPrinter:241                        , Decompiled      , End If
+PCODE:DefaultPrinter:67                          , PartialEvaluation , GetVersionEx(os)
+PCODE:DefaultPrinter:70                          , CallEvaluation    , DefaultPrinterSet9x(m_DevName)
+PCODE:DefaultPrinter:72                          , CallEvaluation    , DefaultPrinterSetNT(os.dwMajorVersion, m_DevName)
+PCODE:DefaultPrinter:77                          , CallEvaluation    , IsDefault(m_DevName)
+PCODE:DefaultPrinter:89                          , PartialEvaluation , OpenPrinter(m_DevName, hPrn, 0)
+PCODE:DefaultPrinter:92                          , PartialEvaluation , GetPrinter(hPrn, 2, 0, 0, BytesNeeded)
+PCODE:DefaultPrinter:100                         , FullEvaluation    , AttribOffset -> 52
+PCODE:DefaultPrinter:100                         , HostAction        , kernel32!RtlMoveMemory(Attributes, Buffer(52), 4)
+PCODE:DefaultPrinter:102                         , HostAction        , kernel32!RtlMoveMemory(Buffer(52), Attributes, 4)
+PCODE:DefaultPrinter:107                         , CallEvaluation    , SettingChangeAlert(500)
+PCODE:DefaultPrinter:111                         , PartialEvaluation , ClosePrinter(hPrn)
+PCODE:DefaultPrinter:127                         , PartialEvaluation , SetDefaultPrinter(m_DevName)
+PCODE:DefaultPrinter:142                         , PartialEvaluation , Left(Result, (comma - 1))
+PCODE:DefaultPrinter:145                         , HostAction        , kernel32!RtlMoveMemory("Windows", "device", Result)
+PCODE:DefaultPrinter:148                         , CallEvaluation    , SettingChangeAlert(500)
+PCODE:DefaultPrinter:157                         , PartialEvaluation , SendMessageTimeout(HWND_BROADCAST, WM_SETTINGCHANGE, 0, 0, SMTO_NORMAL, Delay, 0)
+PCODE:DefaultPrinter:164                         , PartialEvaluation , UCase(DefPrn)
+PCODE:DefaultPrinter:164                         , PartialEvaluation , UCase(m_DevName)
+PCODE:DefaultPrinter:182                         , PartialEvaluation , GetVersionEx(os)
+PCODE:DefaultPrinter:186                         , PartialEvaluation , EnumPrinters(PRINTER_ENUM_DEFAULT, vbNullString, 2, 0, 0, BufSize, Returned)
+PCODE:DefaultPrinter:192                         , PartialEvaluation , EnumPrinters(PRINTER_ENUM_DEFAULT, vbNullString, 2, Buffer(0), BufSize, BufSize, Returned)
+PCODE:DefaultPrinter:195                         , HostAction        , kernel32!RtlMoveMemory(pPrinterName, Buffer(4), 4)
+PCODE:DefaultPrinter:197                         , CallEvaluation    , PointerToStringA(pPrinterName)
+PCODE:DefaultPrinter:209                         , PartialEvaluation , Left(Result, (InStr(Result, vbNullChar) - 1))
+PCODE:DefaultPrinter:218                         , PartialEvaluation , Left(Result, (InStr(Result, ",") - 1))
+PCODE:DefaultPrinter:235                         , PartialEvaluation , lstrlenA(byval(lpStringA))
+PCODE:DefaultPrinter:238                         , HostAction        , kernel32!RtlMoveMemory(Buffer(0), byval(lpStringA), nLen)
+PCODE:DefaultPrinter:239                         , PartialEvaluation , StrConv(Buffer, vbUnicode)
+PCODE:LpPrint                                   , Decode          , compiled_size=7812, body_size=3254, lines=247, instructions=619
+PCODE:LpPrint:0                                 , Declaration     , X New As EventClass
+PCODE:LpPrint:2                                 , Decompiled      , comment "----------------------------------------------------------"
+PCODE:LpPrint:3                                 , Decompiled      , comment "   DUPLEX_TYPE - \u{422}\u{438}\u{43f} \u{434}\u{443}\u{43f}\u{43b}\u{435}\u{43a}\u{441}\u{43d}\u{43e}\u{439} \u{43f}\u{435}\u{447}\u{430}\u{442}\u{438}"
+PCODE:LpPrint:4                                 , Declaration     , DUPLEX_TYPE_DUPLEX_TYPE_NONE = 0
+PCODE:LpPrint:5                                 , Declaration     , DUPLEX_TYPE_DUPLEX_TYPE_ONBACK = 1
+PCODE:LpPrint:6                                 , Declaration     , DUPLEX_TYPE_DUPLEX_TYPE_TWOSIDE = 2
+PCODE:LpPrint:7                                 , Declaration     , DUPLEX_TYPE_DUPLEX_TYPE_MANUAL = 3
+PCODE:LpPrint:9                                 , Declaration     , DMDUP_HORIZONTAL = 3
+PCODE:LpPrint:10                                , Declaration     , DMDUP_SIMPLEX = 1
+PCODE:LpPrint:11                                , Declaration     , DMDUP_VERTICAL = 2
+PCODE:LpPrint:13                                , Declaration     , sPrintPages
+PCODE:LpPrint:14                                , Declaration     , bManualPrintTwoSides
+PCODE:LpPrint:LPPrintDoc:16                     , Decompiled      , Function LPPrintDoc
+PCODE:LpPrint:LPPrintDoc:17                     , Declaration     , oSection As Section
+PCODE:LpPrint:LPPrintDoc:18                     , Declaration     , oNextSection As Section
+PCODE:LpPrint:LPPrintDoc:19                     , Declaration     , aPrintParams
+PCODE:LpPrint:LPPrintDoc:20                     , Declaration     , aNextParams
+PCODE:LpPrint:LPPrintDoc:21                     , Declaration     , nSection
+PCODE:LpPrint:LPPrintDoc:22                     , Declaration     , sPrinterName
+PCODE:LpPrint:LPPrintDoc:23                     , Declaration     , nDuplex
+PCODE:LpPrint:LPPrintDoc:24                     , Declaration     , nStartPage
+PCODE:LpPrint:LPPrintDoc:25                     , Declaration     , sDefaultPrinterName
+PCODE:LpPrint:LPPrintDoc:27                     , Decompiled      , sDefaultPrinterName = Trim(Left(ActivePrinter, InStr(ActivePrinter, " on ")))
+PCODE:LpPrint:LPPrintDoc:29                     , Decompiled      , LPPrintDoc = ""
+PCODE:LpPrint:LPPrintDoc:31                     , Decompiled      , Application.ScreenUpdating = false
+PCODE:LpPrint:LPPrintDoc:32                     , Decompiled      , Application.DisplayAlerts = false
+PCODE:LpPrint:LPPrintDoc:34                     , Decompiled      , If (ActiveWindow.View.SplitSpecial = wdPaneNone) Then
+PCODE:LpPrint:LPPrintDoc:35                     , Decompiled      , ActiveWindow.ActivePane.View.Type = wdPrintView
+PCODE:LpPrint:LPPrintDoc:36                     , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:37                     , Decompiled      , ActiveWindow.View.Type = wdPrintView
+PCODE:LpPrint:LPPrintDoc:38                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:40                     , Decompiled      , sPrintPages = ""
+PCODE:LpPrint:LPPrintDoc:41                     , Decompiled      , bManualPrintTwoSides = false
+PCODE:LpPrint:LPPrintDoc:43                     , Decompiled      , For nSection = 1 To ActiveDocument.Sections.Count
+PCODE:LpPrint:LPPrintDoc:45                     , Decompiled      , oSection = ActiveDocument.Sections(nSection)
+PCODE:LpPrint:LPPrintDoc:46                     , Decompiled      , aPrintParams = GetSectionParams(oSection)
+PCODE:LpPrint:LPPrintDoc:48                     , Decompiled      , If (not IsEmpty(aPrintParams)) Then
+PCODE:LpPrint:LPPrintDoc:50                     , Decompiled      , If (nSection = 1) Then
+PCODE:LpPrint:LPPrintDoc:51                     , Decompiled      , nStartPage = 1
+PCODE:LpPrint:LPPrintDoc:52                     , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:53                     , Decompiled      , ActiveDocument.Sections((nSection - 1)).Range.Select
+PCODE:LpPrint:LPPrintDoc:54                     , Decompiled      , Selection.MoveEnd(wdCharacter, (-1))
+PCODE:LpPrint:LPPrintDoc:55                     , Decompiled      , nStartPage = (Selection.Information(wdActiveEndPageNumber) + 1)
+PCODE:LpPrint:LPPrintDoc:56                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:58                     , Decompiled      , If InStr(ActivePrinter, " on ") Then
+PCODE:LpPrint:LPPrintDoc:59                     , Decompiled      , sDefaultPrinterName = Trim(Left(ActivePrinter, InStr(ActivePrinter, " on ")))
+PCODE:LpPrint:LPPrintDoc:60                     , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:61                     , Decompiled      , sDefaultPrinterName = ActivePrinter
+PCODE:LpPrint:LPPrintDoc:62                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:64                     , Decompiled      , If (sPrinterName <> aPrintParams(1)) Then
+PCODE:LpPrint:LPPrintDoc:65                     , Decompiled      , On Error Resume Next
+PCODE:LpPrint:LPPrintDoc:66                     , Decompiled      , ActivePrinter = aPrintParams(1)
+PCODE:LpPrint:LPPrintDoc:67                     , Decompiled      , If Err Then
+PCODE:LpPrint:LPPrintDoc:68                     , Decompiled      , LPPrintDoc = Err.Description
+PCODE:LpPrint:LPPrintDoc:69                     , Decompiled      , Err.Clear
+PCODE:LpPrint:LPPrintDoc:70                     , Decompiled      , Exit Function
+PCODE:LpPrint:LPPrintDoc:71                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:72                     , Decompiled      , On Error GoTo 0
+PCODE:LpPrint:LPPrintDoc:73                     , Decompiled      , LPPrintDoc = PrintRange()
+PCODE:LpPrint:LPPrintDoc:74                     , Decompiled      , If (LPPrintDoc <> "") Then
+PCODE:LpPrint:LPPrintDoc:74                     , Decompiled      , Exit Function
+PCODE:LpPrint:LPPrintDoc:74                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:75                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:77                     , Decompiled      , bManualPrintTwoSides = false
+PCODE:LpPrint:LPPrintDoc:79                     , Decompiled      , If (aPrintParams(3) = DUPLEX_TYPE_DUPLEX_TYPE_TWOSIDE) Then
+PCODE:LpPrint:LPPrintDoc:80                     , Decompiled      , If (nDuplex <> DMDUP_VERTICAL) Then
+PCODE:LpPrint:LPPrintDoc:81                     , Decompiled      , LPPrintDoc = PrintRange()
+PCODE:LpPrint:LPPrintDoc:82                     , Decompiled      , If (LPPrintDoc <> "") Then
+PCODE:LpPrint:LPPrintDoc:82                     , Decompiled      , Exit Function
+PCODE:LpPrint:LPPrintDoc:82                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:83                     , Decompiled      , SetDuplex(ActivePrinter, DMDUP_VERTICAL)
+PCODE:LpPrint:LPPrintDoc:84                     , Decompiled      , nDuplex = DMDUP_VERTICAL
+PCODE:LpPrint:LPPrintDoc:85                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:86                     , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:87                     , Decompiled      , If (nDuplex <> DMDUP_SIMPLEX) Then
+PCODE:LpPrint:LPPrintDoc:88                     , Decompiled      , LPPrintDoc = PrintRange()
+PCODE:LpPrint:LPPrintDoc:89                     , Decompiled      , If (LPPrintDoc <> "") Then
+PCODE:LpPrint:LPPrintDoc:89                     , Decompiled      , Exit Function
+PCODE:LpPrint:LPPrintDoc:89                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:90                     , Decompiled      , SetDuplex(ActivePrinter, DMDUP_SIMPLEX)
+PCODE:LpPrint:LPPrintDoc:91                     , Decompiled      , nDuplex = DMDUP_SIMPLEX
+PCODE:LpPrint:LPPrintDoc:92                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:94                     , Decompiled      , If (aPrintParams(3) = DUPLEX_TYPE_DUPLEX_TYPE_MANUAL) Then
+PCODE:LpPrint:LPPrintDoc:95                     , Decompiled      , bManualPrintTwoSides = true
+PCODE:LpPrint:LPPrintDoc:96                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:98                     , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:100                    , Decompiled      , oSection.Range.Select
+PCODE:LpPrint:LPPrintDoc:101                    , Decompiled      , Selection.MoveLeft(Unit: wdCharacter, Count: 1, Extend: wdExtend)
+PCODE:LpPrint:LPPrintDoc:102                    , Decompiled      , If Selection.Information(wdWithInTable) Then
+PCODE:LpPrint:LPPrintDoc:103                    , Decompiled      , Selection.Tables(1).Rows.WrapAroundText = false
+PCODE:LpPrint:LPPrintDoc:104                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:105                    , Decompiled      , Selection.PageSetup.FirstPageTray = aPrintParams(2)
+PCODE:LpPrint:LPPrintDoc:106                    , Decompiled      , Selection.PageSetup.OtherPagesTray = aPrintParams(2)
+PCODE:LpPrint:LPPrintDoc:108                    , Decompiled      , If (nSection < ActiveDocument.Sections.Count) Then
+PCODE:LpPrint:LPPrintDoc:109                    , Decompiled      , oNextSection = ActiveDocument.Sections((nSection + 1))
+PCODE:LpPrint:LPPrintDoc:110                    , Decompiled      , aNextParams = GetSectionParams(oNextSection)
+PCODE:LpPrint:LPPrintDoc:111                    , Decompiled      , If (not IsEmpty(aNextParams)) Then
+PCODE:LpPrint:LPPrintDoc:112                    , Decompiled      , If (aNextParams(3) = DUPLEX_TYPE_DUPLEX_TYPE_ONBACK) Then
+PCODE:LpPrint:LPPrintDoc:114                    , Decompiled      , If (nDuplex <> DMDUP_VERTICAL) Then
+PCODE:LpPrint:LPPrintDoc:115                    , Decompiled      , LPPrintDoc = PrintRange()
+PCODE:LpPrint:LPPrintDoc:116                    , Decompiled      , If (LPPrintDoc <> "") Then
+PCODE:LpPrint:LPPrintDoc:116                    , Decompiled      , Exit Function
+PCODE:LpPrint:LPPrintDoc:116                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:117                    , Decompiled      , SetDuplex(ActivePrinter, DMDUP_VERTICAL)
+PCODE:LpPrint:LPPrintDoc:118                    , Decompiled      , nDuplex = DMDUP_VERTICAL
+PCODE:LpPrint:LPPrintDoc:119                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:121                    , Decompiled      , ActiveDocument.Range(oSection.Range.Start, oNextSection.Range.End).Select
+PCODE:LpPrint:LPPrintDoc:122                    , Decompiled      , Selection.MoveLeft(Unit: wdCharacter, Count: 1, Extend: wdExtend)
+PCODE:LpPrint:LPPrintDoc:123                    , Decompiled      , Selection.PageSetup.FirstPageTray = aPrintParams(2)
+PCODE:LpPrint:LPPrintDoc:124                    , Decompiled      , Selection.PageSetup.OtherPagesTray = aPrintParams(2)
+PCODE:LpPrint:LPPrintDoc:126                    , Decompiled      , nSection = (nSection + 1)
+PCODE:LpPrint:LPPrintDoc:127                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:128                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:130                    , Decompiled      , If (aPrintParams(3) = DUPLEX_TYPE_DUPLEX_TYPE_MANUAL) Then
+PCODE:LpPrint:LPPrintDoc:131                    , Decompiled      , Do While true
+PCODE:LpPrint:LPPrintDoc:132                    , Decompiled      , If (nSection < ActiveDocument.Sections.Count) Then
+PCODE:LpPrint:LPPrintDoc:133                    , Decompiled      , oNextSection = ActiveDocument.Sections((nSection + 1))
+PCODE:LpPrint:LPPrintDoc:134                    , Decompiled      , aNextParams = GetSectionParams(oNextSection)
+PCODE:LpPrint:LPPrintDoc:135                    , Decompiled      , If (not IsEmpty(aNextParams)) Then
+PCODE:LpPrint:LPPrintDoc:136                    , Decompiled      , If (((aNextParams(1) = aPrintParams(1)) and (aNextParams(2) = aPrintParams(2))) and (aNextParams(3) = aPrintParams(3))) Then
+PCODE:LpPrint:LPPrintDoc:138                    , Decompiled      , ActiveDocument.Range(oSection.Range.Start, oNextSection.Range.End).Select
+PCODE:LpPrint:LPPrintDoc:139                    , Decompiled      , Selection.MoveLeft(Unit: wdCharacter, Count: 1, Extend: wdExtend)
+PCODE:LpPrint:LPPrintDoc:140                    , Decompiled      , Selection.PageSetup.FirstPageTray = aPrintParams(2)
+PCODE:LpPrint:LPPrintDoc:141                    , Decompiled      , Selection.PageSetup.OtherPagesTray = aPrintParams(2)
+PCODE:LpPrint:LPPrintDoc:143                    , Decompiled      , nSection = (nSection + 1)
+PCODE:LpPrint:LPPrintDoc:144                    , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:145                    , Decompiled      , Exit Do
+PCODE:LpPrint:LPPrintDoc:146                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:147                    , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:148                    , Decompiled      , Exit Do
+PCODE:LpPrint:LPPrintDoc:149                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:150                    , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:151                    , Decompiled      , Exit Do
+PCODE:LpPrint:LPPrintDoc:152                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:153                    , Decompiled      , Loop
+PCODE:LpPrint:LPPrintDoc:154                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:156                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:159                    , Decompiled      , Selection.MoveEnd(wdCharacter, (-1))
+PCODE:LpPrint:LPPrintDoc:160                    , Decompiled      , If (sPrintPages = "") Then
+PCODE:LpPrint:LPPrintDoc:161                    , Decompiled      , sPrintPages = ((nStartPage & "-") & Selection.Information(wdActiveEndPageNumber))
+PCODE:LpPrint:LPPrintDoc:162                    , Decompiled      , Else
+PCODE:LpPrint:LPPrintDoc:163                    , Decompiled      , sPrintPages = ((((sPrintPages & ",") & nStartPage) & "-") & Selection.Information(wdActiveEndPageNumber))
+PCODE:LpPrint:LPPrintDoc:164                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:165                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:166                    , Decompiled      , Next
+PCODE:LpPrint:LPPrintDoc:168                    , Decompiled      , LPPrintDoc = PrintRange()
+PCODE:LpPrint:LPPrintDoc:169                    , Decompiled      , If (LPPrintDoc <> "") Then
+PCODE:LpPrint:LPPrintDoc:169                    , Decompiled      , Exit Function
+PCODE:LpPrint:LPPrintDoc:169                    , Decompiled      , End If
+PCODE:LpPrint:LPPrintDoc:171                    , Decompiled      , ActivePrinter = sDefaultPrinterName
+PCODE:LpPrint:LPPrintDoc:173                    , Decompiled      , Application.ScreenUpdating = true
+PCODE:LpPrint:LPPrintDoc:175                    , Decompiled      , End Function
+PCODE:LpPrint:PrintRange:177                    , Decompiled      , Function PrintRange
+PCODE:LpPrint:PrintRange:178                    , Declaration     , nStartPage
+PCODE:LpPrint:PrintRange:179                    , Declaration     , nEndPage
+PCODE:LpPrint:PrintRange:180                    , Declaration     , printerInfo
+PCODE:LpPrint:PrintRange:182                    , Decompiled      , PrintRange = ""
+PCODE:LpPrint:PrintRange:184                    , Decompiled      , If (sPrintPages <> "") Then
+PCODE:LpPrint:PrintRange:186                    , Decompiled      , X.bPrint = true
+PCODE:LpPrint:PrintRange:188                    , Declaration     , iTemp As Integer
+PCODE:LpPrint:PrintRange:192                    , Decompiled      , On Error Resume Next
+PCODE:LpPrint:PrintRange:193                    , Decompiled      , If (not bManualPrintTwoSides) Then
+PCODE:LpPrint:PrintRange:194                    , Decompiled      , Application.PrintOut(Range: wdPrintRangeOfPages, Pages: sPrintPages, Background: false)
+PCODE:LpPrint:PrintRange:195                    , Decompiled      , Else
+PCODE:LpPrint:PrintRange:196                    , Decompiled      , Application.PrintOut(Range: wdPrintRangeOfPages, Pages: sPrintPages, Background: false, PageType: wdPrintOddPagesOnly)
+PCODE:LpPrint:PrintRange:197                    , Decompiled      , If Err Then
+PCODE:LpPrint:PrintRange:198                    , Decompiled      , PrintRange = Err.Description
+PCODE:LpPrint:PrintRange:199                    , Decompiled      , Err.Clear
+PCODE:LpPrint:PrintRange:200                    , Decompiled      , End If
+PCODE:LpPrint:PrintRange:201                    , Decompiled      , iTemp = MsgBox("\u{41f}\u{43e}\u{436}\u{430}\u{43b}\u{443}\u{439}\u{441}\u{442}\u{430}, \u{443}\u{434}\u{430}\u{43b}\u{438}\u{442}\u{435} \u{440}\u{430}\u{441}\u{43f}\u{435}\u{447}\u{430}\u{442}\u{43a}\u{443} \u{43f}\u{435}\u{440}\u{432}\u{43e}\u{439} \u{441}\u{442}\u{43e}\u{440}\u{43e}\u{43d}\u{44b} \u{438}\u{437} \u{43b}\u{43e}\u{442}\u{43a}\u{430} \u{438} \u{43f}\u{43e}\u{43c}\u{435}\u{441}\u{442}\u{438}\u{442}\u{435} \u{435}\u{435} \u{432}\u{43e} \u{432}\u{445}\u{43e}\u{434}\u{43d}\u{43e}\u{439} \u{43b}\u{43e}\u{442}\u{43e}\u{43a} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{430}. \u{417}\u{430}\u{442}\u{435}\u{43c} \u{43d}\u{430}\u{436}\u{43c}\u{438}\u{442}\u{435} \'OK\' \u{447}\u{442}\u{43e}\u{431}\u{44b} \u{43f}\u{440}\u{43e}\u{434}\u{43e}\u{43b}\u{436}\u{438}\u{442}\u{44c}", vbOKCancel, "PrintBothSides")
+PCODE:LpPrint:PrintRange:202                    , Decompiled      , If (iTemp = vbOK) Then
+PCODE:LpPrint:PrintRange:203                    , Decompiled      , Application.PrintOut(Range: wdPrintRangeOfPages, Pages: sPrintPages, Background: false, PageType: wdPrintEvenPagesOnly)
+PCODE:LpPrint:PrintRange:204                    , Decompiled      , If Err Then
+PCODE:LpPrint:PrintRange:205                    , Decompiled      , PrintRange = Err.Description
+PCODE:LpPrint:PrintRange:206                    , Decompiled      , Err.Clear
+PCODE:LpPrint:PrintRange:207                    , Decompiled      , End If
+PCODE:LpPrint:PrintRange:208                    , Decompiled      , End If
+PCODE:LpPrint:PrintRange:209                    , Decompiled      , End If
+PCODE:LpPrint:PrintRange:210                    , Decompiled      , On Error GoTo 0
+PCODE:LpPrint:PrintRange:212                    , Decompiled      , X.bPrint = false
+PCODE:LpPrint:PrintRange:214                    , Decompiled      , sPrintPages = ""
+PCODE:LpPrint:PrintRange:215                    , Decompiled      , End If
+PCODE:LpPrint:PrintRange:216                    , Decompiled      , End Function
+PCODE:LpPrint:GetSectionParams:220              , Decompiled      , Function GetSectionParams
+PCODE:LpPrint:GetSectionParams:221              , Declaration     , oPrinterField
+PCODE:LpPrint:GetSectionParams:222              , Declaration     , oField
+PCODE:LpPrint:GetSectionParams:224              , Decompiled      , oPrinterField = nothing
+PCODE:LpPrint:GetSectionParams:225              , Decompiled      , GetSectionParams = empty
+PCODE:LpPrint:GetSectionParams:227              , Decompiled      , For Each oField In oSection.Range.FormFields
+PCODE:LpPrint:GetSectionParams:228              , Decompiled      , If (Left(oField.TextInput.Default, 7) = "Printer") Then
+PCODE:LpPrint:GetSectionParams:229              , Decompiled      , oPrinterField = oField
+PCODE:LpPrint:GetSectionParams:230              , Decompiled      , Exit For
+PCODE:LpPrint:GetSectionParams:231              , Decompiled      , End If
+PCODE:LpPrint:GetSectionParams:232              , Decompiled      , Next
+PCODE:LpPrint:GetSectionParams:234              , Decompiled      , If (not (oPrinterField is nothing)) Then
+PCODE:LpPrint:GetSectionParams:235              , Decompiled      , GetSectionParams = Split(oPrinterField.TextInput.Default, ":")
+PCODE:LpPrint:GetSectionParams:236              , Decompiled      , End If
+PCODE:LpPrint:GetSectionParams:238              , Decompiled      , End Function
+PCODE:LpPrint:RegisterEventsClass:240           , Decompiled      , Sub RegisterEventsClass
+PCODE:LpPrint:RegisterEventsClass:241           , Decompiled      , Set X.App = Word.Application
+PCODE:LpPrint:RegisterEventsClass:242           , Decompiled      , X.bPrint = false
+PCODE:LpPrint:RegisterEventsClass:243           , Decompiled      , End Sub
+PCODE:LpPrint:LPPrintDoc:27                      , PartialEvaluation , Trim(Left(ActivePrinter, InStr(ActivePrinter, " on ")))
+PCODE:LpPrint:LPPrintDoc:27                      , PartialEvaluation , Left(ActivePrinter, InStr(ActivePrinter, " on "))
+PCODE:LpPrint:LPPrintDoc:43                      , FullEvaluation    , nSection -> 1
+PCODE:LpPrint:LPPrintDoc:45                      , PartialEvaluation , ActiveDocument.Sections(1)
+PCODE:LpPrint:LPPrintDoc:46                      , CallEvaluation    , GetSectionParams(oSection)
+PCODE:LpPrint:LPPrintDoc:59                      , PartialEvaluation , Trim(Left(ActivePrinter, InStr(ActivePrinter, " on ")))
+PCODE:LpPrint:LPPrintDoc:59                      , PartialEvaluation , Left(ActivePrinter, InStr(ActivePrinter, " on "))
+PCODE:LpPrint:LPPrintDoc:66                      , PartialEvaluation , aPrintParams(1)
+PCODE:LpPrint:LPPrintDoc:69                      , PartialEvaluation , Err.Clear
+PCODE:LpPrint:LPPrintDoc:73                      , UnresolvedValue   , LPPrintDoc <- PrintRange(); using symbolic expression
+PCODE:LpPrint:LPPrintDoc:81                      , UnresolvedValue   , LPPrintDoc <- PrintRange(); using symbolic expression
+PCODE:LpPrint:LPPrintDoc:83                      , FullEvaluation    , DMDUP_VERTICAL -> 2
+PCODE:LpPrint:LPPrintDoc:83                      , PartialEvaluation , SetDuplex(ActivePrinter, 2)
+PCODE:LpPrint:LPPrintDoc:88                      , UnresolvedValue   , LPPrintDoc <- PrintRange(); using symbolic expression
+PCODE:LpPrint:LPPrintDoc:90                      , FullEvaluation    , DMDUP_SIMPLEX -> 1
+PCODE:LpPrint:LPPrintDoc:90                      , PartialEvaluation , SetDuplex(ActivePrinter, 1)
+PCODE:LpPrint:LPPrintDoc:100                     , PartialEvaluation , oSection.Range.Select
+PCODE:LpPrint:LPPrintDoc:101                     , PartialEvaluation , Selection.MoveLeft(Unit: wdCharacter, Count: 1, Extend: wdExtend)
+PCODE:LpPrint:LPPrintDoc:109                     , PartialEvaluation , ActiveDocument.Sections(2)
+PCODE:LpPrint:LPPrintDoc:110                     , CallEvaluation    , GetSectionParams(oNextSection)
+PCODE:LpPrint:LPPrintDoc:115                     , UnresolvedValue   , LPPrintDoc <- PrintRange(); using symbolic expression
+PCODE:LpPrint:LPPrintDoc:117                     , PartialEvaluation , SetDuplex(ActivePrinter, 2)
+PCODE:LpPrint:LPPrintDoc:121                     , HostAction        , ActiveDocument.Range(oSection.Range.Start, oNextSection.Range.End).Select
+PCODE:LpPrint:LPPrintDoc:122                     , PartialEvaluation , Selection.MoveLeft(Unit: wdCharacter, Count: 1, Extend: wdExtend)
+PCODE:LpPrint:LPPrintDoc:133                     , FullEvaluation    , nSection -> 2
+PCODE:LpPrint:LPPrintDoc:133                     , PartialEvaluation , ActiveDocument.Sections(3)
+PCODE:LpPrint:LPPrintDoc:134                     , CallEvaluation    , GetSectionParams(oNextSection)
+PCODE:LpPrint:LPPrintDoc:138                     , HostAction        , ActiveDocument.Range(oSection.Range.Start, oNextSection.Range.End).Select
+PCODE:LpPrint:LPPrintDoc:139                     , PartialEvaluation , Selection.MoveLeft(Unit: wdCharacter, Count: 1, Extend: wdExtend)
+PCODE:LpPrint:LPPrintDoc:159                     , PartialEvaluation , Selection.MoveEnd(wdCharacter, -1)
+PCODE:LpPrint:LPPrintDoc:161                     , PartialEvaluation , Selection.Information(wdActiveEndPageNumber)
+PCODE:LpPrint:LPPrintDoc:168                     , UnresolvedValue   , LPPrintDoc <- PrintRange(); using symbolic expression
+PCODE:LpPrint:PrintRange:194                     , PartialEvaluation , Application.PrintOut(Range: wdPrintRangeOfPages, Pages: sPrintPages, Background: false)
+PCODE:LpPrint:PrintRange:196                     , PartialEvaluation , Application.PrintOut(Range: wdPrintRangeOfPages, Pages: sPrintPages, Background: false, PageType: wdPrintOddPagesOnly)
+PCODE:LpPrint:PrintRange:199                     , PartialEvaluation , Err.Clear
+PCODE:LpPrint:PrintRange:201                     , HostAction        , MsgBox("\u{41f}\u{43e}\u{436}\u{430}\u{43b}\u{443}\u{439}\u{441}\u{442}\u{430}, \u{443}\u{434}\u{430}\u{43b}\u{438}\u{442}\u{435} \u{440}\u{430}\u{441}\u{43f}\u{435}\u{447}\u{430}\u{442}\u{43a}\u{443} \u{43f}\u{435}\u{440}\u{432}\u{43e}\u{439} \u{441}\u{442}\u{43e}\u{440}\u{43e}\u{43d}\u{44b} \u{438}\u{437} \u{43b}\u{43e}\u{442}\u{43a}\u{430} \u{438} \u{43f}\u{43e}\u{43c}\u{435}\u{441}\u{442}\u{438}\u{442}\u{435} \u{435}\u{435} \u{432}\u{43e} \u{432}\u{445}\u{43e}\u{434}\u{43d}\u{43e}\u{439} \u{43b}\u{43e}\u{442}\u{43e}\u{43a} \u{43f}\u{440}\u{438}\u{43d}\u{442}\u{435}\u{440}\u{430}. \u{417}\u{430}\u{442}\u{435}\u{43c} \u{43d}\u{430}\u{436}\u{43c}\u{438}\u{442}\u{435} \'OK\' \u{447}\u{442}\u{43e}\u{431}\u{44b} \u{43f}\u{440}\u{43e}\u{434}\u{43e}\u{43b}\u{436}\u{438}\u{442}\u{44c}", vbOKCancel, "PrintBothSides")
+PCODE:LpPrint:PrintRange:203                     , PartialEvaluation , Application.PrintOut(Range: wdPrintRangeOfPages, Pages: sPrintPages, Background: false, PageType: wdPrintEvenPagesOnly)
+PCODE:LpPrint:PrintRange:206                     , PartialEvaluation , Err.Clear
+PCODE:LpPrint:GetSectionParams:235               , PartialEvaluation , Split(oPrinterField.TextInput.Default, ":")
+PCODE:EventClass                                , Decode          , compiled_size=1259, body_size=86, lines=11, instructions=13
+PCODE:EventClass:0                              , Declaration     , App
+PCODE:EventClass:2                              , Declaration     , bPrint
+PCODE:EventClass:App_DocumentBeforePrint:4      , Decompiled      , Sub App_DocumentBeforePrint
+PCODE:EventClass:App_DocumentBeforePrint:5      , Decompiled      , If (not bPrint) Then
+PCODE:EventClass:App_DocumentBeforePrint:6      , Decompiled      , Cancel = true
+PCODE:EventClass:App_DocumentBeforePrint:7      , Decompiled      , LPPrintDoc()
+PCODE:EventClass:App_DocumentBeforePrint:8      , Decompiled      , End If
+PCODE:EventClass:App_DocumentBeforePrint:9      , Decompiled      , End Sub
+PCODE:EventClass:App_DocumentBeforePrint:7       , PartialEvaluation , LPPrintDoc()
+PCODE:AutoOpen                                  , Decode          , compiled_size=1169, body_size=158, lines=13, instructions=26
+PCODE:AutoOpen:AutoOpen:0                       , Decompiled      , Sub AutoOpen
+PCODE:AutoOpen:AutoOpen:1                       , Decompiled      , LPPrintDoc()
+PCODE:AutoOpen:AutoOpen:2                       , Decompiled      , If ((Application.Documents.Count > 1)) Then
+PCODE:AutoOpen:AutoOpen:3                       , Decompiled      , ThisDocument.ActiveWindow.Close(SaveChanges: wdDoNotSaveChanges)
+PCODE:AutoOpen:AutoOpen:4                       , Decompiled      , Else
+PCODE:AutoOpen:AutoOpen:5                       , Decompiled      , Application.Quit(SaveChanges: wdDoNotSaveChanges)
+PCODE:AutoOpen:AutoOpen:6                       , Decompiled      , End If
+PCODE:AutoOpen:AutoOpen:7                       , Decompiled      , End Sub
+PCODE:AutoOpen:AutoClose:9                      , Decompiled      , Sub AutoClose
+PCODE:AutoOpen:AutoClose:10                     , Decompiled      , ActiveDocument.Saved = true
+PCODE:AutoOpen:AutoClose:11                     , Decompiled      , End Sub
+PCODE:AutoOpen:AutoOpen:1                        , PartialEvaluation , LPPrintDoc()
+PCODE:AutoOpen:AutoOpen:3                        , PartialEvaluation , ThisDocument.ActiveWindow.Close(SaveChanges: wdDoNotSaveChanges)
+PCODE:AutoOpen:AutoOpen:5                        , HostAction        , Application.Quit(SaveChanges: wdDoNotSaveChanges)

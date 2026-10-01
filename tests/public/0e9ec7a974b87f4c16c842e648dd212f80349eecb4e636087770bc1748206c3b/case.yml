@@ -1,0 +1,7 @@
+sha256: "0e9ec7a974b87f4c16c842e648dd212f80349eecb4e636087770bc1748206c3b"
+format: "xls"
+references:
+  - "https://malware.pizza/2020/05/12/evading-av-with-excel-macros-and-biff8-xls/"
+  - "https://malware.pizza/2020/06/19/further-evasion-in-the-forgotten-corners-of-ms-xls/"
+  - "https://github.com/michaelweber/Macrome"
+description: "Compact hidden-sheet payload using GET.WORKSPACE checks, URLDownloadToFileA, and ShellExecuteA DllRegisterServer execution."

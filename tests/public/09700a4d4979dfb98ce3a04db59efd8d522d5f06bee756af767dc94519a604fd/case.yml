@@ -1,0 +1,6 @@
+sha256: "09700a4d4979dfb98ce3a04db59efd8d522d5f06bee756af767dc94519a604fd"
+format: "xls"
+references:
+  - "https://www.virusbulletin.com/virusbulletin/2013/05/cat-and-mouse-game-cve-2012-0158"
+  - "https://securelist.com/the-curious-case-of-a-cve-2012-0158-exploit/37158/"
+description: "Public encrypted XLS sample reported as CVE-2012-0158; kept as RC4 CryptoAPI and decrypted ActiveX saved-state parser pressure until exact trigger parsing is implemented."

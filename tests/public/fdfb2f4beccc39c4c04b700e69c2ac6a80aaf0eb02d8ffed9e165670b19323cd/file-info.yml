@@ -1,0 +1,154 @@
+file:
+  name: fdfb2f4beccc39c4c04b700e69c2ac6a80aaf0eb02d8ffed9e165670b19323cd
+  sha256: fdfb2f4beccc39c4c04b700e69c2ac6a80aaf0eb02d8ffed9e165670b19323cd
+  size: 421335
+  container: ooxml_zip
+  format: docx
+  office_family: word
+  metadata:
+    title: Digital Preservation Test Document
+    subject: Digipres
+    author: '@beet_keeper'
+  features:
+    external_relationships: true
+  inherited_features:
+    external_relationships: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 07bd43e5eefa898a3efab514f6ceba637993328ed7cea783bf295b1ad8e549ed
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: '[trash]/0000.dat'
+    sha256: 3a8c7cfb178c9ac551cb2a4a34c9b5a72679bfe64b6c824a0a2e96ced51d80e8
+  - path: _rels/.rels
+    sha256: fc0342d63d721cddeb85fa52e4a63e175201b3ae8e230fd3b78d57b490076182
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/core.xml
+    sha256: c77cf7bfadc984abe06622fd52af4686fdf060ad19e8b95281c29cf2f82da2e7
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: word/_rels/document.xml.rels
+    sha256: bdfa7e6776be76b9976351998b7c4498312d6b8f486a3890212dfd25cde2f90f
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/fontTable.xml.rels
+    sha256: b9158d47a3b011eef67b739280e7e78259a8358321326da3d3579c4553aaa3ee
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/footnotes.xml.rels
+    sha256: 8ceaac9b6ddcb65eaec2b472589ce56860ec9758397b77b5faf03a880634786b
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: 8c42fe2b9063baaad88a5db331afbc8ea9120e18e7d49ecfdbe5b4ea0d3d5dfe
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: theme
+      target: word/theme/theme1.xml
+    - id: rId2
+      type: settings
+      target: word/settings.xml
+    - id: rId3
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId4
+      type: footnotes
+      role: header_footer
+      target: word/footnotes.xml
+    - id: rId5
+      type: numbering
+      target: word/numbering.xml
+    - id: rId6
+      type: styles
+      target: word/styles.xml
+    - id: rId7
+      type: header
+      role: header_footer
+      target: word/header1.xml
+    - id: rId8
+      type: footer
+      role: header_footer
+      target: word/footer1.xml
+    - id: rId9
+      type: image
+      target: word/media/image1.png
+  - path: word/fontTable.xml
+    sha256: 6f7dbb22c8732e8bb0106f5bbd26a8e10593eba28d2cd844c48eba9f7ef71b62
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+    part_kind: font_table
+    relationships:
+    - id: rId1
+      type: font
+      target: word/fonts/AtkinsonHyperlegible-regular.ttf
+    - id: rId2
+      type: font
+      target: word/fonts/AtkinsonHyperlegible-bold.ttf
+    - id: rId3
+      type: font
+      target: word/fonts/AtkinsonHyperlegible-italic.ttf
+    - id: rId4
+      type: font
+      target: word/fonts/AtkinsonHyperlegible-boldItalic.ttf
+  - path: word/fonts/AtkinsonHyperlegible-bold.ttf
+    sha256: e5acad6e7669f708d76cbe82aec485b8e218ca51355be001ffc61558be27e1e3
+    content_type: application/x-font-ttf
+    part_kind: font
+  - path: word/fonts/AtkinsonHyperlegible-boldItalic.ttf
+    sha256: ce65e2fa6c3d6c27ff74762099c0f2bc97eb611bc3595b74993d949f803061e9
+    content_type: application/x-font-ttf
+    part_kind: font
+  - path: word/fonts/AtkinsonHyperlegible-italic.ttf
+    sha256: e5f6f5ad90d24b7841298a26182d27d9fc65d6e3b601981e3e851853acfbe8c3
+    content_type: application/x-font-ttf
+    part_kind: font
+  - path: word/fonts/AtkinsonHyperlegible-regular.ttf
+    sha256: 882db21d6ba523c02eb316b7c35639029e3ce71003822e53f9da3c51f4eb9c87
+    content_type: application/x-font-ttf
+    part_kind: font
+  - path: word/footer1.xml
+    sha256: 30520dce2c200ae9b5087033801fc49b57752110fddfaa544784ffc0cd594804
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml
+    part_kind: header_footer
+  - path: word/footnotes.xml
+    sha256: 75c313745fc41161917943d564489022fd89ec2d4aeb9b070c0d0f81bc4bad30
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml
+    part_kind: header_footer
+    relationships:
+    - id: rId1
+      type: hyperlink
+      target: https://github.com/ClinicalGraphics/u3d/tree/master/Samples/TestScenes
+      target_mode: External
+  - path: word/header1.xml
+    sha256: 810657696ae6a0c654d8bbc7214230e0ca9ac25e036c9948454d887d5bdb40c6
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml
+    part_kind: header_footer
+  - path: word/media/image1.png
+    sha256: 0f3682303de8ff51e50ea8c08d2e39e8c84c07cfbf783311dabcfbfbf06d9f09
+    content_type: image/png
+    part_kind: image
+  - path: word/numbering.xml
+    sha256: 3f9af055bad60df35048352a876cf9087fe31caff17bd54e91d9e199187663a6
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml
+    part_kind: numbering
+  - path: word/settings.xml
+    sha256: 968806e9bbd90f730bb394ee71e4f85e9cac838aeb2f5ae636c57df9a6f88092
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+  - path: word/styles.xml
+    sha256: 23cca27449a37b2a45f32d9cb62fb15fb02c5364764da58d1135992ab05c770b
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+    part_kind: styles
+  - path: word/theme/theme1.xml
+    sha256: b2295d3198893d2c03f5e584c749a15751b798aefdcd9bee2889f13903d68cb2
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme

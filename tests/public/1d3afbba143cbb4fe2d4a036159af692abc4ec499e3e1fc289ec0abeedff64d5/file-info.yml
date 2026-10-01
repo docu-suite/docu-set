@@ -1,0 +1,300 @@
+file:
+  name: 1d3afbba143cbb4fe2d4a036159af692abc4ec499e3e1fc289ec0abeedff64d5
+  sha256: 1d3afbba143cbb4fe2d4a036159af692abc4ec499e3e1fc289ec0abeedff64d5
+  size: 166912
+  container: cfb
+  format: autodesk_inventor_part
+  office_family: unknown
+  features:
+    vba_project: true
+    embedded_objects: true
+  inherited_features:
+    vba_project: true
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 3
+    first_directory_sector: 1
+    root_clsid: 4D29B490-49B2-11D0-93C3-7E0706000000
+    root_clsid_info:
+      name: Autodesk Inventor Part Document
+      references:
+      - https://forums.autodesk.com/t5/inventor-programming-forum/inventor-2016-weldment-define-clsid/td-p/9248445
+      - https://mailman.astron.com/pipermail/file/2023-August/001218.html
+      notes:
+      - Inventor CFB root CLSID
+    stream_count: 39
+    storage_count: 13
+    entries:
+    - path: /
+      type: storage
+    - path: /RSeStorage
+      type: storage
+    - path: /RSeStorage/V8
+      type: storage
+    - path: /RSeStorage/V8/RSeDb
+      type: stream
+      size: 3278
+      sha256: fc7fa59df405ea503de2fd50d5cdb52f8e198b7ed292a9adae278350629783f5
+    - path: /RSeStorage/V8/Templates
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/VBA
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/VBA/dir
+      type: stream
+      size: 446
+      sha256: affbe1765810634afbfcce5d87cb8d85e64e83b7158e04b92a5e99ed7257a11e
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/VBA/Modul1
+      type: stream
+      size: 682
+      sha256: 64a9de4e240b8139f63cf381bbc6193eda838d967796783791dcc29fd2245662
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/VBA/Nonius
+      type: stream
+      size: 7323
+      sha256: 08ab49120499e2d2d537c13ff73fb28482797216fccb6a0fe49a4119dbc2c61a
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/VBA/Functions
+      type: stream
+      size: 686
+      sha256: de9a69f03582236295b71167fe22bd6f7a107c4e856fa3d069db4ee9321a8a8b
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/VBA/ThisDocument
+      type: stream
+      size: 1010
+      sha256: b86eff119f574448fa1397483f0b9e8cf342aa530e7b4497a9c9573c5de74a84
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/VBA/_VBA_PROJECT
+      type: stream
+      size: 3502
+      sha256: 3ab5bf9a5dc3ac35b1c79cd40eef70d21ac353913bc15538d147c4239346b436
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/PROJECT
+      type: stream
+      size: 498
+      sha256: 464d18d4da7fff25be266e2558ffba4877e441b64b05a0e063cd7aab43a34401
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/_VBA_Project/PROJECTwm
+      type: stream
+      size: 113
+      sha256: c685f87f825b65048555ccb5beed10dc6be4912b2f6d5044a687921443800788
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/VBA Project Data
+      type: stream
+      size: 132
+      sha256: fb829ade4447fcd612e93933db28c16587890f1398f9181ba7ab7256f300ae77
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Items
+      type: stream
+      size: 310
+      sha256: 5f6b33321b7f48c860b7b02e5a1bd95ecde1554cd60fa0cef0187bf7c29eec74
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/VBA Project Signature
+      type: stream
+      size: 10
+      sha256: 9c9764839e422b8e060353a1fecf79afe44ddcab6310bb2dd1a18d5c37102d9b
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/ThisDocument
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/ThisDocument/Control List Data
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/ThisDocument/Control List Data/Control List Data
+      type: stream
+      size: 40
+      sha256: 1e089a8cfea13b39468b0bc17262b5159b0f8002e2682647d356e19762bc4afb
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/ThisDocument/Control List Data/Control_Data_CurVer
+      type: stream
+      size: 10
+      sha256: 80b594afe7f4a10cc673816788d0b90339995f5110db430df2880f60bdc43685
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/ThisDocument/Project Item Data
+      type: stream
+      size: 10
+      sha256: 891e9f287dd695f5a60ea967e5f2bd49edb02b41c645f73a2a13ffa37f3f0250
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/ThisDocument/ReqControl List Data
+      type: storage
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/ThisDocument/ReqControl List Data/ReqControl List Data
+      type: stream
+      size: 10
+      sha256: 63eb93fe0f5c69094ddf223c7e735075d3b97e83c0518dcb0636dc474ecdfef0
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/Project_Data_CurVer
+      type: stream
+      size: 10
+      sha256: bc471b17d843f8e036c673a7aded949eeae54d735204ebe8f697dc0d005f39af
+    - path: /RSeStorage/V8/RSeEmbeddings/apc/The VBA Project/Host Project Item Names/Host Project Item List Data
+      type: stream
+      size: 20
+      sha256: b2bab88e16917e2b0614287f15b696181c77d3e567de60cbf4b8a973e460c264
+    - path: /RSeStorage/V8/RSeEmbeddings/Contents
+      type: stream
+      size: 100
+      sha256: 34681a9ea648696cdaa090405ea2e9520836990bafd41e0c081a6d9677c6d3ce
+    - path: /RSeStorage/V8/RSeEmbeddings/DatabaseInterfaces
+      type: stream
+      size: 711
+      sha256: a37864967e6a3d794a2b26e69b5944bc1c0febe69a8bc2f3bd0c2de6dc30720e
+    - path: /RSeStorage/V8/RSeDbRevisionInfo
+      type: stream
+      size: 17864
+      sha256: 1066c6dc82b5cec6cbf68ba39b58ced5d8c25642b4668d458e9de62d33b917a5
+    - path: /RSeStorage/V8/B4sqou5c5ji1woqwhe5wgbde5fh
+      type: stream
+      size: 2613
+      sha256: 73ac7e7f4cd43287ae15590ec3ff37b9b1dc334e10076fc1b1d1f7a3f2ad21ef
+    - path: /RSeStorage/V8/Bmwvgemhbbuu5oeigfeyc2ohnfd
+      type: stream
+      size: 612
+      sha256: 49e79ed84426d5c4636688ade8e659314e0f85462161eff2d38d2c2cc9bb7cbf
+    - path: /RSeStorage/V8/Bn3zwrlafivu6jjw6mnfkcrp2fc
+      type: stream
+      size: 1594
+      sha256: 407ce9e66353f3503407459e1836daa4b00e446db941aff5240aca483fff897f
+    - path: /RSeStorage/V8/Bpe4xm1ginpgp5cqkne2or24knf
+      type: stream
+      size: 65
+      sha256: 6c02bf347fa592cde42c11e70fca94c4fc603b27295d872a048e864f5f747a01
+    - path: /RSeStorage/V8/Bqt2zjpdi4nhk5buqungawmj6jk
+      type: stream
+      size: 357
+      sha256: a0ba5beab238b169244e0762cc40f93ce75483d7148c517d0afb3809f92b13cd
+    - path: /RSeStorage/V8/Bwjzki3fjkngofqsyeempmrnino
+      type: stream
+      size: 2409
+      sha256: e8938c7377162f951a0e2a6d2447ddd16f5e427c9aeeee3a5e56d4a08d02bb3f
+    - path: /RSeStorage/V8/M4sqou5c5ji1woqwhe5wgbde5fh
+      type: stream
+      size: 2838
+      sha256: 17d152a56a4ea9e165f68ebfe308e62e91ee7f1d799c2c6217780d6c500e62f0
+    - path: /RSeStorage/V8/Mmwvgemhbbuu5oeigfeyc2ohnfd
+      type: stream
+      size: 1599
+      sha256: 3dfabef90819dc4461db4394a96a42d984b7ffb504747d6d7a6362b3fc57f2b9
+    - path: /RSeStorage/V8/Mn3zwrlafivu6jjw6mnfkcrp2fc
+      type: stream
+      size: 2056
+      sha256: 8f33551d9b64e4b462f814811b728154d66f2e27e2f10391bf00a1509ef2c04a
+    - path: /RSeStorage/V8/Mpe4xm1ginpgp5cqkne2or24knf
+      type: stream
+      size: 972
+      sha256: f8815f348f157dd75ab02a4b01e492b5f83756d6bb13a1e8b4a2152c5f93b376
+    - path: /RSeStorage/V8/Mqt2zjpdi4nhk5buqungawmj6jk
+      type: stream
+      size: 928
+      sha256: ae64a9f94c17d424a3944a5b00e85770c1d1c014237072eddb7552c810f0a264
+    - path: /RSeStorage/V8/Mwjzki3fjkngofqsyeempmrnino
+      type: stream
+      size: 2327
+      sha256: 2061af12f5a33f41dafaf15ac7c9ea6c94419b442f2554f18e288bd037df720f
+    - path: "/\x05Aaalpg0m0wzvuhc41dwauxbwJc"
+      type: stream
+      size: 236
+      sha256: 2f7bc95d15134614653b781c49ee454ac194fa8ab6bd93fd8a7dd63c40445dd2
+    - path: "/\x05PypkizqiUjudbposAayal4qdGf"
+      type: stream
+      size: 536
+      sha256: 4e0c11a5f6d54bb206683e82a89c081e446a3519149f4de7af653eb4eeae1a99
+    - path: "/\x05Qm0qv30hP3udrkgvAaitm1o20d"
+      type: stream
+      size: 312
+      sha256: 04c055013d0fb277ff283398e325da2f579cd8cfb97d26c99369c8986cbba59d
+    - path: "/\x05Qz4dgm1gRjudbpksAayal4qdGf"
+      type: stream
+      size: 360
+      sha256: de116bff2d7a0ba639e1f68719797d4084ff65f2a76df4d6143bc34b57feb809
+    - path: "/\x05Ynltsm4aEtpcuzs1Lwgf30tmXf"
+      type: stream
+      size: 228
+      sha256: 2e89b094134609752ea8237d396cc258aea0e7d1d34c26649a767a81d5684fc9
+    - path: "/\x05Zrxrt4arFafyu34gYa3l3ohgHg"
+      type: stream
+      size: 97604
+      sha256: d1a0af6ece166f148815a5b6463f526cea7f58d196982fd37e6114252d3bc864
+  vba_projects:
+  - source: 1d3afbba143cbb4fe2d4a036159af692abc4ec499e3e1fc289ec0abeedff64d5
+    source_sha256: 1d3afbba143cbb4fe2d4a036159af692abc4ec499e3e1fc289ec0abeedff64d5
+    codepage: 1252
+    name: Dokumentprojekt
+    id: '{8E9AA714-E789-44DD-8F0E-78DFE440D7DA}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 16
+      gc_len: 16
+    entries:
+    - kind: module
+      name: Modul1
+      raw_value: Modul1
+    - kind: module
+      name: Functions
+      raw_value: Functions
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: module
+      name: Nonius
+      raw_value: Nonius
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\WINDOWS\system32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\WINDOWS\system32\stdole2.tlb
+      description: OLE Automation
+    modules:
+    - name: Modul1
+      kind: procedural
+      stream: Modul1
+      sha256: cdc725db1276b97e4ff19e1e72b4d4392ab42e2fd2e9cab6616a891659cb2a5f
+      stream_size: 682
+      stream_sha256: 64a9de4e240b8139f63cf381bbc6193eda838d967796783791dcc29fd2245662
+      source_offset: 645
+      pcode:
+        compiled_sha256: a0f66efd36ade8579b98074e1bcda2b9289a59e5f528c5c47afa1f329a4b3062
+        version: 109
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 615
+        pcode_start: 631
+    - name: Functions
+      kind: procedural
+      stream: Functions
+      sha256: af8b259320ee87de3358167ae0c3b6f6f713fb4524528ef3b87520e77915f328
+      stream_size: 686
+      stream_sha256: de9a69f03582236295b71167fe22bd6f7a107c4e856fa3d069db4ee9321a8a8b
+      source_offset: 645
+      pcode:
+        compiled_sha256: 4eb22cd42e1220e269be2733f0c34ad4636c7e8c47a50df4eb8bc8fc8781198d
+        version: 109
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 615
+        pcode_start: 631
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 19da5dc2210e7b6d98cdffebd8f6f7509eee51589525b6c7989fe895376c8366
+      stream_size: 1010
+      stream_sha256: b86eff119f574448fa1397483f0b9e8cf342aa530e7b4497a9c9573c5de74a84
+      source_offset: 821
+      pcode:
+        compiled_sha256: 4f5d05d465105f850752997ef9154cbae71fb8e41e89c0077b2c6baee84878b6
+        version: 109
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 791
+        pcode_start: 807
+    - name: Nonius
+      kind: procedural
+      stream: Nonius
+      sha256: 004d8df9d515f564f9fff802c105b37eb65efaf486de4e9b533beb59f4a9acf0
+      stream_size: 7323
+      stream_sha256: 08ab49120499e2d2d537c13ff73fb28482797216fccb6a0fe49a4119dbc2c61a
+      source_offset: 5681
+      pcode:
+        compiled_sha256: dcdb6a2a2a3b0683eb7759b2ef488b3476d5ef4b6b9f0329864134ae69e7d275
+        version: 109
+        vba_version: 6
+        line_count: 87
+        line_table_offset: 1079
+        pcode_start: 2139

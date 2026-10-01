@@ -1,0 +1,64 @@
+file:
+  name: a25d9eabf90857b68508cf529718459757386afc04d908e63d9db6c877e4388f
+  sha256: a25d9eabf90857b68508cf529718459757386afc04d908e63d9db6c877e4388f
+  size: 9728
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 65001
+    author: Денис Зимин
+    created: 27.10.2023 04:37:00 UTC
+    modified: 28.02.2024 09:34:35 UTC
+  features:
+    dde_indicators: true
+  inherited_features:
+    dde_indicators: true
+  dde:
+  - format: cfb
+    location: /WordDocument#field@1024
+    kind: field
+    expression: DDEAUTO c:\\windows\\system32\\cmd.exe "/k calc.exe"
+    application: c:\\windows\\system32\\cmd.exe
+    topic: /k calc.exe
+    auto: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 16
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 6
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: /1Table
+      type: stream
+      size: 2001
+      sha256: 14093596f28e1d596acff5ee7e3a43748001ab1f8b56e10b0f385b57d46ef5c3
+    - path: "/\x01CompObj"
+      type: stream
+      size: 106
+      sha256: fadeb43f2f725c7d4b4d451fb0a33f220157ca22cd5eaea3737ef76f635426c7
+    - path: /WordDocument
+      type: stream
+      size: 3645
+      sha256: 6e7ee6ff9be83909d77dbbfe3897ad736be4231b3ae1f064a2a4079371dfc473
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 240
+      sha256: 5f3139ed0b3b89c0dad1b3edb087eb5c11f3facc6b3542beba17cec42bcaf4ed
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 116
+      sha256: 4bf70144f3e3f0b611e4aba0e93ceb37fd05a81a852137e1bf7b1f021a545c80

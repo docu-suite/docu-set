@@ -1,0 +1,6 @@
+sha256: "aefd15e3c395edd16ede7685c6e97ca0350a702ee7c8585274b457166e86b1fa"
+format: "lnk"
+references:
+  - "https://www.akamai.com/blog/security-research/inside-the-fix-cve-2026-21513-mshtml-exploit-analysis"
+  - "https://bazaar.abuse.ch/browse/tag/CVE-2026-21513/"
+description: "In-the-wild Windows Shell Link sample documented by Akamai for CVE-2026-21513, carrying an appended HTML/MSHTML payload after the Shell Link ExtraData terminal block."

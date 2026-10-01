@@ -1,0 +1,35 @@
+file:
+  name: 15212428deeeabcd5b11a1b8383c654476a3ea1b19b804e4aca606fac285387f
+  sha256: 15212428deeeabcd5b11a1b8383c654476a3ea1b19b804e4aca606fac285387f
+  size: 20584
+  container: one_note
+  format: one_note_section
+  office_family: one_note
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  onenote:
+    file_data_store_objects:
+    - offset: 8936
+      data_offset: 8972
+      size: 327
+      sha256: 6aba4057f21ee84df8dadb61c5060624ca06311b6268a93d41766bc7e26b4789
+      payload_kind: png
+    - guid: b5e524e3-a396-4746-93a3-c5616f0932cc
+      offset: 9608
+      data_offset: 9644
+      size: 1698
+      sha256: 78051805dc776eda95b682c99d039e112e24f69b53bb87848a414d22dd16d3ad
+      payload_kind: hta
+      embedded_file_name: temp\u{202E}eno.hta
+      extension: .hta
+      binding:
+        embedded_file_node_offset: 18795
+        file_data_declaration_offset: 18368
+        file_data_object_reference_offset: 9359
+    - offset: 12840
+      data_offset: 12876
+      size: 5213
+      sha256: 745d625feef00994fd9516198cb31383c33ab7f6e7e115c1415516d7c822d257
+      payload_kind: png

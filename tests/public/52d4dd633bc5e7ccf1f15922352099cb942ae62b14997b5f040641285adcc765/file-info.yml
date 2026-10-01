@@ -1,0 +1,33 @@
+file:
+  name: 52d4dd633bc5e7ccf1f15922352099cb942ae62b14997b5f040641285adcc765
+  sha256: 52d4dd633bc5e7ccf1f15922352099cb942ae62b14997b5f040641285adcc765
+  size: 303616
+  container: cfb
+  format: xls
+  office_family: excel
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 5
+    first_directory_sector: 591
+    root_clsid: 8522FC0B-E395-411D-B668-82871E58E325
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 298544
+      sha256: 757c5e7c5c7e686ffb766c11b4411f5dc1b32b14ea37c8dd0b8cde4d3d626a93
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 56
+      sha256: da91dd76fa69165bf5b9c8d82652509aae93174bf66697f890ec3d29a2f151d8
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 56
+      sha256: a4e2b018047959808e7a204059e9580c78285ad2bdecbb216440c05a93023e55

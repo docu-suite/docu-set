@@ -1,0 +1,3211 @@
+case: 46afa83e0b43fdb9062dd3e5fb7805997c432dd96f09ddf81f2162781daaf834
+modules:
+- path: scripts/word/vbaProject.bin/NewMacros.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"NewMacros"'
+    - type: procedure
+      procedure:
+        line: 2
+        end_line: 31
+        name: FndInN
+        kind: function
+        visibility: default
+        is_static: false
+        parameters:
+        - name: toFind
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        - name: dirD
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: null
+          default: null
+        return_type: String
+        body:
+        - line: 3
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: stDir
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+            - name: stD
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 4
+          kind:
+            type: assignment
+            target:
+              source: stDir
+              kind:
+                type: identifier
+                name: stDir
+            value:
+              source: dirD & "\"
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: dirD
+                  kind:
+                    type: identifier
+                    name: dirD
+                right:
+                  source: '"\"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: \
+            set: false
+            explicit_let: false
+        - line: 5
+          kind:
+            type: assignment
+            target:
+              source: stD
+              kind:
+                type: identifier
+                name: stD
+            value:
+              source: Dir(stDir & toFind)
+              kind:
+                type: call
+                callee:
+                  source: Dir
+                  kind:
+                    type: identifier
+                    name: Dir
+                args:
+                - name: null
+                  value:
+                    source: stDir & toFind
+                    kind:
+                      type: binary
+                      operator: '&'
+                      left:
+                        source: stDir
+                        kind:
+                          type: identifier
+                          name: stDir
+                      right:
+                        source: toFind
+                        kind:
+                          type: identifier
+                          name: toFind
+            set: false
+            explicit_let: false
+        - line: 6
+          kind:
+            type: if_block
+            condition:
+              source: Len(stD) > 0
+              kind:
+                type: binary
+                operator: '>'
+                left:
+                  source: Len(stD)
+                  kind:
+                    type: call
+                    callee:
+                      source: Len
+                      kind:
+                        type: identifier
+                        name: Len
+                    args:
+                    - name: null
+                      value:
+                        source: stD
+                        kind:
+                          type: identifier
+                          name: stD
+                right:
+                  source: '0'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '0'
+            then_branch:
+            - line: 7
+              kind:
+                type: assignment
+                target:
+                  source: FndInN
+                  kind:
+                    type: identifier
+                    name: FndInN
+                value:
+                  source: stDir
+                  kind:
+                    type: identifier
+                    name: stDir
+                set: false
+                explicit_let: false
+            else_if_branches: []
+            else_branch:
+            - line: 9
+              kind:
+                type: declaration
+                visibility: default
+                keyword: dim
+                declarators:
+                - name: fid
+                  dimensions: null
+                  with_events: false
+                  new: false
+                  typ: null
+                  value: null
+                - name: dTim
+                  dimensions: null
+                  with_events: false
+                  new: false
+                  typ: String
+                  value: null
+            - line: 10
+              kind:
+                type: declaration
+                visibility: default
+                keyword: dim
+                declarators:
+                - name: fl
+                  dimensions: null
+                  with_events: false
+                  new: false
+                  typ: Boolean
+                  value: null
+            - line: 11
+              kind:
+                type: assignment
+                target:
+                  source: fl
+                  kind:
+                    type: identifier
+                    name: fl
+                value:
+                  source: 'True'
+                  kind:
+                    type: literal
+                    literal: boolean
+                    value: 'True'
+                set: false
+                explicit_let: false
+            - line: 12
+              kind:
+                type: assignment
+                target:
+                  source: fid
+                  kind:
+                    type: identifier
+                    name: fid
+                value:
+                  source: Dir(stDir, vbDirectory)
+                  kind:
+                    type: call
+                    callee:
+                      source: Dir
+                      kind:
+                        type: identifier
+                        name: Dir
+                    args:
+                    - name: null
+                      value:
+                        source: stDir
+                        kind:
+                          type: identifier
+                          name: stDir
+                    - name: null
+                      value:
+                        source: vbDirectory
+                        kind:
+                          type: identifier
+                          name: vbDirectory
+                set: false
+                explicit_let: false
+            - line: 14
+              kind:
+                type: while_block
+                condition:
+                  source: fl = True
+                  kind:
+                    type: binary
+                    operator: =
+                    left:
+                      source: fl
+                      kind:
+                        type: identifier
+                        name: fl
+                    right:
+                      source: 'True'
+                      kind:
+                        type: literal
+                        literal: boolean
+                        value: 'True'
+                body:
+                - line: 15
+                  kind:
+                    type: on_error
+                    mode:
+                      type: go_to
+                      target: handler
+                - line: 16
+                  kind:
+                    type: assignment
+                    target:
+                      source: dTim
+                      kind:
+                        type: identifier
+                        name: dTim
+                    value:
+                      source: FileDateTime(stDir & fid & "\" & toFind)
+                      kind:
+                        type: call
+                        callee:
+                          source: FileDateTime
+                          kind:
+                            type: identifier
+                            name: FileDateTime
+                        args:
+                        - name: null
+                          value:
+                            source: stDir & fid & "\" & toFind
+                            kind:
+                              type: binary
+                              operator: '&'
+                              left:
+                                source: stDir & fid & "\"
+                                kind:
+                                  type: binary
+                                  operator: '&'
+                                  left:
+                                    source: stDir & fid
+                                    kind:
+                                      type: binary
+                                      operator: '&'
+                                      left:
+                                        source: stDir
+                                        kind:
+                                          type: identifier
+                                          name: stDir
+                                      right:
+                                        source: fid
+                                        kind:
+                                          type: identifier
+                                          name: fid
+                                  right:
+                                    source: '"\"'
+                                    kind:
+                                      type: literal
+                                      literal: string
+                                      value: \
+                              right:
+                                source: toFind
+                                kind:
+                                  type: identifier
+                                  name: toFind
+                    set: false
+                    explicit_let: false
+                - line: 17
+                  kind:
+                    type: if_block
+                    condition:
+                      source: Len(dTim) > 0
+                      kind:
+                        type: binary
+                        operator: '>'
+                        left:
+                          source: Len(dTim)
+                          kind:
+                            type: call
+                            callee:
+                              source: Len
+                              kind:
+                                type: identifier
+                                name: Len
+                            args:
+                            - name: null
+                              value:
+                                source: dTim
+                                kind:
+                                  type: identifier
+                                  name: dTim
+                        right:
+                          source: '0'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '0'
+                    then_branch:
+                    - line: 18
+                      kind:
+                        type: assignment
+                        target:
+                          source: fl
+                          kind:
+                            type: identifier
+                            name: fl
+                        value:
+                          source: 'False'
+                          kind:
+                            type: literal
+                            literal: boolean
+                            value: 'False'
+                        set: false
+                        explicit_let: false
+                    - line: 19
+                      kind:
+                        type: assignment
+                        target:
+                          source: FndInN
+                          kind:
+                            type: identifier
+                            name: FndInN
+                        value:
+                          source: stDir & "\" & fid & "\"
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: stDir & "\" & fid
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: stDir & "\"
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: stDir
+                                      kind:
+                                        type: identifier
+                                        name: stDir
+                                    right:
+                                      source: '"\"'
+                                      kind:
+                                        type: literal
+                                        literal: string
+                                        value: \
+                                right:
+                                  source: fid
+                                  kind:
+                                    type: identifier
+                                    name: fid
+                            right:
+                              source: '"\"'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: \
+                        set: false
+                        explicit_let: false
+                    else_if_branches: []
+                    else_branch: []
+                - line: 22
+                  kind:
+                    type: if_block
+                    condition:
+                      source: Len(fid) = 0
+                      kind:
+                        type: binary
+                        operator: =
+                        left:
+                          source: Len(fid)
+                          kind:
+                            type: call
+                            callee:
+                              source: Len
+                              kind:
+                                type: identifier
+                                name: Len
+                            args:
+                            - name: null
+                              value:
+                                source: fid
+                                kind:
+                                  type: identifier
+                                  name: fid
+                        right:
+                          source: '0'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '0'
+                    then_branch:
+                    - line: 23
+                      kind:
+                        type: assignment
+                        target:
+                          source: fl
+                          kind:
+                            type: identifier
+                            name: fl
+                        value:
+                          source: 'False'
+                          kind:
+                            type: literal
+                            literal: boolean
+                            value: 'False'
+                        set: false
+                        explicit_let: false
+                    else_if_branches: []
+                    else_branch: []
+                - line: 26
+                  kind:
+                    type: label
+                    name: handler
+                - line: 27
+                  kind:
+                    type: resume
+                    target: null
+                    next: true
+                - line: 28
+                  kind:
+                    type: assignment
+                    target:
+                      source: fid
+                      kind:
+                        type: identifier
+                        name: fid
+                    value:
+                      source: Dir()
+                      kind:
+                        type: call
+                        callee:
+                          source: Dir
+                          kind:
+                            type: identifier
+                            name: Dir
+                        args: []
+                    set: false
+                    explicit_let: false
+    - type: procedure
+      procedure:
+        line: 33
+        end_line: 98
+        name: AutoOpen
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 34
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: total
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+        - line: 35
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: kkk
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 36
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: kkn
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 37
+          kind:
+            type: assignment
+            target:
+              source: Application.ScreenUpdating
+              kind:
+                type: member
+                target:
+                  source: Application
+                  kind:
+                    type: identifier
+                    name: Application
+                member: ScreenUpdating
+            value:
+              source: 'True'
+              kind:
+                type: literal
+                literal: boolean
+                value: 'True'
+            set: false
+            explicit_let: false
+        - line: 39
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: autoCommentsLogger
+              dimensions: 1 To 2
+              with_events: false
+              new: false
+              typ: Variant
+              value: null
+        - line: 40
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: epoochString
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 41
+          kind:
+            type: call
+            callee:
+              source: CreateObject("Excel.Application").Wait
+              kind:
+                type: member
+                target:
+                  source: CreateObject("Excel.Application")
+                  kind:
+                    type: call
+                    callee:
+                      source: CreateObject
+                      kind:
+                        type: identifier
+                        name: CreateObject
+                    args:
+                    - name: null
+                      value:
+                        source: '"Excel.Application"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: Excel.Application
+                member: Wait
+            args:
+            - source: Now + TimeValue("00:00:01")
+              kind:
+                type: binary
+                operator: +
+                left:
+                  source: Now
+                  kind:
+                    type: identifier
+                    name: Now
+                right:
+                  source: TimeValue("00:00:01")
+                  kind:
+                    type: call
+                    callee:
+                      source: TimeValue
+                      kind:
+                        type: identifier
+                        name: TimeValue
+                    args:
+                    - name: null
+                      value:
+                        source: '"00:00:01"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: 00:00:01
+            explicit_call: false
+        - line: 42
+          kind:
+            type: call
+            callee:
+              source: Application.ScreenRefresh
+              kind:
+                type: member
+                target:
+                  source: Application
+                  kind:
+                    type: identifier
+                    name: Application
+                member: ScreenRefresh
+            args: []
+            explicit_call: false
+        - line: 44
+          kind:
+            type: assignment
+            target:
+              source: kkn
+              kind:
+                type: identifier
+                name: kkn
+            value:
+              source: ActiveDocument.Name
+              kind:
+                type: member
+                target:
+                  source: ActiveDocument
+                  kind:
+                    type: identifier
+                    name: ActiveDocument
+                member: Name
+            set: false
+            explicit_let: false
+        - line: 45
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: i
+              start:
+                source: ActiveDocument.Shapes.Count
+                kind:
+                  type: member
+                  target:
+                    source: ActiveDocument.Shapes
+                    kind:
+                      type: member
+                      target:
+                        source: ActiveDocument
+                        kind:
+                          type: identifier
+                          name: ActiveDocument
+                      member: Shapes
+                  member: Count
+              end:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+              step:
+                source: '-1'
+                kind:
+                  type: unary
+                  operator: '-'
+                  expression:
+                    source: '1'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '1'
+            body:
+            - line: 46
+              kind:
+                type: with_block
+                expression:
+                  source: ActiveDocument.Shapes(i)
+                  kind:
+                    type: call
+                    callee:
+                      source: ActiveDocument.Shapes
+                      kind:
+                        type: member
+                        target:
+                          source: ActiveDocument
+                          kind:
+                            type: identifier
+                            name: ActiveDocument
+                        member: Shapes
+                    args:
+                    - name: null
+                      value:
+                        source: i
+                        kind:
+                          type: identifier
+                          name: i
+                body:
+                - line: 47
+                  kind:
+                    type: if_block
+                    condition:
+                      source: .Type = 7
+                      kind:
+                        type: binary
+                        operator: =
+                        left:
+                          source: .Type
+                          kind:
+                            type: with_member
+                            member: Type
+                        right:
+                          source: '7'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '7'
+                    then_branch:
+                    - line: 48
+                      kind:
+                        type: if_block
+                        condition:
+                          source: .OLEFormat.Application = "Microsoft Word" And .OLEFormat.ClassType = "Package"
+                          kind:
+                            type: binary
+                            operator: And
+                            left:
+                              source: .OLEFormat.Application = "Microsoft Word"
+                              kind:
+                                type: binary
+                                operator: =
+                                left:
+                                  source: .OLEFormat.Application
+                                  kind:
+                                    type: member
+                                    target:
+                                      source: .OLEFormat
+                                      kind:
+                                        type: with_member
+                                        member: OLEFormat
+                                    member: Application
+                                right:
+                                  source: '"Microsoft Word"'
+                                  kind:
+                                    type: literal
+                                    literal: string
+                                    value: Microsoft Word
+                            right:
+                              source: .OLEFormat.ClassType = "Package"
+                              kind:
+                                type: binary
+                                operator: =
+                                left:
+                                  source: .OLEFormat.ClassType
+                                  kind:
+                                    type: member
+                                    target:
+                                      source: .OLEFormat
+                                      kind:
+                                        type: with_member
+                                        member: OLEFormat
+                                    member: ClassType
+                                right:
+                                  source: '"Package"'
+                                  kind:
+                                    type: literal
+                                    literal: string
+                                    value: Package
+                        then_branch:
+                        - line: 49
+                          kind:
+                            type: assignment
+                            target:
+                              source: kkk
+                              kind:
+                                type: identifier
+                                name: kkk
+                            value:
+                              source: Split(.Hyperlink.Address, "ps://")
+                              kind:
+                                type: call
+                                callee:
+                                  source: Split
+                                  kind:
+                                    type: identifier
+                                    name: Split
+                                args:
+                                - name: null
+                                  value:
+                                    source: .Hyperlink.Address
+                                    kind:
+                                      type: member
+                                      target:
+                                        source: .Hyperlink
+                                        kind:
+                                          type: with_member
+                                          member: Hyperlink
+                                      member: Address
+                                - name: null
+                                  value:
+                                    source: '"ps://"'
+                                    kind:
+                                      type: literal
+                                      literal: string
+                                      value: ps://
+                            set: false
+                            explicit_let: false
+                        - line: 51
+                          kind:
+                            type: if_block
+                            condition:
+                              source: Right(kkk(1), 1) = "/"
+                              kind:
+                                type: binary
+                                operator: =
+                                left:
+                                  source: Right(kkk(1), 1)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Right
+                                      kind:
+                                        type: identifier
+                                        name: Right
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: kkk(1)
+                                        kind:
+                                          type: call
+                                          callee:
+                                            source: kkk
+                                            kind:
+                                              type: identifier
+                                              name: kkk
+                                          args:
+                                          - name: null
+                                            value:
+                                              source: '1'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '1'
+                                    - name: null
+                                      value:
+                                        source: '1'
+                                        kind:
+                                          type: literal
+                                          literal: number
+                                          value: '1'
+                                right:
+                                  source: '"/"'
+                                  kind:
+                                    type: literal
+                                    literal: string
+                                    value: /
+                            then_branch:
+                            - line: 52
+                              kind:
+                                type: assignment
+                                target:
+                                  source: kkk(1)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: kkk
+                                      kind:
+                                        type: identifier
+                                        name: kkk
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: '1'
+                                        kind:
+                                          type: literal
+                                          literal: number
+                                          value: '1'
+                                value:
+                                  source: Left(kkk(1), Len(kkk(1)) - 1)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Left
+                                      kind:
+                                        type: identifier
+                                        name: Left
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: kkk(1)
+                                        kind:
+                                          type: call
+                                          callee:
+                                            source: kkk
+                                            kind:
+                                              type: identifier
+                                              name: kkk
+                                          args:
+                                          - name: null
+                                            value:
+                                              source: '1'
+                                              kind:
+                                                type: literal
+                                                literal: number
+                                                value: '1'
+                                    - name: null
+                                      value:
+                                        source: Len(kkk(1)) - 1
+                                        kind:
+                                          type: binary
+                                          operator: '-'
+                                          left:
+                                            source: Len(kkk(1))
+                                            kind:
+                                              type: call
+                                              callee:
+                                                source: Len
+                                                kind:
+                                                  type: identifier
+                                                  name: Len
+                                              args:
+                                              - name: null
+                                                value:
+                                                  source: kkk(1)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: kkk
+                                                      kind:
+                                                        type: identifier
+                                                        name: kkk
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: '1'
+                                                        kind:
+                                                          type: literal
+                                                          literal: number
+                                                          value: '1'
+                                          right:
+                                            source: '1'
+                                            kind:
+                                              type: literal
+                                              literal: number
+                                              value: '1'
+                                set: false
+                                explicit_let: false
+                            else_if_branches: []
+                            else_branch: []
+                        - line: 55
+                          kind:
+                            type: assignment
+                            target:
+                              source: total
+                              kind:
+                                type: identifier
+                                name: total
+                            value:
+                              source: total & kkk(1)
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: total
+                                  kind:
+                                    type: identifier
+                                    name: total
+                                right:
+                                  source: kkk(1)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: kkk
+                                      kind:
+                                        type: identifier
+                                        name: kkk
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: '1'
+                                        kind:
+                                          type: literal
+                                          literal: number
+                                          value: '1'
+                            set: false
+                            explicit_let: false
+                        - line: 56
+                          kind:
+                            type: assignment
+                            target:
+                              source: objOLE
+                              kind:
+                                type: identifier
+                                name: objOLE
+                            value:
+                              source: .OLEFormat
+                              kind:
+                                type: with_member
+                                member: OLEFormat
+                            set: true
+                            explicit_let: false
+                        - line: 57
+                          kind:
+                            type: call
+                            callee:
+                              source: objOLE.DoVerb
+                              kind:
+                                type: member
+                                target:
+                                  source: objOLE
+                                  kind:
+                                    type: identifier
+                                    name: objOLE
+                                member: DoVerb
+                            args:
+                            - source: '200'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '200'
+                            explicit_call: false
+                        else_if_branches: []
+                        else_branch: []
+                    else_if_branches: []
+                    else_branch:
+                    - line: 60
+                      kind:
+                        type: if_block
+                        condition:
+                          source: .Width < 150
+                          kind:
+                            type: binary
+                            operator: <
+                            left:
+                              source: .Width
+                              kind:
+                                type: with_member
+                                member: Width
+                            right:
+                              source: '150'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '150'
+                        then_branch:
+                        - line: 61
+                          kind:
+                            type: call
+                            callee:
+                              source: .Select
+                              kind:
+                                type: with_member
+                                member: Select
+                            args: []
+                            explicit_call: false
+                        - line: 62
+                          kind:
+                            type: declaration
+                            visibility: default
+                            keyword: dim
+                            declarators:
+                            - name: bytSelection
+                              dimensions: ''
+                              with_events: false
+                              new: false
+                              typ: Byte
+                              value: null
+                        - line: 63
+                          kind:
+                            type: declaration
+                            visibility: default
+                            keyword: dim
+                            declarators:
+                            - name: nLen
+                              dimensions: null
+                              with_events: false
+                              new: false
+                              typ: Long
+                              value: null
+                        - line: 64
+                          kind:
+                            type: assignment
+                            target:
+                              source: bytSelection
+                              kind:
+                                type: identifier
+                                name: bytSelection
+                            value:
+                              source: Selection.EnhMetaFileBits
+                              kind:
+                                type: member
+                                target:
+                                  source: Selection
+                                  kind:
+                                    type: identifier
+                                    name: Selection
+                                member: EnhMetaFileBits
+                            set: false
+                            explicit_let: false
+                        - line: 65
+                          kind:
+                            type: assignment
+                            target:
+                              source: s
+                              kind:
+                                type: identifier
+                                name: s
+                            value:
+                              source: StrConv(bytSelection, vbUnicode)
+                              kind:
+                                type: call
+                                callee:
+                                  source: StrConv
+                                  kind:
+                                    type: identifier
+                                    name: StrConv
+                                args:
+                                - name: null
+                                  value:
+                                    source: bytSelection
+                                    kind:
+                                      type: identifier
+                                      name: bytSelection
+                                - name: null
+                                  value:
+                                    source: vbUnicode
+                                    kind:
+                                      type: identifier
+                                      name: vbUnicode
+                            set: false
+                            explicit_let: false
+                        - line: 66
+                          kind:
+                            type: assignment
+                            target:
+                              source: nLen
+                              kind:
+                                type: identifier
+                                name: nLen
+                            value:
+                              source: UBound(bytSelection) - LBound(bytSelection) + 1
+                              kind:
+                                type: binary
+                                operator: +
+                                left:
+                                  source: UBound(bytSelection) - LBound(bytSelection)
+                                  kind:
+                                    type: binary
+                                    operator: '-'
+                                    left:
+                                      source: UBound(bytSelection)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: UBound
+                                          kind:
+                                            type: identifier
+                                            name: UBound
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: bytSelection
+                                            kind:
+                                              type: identifier
+                                              name: bytSelection
+                                    right:
+                                      source: LBound(bytSelection)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: LBound
+                                          kind:
+                                            type: identifier
+                                            name: LBound
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: bytSelection
+                                            kind:
+                                              type: identifier
+                                              name: bytSelection
+                                right:
+                                  source: '1'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1'
+                            set: false
+                            explicit_let: false
+                        - line: 67
+                          kind:
+                            type: call
+                            callee:
+                              source: Selection.Collapse
+                              kind:
+                                type: member
+                                target:
+                                  source: Selection
+                                  kind:
+                                    type: identifier
+                                    name: Selection
+                                member: Collapse
+                            args: []
+                            explicit_call: false
+                        - line: 68
+                          kind:
+                            type: assignment
+                            target:
+                              source: nLen
+                              kind:
+                                type: identifier
+                                name: nLen
+                            value:
+                              source: '1008744'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '1008744'
+                            set: false
+                            explicit_let: false
+                        - line: 69
+                          kind:
+                            type: if_block
+                            condition:
+                              source: nLen > 95744
+                              kind:
+                                type: binary
+                                operator: '>'
+                                left:
+                                  source: nLen
+                                  kind:
+                                    type: identifier
+                                    name: nLen
+                                right:
+                                  source: '95744'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '95744'
+                            then_branch:
+                            - line: 70
+                              kind:
+                                type: assignment
+                                target:
+                                  source: nLen
+                                  kind:
+                                    type: identifier
+                                    name: nLen
+                                value:
+                                  source: '1008744'
+                                  kind:
+                                    type: literal
+                                    literal: number
+                                    value: '1008744'
+                                set: false
+                                explicit_let: false
+                            else_if_branches: []
+                            else_branch: []
+                        else_if_branches: []
+                        else_branch:
+                        - line: 73
+                          kind:
+                            type: assignment
+                            target:
+                              source: .Height
+                              kind:
+                                type: with_member
+                                member: Height
+                            value:
+                              source: '1'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '1'
+                            set: false
+                            explicit_let: false
+        - line: 79
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: usr1
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+            - name: usr2
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+        - line: 80
+          kind:
+            type: assignment
+            target:
+              source: kkk
+              kind:
+                type: identifier
+                name: kkk
+            value:
+              source: Split(total, "---")
+              kind:
+                type: call
+                callee:
+                  source: Split
+                  kind:
+                    type: identifier
+                    name: Split
+                args:
+                - name: null
+                  value:
+                    source: total
+                    kind:
+                      type: identifier
+                      name: total
+                - name: null
+                  value:
+                    source: '"---"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: '---'
+            set: false
+            explicit_let: false
+        - line: 81
+          kind:
+            type: assignment
+            target:
+              source: usr1
+              kind:
+                type: identifier
+                name: usr1
+            value:
+              source: Environ(kkk(0))
+              kind:
+                type: call
+                callee:
+                  source: Environ
+                  kind:
+                    type: identifier
+                    name: Environ
+                args:
+                - name: null
+                  value:
+                    source: kkk(0)
+                    kind:
+                      type: call
+                      callee:
+                        source: kkk
+                        kind:
+                          type: identifier
+                          name: kkk
+                      args:
+                      - name: null
+                        value:
+                          source: '0'
+                          kind:
+                            type: literal
+                            literal: number
+                            value: '0'
+            set: false
+            explicit_let: false
+        - line: 82
+          kind:
+            type: assignment
+            target:
+              source: total
+              kind:
+                type: identifier
+                name: total
+            value:
+              source: '"HelpDocumented.docm"'
+              kind:
+                type: literal
+                literal: string
+                value: HelpDocumented.docm
+            set: false
+            explicit_let: false
+        - line: 83
+          kind:
+            type: assignment
+            target:
+              source: usr2
+              kind:
+                type: identifier
+                name: usr2
+            value:
+              source: FndInN(total, usr1)
+              kind:
+                type: call
+                callee:
+                  source: FndInN
+                  kind:
+                    type: identifier
+                    name: FndInN
+                args:
+                - name: null
+                  value:
+                    source: total
+                    kind:
+                      type: identifier
+                      name: total
+                - name: null
+                  value:
+                    source: usr1
+                    kind:
+                      type: identifier
+                      name: usr1
+            set: false
+            explicit_let: false
+        - line: 84
+          kind:
+            type: on_error
+            mode:
+              type: go_to
+              target: handler
+        - line: 85
+          kind:
+            type: call
+            callee:
+              source: Documents.OpenNoRepairDialog
+              kind:
+                type: member
+                target:
+                  source: Documents
+                  kind:
+                    type: identifier
+                    name: Documents
+                member: OpenNoRepairDialog
+            args:
+            - source: FileName:=usr2 & total
+              kind:
+                type: named_argument
+                name: FileName
+                value:
+                  source: usr2 & total
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: usr2
+                      kind:
+                        type: identifier
+                        name: usr2
+                    right:
+                      source: total
+                      kind:
+                        type: identifier
+                        name: total
+            - source: PasswordDocument:=CStr(nLen)
+              kind:
+                type: named_argument
+                name: PasswordDocument
+                value:
+                  source: CStr(nLen)
+                  kind:
+                    type: call
+                    callee:
+                      source: CStr
+                      kind:
+                        type: identifier
+                        name: CStr
+                    args:
+                    - name: null
+                      value:
+                        source: nLen
+                        kind:
+                          type: identifier
+                          name: nLen
+            - source: Visible:=False
+              kind:
+                type: named_argument
+                name: Visible
+                value:
+                  source: 'False'
+                  kind:
+                    type: literal
+                    literal: boolean
+                    value: 'False'
+            explicit_call: false
+        - line: 86
+          kind:
+            type: call
+            callee:
+              source: Documents.Item(total).Activate
+              kind:
+                type: member
+                target:
+                  source: Documents.Item(total)
+                  kind:
+                    type: call
+                    callee:
+                      source: Documents.Item
+                      kind:
+                        type: member
+                        target:
+                          source: Documents
+                          kind:
+                            type: identifier
+                            name: Documents
+                        member: Item
+                    args:
+                    - name: null
+                      value:
+                        source: total
+                        kind:
+                          type: identifier
+                          name: total
+                member: Activate
+            args: []
+            explicit_call: false
+        - line: 87
+          kind:
+            type: call
+            callee:
+              source: Application.Run
+              kind:
+                type: member
+                target:
+                  source: Application
+                  kind:
+                    type: identifier
+                    name: Application
+                member: Run
+            args:
+            - source: '"CommentAddReportSummary"'
+              kind:
+                type: literal
+                literal: string
+                value: CommentAddReportSummary
+            explicit_call: false
+        - line: 88
+          kind:
+            type: call
+            callee:
+              source: Documents.Item(kkn).Activate
+              kind:
+                type: member
+                target:
+                  source: Documents.Item(kkn)
+                  kind:
+                    type: call
+                    callee:
+                      source: Documents.Item
+                      kind:
+                        type: member
+                        target:
+                          source: Documents
+                          kind:
+                            type: identifier
+                            name: Documents
+                        member: Item
+                    args:
+                    - name: null
+                      value:
+                        source: kkn
+                        kind:
+                          type: identifier
+                          name: kkn
+                member: Activate
+            args: []
+            explicit_call: false
+        - line: 89
+          kind:
+            type: label
+            name: handler
+        - line: 90
+          kind:
+            type: resume
+            target: null
+            next: true
+        - line: 91
+          kind:
+            type: call
+            callee:
+              source: Selection.WholeStory
+              kind:
+                type: member
+                target:
+                  source: Selection
+                  kind:
+                    type: identifier
+                    name: Selection
+                member: WholeStory
+            args: []
+            explicit_call: false
+        - line: 92
+          kind:
+            type: assignment
+            target:
+              source: Selection.Font.Hidden
+              kind:
+                type: member
+                target:
+                  source: Selection.Font
+                  kind:
+                    type: member
+                    target:
+                      source: Selection
+                      kind:
+                        type: identifier
+                        name: Selection
+                    member: Font
+                member: Hidden
+            value:
+              source: 'False'
+              kind:
+                type: literal
+                literal: boolean
+                value: 'False'
+            set: false
+            explicit_let: false
+        - line: 93
+          kind:
+            type: call
+            callee:
+              source: Selection.Collapse
+              kind:
+                type: member
+                target:
+                  source: Selection
+                  kind:
+                    type: identifier
+                    name: Selection
+                member: Collapse
+            args: []
+            explicit_call: false
+        - line: 95
+          kind:
+            type: if_block
+            condition:
+              source: ActiveDocument.Saved = False
+              kind:
+                type: binary
+                operator: =
+                left:
+                  source: ActiveDocument.Saved
+                  kind:
+                    type: member
+                    target:
+                      source: ActiveDocument
+                      kind:
+                        type: identifier
+                        name: ActiveDocument
+                    member: Saved
+                right:
+                  source: 'False'
+                  kind:
+                    type: literal
+                    literal: boolean
+                    value: 'False'
+            then_branch:
+            - line: 96
+              kind:
+                type: call
+                callee:
+                  source: ActiveDocument.SaveAs2
+                  kind:
+                    type: member
+                    target:
+                      source: ActiveDocument
+                      kind:
+                        type: identifier
+                        name: ActiveDocument
+                    member: SaveAs2
+                args:
+                - source: usr1 + "\[1]" + kkn
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: usr1 + "\[1]"
+                      kind:
+                        type: binary
+                        operator: +
+                        left:
+                          source: usr1
+                          kind:
+                            type: identifier
+                            name: usr1
+                        right:
+                          source: '"\[1]"'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: \[1]
+                    right:
+                      source: kkn
+                      kind:
+                        type: identifier
+                        name: kkn
+                explicit_call: false
+            else_if_branches: []
+            else_branch: []
+    diagnostics: []
+  expressions:
+  - line: 4
+    context: assignment.target
+    expression:
+      source: stDir
+      kind:
+        type: identifier
+        name: stDir
+  - line: 4
+    context: assignment.value
+    expression:
+      source: dirD & "\"
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: dirD
+          kind:
+            type: identifier
+            name: dirD
+        right:
+          source: '"\"'
+          kind:
+            type: literal
+            literal: string
+            value: \
+  - line: 5
+    context: assignment.target
+    expression:
+      source: stD
+      kind:
+        type: identifier
+        name: stD
+  - line: 5
+    context: assignment.value
+    expression:
+      source: Dir(stDir & toFind)
+      kind:
+        type: call
+        callee:
+          source: Dir
+          kind:
+            type: identifier
+            name: Dir
+        args:
+        - name: null
+          value:
+            source: stDir & toFind
+            kind:
+              type: binary
+              operator: '&'
+              left:
+                source: stDir
+                kind:
+                  type: identifier
+                  name: stDir
+              right:
+                source: toFind
+                kind:
+                  type: identifier
+                  name: toFind
+  - line: 6
+    context: if.condition
+    expression:
+      source: Len(stD) > 0
+      kind:
+        type: binary
+        operator: '>'
+        left:
+          source: Len(stD)
+          kind:
+            type: call
+            callee:
+              source: Len
+              kind:
+                type: identifier
+                name: Len
+            args:
+            - name: null
+              value:
+                source: stD
+                kind:
+                  type: identifier
+                  name: stD
+        right:
+          source: '0'
+          kind:
+            type: literal
+            literal: number
+            value: '0'
+  - line: 7
+    context: assignment.target
+    expression:
+      source: FndInN
+      kind:
+        type: identifier
+        name: FndInN
+  - line: 7
+    context: assignment.value
+    expression:
+      source: stDir
+      kind:
+        type: identifier
+        name: stDir
+  - line: 11
+    context: assignment.target
+    expression:
+      source: fl
+      kind:
+        type: identifier
+        name: fl
+  - line: 11
+    context: assignment.value
+    expression:
+      source: 'True'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'True'
+  - line: 12
+    context: assignment.target
+    expression:
+      source: fid
+      kind:
+        type: identifier
+        name: fid
+  - line: 12
+    context: assignment.value
+    expression:
+      source: Dir(stDir, vbDirectory)
+      kind:
+        type: call
+        callee:
+          source: Dir
+          kind:
+            type: identifier
+            name: Dir
+        args:
+        - name: null
+          value:
+            source: stDir
+            kind:
+              type: identifier
+              name: stDir
+        - name: null
+          value:
+            source: vbDirectory
+            kind:
+              type: identifier
+              name: vbDirectory
+  - line: 14
+    context: while.condition
+    expression:
+      source: fl = True
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: fl
+          kind:
+            type: identifier
+            name: fl
+        right:
+          source: 'True'
+          kind:
+            type: literal
+            literal: boolean
+            value: 'True'
+  - line: 16
+    context: assignment.target
+    expression:
+      source: dTim
+      kind:
+        type: identifier
+        name: dTim
+  - line: 16
+    context: assignment.value
+    expression:
+      source: FileDateTime(stDir & fid & "\" & toFind)
+      kind:
+        type: call
+        callee:
+          source: FileDateTime
+          kind:
+            type: identifier
+            name: FileDateTime
+        args:
+        - name: null
+          value:
+            source: stDir & fid & "\" & toFind
+            kind:
+              type: binary
+              operator: '&'
+              left:
+                source: stDir & fid & "\"
+                kind:
+                  type: binary
+                  operator: '&'
+                  left:
+                    source: stDir & fid
+                    kind:
+                      type: binary
+                      operator: '&'
+                      left:
+                        source: stDir
+                        kind:
+                          type: identifier
+                          name: stDir
+                      right:
+                        source: fid
+                        kind:
+                          type: identifier
+                          name: fid
+                  right:
+                    source: '"\"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: \
+              right:
+                source: toFind
+                kind:
+                  type: identifier
+                  name: toFind
+  - line: 17
+    context: if.condition
+    expression:
+      source: Len(dTim) > 0
+      kind:
+        type: binary
+        operator: '>'
+        left:
+          source: Len(dTim)
+          kind:
+            type: call
+            callee:
+              source: Len
+              kind:
+                type: identifier
+                name: Len
+            args:
+            - name: null
+              value:
+                source: dTim
+                kind:
+                  type: identifier
+                  name: dTim
+        right:
+          source: '0'
+          kind:
+            type: literal
+            literal: number
+            value: '0'
+  - line: 18
+    context: assignment.target
+    expression:
+      source: fl
+      kind:
+        type: identifier
+        name: fl
+  - line: 18
+    context: assignment.value
+    expression:
+      source: 'False'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'False'
+  - line: 19
+    context: assignment.target
+    expression:
+      source: FndInN
+      kind:
+        type: identifier
+        name: FndInN
+  - line: 19
+    context: assignment.value
+    expression:
+      source: stDir & "\" & fid & "\"
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: stDir & "\" & fid
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: stDir & "\"
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: stDir
+                  kind:
+                    type: identifier
+                    name: stDir
+                right:
+                  source: '"\"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: \
+            right:
+              source: fid
+              kind:
+                type: identifier
+                name: fid
+        right:
+          source: '"\"'
+          kind:
+            type: literal
+            literal: string
+            value: \
+  - line: 22
+    context: if.condition
+    expression:
+      source: Len(fid) = 0
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: Len(fid)
+          kind:
+            type: call
+            callee:
+              source: Len
+              kind:
+                type: identifier
+                name: Len
+            args:
+            - name: null
+              value:
+                source: fid
+                kind:
+                  type: identifier
+                  name: fid
+        right:
+          source: '0'
+          kind:
+            type: literal
+            literal: number
+            value: '0'
+  - line: 23
+    context: assignment.target
+    expression:
+      source: fl
+      kind:
+        type: identifier
+        name: fl
+  - line: 23
+    context: assignment.value
+    expression:
+      source: 'False'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'False'
+  - line: 28
+    context: assignment.target
+    expression:
+      source: fid
+      kind:
+        type: identifier
+        name: fid
+  - line: 28
+    context: assignment.value
+    expression:
+      source: Dir()
+      kind:
+        type: call
+        callee:
+          source: Dir
+          kind:
+            type: identifier
+            name: Dir
+        args: []
+  - line: 37
+    context: assignment.target
+    expression:
+      source: Application.ScreenUpdating
+      kind:
+        type: member
+        target:
+          source: Application
+          kind:
+            type: identifier
+            name: Application
+        member: ScreenUpdating
+  - line: 37
+    context: assignment.value
+    expression:
+      source: 'True'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'True'
+  - line: 41
+    context: call.callee
+    expression:
+      source: CreateObject("Excel.Application").Wait
+      kind:
+        type: member
+        target:
+          source: CreateObject("Excel.Application")
+          kind:
+            type: call
+            callee:
+              source: CreateObject
+              kind:
+                type: identifier
+                name: CreateObject
+            args:
+            - name: null
+              value:
+                source: '"Excel.Application"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: Excel.Application
+        member: Wait
+  - line: 41
+    context: call.arg
+    expression:
+      source: Now + TimeValue("00:00:01")
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: Now
+          kind:
+            type: identifier
+            name: Now
+        right:
+          source: TimeValue("00:00:01")
+          kind:
+            type: call
+            callee:
+              source: TimeValue
+              kind:
+                type: identifier
+                name: TimeValue
+            args:
+            - name: null
+              value:
+                source: '"00:00:01"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: 00:00:01
+  - line: 42
+    context: call.callee
+    expression:
+      source: Application.ScreenRefresh
+      kind:
+        type: member
+        target:
+          source: Application
+          kind:
+            type: identifier
+            name: Application
+        member: ScreenRefresh
+  - line: 44
+    context: assignment.target
+    expression:
+      source: kkn
+      kind:
+        type: identifier
+        name: kkn
+  - line: 44
+    context: assignment.value
+    expression:
+      source: ActiveDocument.Name
+      kind:
+        type: member
+        target:
+          source: ActiveDocument
+          kind:
+            type: identifier
+            name: ActiveDocument
+        member: Name
+  - line: 45
+    context: for.start
+    expression:
+      source: ActiveDocument.Shapes.Count
+      kind:
+        type: member
+        target:
+          source: ActiveDocument.Shapes
+          kind:
+            type: member
+            target:
+              source: ActiveDocument
+              kind:
+                type: identifier
+                name: ActiveDocument
+            member: Shapes
+        member: Count
+  - line: 45
+    context: for.end
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 45
+    context: for.step
+    expression:
+      source: '-1'
+      kind:
+        type: unary
+        operator: '-'
+        expression:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 46
+    context: with.expression
+    expression:
+      source: ActiveDocument.Shapes(i)
+      kind:
+        type: call
+        callee:
+          source: ActiveDocument.Shapes
+          kind:
+            type: member
+            target:
+              source: ActiveDocument
+              kind:
+                type: identifier
+                name: ActiveDocument
+            member: Shapes
+        args:
+        - name: null
+          value:
+            source: i
+            kind:
+              type: identifier
+              name: i
+  - line: 47
+    context: if.condition
+    expression:
+      source: .Type = 7
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: .Type
+          kind:
+            type: with_member
+            member: Type
+        right:
+          source: '7'
+          kind:
+            type: literal
+            literal: number
+            value: '7'
+  - line: 48
+    context: if.condition
+    expression:
+      source: .OLEFormat.Application = "Microsoft Word" And .OLEFormat.ClassType = "Package"
+      kind:
+        type: binary
+        operator: And
+        left:
+          source: .OLEFormat.Application = "Microsoft Word"
+          kind:
+            type: binary
+            operator: =
+            left:
+              source: .OLEFormat.Application
+              kind:
+                type: member
+                target:
+                  source: .OLEFormat
+                  kind:
+                    type: with_member
+                    member: OLEFormat
+                member: Application
+            right:
+              source: '"Microsoft Word"'
+              kind:
+                type: literal
+                literal: string
+                value: Microsoft Word
+        right:
+          source: .OLEFormat.ClassType = "Package"
+          kind:
+            type: binary
+            operator: =
+            left:
+              source: .OLEFormat.ClassType
+              kind:
+                type: member
+                target:
+                  source: .OLEFormat
+                  kind:
+                    type: with_member
+                    member: OLEFormat
+                member: ClassType
+            right:
+              source: '"Package"'
+              kind:
+                type: literal
+                literal: string
+                value: Package
+  - line: 49
+    context: assignment.target
+    expression:
+      source: kkk
+      kind:
+        type: identifier
+        name: kkk
+  - line: 49
+    context: assignment.value
+    expression:
+      source: Split(.Hyperlink.Address, "ps://")
+      kind:
+        type: call
+        callee:
+          source: Split
+          kind:
+            type: identifier
+            name: Split
+        args:
+        - name: null
+          value:
+            source: .Hyperlink.Address
+            kind:
+              type: member
+              target:
+                source: .Hyperlink
+                kind:
+                  type: with_member
+                  member: Hyperlink
+              member: Address
+        - name: null
+          value:
+            source: '"ps://"'
+            kind:
+              type: literal
+              literal: string
+              value: ps://
+  - line: 51
+    context: if.condition
+    expression:
+      source: Right(kkk(1), 1) = "/"
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: Right(kkk(1), 1)
+          kind:
+            type: call
+            callee:
+              source: Right
+              kind:
+                type: identifier
+                name: Right
+            args:
+            - name: null
+              value:
+                source: kkk(1)
+                kind:
+                  type: call
+                  callee:
+                    source: kkk
+                    kind:
+                      type: identifier
+                      name: kkk
+                  args:
+                  - name: null
+                    value:
+                      source: '1'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '1'
+            - name: null
+              value:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        right:
+          source: '"/"'
+          kind:
+            type: literal
+            literal: string
+            value: /
+  - line: 52
+    context: assignment.target
+    expression:
+      source: kkk(1)
+      kind:
+        type: call
+        callee:
+          source: kkk
+          kind:
+            type: identifier
+            name: kkk
+        args:
+        - name: null
+          value:
+            source: '1'
+            kind:
+              type: literal
+              literal: number
+              value: '1'
+  - line: 52
+    context: assignment.value
+    expression:
+      source: Left(kkk(1), Len(kkk(1)) - 1)
+      kind:
+        type: call
+        callee:
+          source: Left
+          kind:
+            type: identifier
+            name: Left
+        args:
+        - name: null
+          value:
+            source: kkk(1)
+            kind:
+              type: call
+              callee:
+                source: kkk
+                kind:
+                  type: identifier
+                  name: kkk
+              args:
+              - name: null
+                value:
+                  source: '1'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '1'
+        - name: null
+          value:
+            source: Len(kkk(1)) - 1
+            kind:
+              type: binary
+              operator: '-'
+              left:
+                source: Len(kkk(1))
+                kind:
+                  type: call
+                  callee:
+                    source: Len
+                    kind:
+                      type: identifier
+                      name: Len
+                  args:
+                  - name: null
+                    value:
+                      source: kkk(1)
+                      kind:
+                        type: call
+                        callee:
+                          source: kkk
+                          kind:
+                            type: identifier
+                            name: kkk
+                        args:
+                        - name: null
+                          value:
+                            source: '1'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '1'
+              right:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+  - line: 55
+    context: assignment.target
+    expression:
+      source: total
+      kind:
+        type: identifier
+        name: total
+  - line: 55
+    context: assignment.value
+    expression:
+      source: total & kkk(1)
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: total
+          kind:
+            type: identifier
+            name: total
+        right:
+          source: kkk(1)
+          kind:
+            type: call
+            callee:
+              source: kkk
+              kind:
+                type: identifier
+                name: kkk
+            args:
+            - name: null
+              value:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+  - line: 56
+    context: assignment.target
+    expression:
+      source: objOLE
+      kind:
+        type: identifier
+        name: objOLE
+  - line: 56
+    context: assignment.value
+    expression:
+      source: .OLEFormat
+      kind:
+        type: with_member
+        member: OLEFormat
+  - line: 57
+    context: call.callee
+    expression:
+      source: objOLE.DoVerb
+      kind:
+        type: member
+        target:
+          source: objOLE
+          kind:
+            type: identifier
+            name: objOLE
+        member: DoVerb
+  - line: 57
+    context: call.arg
+    expression:
+      source: '200'
+      kind:
+        type: literal
+        literal: number
+        value: '200'
+  - line: 60
+    context: if.condition
+    expression:
+      source: .Width < 150
+      kind:
+        type: binary
+        operator: <
+        left:
+          source: .Width
+          kind:
+            type: with_member
+            member: Width
+        right:
+          source: '150'
+          kind:
+            type: literal
+            literal: number
+            value: '150'
+  - line: 61
+    context: call.callee
+    expression:
+      source: .Select
+      kind:
+        type: with_member
+        member: Select
+  - line: 64
+    context: assignment.target
+    expression:
+      source: bytSelection
+      kind:
+        type: identifier
+        name: bytSelection
+  - line: 64
+    context: assignment.value
+    expression:
+      source: Selection.EnhMetaFileBits
+      kind:
+        type: member
+        target:
+          source: Selection
+          kind:
+            type: identifier
+            name: Selection
+        member: EnhMetaFileBits
+  - line: 65
+    context: assignment.target
+    expression:
+      source: s
+      kind:
+        type: identifier
+        name: s
+  - line: 65
+    context: assignment.value
+    expression:
+      source: StrConv(bytSelection, vbUnicode)
+      kind:
+        type: call
+        callee:
+          source: StrConv
+          kind:
+            type: identifier
+            name: StrConv
+        args:
+        - name: null
+          value:
+            source: bytSelection
+            kind:
+              type: identifier
+              name: bytSelection
+        - name: null
+          value:
+            source: vbUnicode
+            kind:
+              type: identifier
+              name: vbUnicode
+  - line: 66
+    context: assignment.target
+    expression:
+      source: nLen
+      kind:
+        type: identifier
+        name: nLen
+  - line: 66
+    context: assignment.value
+    expression:
+      source: UBound(bytSelection) - LBound(bytSelection) + 1
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: UBound(bytSelection) - LBound(bytSelection)
+          kind:
+            type: binary
+            operator: '-'
+            left:
+              source: UBound(bytSelection)
+              kind:
+                type: call
+                callee:
+                  source: UBound
+                  kind:
+                    type: identifier
+                    name: UBound
+                args:
+                - name: null
+                  value:
+                    source: bytSelection
+                    kind:
+                      type: identifier
+                      name: bytSelection
+            right:
+              source: LBound(bytSelection)
+              kind:
+                type: call
+                callee:
+                  source: LBound
+                  kind:
+                    type: identifier
+                    name: LBound
+                args:
+                - name: null
+                  value:
+                    source: bytSelection
+                    kind:
+                      type: identifier
+                      name: bytSelection
+        right:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 67
+    context: call.callee
+    expression:
+      source: Selection.Collapse
+      kind:
+        type: member
+        target:
+          source: Selection
+          kind:
+            type: identifier
+            name: Selection
+        member: Collapse
+  - line: 68
+    context: assignment.target
+    expression:
+      source: nLen
+      kind:
+        type: identifier
+        name: nLen
+  - line: 68
+    context: assignment.value
+    expression:
+      source: '1008744'
+      kind:
+        type: literal
+        literal: number
+        value: '1008744'
+  - line: 69
+    context: if.condition
+    expression:
+      source: nLen > 95744
+      kind:
+        type: binary
+        operator: '>'
+        left:
+          source: nLen
+          kind:
+            type: identifier
+            name: nLen
+        right:
+          source: '95744'
+          kind:
+            type: literal
+            literal: number
+            value: '95744'
+  - line: 70
+    context: assignment.target
+    expression:
+      source: nLen
+      kind:
+        type: identifier
+        name: nLen
+  - line: 70
+    context: assignment.value
+    expression:
+      source: '1008744'
+      kind:
+        type: literal
+        literal: number
+        value: '1008744'
+  - line: 73
+    context: assignment.target
+    expression:
+      source: .Height
+      kind:
+        type: with_member
+        member: Height
+  - line: 73
+    context: assignment.value
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 80
+    context: assignment.target
+    expression:
+      source: kkk
+      kind:
+        type: identifier
+        name: kkk
+  - line: 80
+    context: assignment.value
+    expression:
+      source: Split(total, "---")
+      kind:
+        type: call
+        callee:
+          source: Split
+          kind:
+            type: identifier
+            name: Split
+        args:
+        - name: null
+          value:
+            source: total
+            kind:
+              type: identifier
+              name: total
+        - name: null
+          value:
+            source: '"---"'
+            kind:
+              type: literal
+              literal: string
+              value: '---'
+  - line: 81
+    context: assignment.target
+    expression:
+      source: usr1
+      kind:
+        type: identifier
+        name: usr1
+  - line: 81
+    context: assignment.value
+    expression:
+      source: Environ(kkk(0))
+      kind:
+        type: call
+        callee:
+          source: Environ
+          kind:
+            type: identifier
+            name: Environ
+        args:
+        - name: null
+          value:
+            source: kkk(0)
+            kind:
+              type: call
+              callee:
+                source: kkk
+                kind:
+                  type: identifier
+                  name: kkk
+              args:
+              - name: null
+                value:
+                  source: '0'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '0'
+  - line: 82
+    context: assignment.target
+    expression:
+      source: total
+      kind:
+        type: identifier
+        name: total
+  - line: 82
+    context: assignment.value
+    expression:
+      source: '"HelpDocumented.docm"'
+      kind:
+        type: literal
+        literal: string
+        value: HelpDocumented.docm
+  - line: 83
+    context: assignment.target
+    expression:
+      source: usr2
+      kind:
+        type: identifier
+        name: usr2
+  - line: 83
+    context: assignment.value
+    expression:
+      source: FndInN(total, usr1)
+      kind:
+        type: call
+        callee:
+          source: FndInN
+          kind:
+            type: identifier
+            name: FndInN
+        args:
+        - name: null
+          value:
+            source: total
+            kind:
+              type: identifier
+              name: total
+        - name: null
+          value:
+            source: usr1
+            kind:
+              type: identifier
+              name: usr1
+  - line: 85
+    context: call.callee
+    expression:
+      source: Documents.OpenNoRepairDialog
+      kind:
+        type: member
+        target:
+          source: Documents
+          kind:
+            type: identifier
+            name: Documents
+        member: OpenNoRepairDialog
+  - line: 85
+    context: call.arg
+    expression:
+      source: FileName:=usr2 & total
+      kind:
+        type: named_argument
+        name: FileName
+        value:
+          source: usr2 & total
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: usr2
+              kind:
+                type: identifier
+                name: usr2
+            right:
+              source: total
+              kind:
+                type: identifier
+                name: total
+  - line: 85
+    context: call.arg
+    expression:
+      source: PasswordDocument:=CStr(nLen)
+      kind:
+        type: named_argument
+        name: PasswordDocument
+        value:
+          source: CStr(nLen)
+          kind:
+            type: call
+            callee:
+              source: CStr
+              kind:
+                type: identifier
+                name: CStr
+            args:
+            - name: null
+              value:
+                source: nLen
+                kind:
+                  type: identifier
+                  name: nLen
+  - line: 85
+    context: call.arg
+    expression:
+      source: Visible:=False
+      kind:
+        type: named_argument
+        name: Visible
+        value:
+          source: 'False'
+          kind:
+            type: literal
+            literal: boolean
+            value: 'False'
+  - line: 86
+    context: call.callee
+    expression:
+      source: Documents.Item(total).Activate
+      kind:
+        type: member
+        target:
+          source: Documents.Item(total)
+          kind:
+            type: call
+            callee:
+              source: Documents.Item
+              kind:
+                type: member
+                target:
+                  source: Documents
+                  kind:
+                    type: identifier
+                    name: Documents
+                member: Item
+            args:
+            - name: null
+              value:
+                source: total
+                kind:
+                  type: identifier
+                  name: total
+        member: Activate
+  - line: 87
+    context: call.callee
+    expression:
+      source: Application.Run
+      kind:
+        type: member
+        target:
+          source: Application
+          kind:
+            type: identifier
+            name: Application
+        member: Run
+  - line: 87
+    context: call.arg
+    expression:
+      source: '"CommentAddReportSummary"'
+      kind:
+        type: literal
+        literal: string
+        value: CommentAddReportSummary
+  - line: 88
+    context: call.callee
+    expression:
+      source: Documents.Item(kkn).Activate
+      kind:
+        type: member
+        target:
+          source: Documents.Item(kkn)
+          kind:
+            type: call
+            callee:
+              source: Documents.Item
+              kind:
+                type: member
+                target:
+                  source: Documents
+                  kind:
+                    type: identifier
+                    name: Documents
+                member: Item
+            args:
+            - name: null
+              value:
+                source: kkn
+                kind:
+                  type: identifier
+                  name: kkn
+        member: Activate
+  - line: 91
+    context: call.callee
+    expression:
+      source: Selection.WholeStory
+      kind:
+        type: member
+        target:
+          source: Selection
+          kind:
+            type: identifier
+            name: Selection
+        member: WholeStory
+  - line: 92
+    context: assignment.target
+    expression:
+      source: Selection.Font.Hidden
+      kind:
+        type: member
+        target:
+          source: Selection.Font
+          kind:
+            type: member
+            target:
+              source: Selection
+              kind:
+                type: identifier
+                name: Selection
+            member: Font
+        member: Hidden
+  - line: 92
+    context: assignment.value
+    expression:
+      source: 'False'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'False'
+  - line: 93
+    context: call.callee
+    expression:
+      source: Selection.Collapse
+      kind:
+        type: member
+        target:
+          source: Selection
+          kind:
+            type: identifier
+            name: Selection
+        member: Collapse
+  - line: 95
+    context: if.condition
+    expression:
+      source: ActiveDocument.Saved = False
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: ActiveDocument.Saved
+          kind:
+            type: member
+            target:
+              source: ActiveDocument
+              kind:
+                type: identifier
+                name: ActiveDocument
+            member: Saved
+        right:
+          source: 'False'
+          kind:
+            type: literal
+            literal: boolean
+            value: 'False'
+  - line: 96
+    context: call.callee
+    expression:
+      source: ActiveDocument.SaveAs2
+      kind:
+        type: member
+        target:
+          source: ActiveDocument
+          kind:
+            type: identifier
+            name: ActiveDocument
+        member: SaveAs2
+  - line: 96
+    context: call.arg
+    expression:
+      source: usr1 + "\[1]" + kkn
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: usr1 + "\[1]"
+          kind:
+            type: binary
+            operator: +
+            left:
+              source: usr1
+              kind:
+                type: identifier
+                name: usr1
+            right:
+              source: '"\[1]"'
+              kind:
+                type: literal
+                literal: string
+                value: \[1]
+        right:
+          source: kkn
+          kind:
+            type: identifier
+            name: kkn
+- path: scripts/word/vbaProject.bin/ThisDocument.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisDocument"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"1Normal.ThisDocument"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'True'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []

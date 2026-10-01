@@ -1,0 +1,106 @@
+file:
+  name: 61005cab010bde9798cb5c7ee05497c08ba71d638644f05a1b5e58c8eac67ca1
+  sha256: 61005cab010bde9798cb5c7ee05497c08ba71d638644f05a1b5e58c8eac67ca1
+  size: 209422
+  container: ooxml_zip
+  format: xlsm
+  office_family: excel
+  metadata:
+    author: Administrator
+    last_saved_by: Administrator
+    application: Microsoft Excel
+    created: 2021-08-26T06:04:04Z
+    modified: 2021-09-21T17:14:09Z
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: c14bf07e4b9f95649c29d1e23fa6876f1e0ab52914ccb85fd4ef1f1fe8c61fcb
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: c6d77cfddf344bf532e1fb73105e4e25c55dfe9645ed35340368afd091e067e7
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 7d79c7ecebbdc57673c45c6f295bcfcbff4c7b7f6ecfbd3732a5e518e64fd2b4
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: 13c0dc56f0ef072ef60e02bfab8b06d3e2700de0184c4dbda08a722dfa1aa03b
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/drawing1.xml.rels
+    sha256: 15a140b2ab9e3d49a7b49f824413744cc4959bc34c427cf50f7d6016697293c0
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/drawing1.xml
+    sha256: c52474fbe5b21d5f93ab217c0d09a1edb7c0824ea724bfcad8218cdaa25ffd56
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image1.png
+  - path: xl/macrosheets/sheet1.xml
+    sha256: 9b172cfe4618679ea48a8d1d88cd9f8c14c0da7bc512e4cfbeb4130df324fe94
+    content_type: application/vnd.ms-excel.macrosheet+xml
+    part_kind: macro_sheet
+  - path: xl/media/image1.png
+    sha256: 84f8fe0e48c372c9807e2ca912da35d3ae023e65291ee0f57ead403d12204d3c
+    content_type: image/png
+    part_kind: image
+  - path: xl/styles.xml
+    sha256: 02e6380738d05fcaa8da0b4f78a2fe96d15560970a37e96e5768e94fde516e09
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: b16106f4229f6ece6d74426b3e73ff6a677df2908d2a06f76ef0329fa27c0282
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/workbook.xml
+    sha256: 10bafd3dbf83ed86a9c0a0a1f4e3790e83535094739e12cfd428ec8b832733a3
+    content_type: application/vnd.ms-excel.sheet.macroEnabled.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: xlMacrosheet
+      role: macro_sheet
+      target: xl/macrosheets/sheet1.xml
+    - id: rId2
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+    - id: rId3
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId4
+      type: styles
+      target: xl/styles.xml
+  - path: xl/worksheets/_rels/sheet1.xml.rels
+    sha256: ee9fa12d10c5ee0ae23c711aad3be36f1d99d87934a588aac4ecaf1028bdef16
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/sheet1.xml
+    sha256: d32b657f0d164291bfed3212d2ca2b71a485b6c1b50a3309e37e2b0d874aa1d1
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+    relationships:
+    - id: rId1
+      type: drawing
+      target: xl/drawings/drawing1.xml

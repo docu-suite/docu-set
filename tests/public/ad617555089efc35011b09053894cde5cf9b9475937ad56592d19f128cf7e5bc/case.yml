@@ -1,0 +1,5 @@
+sha256: "ad617555089efc35011b09053894cde5cf9b9475937ad56592d19f128cf7e5bc"
+format: "xlsm"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/64"
+description: "XLSM assignment/operator fixture where SET.NAME plus FORMULA.FILL stages DLL download, registration, and execution strings."

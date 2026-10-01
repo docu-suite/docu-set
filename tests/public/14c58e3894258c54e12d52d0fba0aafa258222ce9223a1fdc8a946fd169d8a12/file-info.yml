@@ -1,0 +1,154 @@
+file:
+  name: 14c58e3894258c54e12d52d0fba0aafa258222ce9223a1fdc8a946fd169d8a12
+  sha256: 14c58e3894258c54e12d52d0fba0aafa258222ce9223a1fdc8a946fd169d8a12
+  size: 126305
+  container: ooxml_zip
+  format: xlsx
+  office_family: excel
+  metadata:
+    application: Microsoft Excel
+    created: 2006-09-16T00:00:00Z
+    modified: 2017-09-03T21:42:08Z
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 356a904b5c8771e58ebe48f9a04bd476e56e1eaf03daa6a2954862f5d1d5a33a
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 7b4f46cc8828e08dd59ae22b68dff4701fceab18515909908eeb707016711f47
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: d80e6635cbac84f3912ea6548b226f69c98de8db03d422a58da9f45bb53fbf75
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: 24612fb23445b0b316a33b6bfc513e887916020d875f6b64b7a48f56a21e5fb2
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/activeX/_rels/activeX1.xml.rels
+    sha256: c5e167c0d08f05b44180e12194ba6471b195fb039ccbf4e0fe981bdee97f080d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/activeX/activeX1.bin
+    sha256: 927afb60891ffd38d3bef4bd3e7cb943d161db8404f8965dda14edf0f65e4e16
+    content_type: application/vnd.ms-office.activeX
+    part_kind: active_x
+  - path: xl/activeX/activeX1.xml
+    sha256: c3960986109d4fb42ee2cda88af81177e929244cc85fc3f7acb312d0e9e38879
+    content_type: application/vnd.ms-office.activeX+xml
+    part_kind: active_x
+    relationships:
+    - id: rId1
+      type: activeXControlBinary
+      target: xl/activeX/activeX1.bin
+  - path: xl/drawings/_rels/vmlDrawing1.vml.rels
+    sha256: ceb2fad16f86f8d9dd968e74240a0efefe004b5a7e3f9402ca76eb378e1dda24
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/drawing1.xml
+    sha256: 1e6ac97c7588b9040efcb877b712911abf973220d693182cb4ddccb7fc4e9fb9
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+  - path: xl/drawings/vmlDrawing1.vml
+    sha256: 253e7f3fc445bb6f9b54292d031537417afbf02052c1559c13dadbac7105fb0c
+    content_type: application/vnd.openxmlformats-officedocument.vmlDrawing
+    part_kind: vml_drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image1.emf
+  - path: xl/media/image1.emf
+    sha256: fd7bbc4846622c73726859c1690532062089f281dc861d9e26f1ad32ea0df6a7
+    content_type: image/x-emf
+    part_kind: image
+  - path: xl/printerSettings/printerSettings1.bin
+    sha256: f7d3fdeb28e8a01ed2428a2dbf81a30374fec80aefb5570d195d89f4d2b595b2
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.printerSettings
+    part_kind: printer_settings
+  - path: xl/sharedStrings.xml
+    sha256: ed29f0444573b629a84cfda26a30c8ec1f9025c408204a081e18d837fbe6f4f0
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+    part_kind: shared_strings
+  - path: xl/styles.xml
+    sha256: 51ccbdc2ffe8ad87328ab55a241a70e5560abc2896398936667682f2d119bf8e
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: ea7678093691b7c2abe37d2fef425965934a555414fcf9c0a176d986ae578d87
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/workbook.xml
+    sha256: 5d6b110afb2da7e3d3f7645d89ac8fce28c5dbefb63ba2f248158d24ccab4266
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+    - id: rId2
+      type: worksheet
+      target: xl/worksheets/sheet2.xml
+    - id: rId3
+      type: worksheet
+      target: xl/worksheets/sheet3.xml
+    - id: rId4
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId5
+      type: styles
+      target: xl/styles.xml
+    - id: rId6
+      type: sharedStrings
+      target: xl/sharedStrings.xml
+  - path: xl/worksheets/_rels/sheet1.xml.rels
+    sha256: 890ca31f351c9a6c3de3cdd0d531b3254ef7b6f1dc7a6cc4c7680c5a0371e60e
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/sheet1.xml
+    sha256: c11b9940f3eeb95bb8b019c0ac5a9328e9c9b14a56bef40de95e9fecd6936434
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+    relationships:
+    - id: rId1
+      type: printerSettings
+      target: xl/printerSettings/printerSettings1.bin
+    - id: rId2
+      type: drawing
+      target: xl/drawings/drawing1.xml
+    - id: rId3
+      type: vmlDrawing
+      target: xl/drawings/vmlDrawing1.vml
+    - id: rId4
+      type: control
+      role: active_x
+      target: xl/activeX/activeX1.xml
+    - id: rId5
+      type: image
+      target: xl/media/image1.emf
+  - path: xl/worksheets/sheet2.xml
+    sha256: 75bb15d6242f42d4797abcb439fe28d419c926fc203fe111ba6f5e023b245aff
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+  - path: xl/worksheets/sheet3.xml
+    sha256: ce32f0f105927b8fa11d43bd4af9b1d4ddb4f3f8928bfb7f39c035973b6ff5a7
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet

@@ -1,0 +1,5 @@
+sha256: "02bf5fdb11eee6ede01cc061206fe98f60a6b5c90ffead31e8f0a87ccfa414ef"
+format: "rtf"
+references:
+  - "https://go.recordedfuture.com/hubfs/reports/cta-2018-0626.pdf"
+description: "RTF with two embedded Equation objects, reported as a CVE-2017-11882/CVE-2018-0802 chain. Retains malformed MTEF/FONT coverage; the shared font-name overflow evidence does not yet distinguish the two vulnerable paths, so no exact CVE is asserted."

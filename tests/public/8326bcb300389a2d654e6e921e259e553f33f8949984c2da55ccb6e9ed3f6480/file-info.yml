@@ -1,0 +1,562 @@
+file:
+  name: 8326bcb300389a2d654e6e921e259e553f33f8949984c2da55ccb6e9ed3f6480
+  sha256: 8326bcb300389a2d654e6e921e259e553f33f8949984c2da55ccb6e9ed3f6480
+  size: 3210111
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 7
+    objdata_groups: 7
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 0000FF12h
+      sha256: 2a7f92bf37cef77c4fa2e97fcf3478b3e4e4296514817bd8c12e58300b485406
+      size: 390702
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Excel.Chart.8
+        data_size: 390656
+        data_sha256: 9ee1b3f91d58fc9506827da81f47347b51f9860f172ca7f851039d4fbca1a5a6
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 6
+        first_directory_sector: 1
+        root_clsid: 00020821-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Excel.Chart.8
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00020821-0000-0000-C000-000000000046.html
+        stream_count: 6
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/\x01CompObj"
+          type: stream
+          size: 98
+          sha256: 2e067408b5821b0cc78537e9f1f3f1aa8541aab8444719e9fd0159021ea50fb4
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+        - path: /Workbook
+          type: stream
+          size: 384033
+          sha256: 4f3cd40d988e2ef87e8ac5e1c38d274e656c311af1e33f72a69be4efbe46b4dc
+          embedded_documents:
+          - offset: 119115
+            sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+            size: 3090
+            file:
+              sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+              size: 3090
+              container: ooxml_zip
+              format: office_theme
+              office_family: unknown
+              relationships:
+              - id: rId1
+                type: officeDocument
+                target: theme/theme/themeManager.xml
+              struct:
+              - path: '[Content_Types].xml'
+                sha256: d95d71f2b433a58e152679bb9e73063899443a80d38d6eb1e69144740cf1df8e
+                content_type: application/vnd.openxmlformats-package.content-types+xml
+                part_kind: content_types
+              - path: _rels/.rels
+                sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: theme/theme/_rels/themeManager.xml.rels
+                sha256: 56b91a98058d5180b8a91000d001944cfe18ba71ccc38e2728956c225607f4d0
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: theme/theme/themeManager.xml
+                sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+                content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+                part_kind: theme
+                relationships:
+                - id: rId1
+                  type: themeOverride
+                  target: theme/theme/themeOverride1.xml
+              - path: theme/theme/themeOverride1.xml
+                sha256: bf5e41f0d5912bab7f97309e917c560c34d5593d5c4a3af710b0c04f63a453f4
+                content_type: application/vnd.openxmlformats-officedocument.themeOverride+xml
+                part_kind: theme
+          - offset: 122213
+            sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+            size: 2024
+            file:
+              sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+              size: 2024
+              container: ooxml_zip
+              format: office_chart_legacy
+              office_family: unknown
+              relationships:
+              - id: rId1
+                type: chartLegacyPb
+                role: chart
+                target: chartLegacyPb.xml
+              struct:
+              - path: '[Content_Types].xml'
+                sha256: 4a68f09336f2ee0e24c5b63b0145c523008b1836de1b0d1353a819b698dab3cd
+                content_type: application/vnd.openxmlformats-package.content-types+xml
+                part_kind: content_types
+              - path: _rels/.rels
+                sha256: 7f12d2a695a32956e7112d771229ffad2dd6a54daf44046555c2945442b37215
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: chartLegacyPb.xml
+                sha256: e3d239ac09078c15cf5cea38ea0fd657e84710d0d16503813680eb67c957ace9
+                content_type: application/vnd.ms-office.chartlegacypb+xml
+                part_kind: chart
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 216
+          sha256: 2d31375c5093aba9433a635fdc0f0fd7afb696d479b40144723cff6190afe688
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 488
+          sha256: 7eef147359070be4dc4d346b313039bb082d10f7fe6ab7fd60b435252667d6f5
+      file:
+        sha256: 9ee1b3f91d58fc9506827da81f47347b51f9860f172ca7f851039d4fbca1a5a6
+        size: 390656
+        container: cfb
+        format: xls
+        office_family: excel
+        metadata:
+          codepage: 1252
+          last_saved_by: Binh (Vu Tri Binh)
+          company: 3c
+          application: Microsoft Excel
+          created: 20.07.2009 05:01:36 UTC
+          modified: 27.01.2016 07:52:48 UTC
+        cfb:
+          sector_size: 512
+          fat_sector_count: 6
+          first_directory_sector: 1
+          root_clsid: 00020821-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Excel.Chart.8
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00020821-0000-0000-C000-000000000046.html
+          stream_count: 6
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/\x01CompObj"
+            type: stream
+            size: 98
+            sha256: 2e067408b5821b0cc78537e9f1f3f1aa8541aab8444719e9fd0159021ea50fb4
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+          - path: /Workbook
+            type: stream
+            size: 384033
+            sha256: 4f3cd40d988e2ef87e8ac5e1c38d274e656c311af1e33f72a69be4efbe46b4dc
+            embedded_documents:
+            - offset: 119115
+              sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+              size: 3090
+              file:
+                sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+                size: 3090
+                container: ooxml_zip
+                format: office_theme
+                office_family: unknown
+                relationships:
+                - id: rId1
+                  type: officeDocument
+                  target: theme/theme/themeManager.xml
+                struct:
+                - path: '[Content_Types].xml'
+                  sha256: d95d71f2b433a58e152679bb9e73063899443a80d38d6eb1e69144740cf1df8e
+                  content_type: application/vnd.openxmlformats-package.content-types+xml
+                  part_kind: content_types
+                - path: _rels/.rels
+                  sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: theme/theme/_rels/themeManager.xml.rels
+                  sha256: 56b91a98058d5180b8a91000d001944cfe18ba71ccc38e2728956c225607f4d0
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: theme/theme/themeManager.xml
+                  sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+                  content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+                  part_kind: theme
+                  relationships:
+                  - id: rId1
+                    type: themeOverride
+                    target: theme/theme/themeOverride1.xml
+                - path: theme/theme/themeOverride1.xml
+                  sha256: bf5e41f0d5912bab7f97309e917c560c34d5593d5c4a3af710b0c04f63a453f4
+                  content_type: application/vnd.openxmlformats-officedocument.themeOverride+xml
+                  part_kind: theme
+            - offset: 122213
+              sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+              size: 2024
+              file:
+                sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+                size: 2024
+                container: ooxml_zip
+                format: office_chart_legacy
+                office_family: unknown
+                relationships:
+                - id: rId1
+                  type: chartLegacyPb
+                  role: chart
+                  target: chartLegacyPb.xml
+                struct:
+                - path: '[Content_Types].xml'
+                  sha256: 4a68f09336f2ee0e24c5b63b0145c523008b1836de1b0d1353a819b698dab3cd
+                  content_type: application/vnd.openxmlformats-package.content-types+xml
+                  part_kind: content_types
+                - path: _rels/.rels
+                  sha256: 7f12d2a695a32956e7112d771229ffad2dd6a54daf44046555c2945442b37215
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: chartLegacyPb.xml
+                  sha256: e3d239ac09078c15cf5cea38ea0fd657e84710d0d16503813680eb67c957ace9
+                  content_type: application/vnd.ms-office.chartlegacypb+xml
+                  part_kind: chart
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 216
+            sha256: 2d31375c5093aba9433a635fdc0f0fd7afb696d479b40144723cff6190afe688
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 488
+            sha256: 7eef147359070be4dc4d346b313039bb082d10f7fe6ab7fd60b435252667d6f5
+    - id: 1
+      index: 00132A95h
+      sha256: f8ac5b37f52b6316178c293704fcc762d0a29d2700c7eda53724f552413c7b98
+      size: 390190
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Excel.Chart.8
+        data_size: 390144
+        data_sha256: 90a9060e05d686a13451a6f077156c13c6332e699a016e4327a995b9db335fb2
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 6
+        first_directory_sector: 1
+        root_clsid: 00020821-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Excel.Chart.8
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00020821-0000-0000-C000-000000000046.html
+        stream_count: 6
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/\x01CompObj"
+          type: stream
+          size: 98
+          sha256: 2e067408b5821b0cc78537e9f1f3f1aa8541aab8444719e9fd0159021ea50fb4
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+        - path: /Workbook
+          type: stream
+          size: 383969
+          sha256: 56ae11e64d74aaa6f794a93116e08d63e1c088baed9751f243f33b1dd6a5a318
+          embedded_documents:
+          - offset: 119051
+            sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+            size: 3090
+            file:
+              sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+              size: 3090
+              container: ooxml_zip
+              format: office_theme
+              office_family: unknown
+              relationships:
+              - id: rId1
+                type: officeDocument
+                target: theme/theme/themeManager.xml
+              struct:
+              - path: '[Content_Types].xml'
+                sha256: d95d71f2b433a58e152679bb9e73063899443a80d38d6eb1e69144740cf1df8e
+                content_type: application/vnd.openxmlformats-package.content-types+xml
+                part_kind: content_types
+              - path: _rels/.rels
+                sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: theme/theme/_rels/themeManager.xml.rels
+                sha256: 56b91a98058d5180b8a91000d001944cfe18ba71ccc38e2728956c225607f4d0
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: theme/theme/themeManager.xml
+                sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+                content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+                part_kind: theme
+                relationships:
+                - id: rId1
+                  type: themeOverride
+                  target: theme/theme/themeOverride1.xml
+              - path: theme/theme/themeOverride1.xml
+                sha256: bf5e41f0d5912bab7f97309e917c560c34d5593d5c4a3af710b0c04f63a453f4
+                content_type: application/vnd.openxmlformats-officedocument.themeOverride+xml
+                part_kind: theme
+          - offset: 122149
+            sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+            size: 2024
+            file:
+              sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+              size: 2024
+              container: ooxml_zip
+              format: office_chart_legacy
+              office_family: unknown
+              relationships:
+              - id: rId1
+                type: chartLegacyPb
+                role: chart
+                target: chartLegacyPb.xml
+              struct:
+              - path: '[Content_Types].xml'
+                sha256: 4a68f09336f2ee0e24c5b63b0145c523008b1836de1b0d1353a819b698dab3cd
+                content_type: application/vnd.openxmlformats-package.content-types+xml
+                part_kind: content_types
+              - path: _rels/.rels
+                sha256: 7f12d2a695a32956e7112d771229ffad2dd6a54daf44046555c2945442b37215
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: chartLegacyPb.xml
+                sha256: e3d239ac09078c15cf5cea38ea0fd657e84710d0d16503813680eb67c957ace9
+                content_type: application/vnd.ms-office.chartlegacypb+xml
+                part_kind: chart
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 216
+          sha256: 2ac985a7e599b74efaf67ce4dc8640e101937ed7af3eaf06a28bbe99faa53783
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 488
+          sha256: 7eef147359070be4dc4d346b313039bb082d10f7fe6ab7fd60b435252667d6f5
+      file:
+        sha256: 90a9060e05d686a13451a6f077156c13c6332e699a016e4327a995b9db335fb2
+        size: 390144
+        container: cfb
+        format: xls
+        office_family: excel
+        metadata:
+          codepage: 1252
+          last_saved_by: Binh (Vu Tri Binh)
+          company: 3c
+          application: Microsoft Excel
+          created: 20.07.2009 05:01:36 UTC
+          modified: 27.01.2016 07:50:57 UTC
+        cfb:
+          sector_size: 512
+          fat_sector_count: 6
+          first_directory_sector: 1
+          root_clsid: 00020821-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Excel.Chart.8
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00020821-0000-0000-C000-000000000046.html
+          stream_count: 6
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/\x01CompObj"
+            type: stream
+            size: 98
+            sha256: 2e067408b5821b0cc78537e9f1f3f1aa8541aab8444719e9fd0159021ea50fb4
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+          - path: /Workbook
+            type: stream
+            size: 383969
+            sha256: 56ae11e64d74aaa6f794a93116e08d63e1c088baed9751f243f33b1dd6a5a318
+            embedded_documents:
+            - offset: 119051
+              sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+              size: 3090
+              file:
+                sha256: c9e04e92d70b108cedfaa631be99a6f7fd40f3a99073ffb2d896b8b20b3953ad
+                size: 3090
+                container: ooxml_zip
+                format: office_theme
+                office_family: unknown
+                relationships:
+                - id: rId1
+                  type: officeDocument
+                  target: theme/theme/themeManager.xml
+                struct:
+                - path: '[Content_Types].xml'
+                  sha256: d95d71f2b433a58e152679bb9e73063899443a80d38d6eb1e69144740cf1df8e
+                  content_type: application/vnd.openxmlformats-package.content-types+xml
+                  part_kind: content_types
+                - path: _rels/.rels
+                  sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: theme/theme/_rels/themeManager.xml.rels
+                  sha256: 56b91a98058d5180b8a91000d001944cfe18ba71ccc38e2728956c225607f4d0
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: theme/theme/themeManager.xml
+                  sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+                  content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+                  part_kind: theme
+                  relationships:
+                  - id: rId1
+                    type: themeOverride
+                    target: theme/theme/themeOverride1.xml
+                - path: theme/theme/themeOverride1.xml
+                  sha256: bf5e41f0d5912bab7f97309e917c560c34d5593d5c4a3af710b0c04f63a453f4
+                  content_type: application/vnd.openxmlformats-officedocument.themeOverride+xml
+                  part_kind: theme
+            - offset: 122149
+              sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+              size: 2024
+              file:
+                sha256: bf3129766f25eff6ef1c99d0a3e72e9a431d3192a0dd0f15fd7c58177fa8613f
+                size: 2024
+                container: ooxml_zip
+                format: office_chart_legacy
+                office_family: unknown
+                relationships:
+                - id: rId1
+                  type: chartLegacyPb
+                  role: chart
+                  target: chartLegacyPb.xml
+                struct:
+                - path: '[Content_Types].xml'
+                  sha256: 4a68f09336f2ee0e24c5b63b0145c523008b1836de1b0d1353a819b698dab3cd
+                  content_type: application/vnd.openxmlformats-package.content-types+xml
+                  part_kind: content_types
+                - path: _rels/.rels
+                  sha256: 7f12d2a695a32956e7112d771229ffad2dd6a54daf44046555c2945442b37215
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: chartLegacyPb.xml
+                  sha256: e3d239ac09078c15cf5cea38ea0fd657e84710d0d16503813680eb67c957ace9
+                  content_type: application/vnd.ms-office.chartlegacypb+xml
+                  part_kind: chart
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 216
+            sha256: 2ac985a7e599b74efaf67ce4dc8640e101937ed7af3eaf06a28bbe99faa53783
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 488
+            sha256: 7eef147359070be4dc4d346b313039bb082d10f7fe6ab7fd60b435252667d6f5
+    - id: 2
+      index: 002A921Bh
+      sha256: 2ea248d43d4bd53e234530db0de2517a7f44deba5f43367636232019b2e9e822
+      size: 359115
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 359075
+        data_sha256: fbf58550e74821c79d4e28026012c9894b7d005f5e861d794224e79841a9a775
+        package:
+          filename: '1111111111'
+          source_path: '1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111'
+          temp_path: '1111111111111111111111111111111111111111111111'
+          sha256: 9a45ba28246049cc235631a99b369290ae276fd8e49b20c3cdbc5ac0e9217f3d
+          size: 358632
+    - id: 3
+      index: 00301413h
+      sha256: 28c9afbe46a35a6d7115ca3da535854efddc9749f1ff13722fa98d2bd3a8122b
+      size: 4902
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 4862
+        data_sha256: f979de051cef1c89b8e35510b3622c5d326215fd0df9c0bc502faa4e7354a630
+        package:
+          filename: crossaaa.dll
+          source_path: C:\crossaaa.dll
+          temp_path: C:\Users\Reverse\AppData\Local\Temp\crossaaa.dll
+          sha256: 2f55bbbd56363a3b3326fa1aa086a13498b17942dd44bf2149803d986a6b37ce
+          size: 4608
+    - id: 4
+      index: 00303F9Eh
+      sha256: 5b5850f3217e8465d6add2da18a495d87d33552c6c8f400e52e5ab9cf06ba2e9
+      size: 5926
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 5886
+        data_sha256: 72b67642d2c475e6ab785b49aac9734bb8c601959bedc9f37ed6a9ff743ed666
+        package:
+          filename: croszaaa.dll
+          source_path: C:\croszaaa.dll
+          temp_path: C:\Users\Reverse\AppData\Local\Temp\croszaaa.dll
+          sha256: 4a505013cd0ab934747c97cb8bbc3a293a7e3a60e156e14b1cd9e29d13a8a6c5
+          size: 5632
+    - id: 5
+      index: 00307336h
+      sha256: 6e9f99f477ade9c0ca30c1b2f9c5e8dbd2a49baf4f7331c0626519b45a0692f6
+      size: 7728
+    - id: 6
+      index: 0030B786h
+      sha256: 308bfa28932ca1903b06487097cf17d48a6dd5d9f601c5ad249abef41592ab82
+      size: 7728

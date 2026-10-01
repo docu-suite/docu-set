@@ -1,0 +1,7 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , RuntimeWarning    , VBA project warning: dir stream decompression failed: invalid input: invalid VBA compression chunk signature in header 0x0000
+DOC:document                                     , RuntimeWarning    , VBA project warning: recovered orphan VBA source from "/_VBA_PROJECT_CUR/VBA/ЭтаКнига" at offset 1377
+DOC:document                                     , RuntimeWarning    , VBA project warning: recovered orphan VBA source from "/_VBA_PROJECT_CUR/VBA/Module2" at offset 13452
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Workbook_Open
+VBA:ЭтаКнига.cls:10::Workbook_Open               , PartialEvaluation , set_justification_center()
+VBA:ЭтаКнига.cls:11::Workbook_Open               , PartialEvaluation , doc_of_mark_whole_buffer()

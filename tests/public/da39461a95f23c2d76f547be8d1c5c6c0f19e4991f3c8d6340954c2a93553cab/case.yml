@@ -1,0 +1,5 @@
+sha256: "da39461a95f23c2d76f547be8d1c5c6c0f19e4991f3c8d6340954c2a93553cab"
+format: "url"
+references:
+  - "https://github.com/lsr00ter/CVE-2024-21412_Water-Hydra"
+description: "Public CVE-2024-21412 Internet Shortcut PoC whose URL value points to a second remote .url shortcut over file://, matching the SmartScreen chained-shortcut bypass primitive documented by Trend Micro/ZDI."

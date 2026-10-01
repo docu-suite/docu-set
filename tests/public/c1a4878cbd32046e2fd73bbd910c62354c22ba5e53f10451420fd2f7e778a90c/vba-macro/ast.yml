@@ -1,0 +1,509 @@
+case: c1a4878cbd32046e2fd73bbd910c62354c22ba5e53f10451420fd2f7e778a90c
+modules:
+- path: scripts/c1a4878cbd32046e2fd73bbd910c62354c22ba5e53f10451420fd2f7e778a90c/ThisDocument.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisDocument"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"1Normal.ThisDocument"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'True'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: procedure
+      procedure:
+        line: 9
+        end_line: 17
+        name: AutoOpen
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 10
+          kind:
+            type: assignment
+            target:
+              source: XQdHNGJsTBsjg
+              kind:
+                type: identifier
+                name: XQdHNGJsTBsjg
+            value:
+              source: GetObject(tlesihplciuand.Controls(1).Text)
+              kind:
+                type: call
+                callee:
+                  source: GetObject
+                  kind:
+                    type: identifier
+                    name: GetObject
+                args:
+                - name: null
+                  value:
+                    source: tlesihplciuand.Controls(1).Text
+                    kind:
+                      type: member
+                      target:
+                        source: tlesihplciuand.Controls(1)
+                        kind:
+                          type: call
+                          callee:
+                            source: tlesihplciuand.Controls
+                            kind:
+                              type: member
+                              target:
+                                source: tlesihplciuand
+                                kind:
+                                  type: identifier
+                                  name: tlesihplciuand
+                              member: Controls
+                          args:
+                          - name: null
+                            value:
+                              source: '1'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '1'
+                      member: Text
+            set: true
+            explicit_let: false
+        - line: 11
+          kind:
+            type: assignment
+            target:
+              source: fZTrCLPBBchRpn
+              kind:
+                type: identifier
+                name: fZTrCLPBBchRpn
+            value:
+              source: tlesihplciuand.Controls(6 / 3).Value
+              kind:
+                type: member
+                target:
+                  source: tlesihplciuand.Controls(6 / 3)
+                  kind:
+                    type: call
+                    callee:
+                      source: tlesihplciuand.Controls
+                      kind:
+                        type: member
+                        target:
+                          source: tlesihplciuand
+                          kind:
+                            type: identifier
+                            name: tlesihplciuand
+                        member: Controls
+                    args:
+                    - name: null
+                      value:
+                        source: 6 / 3
+                        kind:
+                          type: binary
+                          operator: /
+                          left:
+                            source: '6'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '6'
+                          right:
+                            source: '3'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '3'
+                member: Value
+            set: false
+            explicit_let: false
+        - line: 12
+          kind:
+            type: assignment
+            target:
+              source: fZTrCLPBBchRpn
+              kind:
+                type: identifier
+                name: fZTrCLPBBchRpn
+            value:
+              source: fZTrCLPBBchRpn + tlesihplciuand.Controls(0).Text
+              kind:
+                type: binary
+                operator: +
+                left:
+                  source: fZTrCLPBBchRpn
+                  kind:
+                    type: identifier
+                    name: fZTrCLPBBchRpn
+                right:
+                  source: tlesihplciuand.Controls(0).Text
+                  kind:
+                    type: member
+                    target:
+                      source: tlesihplciuand.Controls(0)
+                      kind:
+                        type: call
+                        callee:
+                          source: tlesihplciuand.Controls
+                          kind:
+                            type: member
+                            target:
+                              source: tlesihplciuand
+                              kind:
+                                type: identifier
+                                name: tlesihplciuand
+                            member: Controls
+                        args:
+                        - name: null
+                          value:
+                            source: '0'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '0'
+                    member: Text
+            set: false
+            explicit_let: false
+        - line: 13
+          kind:
+            type: if_block
+            condition:
+              source: MgWfCCtmxNlMLS And hNLNVzWXXts
+              kind:
+                type: binary
+                operator: And
+                left:
+                  source: MgWfCCtmxNlMLS
+                  kind:
+                    type: identifier
+                    name: MgWfCCtmxNlMLS
+                right:
+                  source: hNLNVzWXXts
+                  kind:
+                    type: identifier
+                    name: hNLNVzWXXts
+            then_branch:
+            - line: 14
+              kind:
+                type: call
+                callee:
+                  source: MsgBox
+                  kind:
+                    type: identifier
+                    name: MsgBox
+                args:
+                - source: fZTrCLPBBchRpn + ""
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: fZTrCLPBBchRpn
+                      kind:
+                        type: identifier
+                        name: fZTrCLPBBchRpn
+                    right:
+                      source: '""'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: ''
+                explicit_call: false
+            else_if_branches: []
+            else_branch: []
+        - line: 16
+          kind:
+            type: call
+            callee:
+              source: XQdHNGJsTBsjg.Run!
+              kind:
+                type: member
+                target:
+                  source: XQdHNGJsTBsjg
+                  kind:
+                    type: identifier
+                    name: XQdHNGJsTBsjg
+                member: Run!
+            args:
+            - source: fZTrCLPBBchRpn
+              kind:
+                type: identifier
+                name: fZTrCLPBBchRpn
+            - source: '9861'
+              kind:
+                type: literal
+                literal: number
+                value: '9861'
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 10
+    context: assignment.target
+    expression:
+      source: XQdHNGJsTBsjg
+      kind:
+        type: identifier
+        name: XQdHNGJsTBsjg
+  - line: 10
+    context: assignment.value
+    expression:
+      source: GetObject(tlesihplciuand.Controls(1).Text)
+      kind:
+        type: call
+        callee:
+          source: GetObject
+          kind:
+            type: identifier
+            name: GetObject
+        args:
+        - name: null
+          value:
+            source: tlesihplciuand.Controls(1).Text
+            kind:
+              type: member
+              target:
+                source: tlesihplciuand.Controls(1)
+                kind:
+                  type: call
+                  callee:
+                    source: tlesihplciuand.Controls
+                    kind:
+                      type: member
+                      target:
+                        source: tlesihplciuand
+                        kind:
+                          type: identifier
+                          name: tlesihplciuand
+                      member: Controls
+                  args:
+                  - name: null
+                    value:
+                      source: '1'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '1'
+              member: Text
+  - line: 11
+    context: assignment.target
+    expression:
+      source: fZTrCLPBBchRpn
+      kind:
+        type: identifier
+        name: fZTrCLPBBchRpn
+  - line: 11
+    context: assignment.value
+    expression:
+      source: tlesihplciuand.Controls(6 / 3).Value
+      kind:
+        type: member
+        target:
+          source: tlesihplciuand.Controls(6 / 3)
+          kind:
+            type: call
+            callee:
+              source: tlesihplciuand.Controls
+              kind:
+                type: member
+                target:
+                  source: tlesihplciuand
+                  kind:
+                    type: identifier
+                    name: tlesihplciuand
+                member: Controls
+            args:
+            - name: null
+              value:
+                source: 6 / 3
+                kind:
+                  type: binary
+                  operator: /
+                  left:
+                    source: '6'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '6'
+                  right:
+                    source: '3'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '3'
+        member: Value
+  - line: 12
+    context: assignment.target
+    expression:
+      source: fZTrCLPBBchRpn
+      kind:
+        type: identifier
+        name: fZTrCLPBBchRpn
+  - line: 12
+    context: assignment.value
+    expression:
+      source: fZTrCLPBBchRpn + tlesihplciuand.Controls(0).Text
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: fZTrCLPBBchRpn
+          kind:
+            type: identifier
+            name: fZTrCLPBBchRpn
+        right:
+          source: tlesihplciuand.Controls(0).Text
+          kind:
+            type: member
+            target:
+              source: tlesihplciuand.Controls(0)
+              kind:
+                type: call
+                callee:
+                  source: tlesihplciuand.Controls
+                  kind:
+                    type: member
+                    target:
+                      source: tlesihplciuand
+                      kind:
+                        type: identifier
+                        name: tlesihplciuand
+                    member: Controls
+                args:
+                - name: null
+                  value:
+                    source: '0'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '0'
+            member: Text
+  - line: 13
+    context: if.condition
+    expression:
+      source: MgWfCCtmxNlMLS And hNLNVzWXXts
+      kind:
+        type: binary
+        operator: And
+        left:
+          source: MgWfCCtmxNlMLS
+          kind:
+            type: identifier
+            name: MgWfCCtmxNlMLS
+        right:
+          source: hNLNVzWXXts
+          kind:
+            type: identifier
+            name: hNLNVzWXXts
+  - line: 14
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 14
+    context: call.arg
+    expression:
+      source: fZTrCLPBBchRpn + ""
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: fZTrCLPBBchRpn
+          kind:
+            type: identifier
+            name: fZTrCLPBBchRpn
+        right:
+          source: '""'
+          kind:
+            type: literal
+            literal: string
+            value: ''
+  - line: 16
+    context: call.callee
+    expression:
+      source: XQdHNGJsTBsjg.Run!
+      kind:
+        type: member
+        target:
+          source: XQdHNGJsTBsjg
+          kind:
+            type: identifier
+            name: XQdHNGJsTBsjg
+        member: Run!
+  - line: 16
+    context: call.arg
+    expression:
+      source: fZTrCLPBBchRpn
+      kind:
+        type: identifier
+        name: fZTrCLPBBchRpn
+  - line: 16
+    context: call.arg
+    expression:
+      source: '9861'
+      kind:
+        type: literal
+        literal: number
+        value: '9861'
+- path: scripts/c1a4878cbd32046e2fd73bbd910c62354c22ba5e53f10451420fd2f7e778a90c/tlesihplciuand.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"tlesihplciuand"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{A0D44AC5-4453-40A7-B094-E382969FA734}{3122C854-99A9-4003-8EFE-D2FDAC8F5BF1}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'False'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'False'
+    diagnostics: []
+  expressions: []

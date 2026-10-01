@@ -1,0 +1,188 @@
+file:
+  name: 0078fae36152dda270609a143aa492798288c232c43f9331dfea29251569cdfe
+  sha256: 0078fae36152dda270609a143aa492798288c232c43f9331dfea29251569cdfe
+  size: 1805864
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 936
+    author: 番茄花园
+    last_saved_by: User
+    company: 番茄花园
+    application: Microsoft Office Word
+    created: 30.05.2016 09:44:00 UTC
+    modified: 30.05.2016 09:44:00 UTC
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 28
+    first_directory_sector: 253
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 11
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: 22f90ef46ebe176987bbeec6dcf4337b5619a38c85523bddfedace0f21814b73
+    - path: /1Table
+      type: stream
+      size: 11795
+      sha256: 97b3b1497ca66595796e3ca41aa422751e4e754ad921a401c55c8a6d68067816
+    - path: /Macros
+      type: storage
+    - path: /Macros/VBA
+      type: storage
+    - path: /Macros/VBA/dir
+      type: stream
+      size: 519
+      sha256: 830c3202806d3c0a1739dac206c75d948c846942a9d58a6be54186d2567038bf
+    - path: /Macros/VBA/ThisDocument
+      type: stream
+      size: 1654617
+      sha256: 67cb3bb721e9fc6b529a6a894f945c66409b3f7909882b307070642d491d7e66
+    - path: /Macros/VBA/_VBA_PROJECT
+      type: stream
+      size: 3545
+      sha256: 2a1008279f913098742388ca610a9842dd9dfa1d70c62622f3a63a73bc903ebc
+    - path: /Macros/PROJECT
+      type: stream
+      size: 367
+      sha256: 745c0bd277a5a92ff7486f539492bd4224775afb837a23f08a5d1458b060a814
+    - path: /Macros/PROJECTwm
+      type: stream
+      size: 41
+      sha256: ce49436dec0282ca0c2acb2966441b42d2620cd614f363ac0b43420dfdd687ed
+    - path: "/\x01CompObj"
+      type: stream
+      size: 109
+      sha256: 38782e9d11ee9f0aaaaf70cd808590af9b7d85034e5d16d969817f59581fdb91
+    - path: /WordDocument
+      type: stream
+      size: 103895
+      sha256: e3524ae3816a6de0fed6eed7b2c37064b150079b31f759502a890db60662bdaa
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: aa0079dca06c163fca76edf9676b9a1673282c2d687e990ee56ef794bb73e370
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 181335843b3ff29364cb2de2de123e759a58b7f3d5872e50a45f88af9f8ef0d3
+  vba_projects:
+  - source: 0078fae36152dda270609a143aa492798288c232c43f9331dfea29251569cdfe
+    source_sha256: 0078fae36152dda270609a143aa492798288c232c43f9331dfea29251569cdfe
+    codepage: 936
+    name: Project
+    id: '{20E1A5DB-79BE-43E8-8913-799FF4A66793}'
+    protected: true
+    protection:
+      cmg_len: 24
+      dpb_len: 22
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\WINDOWS\system32\STDOLE2.TLB#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\WINDOWS\system32\STDOLE2.TLB
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1480942417.39'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE11\MSO.DLL#Microsoft Office 11.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE11\MSO.DLL
+      description: Microsoft Office 11.0 Object Library
+    possible_vba_stomping: true
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+      stream_size: 1654617
+      stream_sha256: 67cb3bb721e9fc6b529a6a894f945c66409b3f7909882b307070642d491d7e66
+      source_offset: 860247
+      pcode:
+        compiled_sha256: 748e3cab8b4e61676034eb2ef5075eeaa0608cdf986d1e551c71fb704a0b98fa
+        version: 121
+        vba_version: 6
+        line_count: 1685
+        line_table_offset: 2397
+        pcode_start: 22633
+        source_comparison:
+          possible_stomping: true
+          pcode_token_count: 43
+          missing_token_count: 43
+          missing_name_count: 35
+          missing_string_count: 8
+          missing_tokens:
+          - activedocument
+          - base64
+          - buffer
+          - closehandle
+          - codemodule
+          - createfile
+          - dcodemodule
+          - filestring
+          - gettempfilename
+          - gettemppath
+          - hfile
+          - infectnormal
+          - insertlines
+          - left
+          - lines
+          - mid
+          - ncodemodule
+          - nlines
+          - normaltemplate
+          - numberofbyteswritten
+          - proccountlines
+          - procstartline
+          - ret
+          - runblackice
+          - save
+          - shell
+          - startline
+          - strtempfilename
+          - strtemppath
+          - tcodemodule
+          - thisdocument
+          - vbcomponents
+          - vbext_pk_proc
+          - vbproject
+          - writefile
+          - '''<!!blackice>'
+          - abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789+/
+          - end sub
+          - infectdocument
+          - infectnormal
+          - private sub document_new()
+          - private sub document_open()
+          - runblackice
+      warnings:
+      - 'source decompression failed at offset 860247 in "/Macros/VBA/ThisDocument": invalid input: invalid VBA compression chunk signature in header 0x617A; bytes: 01 0B B6 00 41 74 74 72 69 62 75 74 00 65 20 56'

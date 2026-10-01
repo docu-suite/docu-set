@@ -1,0 +1,9 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: c1zB0vasNo!N545
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: c1zB0vasNo!N545
+XLM:N545                                         , PartialEvaluation , WORKBOOK.HIDE("c1zB0vasNO",true)
+XLM:N546                                         , FullEvaluation    , Windows (64-bit) NT :.00
+XLM:N547                                         , Branching         , IF(ISNUMBER(SEARCH("Windows",N546)),ON.TIME(NOW()+"00:00:02","agawf23f"),CLOSE(FALSE))
+XLM:N547                                         , FullEvaluation    , [TRUE] ON.TIME(45000+"00:00:02",'c1zB0vasNo'!D8)
+XLM:D8                                           , Branching         , IF(GET.WORKSPACE(42),CONCATENATE(E394,F1194,F549,E635,O697,U208,T458,M868,Z4,U777),CONCATENATE(F394,F1194,E549,O635,U697,D777))
+XLM:D8                                           , FullEvaluation    , [TRUE] " HTB{n0w_e"

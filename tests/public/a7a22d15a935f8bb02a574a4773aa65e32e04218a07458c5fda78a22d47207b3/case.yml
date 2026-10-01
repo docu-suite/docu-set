@@ -1,0 +1,3 @@
+sha256: "a7a22d15a935f8bb02a574a4773aa65e32e04218a07458c5fda78a22d47207b3"
+format: "xls"
+description: "BIFF/XLM sample with valid macro sheets followed by a truncated non-macro worksheet stream; loader should recover macro output instead of failing the workbook."

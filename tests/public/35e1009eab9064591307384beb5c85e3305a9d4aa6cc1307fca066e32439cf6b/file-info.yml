@@ -1,0 +1,21 @@
+file:
+  name: 35e1009eab9064591307384beb5c85e3305a9d4aa6cc1307fca066e32439cf6b
+  sha256: 35e1009eab9064591307384beb5c85e3305a9d4aa6cc1307fca066e32439cf6b
+  size: 1141
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2010-3333
+    location: rtf
+    evidence:
+    - RTF shape property pFragments starts at offset 0x17
+    - pFragments value uses 2 array fields and 1068 hex payload nibbles
+    - collected split \sv value chunks starting at group offset 0x22
+  rtf:
+    object_groups: 0
+    objdata_groups: 0

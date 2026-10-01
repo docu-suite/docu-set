@@ -1,0 +1,6 @@
+sha256: "5b6b8b19a72d91cec897f3bddc5e4d8e041223ff7d34b3203b92c382dae2189c"
+format: "lnk"
+references:
+  - "https://www.rapid7.com/db/modules/exploit/windows/fileformat/cve_2017_8464_lnk_rce/"
+  - "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/cve_2017_8464_lnk_rce.rb"
+description: "Generated CVE-2017-8464 Windows Shell Link sample based on the public Rapid7/Metasploit structure, with a Control Panel applet ItemID payload path and CSIDL_CONTROLS SpecialFolderDataBlock."

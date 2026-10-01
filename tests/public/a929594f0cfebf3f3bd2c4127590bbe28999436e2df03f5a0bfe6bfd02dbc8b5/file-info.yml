@@ -1,0 +1,321 @@
+file:
+  name: a929594f0cfebf3f3bd2c4127590bbe28999436e2df03f5a0bfe6bfd02dbc8b5
+  sha256: a929594f0cfebf3f3bd2c4127590bbe28999436e2df03f5a0bfe6bfd02dbc8b5
+  size: 2873706
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 4
+    objdata_groups: 2
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 00002A8Ah
+      sha256: 97bed07d0d61ea0209855e43b00ed58b1f474573053c7e58a29441524c0b49c5
+      size: 1301505
+      ole:
+        ole_version: 859042497
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        warnings:
+        - unexpected OLEVersion 0x3333f2c1
+        data_size: 1274556
+        data_sha256: bbb9e34a9aa6edcb3e478a45258394e79a94dad9b15d38544410b51adabb1f4a
+        package:
+          filename: A.X
+          source_path: C:\Users\n3o\AppData\Local\Microsoft\Windows\INetCache\Content.Word\A.X
+          temp_path: C:\Users\n3o\AppData\Local\Temp\A.X
+          sha256: 581f3d139547523a5ab8a16c6403bb1319a19d81bb908098bf89f7c38d80bb79
+          size: 1274200
+    - id: 1
+      index: 00299061h
+      sha256: 9d6812245bb9a9acb8a063c32175f2d2d79fdda37feb88384d730b4323f75b05
+      size: 23598
+      ole:
+        ole_version: 4279284659
+        format_id: 2
+        format: embedded
+        class_name: Excel.Sheet.8
+        warnings:
+        - unexpected OLEVersion 0xff10b3b3
+        data_size: 23552
+        data_sha256: 7fc25a391759e8a559e31b2be1bba41472fb4c675bd5fa8524dff8a1f5a40e9e
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00020820-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Excel 97-2003 Worksheet
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+          notes:
+          - 'ProgID: Excel.Sheet.8'
+        stream_count: 11
+        storage_count: 3
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+        - path: "/\x01CompObj"
+          type: stream
+          size: 107
+          sha256: 87ade35570052baa0206f10a3fb754b7bb427fe019f2450989f6ba329254566e
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+        - path: /Workbook
+          type: stream
+          size: 18295
+          sha256: 4980a67a313ee59e3c0a9ff8baea0f3a461d4d6c21119f462260d464375df9ab
+          embedded_documents:
+          - offset: 13235
+            sha256: ecec249571a0905317213fb53d15c97b6339d73b91f263865ae0b60b8383bfda
+            size: 3120
+            file:
+              sha256: ecec249571a0905317213fb53d15c97b6339d73b91f263865ae0b60b8383bfda
+              size: 3120
+              container: ooxml_zip
+              format: office_theme
+              office_family: unknown
+              relationships:
+              - id: rId1
+                type: officeDocument
+                target: theme/theme/themeManager.xml
+              struct:
+              - path: '[Content_Types].xml'
+                sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+                content_type: application/vnd.openxmlformats-package.content-types+xml
+                part_kind: content_types
+              - path: _rels/.rels
+                sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: theme/theme/_rels/themeManager.xml.rels
+                sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: theme/theme/theme1.xml
+                sha256: a0df54cd7c507e485061a0ba3de7503eb81f6dfa8cc701ee4478439bdf26dfbb
+                content_type: application/vnd.openxmlformats-officedocument.theme+xml
+                part_kind: theme
+              - path: theme/theme/themeManager.xml
+                sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+                content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+                part_kind: theme
+                relationships:
+                - id: rId1
+                  type: theme
+                  target: theme/theme/theme1.xml
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 36
+          sha256: 087efb6495f254a2d79265983341bb380e7788a9ac31c3d8724a74708e0a72e9
+        - path: /MBD0002E630
+          type: storage
+        - path: "/MBD0002E630/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/MBD0002E630/\x01Ole10Native"
+          type: stream
+          size: 59
+          sha256: 2b940b972d155c355a5e414ef13499338ccc066579e2d1ba838b3d2d58818e11
+        - path: /MBD0002E631
+          type: storage
+        - path: "/MBD0002E631/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/MBD0002E631/\x01Ole10Native"
+          type: stream
+          size: 160
+          sha256: 209356b096717ce3b648908f9a1c5dd853f17d6fdb7a51b9c405b6c5d5afefcc
+        - path: "/\x05SummaryInformation"
+          type: stream
+          size: 224
+          sha256: 0505bbbec14c9ecd95c86a78d165b8ec3516675243f8a4a747e48ce69148908a
+        - path: "/\x05DocumentSummaryInformation"
+          type: stream
+          size: 244
+          sha256: ef186af0847c3cd874f06ab101e02b38a635166c3dff40657a7f4ac41b70d4cc
+        ole_objects:
+        - storage: /MBD0002E630
+          clsid: 0002CE02-0000-0000-C000-000000000046
+          clsid_info:
+            name: Microsoft Equation 3.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+          native_streams:
+          - stream: "/MBD0002E630/\x01Ole10Native"
+            size: 59
+            sha256: 2b940b972d155c355a5e414ef13499338ccc066579e2d1ba838b3d2d58818e11
+        - storage: /MBD0002E631
+          clsid: 0002CE02-0000-0000-C000-000000000046
+          clsid_info:
+            name: Microsoft Equation 3.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+          native_streams:
+          - stream: "/MBD0002E631/\x01Ole10Native"
+            size: 160
+            sha256: 209356b096717ce3b648908f9a1c5dd853f17d6fdb7a51b9c405b6c5d5afefcc
+      file:
+        sha256: 7fc25a391759e8a559e31b2be1bba41472fb4c675bd5fa8524dff8a1f5a40e9e
+        size: 23552
+        container: cfb
+        format: xls
+        office_family: excel
+        metadata:
+          codepage: 1252
+          author: Windows User
+          last_saved_by: Windows User
+          application: Microsoft Excel
+          created: 21.05.2018 09:06:10 UTC
+          modified: 21.05.2018 09:25:03 UTC
+        features:
+          embedded_objects: true
+        inherited_features:
+          embedded_objects: true
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 00020820-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: Microsoft Excel 97-2003 Worksheet
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+            notes:
+            - 'ProgID: Excel.Sheet.8'
+          stream_count: 11
+          storage_count: 3
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47
+          - path: "/\x01CompObj"
+            type: stream
+            size: 107
+            sha256: 87ade35570052baa0206f10a3fb754b7bb427fe019f2450989f6ba329254566e
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+          - path: /Workbook
+            type: stream
+            size: 18295
+            sha256: 4980a67a313ee59e3c0a9ff8baea0f3a461d4d6c21119f462260d464375df9ab
+            embedded_documents:
+            - offset: 13235
+              sha256: ecec249571a0905317213fb53d15c97b6339d73b91f263865ae0b60b8383bfda
+              size: 3120
+              file:
+                sha256: ecec249571a0905317213fb53d15c97b6339d73b91f263865ae0b60b8383bfda
+                size: 3120
+                container: ooxml_zip
+                format: office_theme
+                office_family: unknown
+                relationships:
+                - id: rId1
+                  type: officeDocument
+                  target: theme/theme/themeManager.xml
+                struct:
+                - path: '[Content_Types].xml'
+                  sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+                  content_type: application/vnd.openxmlformats-package.content-types+xml
+                  part_kind: content_types
+                - path: _rels/.rels
+                  sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: theme/theme/_rels/themeManager.xml.rels
+                  sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: theme/theme/theme1.xml
+                  sha256: a0df54cd7c507e485061a0ba3de7503eb81f6dfa8cc701ee4478439bdf26dfbb
+                  content_type: application/vnd.openxmlformats-officedocument.theme+xml
+                  part_kind: theme
+                - path: theme/theme/themeManager.xml
+                  sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+                  content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+                  part_kind: theme
+                  relationships:
+                  - id: rId1
+                    type: theme
+                    target: theme/theme/theme1.xml
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 36
+            sha256: 087efb6495f254a2d79265983341bb380e7788a9ac31c3d8724a74708e0a72e9
+          - path: /MBD0002E630
+            type: storage
+          - path: "/MBD0002E630/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/MBD0002E630/\x01Ole10Native"
+            type: stream
+            size: 59
+            sha256: 2b940b972d155c355a5e414ef13499338ccc066579e2d1ba838b3d2d58818e11
+          - path: /MBD0002E631
+            type: storage
+          - path: "/MBD0002E631/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/MBD0002E631/\x01Ole10Native"
+            type: stream
+            size: 160
+            sha256: 209356b096717ce3b648908f9a1c5dd853f17d6fdb7a51b9c405b6c5d5afefcc
+          - path: "/\x05SummaryInformation"
+            type: stream
+            size: 224
+            sha256: 0505bbbec14c9ecd95c86a78d165b8ec3516675243f8a4a747e48ce69148908a
+          - path: "/\x05DocumentSummaryInformation"
+            type: stream
+            size: 244
+            sha256: ef186af0847c3cd874f06ab101e02b38a635166c3dff40657a7f4ac41b70d4cc
+          ole_objects:
+          - storage: /MBD0002E630
+            clsid: 0002CE02-0000-0000-C000-000000000046
+            clsid_info:
+              name: Microsoft Equation 3.0
+              references:
+              - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+            native_streams:
+            - stream: "/MBD0002E630/\x01Ole10Native"
+              size: 59
+              sha256: 2b940b972d155c355a5e414ef13499338ccc066579e2d1ba838b3d2d58818e11
+          - storage: /MBD0002E631
+            clsid: 0002CE02-0000-0000-C000-000000000046
+            clsid_info:
+              name: Microsoft Equation 3.0
+              references:
+              - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+            native_streams:
+            - stream: "/MBD0002E631/\x01Ole10Native"
+              size: 160
+              sha256: 209356b096717ce3b648908f9a1c5dd853f17d6fdb7a51b9c405b6c5d5afefcc

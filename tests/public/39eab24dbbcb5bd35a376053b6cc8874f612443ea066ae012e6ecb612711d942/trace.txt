@@ -1,0 +1,6 @@
+DOC:document                                     , Load              , opened Word macro-enabled document (.docm); container: OPC/OOXML ZIP package
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: AutoOpen
+VBA:ThisDocument.cls:45::DecryptEPI              , FullEvaluation    , Debug.Print 143
+VBA:ThisDocument.cls:45::DecryptEPI              , FullEvaluation    , Debug.Print 136
+VBA:ThisDocument.cls:55::AutoOpen                , FullEvaluation    , Debug.Print "c^"
+VBA:ThisDocument.cls:55::AutoOpen                , StringValue       , Debug.Print -> "c^"

@@ -1,0 +1,120 @@
+case: 98fefc24267f4e3e1b1da59c9d1868f446879f2a8d99e63e6300922468880bcd
+modules:
+- path: scripts/98fefc24267f4e3e1b1da59c9d1868f446879f2a8d99e63e6300922468880bcd/NewMacros.bas
+  ast:
+    items:
+    - type: procedure
+      procedure:
+        line: 1
+        end_line: 4
+        name: Msg2
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 3
+          kind:
+            type: call
+            callee:
+              source: MsgBox
+              kind:
+                type: identifier
+                name: MsgBox
+            args:
+            - source: '"Hello Everyone"'
+              kind:
+                type: literal
+                literal: string
+                value: Hello Everyone
+            - source: '"Introduction"'
+              kind:
+                type: literal
+                literal: string
+                value: Introduction
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 3
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 3
+    context: call.arg
+    expression:
+      source: '"Hello Everyone"'
+      kind:
+        type: literal
+        literal: string
+        value: Hello Everyone
+  - line: 3
+    context: call.arg
+    expression:
+      source: '"Introduction"'
+      kind:
+        type: literal
+        literal: string
+        value: Introduction
+- path: scripts/98fefc24267f4e3e1b1da59c9d1868f446879f2a8d99e63e6300922468880bcd/ThisDocument.cls
+  ast:
+    items:
+    - type: procedure
+      procedure:
+        line: 1
+        end_line: 4
+        name: Msg2
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 3
+          kind:
+            type: call
+            callee:
+              source: MsgBox
+              kind:
+                type: identifier
+                name: MsgBox
+            args:
+            - source: '"Hello Everyone"'
+              kind:
+                type: literal
+                literal: string
+                value: Hello Everyone
+            - source: '"Introduction"'
+              kind:
+                type: literal
+                literal: string
+                value: Introduction
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 3
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 3
+    context: call.arg
+    expression:
+      source: '"Hello Everyone"'
+      kind:
+        type: literal
+        literal: string
+        value: Hello Everyone
+  - line: 3
+    context: call.arg
+    expression:
+      source: '"Introduction"'
+      kind:
+        type: literal
+        literal: string
+        value: Introduction

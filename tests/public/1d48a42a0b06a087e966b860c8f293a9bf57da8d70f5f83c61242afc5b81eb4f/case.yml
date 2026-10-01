@@ -1,0 +1,5 @@
+sha256: "1d48a42a0b06a087e966b860c8f293a9bf57da8d70f5f83c61242afc5b81eb4f"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/oletools/thirdparty/oledump/plugin_biff.py#L37"
+description: "Excel XLM workbook that stages shellcode bytes through VirtualAlloc and WriteProcessMemory calls."

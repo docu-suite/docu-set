@@ -1,0 +1,658 @@
+file:
+  name: 46afa83e0b43fdb9062dd3e5fb7805997c432dd96f09ddf81f2162781daaf834
+  sha256: 46afa83e0b43fdb9062dd3e5fb7805997c432dd96f09ddf81f2162781daaf834
+  size: 933258
+  container: ooxml_zip
+  format: docm
+  office_family: word
+  metadata:
+    author: London
+    last_saved_by: United Kingdom London
+    application: Microsoft Office Word
+    created: 2020-07-12T10:32:00Z
+    modified: 2020-07-12T10:43:00Z
+  features:
+    vba_project: true
+    embedded_objects: true
+    external_relationships: true
+  inherited_features:
+    vba_project: true
+    embedded_objects: true
+    external_relationships: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 51fddb939ace45629ef8e5be2f9726b2237c6727af3af3863811944bdd1a5a84
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 1cda7c800b7b57f5ece6151a74fcbc258a52444b761de5ddce8ed340dc2d35a6
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: df42d0922ea88813737558d86a714b159324ba4ca7526e80725230fe5fe7c7fd
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: word/_rels/document.xml.rels
+    sha256: c278dd791902b0b5bfcf50a4e327f4819a91003192025aed44fbc39fba0dd0f7
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/vbaProject.bin.rels
+    sha256: c97833e6456aa2bfe9be614f9c3ae41a8ef764b1cc3af92c6a6f273c62309122
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: fccb2c8a52ce8a3172c13ad56c2092a88a66be35d4062e20e45d196046d6b89b
+    content_type: application/vnd.ms-word.document.macroEnabled.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: vbaProject
+      target: word/vbaProject.bin
+    - id: rId10
+      type: image
+      target: word/media/image3.jpeg
+    - id: rId11
+      type: image
+      target: https://compareyourfootprint.com/wp-content/uploads/2018/11/scope-1-2-3.jpg
+      target_mode: External
+    - id: rId12
+      type: hyperlink
+      target: http://www.ghgprotocol.org/sites/default/files/ghgp/standards/Scope3_Calculation_Guidance_0.pdf
+      target_mode: External
+    - id: rId13
+      type: hyperlink
+      target: mailto:http://www.27001-online.com/?_src=_popwnd
+      target_mode: External
+    - id: rId14
+      type: hyperlink
+      target: https://www.privacyshield.gov/
+      target_mode: External
+    - id: rId15
+      type: hyperlink
+      target: word/mailto:privacy@bpaww.com
+      target_mode: External
+    - id: rId16
+      type: hyperlink
+      target: word/mailto:info@bpaww.com
+      target_mode: External
+    - id: rId17
+      type: hyperlink
+      target: http://ec.europa.eu/justice/data-protection/article-29/structure/data-protection-authorities/index_en.htm
+      target_mode: External
+    - id: rId18
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId19
+      type: theme
+      target: word/theme/theme1.xml
+    - id: rId2
+      type: numbering
+      target: word/numbering.xml
+    - id: rId3
+      type: styles
+      target: word/styles.xml
+    - id: rId4
+      type: settings
+      target: word/settings.xml
+    - id: rId5
+      type: webSettings
+      role: settings
+      target: word/webSettings.xml
+    - id: rId6
+      type: image
+      target: word/media/image1.png
+    - id: rId7
+      type: image
+      target: https://mailsigning.pythonanywhere.com/api?req=mmlamb
+      target_mode: External
+    - id: rId8
+      type: image
+      target: word/media/image2.emf
+    - id: rId9
+      type: oleObject
+      target: word/embeddings/oleObject1.bin
+  - path: word/embeddings/oleObject1.bin
+    sha256: f3850b6a9e7b4efc75cfbe234652b7ba61277679d21beed4d8c988a6be1d022f
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: f3850b6a9e7b4efc75cfbe234652b7ba61277679d21beed4d8c988a6be1d022f
+      size: 795648
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 13
+        first_directory_sector: 1
+        root_clsid: 0003000C-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 2
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 786762
+          sha256: 5685883e9bf8beba078dcb9344a61572f76ca4774e69886e876ef640fa6cb7e3
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 786758
+          filename: HelpDocumented.docm
+          source_path: A:\HelpDocumented.docm
+          temp_path: C:\Users\ADMINI~1\AppData\Local\Temp\2\HelpDocumented.docm
+          sha256: b4b89448192652e50158f87b80c48738d5ce133a127610b7691b5fab99587aa8
+          size: 786432
+          file:
+            name: HelpDocumented.docm
+            sha256: b4b89448192652e50158f87b80c48738d5ce133a127610b7691b5fab99587aa8
+            size: 786432
+            container: ooxml_encrypted_package
+            format: ooxml_encrypted
+            office_family: unknown
+            encryption:
+              encrypted: true
+              scheme: OOXML encrypted package
+              password_provided: true
+            decrypted_package:
+              password: '1008744'
+              file:
+                name: HelpDocumented.docm.docm
+                sha256: cc2bb43af6bf6e4beaac7c6533cb05b28050a1aa4083d68d80d9c7a817871c0d
+                size: 774090
+                container: ooxml_zip
+                format: docm
+                office_family: word
+                metadata:
+                  application: Microsoft Office Word
+                  created: 2020-07-08T07:41:00Z
+                  modified: 2020-07-09T12:23:00Z
+                features:
+                  vba_project: true
+                  embedded_objects: true
+                  external_relationships: true
+                inherited_features:
+                  vba_project: true
+                  embedded_objects: true
+                  external_relationships: true
+                relationships:
+                - id: rId1
+                  type: officeDocument
+                  target: word/document.xml
+                - id: rId2
+                  type: core-properties
+                  target: docProps/core.xml
+                - id: rId3
+                  type: extended-properties
+                  target: docProps/app.xml
+                struct:
+                - path: '[Content_Types].xml'
+                  sha256: c57524151b4d4f519d372a8e2a4489de63e5c042f1200bf7b859d0c14365a09e
+                  content_type: application/vnd.openxmlformats-package.content-types+xml
+                  part_kind: content_types
+                - path: _rels/.rels
+                  sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: docProps/app.xml
+                  sha256: 18e50ab73109747cff4940bb24eb2d4292c50687bdaa76e09e4f0f08613ba41f
+                  content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+                  part_kind: extended_properties
+                - path: docProps/core.xml
+                  sha256: 156fd379422d20a134705ac8703cf6e8cd9ca7f2bbf8d3f26f7341215a87c0e4
+                  content_type: application/vnd.openxmlformats-package.core-properties+xml
+                  part_kind: core_properties
+                - path: word/_rels/document.xml.rels
+                  sha256: a4959d32f51ad113dcd94f4ffd4dd39d22e0f08a4a2d6194c57db9c95fa51f9c
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: word/_rels/vbaProject.bin.rels
+                  sha256: c97833e6456aa2bfe9be614f9c3ae41a8ef764b1cc3af92c6a6f273c62309122
+                  content_type: application/vnd.openxmlformats-package.relationships+xml
+                  part_kind: relationships
+                - path: word/document.xml
+                  sha256: c13539aa37efed71a32ef26c74a3ad80625e60410fb5641b58ee5bc73de82469
+                  content_type: application/vnd.ms-word.document.macroEnabled.main+xml
+                  part_kind: main_document
+                  relationships:
+                  - id: rId1
+                    type: vbaProject
+                    target: word/vbaProject.bin
+                  - id: rId10
+                    type: oleObject
+                    target: word/embeddings/oleObject2.bin
+                  - id: rId11
+                    type: image
+                    target: https://mailsigning.pythonanywhere.com/api?req=mmp2
+                    target_mode: External
+                  - id: rId12
+                    type: fontTable
+                    target: word/fontTable.xml
+                  - id: rId13
+                    type: theme
+                    target: word/theme/theme1.xml
+                  - id: rId2
+                    type: styles
+                    target: word/styles.xml
+                  - id: rId3
+                    type: settings
+                    target: word/settings.xml
+                  - id: rId4
+                    type: webSettings
+                    role: settings
+                    target: word/webSettings.xml
+                  - id: rId5
+                    type: footnotes
+                    role: header_footer
+                    target: word/footnotes.xml
+                  - id: rId6
+                    type: endnotes
+                    role: header_footer
+                    target: word/endnotes.xml
+                  - id: rId7
+                    type: image
+                    target: word/media/image1.emf
+                  - id: rId8
+                    type: oleObject
+                    target: word/embeddings/oleObject1.bin
+                  - id: rId9
+                    type: image
+                    target: word/media/image2.emf
+                - path: word/embeddings/oleObject1.bin
+                  sha256: 71816159597f4e1b36dcce4b0ace7d343874f2f154bacf18e6a062c375ea372c
+                  content_type: application/vnd.openxmlformats-officedocument.oleObject
+                  part_kind: ole_object
+                  file:
+                    name: oleObject1.bin
+                    sha256: 71816159597f4e1b36dcce4b0ace7d343874f2f154bacf18e6a062c375ea372c
+                    size: 760320
+                    container: cfb
+                    format: unknown
+                    office_family: unknown
+                    cfb:
+                      sector_size: 512
+                      fat_sector_count: 12
+                      first_directory_sector: 1
+                      root_clsid: 0003000C-0000-0000-C000-000000000046
+                      root_clsid_info:
+                        name: OLE Package Object
+                        references:
+                        - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+                        notes:
+                        - may contain and run an embedded file
+                      stream_count: 3
+                      storage_count: 1
+                      entries:
+                      - path: /
+                        type: storage
+                      - path: "/\x03EPRINT"
+                        type: stream
+                        size: 4992
+                        sha256: 3e098350f7faa69a9aae3f5eb437f5b7bcd1a52d927089a750c63a512ccc7334
+                      - path: "/\x03ObjInfo"
+                        type: stream
+                        size: 6
+                        sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+                      - path: "/\x01Ole10Native"
+                        type: stream
+                        size: 746513
+                        sha256: 9b75029ea46ec6229dc7ac004068215506684872d86a7fd72be088e49ff52113
+                      package:
+                        stream: "/\x01Ole10Native"
+                        native_data_size: 746509
+                        filename: Helper.png
+                        source_path: F:\helpfile\Helper.png
+                        temp_path: C:\Users\Rootiela\AppData\Local\Temp\3\Helper.png
+                        sha256: a11d57b8f6406a0912fefa20bb2f5f3067aa43a20e47404343fb082c57819d6a
+                        size: 746237
+                - path: word/embeddings/oleObject2.bin
+                  sha256: 85eb3b3b904f3b757fd8061273d9678015fef5ae12ce5a7c8fd1a28ecf342168
+                  content_type: application/vnd.openxmlformats-officedocument.oleObject
+                  part_kind: ole_object
+                  file:
+                    name: oleObject2.bin
+                    sha256: 85eb3b3b904f3b757fd8061273d9678015fef5ae12ce5a7c8fd1a28ecf342168
+                    size: 14848
+                    container: cfb
+                    format: unknown
+                    office_family: unknown
+                    cfb:
+                      sector_size: 512
+                      fat_sector_count: 1
+                      first_directory_sector: 1
+                      root_clsid: 0003000C-0000-0000-C000-000000000046
+                      root_clsid_info:
+                        name: OLE Package Object
+                        references:
+                        - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+                        notes:
+                        - may contain and run an embedded file
+                      stream_count: 3
+                      storage_count: 1
+                      entries:
+                      - path: /
+                        type: storage
+                      - path: "/\x03EPRINT"
+                        type: stream
+                        size: 5004
+                        sha256: f6136dd354ab2d8956ee8fdc41636aed518aa68f6ea2b4a082df19fb33fd88a2
+                      - path: "/\x03ObjInfo"
+                        type: stream
+                        size: 6
+                        sha256: c76d13c663d06a97039cc7f187cdd40ef626e4dd7c9e2b10f0ee104e9473c515
+                      - path: "/\x01Ole10Native"
+                        type: stream
+                        size: 7032
+                        sha256: 4ce5b5bd43c0020ea06e41f99b4d876fd82a65d300fef28ec94a6df0c95e389f
+                      package:
+                        stream: "/\x01Ole10Native"
+                        native_data_size: 7028
+                        filename: Helpfile.jpg
+                        source_path: A:\persistence_chm\Helpfile.jpg
+                        temp_path: C:\Users\ADMINI~1\AppData\Local\Temp\Helpfile.jpg
+                        sha256: 190e7f3e9c463cd133090f97c4884226b8a5d3d6ecb62123f8fef423af47914d
+                        size: 6723
+                - path: word/endnotes.xml
+                  sha256: a758949e2d308384d10bb63d23acc14753d13da85b5180c303ec22366a99dfdf
+                  content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml
+                  part_kind: header_footer
+                - path: word/fontTable.xml
+                  sha256: 916d3e3b36986473e4f3d615ddfe94a60398f303001aa89b7f87a258d41c494d
+                  content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+                  part_kind: font_table
+                - path: word/footnotes.xml
+                  sha256: cc842c6e4eecbe7a54a5f91cae4dbf9d064b10cb991ea247f5a3c7aac14fe505
+                  content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml
+                  part_kind: header_footer
+                - path: word/media/image1.emf
+                  sha256: 3e098350f7faa69a9aae3f5eb437f5b7bcd1a52d927089a750c63a512ccc7334
+                  content_type: image/x-emf
+                  part_kind: image
+                - path: word/media/image2.emf
+                  sha256: f6136dd354ab2d8956ee8fdc41636aed518aa68f6ea2b4a082df19fb33fd88a2
+                  content_type: image/x-emf
+                  part_kind: image
+                - path: word/settings.xml
+                  sha256: f3ea1620254ca0dbac3faa771f598cf4b42051728301afef1c06249931a2aaa7
+                  content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+                  part_kind: settings
+                - path: word/styles.xml
+                  sha256: 9603b4730427248472da2412d01c04fa7cf76cd5f91588b254983ab56809f75b
+                  content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+                  part_kind: styles
+                - path: word/theme/theme1.xml
+                  sha256: 95e9db2278364c40d924d624dc9865105d277c22ddee7b3f459b069338b8c56a
+                  content_type: application/vnd.openxmlformats-officedocument.theme+xml
+                  part_kind: theme
+                - path: word/vbaData.xml
+                  sha256: 54e276101698c1f0ca41b180188e182311450048c854f479e8055b341991ecfa
+                  content_type: application/vnd.ms-word.vbaData+xml
+                  part_kind: vba_data
+                - path: word/vbaProject.bin
+                  sha256: c1a2e7c4f01f1fe4d2aa9c94e752f4856a4ca22384b007c648e9af995b2315b4
+                  content_type: application/vnd.ms-office.vbaProject
+                  part_kind: vba_project
+                  relationships:
+                  - id: rId1
+                    type: wordVbaData
+                    target: word/vbaData.xml
+                - path: word/webSettings.xml
+                  sha256: e11ebe0889ebff05d314864417a50934efcf197349d9f3a89802be3076fa2a73
+                  content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+                  part_kind: settings
+                vba_projects:
+                - source: word/vbaProject.bin
+                  source_sha256: c1a2e7c4f01f1fe4d2aa9c94e752f4856a4ca22384b007c648e9af995b2315b4
+                  codepage: 1252
+                  name: Project
+                  id: '{F2342205-FD0F-41FE-8B14-82BACF6881AC}'
+                  protected: true
+                  protection:
+                    cmg_len: 22
+                    dpb_len: 18
+                    gc_len: 18
+                  entries:
+                  - kind: document
+                    name: ThisDocument
+                    raw_value: ThisDocument/&H00000000
+                  - kind: module
+                    name: NewMacros
+                    raw_value: NewMacros
+                  references:
+                  - kind: registered
+                    name: stdole
+                    raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\System32\stdole2.tlb#OLE Automation'
+                    guid: 00020430-0000-0000-C000-000000000046
+                    version: '2.0'
+                    lcid: '0'
+                    path: C:\Windows\System32\stdole2.tlb
+                    description: OLE Automation
+                  - kind: project
+                    name: Normal
+                    raw_value: '*\CNormal'
+                    version: '1626483195.4'
+                    path: Normal
+                  - kind: registered
+                    name: Office
+                    raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE15\MSO.DLL#Microsoft Office 15.0 Object Library'
+                    guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+                    version: '2.0'
+                    lcid: '0'
+                    path: C:\Program Files\Common Files\Microsoft Shared\OFFICE15\MSO.DLL
+                    description: Microsoft Office 15.0 Object Library
+                  modules:
+                  - name: ThisDocument
+                    kind: document_or_class
+                    stream: ThisDocument
+                    sha256: 76f615001478cc8d4cce6fe76f75b2ca62880736645e205dfce15fc20f92e650
+                    stream_size: 970
+                    stream_sha256: 3d6c47f585b5bc6bbd0f53e3806593a0374b020bdf09657a0ec76845236a8dfc
+                    source_offset: 813
+                    pcode:
+                      compiled_sha256: 07fb844df5a4e266092ef60f08770487edcf3af3a012582bc72cc9cf0ca7a7ad
+                      version: 166
+                      vba_version: 7
+                      is_64bit: true
+                      line_count: 0
+                      line_table_offset: 783
+                      pcode_start: 799
+                  - name: NewMacros
+                    kind: procedural
+                    stream: NewMacros
+                    sha256: 845fd27732b555d9681d8edc02c6e839e4e9fa02dc4c37b5f4c61258793add44
+                    stream_size: 7686
+                    stream_sha256: b47f67f784c39cd8cc177be7b657866848b0b518cd2829972ede4011aa76a047
+                    source_offset: 6286
+                    pcode:
+                      compiled_sha256: 64caecdb947c63db39ac4b5e3a11f0e98851de398339bd7c78a17340132a71ee
+                      version: 166
+                      vba_version: 7
+                      is_64bit: true
+                      line_count: 89
+                      line_table_offset: 3484
+                      pcode_start: 4568
+            cfb:
+              sector_size: 512
+              fat_sector_count: 15
+              first_directory_sector: 1
+              stream_count: 6
+              storage_count: 5
+              entries:
+              - path: /
+                type: storage
+              - path: "/\x06DataSpaces"
+                type: storage
+              - path: "/\x06DataSpaces/Version"
+                type: stream
+                size: 76
+                sha256: e81d2d7f4d8b4aa96a9d1ac9aad489caa06f24c3de2b66471479daf34672ce3a
+              - path: "/\x06DataSpaces/DataSpaceMap"
+                type: stream
+                size: 112
+                sha256: b520d7662070c97304b0bbff09af9f61baaa6872976663ed1a886abc7c29cb15
+              - path: "/\x06DataSpaces/DataSpaceInfo"
+                type: storage
+              - path: "/\x06DataSpaces/DataSpaceInfo/StrongEncryptionDataSpace"
+                type: stream
+                size: 64
+                sha256: 167181108f6fd083cd67d569e9906a592ca923bc2d4c571ed1242caf92ed48f8
+              - path: "/\x06DataSpaces/TransformInfo"
+                type: storage
+              - path: "/\x06DataSpaces/TransformInfo/StrongEncryptionTransform"
+                type: storage
+              - path: "/\x06DataSpaces/TransformInfo/StrongEncryptionTransform/\x06Primary"
+                type: stream
+                size: 200
+                sha256: 990349482cd707ba3093d6fff5bb72167a38f0831e58789a92c25cdeb01f7f93
+              - path: /EncryptionInfo
+                type: stream
+                size: 1289
+                sha256: fd87430c71dfbb21230d3aeaf0a935e80f052af718115b9957d3d950dd4bbc41
+              - path: /EncryptedPackage
+                type: stream
+                size: 774104
+                sha256: c1e9e780e43f59420e605da8dd44b070f2bd053d02d6224c752422f887688788
+  - path: word/fontTable.xml
+    sha256: 9a17a64ea32b39019417a34ef0688a938e16306233a40e6fad58a0166da1d6b2
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+    part_kind: font_table
+  - path: word/media/image1.png
+    sha256: 566e70ce9b8efaf4e9c95772aa930b42b755e86808be871889a8cf5c6b02a5a5
+    content_type: image/png
+    part_kind: image
+  - path: word/media/image2.emf
+    sha256: e5232fd40688feb50eda596e3d025baece6b7b99f17a444b562736d73ae4fec5
+    content_type: image/x-emf
+    part_kind: image
+  - path: word/media/image3.jpeg
+    sha256: df9f757f1b1b9265ae1bbe85a46ae0bbd16a85824819885aac4bb784e669af54
+    content_type: image/jpeg
+    part_kind: image
+  - path: word/numbering.xml
+    sha256: 03faa94adb3238ed434f526ff6210e47d3b359c6dc125d31187f8453c9fcd30f
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml
+    part_kind: numbering
+  - path: word/settings.xml
+    sha256: a14cca670cdcd09c3b750400e44e746bf4f67318768adccc820112c62b4b7fd6
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+  - path: word/styles.xml
+    sha256: f1ac0a475ae12e27dd4f85acd69a5977b5a13570501fb2cdade94585d8d32d4a
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+    part_kind: styles
+  - path: word/theme/theme1.xml
+    sha256: 2fc1eb21b61950e440496e896ec96386689edad2ca3bd95df0c134b32afe6431
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: word/vbaData.xml
+    sha256: 06d8e4868477658dd913dbf0f9199155f5a2297d92f52bc6144f939596946e07
+    content_type: application/vnd.ms-word.vbaData+xml
+    part_kind: vba_data
+  - path: word/vbaProject.bin
+    sha256: 11fa3d1fdc451b1a06a910137bf98040dcc95704a370948df6b23a624e27c260
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+    relationships:
+    - id: rId1
+      type: wordVbaData
+      target: word/vbaData.xml
+  - path: word/webSettings.xml
+    sha256: f096acb67339b77d0e2dd9afd8fc8f34e7b563101773f433d0ed540859d6cb13
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+    part_kind: settings
+  vba_projects:
+  - source: word/vbaProject.bin
+    source_sha256: 11fa3d1fdc451b1a06a910137bf98040dcc95704a370948df6b23a624e27c260
+    codepage: 1252
+    name: Project
+    id: '{ACF7E377-1CEE-4FB4-B49E-184FDB66D964}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 18
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: module
+      name: NewMacros
+      raw_value: NewMacros
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\System32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\System32\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1626871435.8'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 76f615001478cc8d4cce6fe76f75b2ca62880736645e205dfce15fc20f92e650
+      stream_size: 938
+      stream_sha256: 357ff8f83682b1d8379082b1188205e3830cc67609843867dcffa4dc494dbb1b
+      source_offset: 781
+      pcode:
+        compiled_sha256: dde7703cbf42e62cf1e38af5f3e9ecf23700a925643dd8f62df198e3b26d6a26
+        version: 178
+        vba_version: 7
+        is_64bit: true
+        line_count: 0
+        line_table_offset: 751
+        pcode_start: 767
+    - name: NewMacros
+      kind: procedural
+      stream: NewMacros
+      sha256: 8eb872cf2244c9ec648ae8c7d532cf3f3170d2f9f18fd55409d6bd37ba23f8a5
+      stream_size: 5475
+      stream_sha256: e73d512a8bf6aaf65c31cd7669c57e6d4932b397c184b6ec36ee03aa5c80068b
+      source_offset: 4043
+      pcode:
+        compiled_sha256: 5087d97e34ac125006dbe05e9c2311acea89808208b865075a92c853d664b946
+        version: 178
+        vba_version: 7
+        is_64bit: true
+        line_count: 98
+        line_table_offset: 1365
+        pcode_start: 2557

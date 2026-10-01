@@ -1,0 +1,5 @@
+sha256: "fdd7e960c338f6c51e34804bf2a7845fc8135e1e96b63fef046ea5fe961209e6"
+format: "xlsx"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/95"
+description: "Performance/loader regression from extracting hundreds of thousands of empty cells."

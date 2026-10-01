@@ -1,0 +1,10 @@
+VBA:oletools/DocVarDump.bas:32::DocVarDump       , FullEvaluation    , DocVarDump()
+VBA:oletools/DocVarDump.bas:33::DocVarDump       , EnvEmulation      , FreeFile -> 1
+VBA:oletools/DocVarDump.bas:33::DocVarDump       , FullEvaluation    , intFileNum = 1
+VBA:oletools/DocVarDump.bas:34::DocVarDump       , EnvEmulation      , Environ("TEMP") -> "C:\\Users\\Public\\Temp"
+VBA:oletools/DocVarDump.bas:34::DocVarDump       , FullEvaluation    , FName = "C:\\Users\\Public\\Temp\\docvardump.txt"
+VBA:oletools/DocVarDump.bas:35::DocVarDump       , FullEvaluation    , Open "C:\\Users\\Public\\Temp\\docvardump.txt" As 1
+VBA:oletools/DocVarDump.bas:36::DocVarDump       , PartialEvaluation , FOR Each myvar in Object(ActiveDocument.Variables)
+VBA:oletools/DocVarDump.bas:42::DocVarDump       , FullEvaluation    , Close 1 
+VBA:oletools/DocVarDump.bas:43::DocVarDump       , HostAction        , Object(Documents).Open("C:\\Users\\Public\\Temp\\docvardump.txt")
+warning: entry point unknown; running callgraph-inferred entrypoint: oletools/DocVarDump.bas::DocVarDump

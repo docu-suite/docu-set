@@ -1,0 +1,6 @@
+sha256: "2bde927f70e5eab71bcc40c35edda033547150c5a2b055080abbc668d23955a4"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/issues/562"
+  - "https://github.com/decalage2/oletools/files/4504824/zample.zip"
+description: "Encrypted Excel workbook whose XLM trace reconstructs URLDownloadToFileA and ShellExecuteA payload actions."

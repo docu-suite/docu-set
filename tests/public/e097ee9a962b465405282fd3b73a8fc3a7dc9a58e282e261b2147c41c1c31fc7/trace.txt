@@ -1,0 +1,16 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , EmulationFlow     , VBA P-code flow: no-entrypoint
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!A1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!A1
+XLM:A1                                           , FullEvaluation    , SELECT(B1:A10:IV10:B1:B65536,B1)
+XLM:A2                                           , FullEvaluation    , SET.NAME(arg,1)
+XLM:A3                                           , FullEvaluation    , SET.NAME(custfunc,C1)
+XLM:A4                                           , FullEvaluation    , custFunc("=ALERT(""HELLO"",2)")
+XLM:C1                                           , FullEvaluation    , ARGUMENT(arg,=ALERT("HELLO",2))
+XLM:C2                                           , FullEvaluation    , FORMULA("ALERT(""HELLO"",2)",C3)
+XLM:C3                                           , HostAction        , ALERT("HELLO",2)
+XLM:C4                                           , FullEvaluation    , FORMULA("",C3)
+XLM:C5                                           , FullEvaluation    , RETURN()
+XLM:A5                                           , End               , HALT()

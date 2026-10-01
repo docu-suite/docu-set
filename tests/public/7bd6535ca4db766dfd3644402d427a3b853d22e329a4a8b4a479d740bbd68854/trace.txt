@@ -1,0 +1,9 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , EmulationFlow     , VBA P-code flow: preview; entrypoints: modShowFilePics::InsertPicFromFile, Sheet1::Worksheet_Change
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; emitting full project preview
+VBA-PCode:Sheet1:4::Worksheet_Change             , CallEvaluation    , InsertPicFromFile(<omitted>, rDestCells: Range("rngPicDisplayCells", strFileLoc: Range("rngFileLocation").Value), blnFitInDestHeight: true, strPicName: "MyDVPic")
+VBA-PCode:modShowFilePics:16::InsertPicFromFile  , PartialEvaluation , shtWS.Shapes(strPicName).Delete
+VBA-PCode:modShowFilePics:22::InsertPicFromFile  , PartialEvaluation , shtWS.Shapes.AddPicture(Filename: strFileLoc, LinkToFile: msoFalse, SaveWithDocument: msoTrue, named_arg(0x00dc: (Left + 1)), Top: (Top + 1), named_arg(0x0180: (Height - 1)), Height: (Height - 1))
+VBA-PCode:modShowFilePics:26::InsertPicFromFile  , PartialEvaluation , oNewPic.ScaleHeight(Factor: 1, RelativeToOriginalSize: msoTrue)
+VBA-PCode:modShowFilePics:27::InsertPicFromFile  , PartialEvaluation , oNewPic.ScaleWidth(Factor: 1, RelativeToOriginalSize: msoTrue)

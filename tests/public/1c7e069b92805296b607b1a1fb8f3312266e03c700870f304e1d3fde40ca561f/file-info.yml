@@ -1,0 +1,2254 @@
+file:
+  name: 1c7e069b92805296b607b1a1fb8f3312266e03c700870f304e1d3fde40ca561f
+  sha256: 1c7e069b92805296b607b1a1fb8f3312266e03c700870f304e1d3fde40ca561f
+  size: 1071616
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    last_saved_by: Uffici-Paolo
+    created: 05.05.1998 14:31:32 UTC
+    modified: 31.10.2025 17:39:19 UTC
+  features:
+    vba_project: true
+    xlm_macros: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 17
+    first_directory_sector: 2073
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 130
+    storage_count: 17
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 116
+      sha256: f9242f60dda4a7e3d5d0d3f9973fd7758faf3c23918fc4d67256eb26b086cc3e
+    - path: /Workbook
+      type: stream
+      size: 231857
+      sha256: 0139dd1bb4b4e44fdc2b00cd5a4e106aea14f367fb4db934f39b5c68124e9eff
+    - path: /Revision Log
+      type: stream
+      size: 390
+      sha256: fd51deba37c6636b7ff94facecd3e7dcac282f142d9d63e2acab6d180db3bda1
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 2466
+      sha256: 4378f15846175afa1b585dd4d3cd189a8494c3e6b23ecc1003802aeb1273e3ad
+    - path: /_VBA_PROJECT_CUR/VBA/Nas
+      type: stream
+      size: 2353
+      sha256: c4b4a26a76e8dba0fe245ae4128d0ad93080a421d08b9a5c7a7bbe5f6eca5e1d
+    - path: /_VBA_PROJECT_CUR/VBA/Test
+      type: stream
+      size: 3226
+      sha256: 9d2ca330d199dd86e1394bfcaa10bbf21f6c73da310055ec48567da1bf13299d
+    - path: /_VBA_PROJECT_CUR/VBA/Amazon
+      type: stream
+      size: 6131
+      sha256: f63da7152d11b76a0f8f82768cde35493cfb2b73f48b7d2baf9de5b6b8787e0a
+    - path: /_VBA_PROJECT_CUR/VBA/Foglio2
+      type: stream
+      size: 39142
+      sha256: f11e447bcaa0cf367778bb632d3db0b3a48a200f1f6ffdfb94258a95a1135537
+    - path: /_VBA_PROJECT_CUR/VBA/PI_e_CF
+      type: stream
+      size: 22014
+      sha256: 02c338da1ccd415196991b5a90fccaa8da40a2bddc50b81ccb7675c1d8de50a9
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 76438
+      sha256: 39ca6838b9db71d089acb66ed028f03ef997756dd411a29bab287766b48f22cd
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 3595
+      sha256: 16529fb3a653fd6a38739061978812989a7bbd46b10d012cc8d594f2255ed4d0
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 1180
+      sha256: 733f7825b4b51f7e2529a08ef0d8f76e8603110acaa86e8f9a486e018227bd2e
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 9430
+      sha256: 33e852d141f87c4db5495737aa2e31500b07c98914749eb7d5712b392fada400
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_4
+      type: stream
+      size: 260
+      sha256: 24af9b7405460d1cc17c8447b91cb2f1638a1d9d44e5cf24fd09eb5ed47b10fb
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_5
+      type: stream
+      size: 177
+      sha256: 6e6ffdf75d175cdfe0b9012b3aa955eed56a189bd6bdc85a4034c3b3f8592d08
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_6
+      type: stream
+      size: 140
+      sha256: 439f85f95369d7c7d48f71f7c65c775f1304bb41fc0dde03552de666080c4004
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_7
+      type: stream
+      size: 3914
+      sha256: a75afbaa3f30841dc3216cb5a1d41ab4da710b36a112da92907952629ee77c85
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_8
+      type: stream
+      size: 838
+      sha256: 171ee2ced6c37372ddc4627fac8f383d362e33315b9a86dc3c9c6975d9e0c1c3
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_9
+      type: stream
+      size: 4050
+      sha256: c3ab5331a83f3a46917d0f4a68dc39194e3e9c5c5085bf55e99070d8ceb22004
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_a
+      type: stream
+      size: 1670
+      sha256: e4e30f7b7155572ba7f02dd008805b8f1126583c25693bf34b3419536292bb51
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_b
+      type: stream
+      size: 251
+      sha256: 62211ec23edfbc02d5df65a121fa1b77cefe2d4865814975f5aebac92c46c904
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_c
+      type: stream
+      size: 4706
+      sha256: 1a53e05d0d050be9b60ce3a8be1af68f5fa60664229ae9c114891753556801de
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_d
+      type: stream
+      size: 351
+      sha256: 80971b3da9ba54c270b32083ae0e8e85a0df7869001937b9c2189812a0803217
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_e
+      type: stream
+      size: 3592
+      sha256: 080fe7f01310f35fce84c1afd2ec9e9078f0eed8a94820c055753e79936e49ed
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_f
+      type: stream
+      size: 177
+      sha256: a3e19f6a5dff69c68775126b12ff4ec40b9ceb9ab2a4bc08bb3dcf9be5f208f9
+    - path: /_VBA_PROJECT_CUR/VBA/Funzioni
+      type: stream
+      size: 15345
+      sha256: d5b380869196ad5f526902e0e3c1d25e3d3359b622e5451690377778acd1e6d9
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_10
+      type: stream
+      size: 2932
+      sha256: 183b89efe521abbe3c97f295ebdb0acd41e46db8ef25e945a6caace3acea2e45
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_11
+      type: stream
+      size: 659
+      sha256: 5aa1a98a468103297d2e58c572c2df5d338158b9bb5ead9b1ecf042212489e71
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_12
+      type: stream
+      size: 260
+      sha256: 4ada7e3c347f27cf444ce5fd6b01f532a8455cdd653d32b25518f207e7b5f14a
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_13
+      type: stream
+      size: 185
+      sha256: 5b2ba6fdd33c14ba1a2cbec73b695e2f7360beca85d701ad2a9e131f00117aa4
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_14
+      type: stream
+      size: 8418
+      sha256: 5b91c750a07c60738366028dd0d579ec5e2d8ec7ea3a5fdabcf8ce0394317c80
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_15
+      type: stream
+      size: 491
+      sha256: e384da55f5e6daf3cb73d3d4689af486b85a19f52ab70fb5360290c451296485
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_16
+      type: stream
+      size: 16470
+      sha256: 165e12b4e44e6c5d63d91713531b5a7eeef62324de098e4b0d54d3c06cfcdb08
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_17
+      type: stream
+      size: 905
+      sha256: a72e39f81932982f8fb6dd4d26ba10b91fa3e901722b9190318d656effbe4e3a
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_18
+      type: stream
+      size: 134
+      sha256: d7ca4522a953f5d768868147c682b1a909a9ebf8bda76c13d706c3690bbf0770
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_19
+      type: stream
+      size: 312
+      sha256: a66e9123402e5f20172aec00c6075c2f057bd8f74a741a075dafd0906aff1524
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1a
+      type: stream
+      size: 124
+      sha256: e079e528ba560140b144cac5aded389fd03a454eb3359f90a0486c826ad7e7e0
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1b
+      type: stream
+      size: 251
+      sha256: 19afd06340ddfaa1e4214d71d17f6347c23404c05f9505db82fbf1bbbcde09f3
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1c
+      type: stream
+      size: 446
+      sha256: d8a7652070fa37c446ec3b05356607dd796e96b7e8a0ac752b89a3aefecbfe1b
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1d
+      type: stream
+      size: 296
+      sha256: 5945b962ade04ff4bc4fbcb8afd6fb791b43aa7979e7e8216ee4f7ce7242203b
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1e
+      type: stream
+      size: 94
+      sha256: 83777c26c912068af6dbf3cf44f39db095a96d8e47b06770ddb778f5db562923
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1f
+      type: stream
+      size: 166
+      sha256: 801ada2c9897b04e6909ecf25aff6c932692c39963be9e10e63a3e685958e97e
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_20
+      type: stream
+      size: 94
+      sha256: dedbfd182822ddc423b090c49fbbf83bdd99e4ceafa2df0bc3263cc23486868e
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_21
+      type: stream
+      size: 148
+      sha256: 5aa687ba25501004f0a26a7120eeb96c8c4f5bd5ad09d8ae5c3483db7b684823
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_22
+      type: stream
+      size: 1034
+      sha256: e4b62d9693c375fe79efb03f4743975a65f77b99675537cc889fbc82a56072f4
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_23
+      type: stream
+      size: 223
+      sha256: 004a12ee651d92429ccc4bf01dd7c8d4f9032be4f92f8bebdff8c0336d4989f1
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_24
+      type: stream
+      size: 2864
+      sha256: ed302c7f0a9b6e2528f0614767cc14041e6964e872b5ff6b134acf78522c1a5f
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_25
+      type: stream
+      size: 222
+      sha256: 7c30ec77166bd2b529a1d7f94a0e9ef2cfa9c4adea3191973f809cc7ea4d0885
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_26
+      type: stream
+      size: 10960
+      sha256: 272697788dd27ec1ca252ebb4d8a49a3b3eb6d31c047d9f777c2a7b5d57817f2
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_27
+      type: stream
+      size: 919
+      sha256: 2d20e74b4326f3e0f29553a31a83104d9a43cc2a58460a1d0eee40c458601d28
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_28
+      type: stream
+      size: 1514
+      sha256: 111cf9ff9228d433f819148903ed2701fd33abef63044a5ca602ab536baa7546
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_29
+      type: stream
+      size: 251
+      sha256: 5f2ace1569fbac16334597176a83902132db245f4713f1e4116a704c7fa619bd
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2a
+      type: stream
+      size: 304
+      sha256: 613fee31a8801584ddaa75bd753cbea4e1ead0fdd61791ea4afdcbd737461349
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2b
+      type: stream
+      size: 66
+      sha256: 14a306ba9aff5cdd17b80f1d873d6509867dda945086a6774020430c02b2f0ba
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2c
+      type: stream
+      size: 21756
+      sha256: 97cd852ba023acabdbc9263ac3973061b10eb37a1508d80f7ea23acd198c5b43
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2d
+      type: stream
+      size: 874
+      sha256: c5af1e6be8f798178193f79057ff41936282853034e8038e1b2b470bd781e045
+    - path: /_VBA_PROJECT_CUR/VBA/Macro_su_CC
+      type: stream
+      size: 128700
+      sha256: e7679aad11c56a8ddcd97457bfdfc1eb4827c753ad0fe8e7f4a1ab0fdc5a3882
+    - path: /_VBA_PROJECT_CUR/VBA/Modulo_Vari
+      type: stream
+      size: 50717
+      sha256: 7f3ee8edf86c68eea7e37c8510395ea5bf576493a9e5db890dd7cc2b85ad13f3
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 1210
+      sha256: 6aaa5b5f0b2b70aad0bbb6c25aaeb3f21a9f9c0a5686b59d0326827e39d91b34
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 38704
+      sha256: 452f8c0e1addcb42ce6c623cd672deb7c1bfa4c37c6d644e8c356958c73d38a2
+    - path: /_VBA_PROJECT_CUR/VBA/Bolle_Fatture
+      type: stream
+      size: 33263
+      sha256: 3ee0b16036bf010eff6e0f3b66984d289037dcc036b65d4cbe5658e1a99806a6
+    - path: /_VBA_PROJECT_CUR/VBA/Copia_Incolla
+      type: stream
+      size: 14151
+      sha256: 380e90bfd9d32efbef21c19e7e6e33421070fe30b11da810832ea2c0d9c4e50c
+    - path: /_VBA_PROJECT_CUR/VBA/frmImmissione
+      type: stream
+      size: 22653
+      sha256: 2c7359f29c03f572fe1b178ae59f342e19f845854b27798faf04aff824d91546
+    - path: /_VBA_PROJECT_CUR/VBA/Apri_Documenti
+      type: stream
+      size: 20936
+      sha256: 4e21f4607532f61bd13b19a1242e536e957dc3438f7013c7875d6502f53c81bc
+    - path: /_VBA_PROJECT_CUR/VBA/Creazione_Recap
+      type: stream
+      size: 4672
+      sha256: 28aa69ab1a28cad742be2226b2ad5383c4f058995e1b3fff45b9662365751c51
+    - path: /_VBA_PROJECT_CUR/VBA/Comandi_VB_utili
+      type: stream
+      size: 4278
+      sha256: 88c8e22b7086660d758b022654573cc0286947c63a29191335281d9aba2e4a20
+    - path: /_VBA_PROJECT_CUR/VBA/PNC_e_Agg_formule
+      type: stream
+      size: 5102
+      sha256: 030bccf2a39bcd7e8134c0f7a981b08069b85e32e4f6c45d13f0844e46262252
+    - path: /_VBA_PROJECT_CUR/VBA/UserForm_Stampare
+      type: stream
+      size: 4173
+      sha256: aa6e206b4a9faa3157d1ae7dcdae1dc641df3c997fdf5a85aec7d6bc27ba1e9a
+    - path: /_VBA_PROJECT_CUR/VBA/Form_Rising_Yen_CSA
+      type: stream
+      size: 20115
+      sha256: 5d4d943a6aa5fef542c4cfc76bc6f5018b4a509199764f149334c8db24fae610
+    - path: /_VBA_PROJECT_CUR/VBA/formPreventivi_Premio
+      type: stream
+      size: 17903
+      sha256: 05c0a34abe2ce1af093980b93b99e3a7b8418333a780c59daf57bca00bc306ac
+    - path: /_VBA_PROJECT_CUR/VBA/Form_Pareti_Scorrevoli
+      type: stream
+      size: 34189
+      sha256: 11d36aa336f1a28f87256bcf68424a648e7486aea2fccaade4e40dfc544d60c3
+    - path: /_VBA_PROJECT_CUR/VBA/Macro_per_Scatolatrice
+      type: stream
+      size: 14488
+      sha256: 2ced8dba27d8aff5ddd6282797c17e2ac535809ec0f715f08161a5f795fb2622
+    - path: /_VBA_PROJECT_CUR/VBA/Macro_su_CC_compilaz_ord
+      type: stream
+      size: 9507
+      sha256: 49e344483c3e609c8e60f62774b54be0689b37bf176a085845712176e4830ae2
+    - path: /_VBA_PROJECT_CUR/VBA/Form_Spieg_Prezzo_Parapetto
+      type: stream
+      size: 4151
+      sha256: 30e1a3b39968dff5cc707385b327057c9dc9b1c6d40d6cb97b52556bcda899ed
+    - path: /_VBA_PROJECT_CUR/VBA/Amazon_Macro_Rapporti_Amazon
+      type: stream
+      size: 34199
+      sha256: 363d0673609b98a15758a5e6794856f5445d8c811f95799745bed6936bd7e8ef
+    - path: /_VBA_PROJECT_CUR/VBA/Amazon_preparazione_spedizioni
+      type: stream
+      size: 14463
+      sha256: 5e232591c02530d05e980710452844e4b342cf804e7aed8e3734ab1bbbb24f7d
+    - path: /_VBA_PROJECT_CUR/VBA/Comandi_per_fogli_e_nomi_hidden
+      type: stream
+      size: 3553
+      sha256: 1cd9ff745ea619addad71e13613fdc42375ae28e07626451e4eaa5539f34d274
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 2053
+      sha256: c9b7d5fa43d090aa84c5c30cad76fd98ece90067ab3c2ce26b9d52e9eee61888
+    - path: /_VBA_PROJECT_CUR/PROJECTlk
+      type: stream
+      size: 30
+      sha256: 609e5d84bf54255857634243cb98f2638a0d477c108a089c41ad20a70ea8f29f
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 1313
+      sha256: 6ce1674ba97e82ead1edf00d97b62e787d74aed91f8ba24d85d529177fe6e821
+    - path: /_VBA_PROJECT_CUR/frmImmissione
+      type: storage
+    - path: /_VBA_PROJECT_CUR/frmImmissione/f
+      type: stream
+      size: 2827
+      sha256: ac1672fb9df33323cccc86a5b5727a5e743e58344347e85305ab3a73050e159e
+    - path: /_VBA_PROJECT_CUR/frmImmissione/o
+      type: stream
+      size: 6083
+      sha256: 22166b07f98a05797d61d5f497671f995efdedb46c0d33afbcb249ec7150bf80
+    - path: /_VBA_PROJECT_CUR/frmImmissione/i55
+      type: storage
+    - path: /_VBA_PROJECT_CUR/frmImmissione/i55/f
+      type: stream
+      size: 629
+      sha256: 769fd3695296c921d1e837c6e97a3848d3175fcb183c6ba2fb19dd04bd31e0de
+    - path: /_VBA_PROJECT_CUR/frmImmissione/i55/o
+      type: stream
+      size: 576
+      sha256: 613c6d97ae2ccc0c131aa813c76089f661793a8aa1bf8e11593664caebcf9e09
+    - path: "/_VBA_PROJECT_CUR/frmImmissione/i55/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: "/_VBA_PROJECT_CUR/frmImmissione/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/frmImmissione/\x03VBFrame"
+      type: stream
+      size: 304
+      sha256: 9eb38987defd2877f88a36ec9ed846aaa577fd70b0fa3e922941876ee1e7339e
+    - path: /_VBA_PROJECT_CUR/UserForm_Stampare
+      type: storage
+    - path: /_VBA_PROJECT_CUR/UserForm_Stampare/f
+      type: stream
+      size: 679
+      sha256: e6b00f58726bd8c9c4588db861850fde101262c86c14f371abeeb587e09e62f2
+    - path: /_VBA_PROJECT_CUR/UserForm_Stampare/o
+      type: stream
+      size: 832
+      sha256: 2af15e7df98a3a2f4cb10cc9d5fbf91889eec5f1bf5664f7e5fcd0648c5e934a
+    - path: "/_VBA_PROJECT_CUR/UserForm_Stampare/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/UserForm_Stampare/\x03VBFrame"
+      type: stream
+      size: 307
+      sha256: 449245f35ffbb6cb566995ed81a4b33e152c5e49b1b8bb36facb70bd9d2bbcf4
+    - path: /_VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/f
+      type: stream
+      size: 1599
+      sha256: a494de09c99e54f013a66dbc00fc0746d512a739828fe50f092e32ccb6ad0c56
+    - path: /_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/o
+      type: stream
+      size: 1960
+      sha256: c209ad238d718e9925f9468657c458878224eed248ed5f010deecaaad5474674
+    - path: /_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130/f
+      type: stream
+      size: 313
+      sha256: 978a81b030cd07b4bee1d9eb41430adf1b720ba2434a071dade788669fce678a
+    - path: /_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130/o
+      type: stream
+      size: 324
+      sha256: ad92faecb16968ad46e5bfbd7550514dd2a8e8a3e303b799e89e6b139b2f142e
+    - path: "/_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: "/_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/Form_Rising_Yen_CSA/\x03VBFrame"
+      type: stream
+      size: 286
+      sha256: 86c799d7f0860640eb588d03c2fb911683a2118e4ef52e2fb2720309ab4ebf04
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio
+      type: storage
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/f
+      type: stream
+      size: 511
+      sha256: ce108e111251a8ce773673020ae0c0c11718c44121d5db7d19e0fbd8040a65fb
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/o
+      type: stream
+      size: 3295
+      sha256: b940db91aa97591695c52b8bccf82dad19272a15326d04a8b667bb2f86847868
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      type: storage
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/i276/f
+      type: stream
+      size: 945
+      sha256: cede00b8abba04f07e080361e5c22f8d567d5b74d14c06f6f17349b364c0cde4
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/i276/o
+      type: stream
+      size: 984
+      sha256: a060095c911cfea74ca9d200c8b6fb33670fc77d8176821aab63ecb745479e9d
+    - path: "/_VBA_PROJECT_CUR/formPreventivi_Premio/i276/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      type: storage
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/i287/f
+      type: stream
+      size: 1097
+      sha256: 7895bf7b3b47fc9a5054d6bffd061f97a24f1686f7ecd426788f0b226658f362
+    - path: /_VBA_PROJECT_CUR/formPreventivi_Premio/i287/o
+      type: stream
+      size: 1276
+      sha256: 81c31ee7f314dff49c90de0753d5d91413af6e7eb1e327081ba1ac8c2cee490d
+    - path: "/_VBA_PROJECT_CUR/formPreventivi_Premio/i287/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: "/_VBA_PROJECT_CUR/formPreventivi_Premio/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/formPreventivi_Premio/\x03VBFrame"
+      type: stream
+      size: 312
+      sha256: b37f0311fe0b8e81e403091d0ea5df76b0587f32a012b898826a211b49a65c0d
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/f
+      type: stream
+      size: 1051
+      sha256: b7b1fee4595e2ca41a3eb6d3d5815b4b1ee95f116b7c2833b5a43db497f7f369
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/o
+      type: stream
+      size: 1272
+      sha256: 3d88c107e59c8bef8853f4e9ac8a22c68650960df23246a09e46764fde3a5e7e
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37/f
+      type: stream
+      size: 609
+      sha256: 4aedf5b933822682742c56761702b9e5a405cab787328d84aadbbc72efa5ac3e
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37/o
+      type: stream
+      size: 876
+      sha256: 2c3416f635a8a8bd902026660b48f099ff320028870017ebe4ae5d353f56c839
+    - path: "/_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i41
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i41/f
+      type: stream
+      size: 233
+      sha256: bb21a6e27b90475fbb1573aa5913abfae73b700f04def5efa41b23c569fdb986
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i41/o
+      type: stream
+      size: 164
+      sha256: 04e83d23f4cf4368f1c66d2364d60885403621a54337b39e5be3ef0dd396c215
+    - path: "/_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i41/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79/f
+      type: stream
+      size: 485
+      sha256: 27ee9cc65492bcef14011c6eb6c45844a00eba79be85429c6733972ca2b0c0f5
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79/o
+      type: stream
+      size: 536
+      sha256: 1680d153330b8cfd5e9bea7b6477ed42204e6fd35fe86043330077d590895913
+    - path: "/_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80/f
+      type: stream
+      size: 497
+      sha256: b942102b60762d0f8eb061fb1e1bc54b6beb76ca2881beb2c6888ec6a2199132
+    - path: /_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80/o
+      type: stream
+      size: 536
+      sha256: 4bb4857bb21b0152145ca199b95eba66bb3755824da0f0aef2675f8b54302a8f
+    - path: "/_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80/\x01CompObj"
+      type: stream
+      size: 112
+      sha256: 13705b227cf42e385d373fa77308c08db0e4c4454c54685d32f79384f9fe4b16
+    - path: "/_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/\x03VBFrame"
+      type: stream
+      size: 343
+      sha256: 5dfe70db75c3da760faec94c826488512ddcbde43e6eaba5d1e776fccc194951
+    - path: /_VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      type: storage
+    - path: /_VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto/f
+      type: stream
+      size: 551
+      sha256: bc4a96cc6bb150609272d31ade737f702a198fde137e12659173fcbcfe807093
+    - path: /_VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto/o
+      type: stream
+      size: 808
+      sha256: c80beb9075095f29010adb197f0acb2bce948d316545c488f5a601634716f277
+    - path: "/_VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto/\x01CompObj"
+      type: stream
+      size: 97
+      sha256: 057e3d39cd6e6b882c9cebfb56920db712f49cd628b35bf58e1fd544c0bea20b
+    - path: "/_VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto/\x03VBFrame"
+      type: stream
+      size: 328
+      sha256: 7769b569828933455cdb91b6093c03841756b4f5a9ddc6c1d409588b38ddd65e
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 180
+      sha256: 3ca410a853db12a19f5a5ee64e2402ba13bf946c532884e05d6933c3a333cefd
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 368
+      sha256: bd4f9ae94572aeeaa92be2444dc0911172a5fbff29e90d347012bc7ec149d70f
+  vba_projects:
+  - source: 1c7e069b92805296b607b1a1fb8f3312266e03c700870f304e1d3fde40ca561f
+    source_sha256: 1c7e069b92805296b607b1a1fb8f3312266e03c700870f304e1d3fde40ca561f
+    codepage: 1252
+    name: VBAProject_Progetti_VB
+    id: '{E97F4B61-0636-11D2-A8A7-444553540000}'
+    protected: true
+    protection:
+      cmg_len: 28
+      dpb_len: 36
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: module
+      name: Apri_Documenti
+      raw_value: Apri_Documenti
+    - kind: package
+      name: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+      raw_value: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+    - kind: module
+      name: Nas
+      raw_value: Nas
+    - kind: module
+      name: PI_e_CF
+      raw_value: PI_e_CF
+    - kind: module
+      name: Modulo_Vari
+      raw_value: Modulo_Vari
+    - kind: module
+      name: PNC_e_Agg_formule
+      raw_value: PNC_e_Agg_formule
+    - kind: base_class
+      name: frmImmissione
+      raw_value: frmImmissione
+    - kind: base_class
+      name: formPreventivi_Premio
+      raw_value: formPreventivi_Premio
+    - kind: module
+      name: Comandi_per_fogli_e_nomi_hidden
+      raw_value: Comandi_per_fogli_e_nomi_hidden
+    - kind: document
+      name: Foglio2
+      raw_value: Foglio2/&H00000000
+    - kind: module
+      name: Macro_per_Scatolatrice
+      raw_value: Macro_per_Scatolatrice
+    - kind: module
+      name: Test
+      raw_value: Test
+    - kind: module
+      name: Amazon_Macro_Rapporti_Amazon
+      raw_value: Amazon_Macro_Rapporti_Amazon
+    - kind: module
+      name: Macro_su_CC
+      raw_value: Macro_su_CC
+    - kind: module
+      name: Funzioni
+      raw_value: Funzioni
+    - kind: module
+      name: Amazon
+      raw_value: Amazon
+    - kind: module
+      name: Bolle_Fatture
+      raw_value: Bolle_Fatture
+    - kind: module
+      name: Comandi_VB_utili
+      raw_value: Comandi_VB_utili
+    - kind: module
+      name: Creazione_Recap
+      raw_value: Creazione_Recap
+    - kind: module
+      name: Amazon_preparazione_spedizioni
+      raw_value: Amazon_preparazione_spedizioni
+    - kind: module
+      name: Copia_Incolla
+      raw_value: Copia_Incolla
+    - kind: base_class
+      name: UserForm_Stampare
+      raw_value: UserForm_Stampare
+    - kind: base_class
+      name: Form_Pareti_Scorrevoli
+      raw_value: Form_Pareti_Scorrevoli
+    - kind: module
+      name: Macro_su_CC_compilaz_ord
+      raw_value: Macro_su_CC_compilaz_ord
+    - kind: base_class
+      name: Form_Rising_Yen_CSA
+      raw_value: Form_Rising_Yen_CSA
+    - kind: base_class
+      name: Form_Spieg_Prezzo_Parapetto
+      raw_value: Form_Spieg_Prezzo_Parapetto
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\Windows\SysWow64\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\Windows\SysWow64\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE11\MSO.DLL#Microsoft Office 8.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE11\MSO.DLL
+      description: Microsoft Office 8.0 Object Library
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 62635037a6b547291d0a33d6abaef86ae44b0b564403d95c31d0c3e141f65326
+      stream_size: 1210
+      stream_sha256: 6aaa5b5f0b2b70aad0bbb6c25aaeb3f21a9f9c0a5686b59d0326827e39d91b34
+      source_offset: 1026
+      pcode:
+        compiled_sha256: e3dfb87e8152f9ff0499428a8d2afeed219558f22f835b6313c758af2c20fb60
+        version: 121
+        vba_version: 6
+        line_count: 2
+        line_table_offset: 972
+        pcode_start: 1012
+    - name: Apri_Documenti
+      kind: procedural
+      stream: Apri_Documenti
+      sha256: 42d902155da25a8c3785ca933ba4b523fd4730dbacca76077552e4a5b9d556cb
+      stream_size: 20936
+      stream_sha256: 4e21f4607532f61bd13b19a1242e536e957dc3438f7013c7875d6502f53c81bc
+      source_offset: 19384
+      pcode:
+        compiled_sha256: c9cacb7a1e772b01fb913cf3f082eab85e939bf742bc9a499f004a638c5693e6
+        version: 121
+        vba_version: 6
+        line_count: 124
+        line_table_offset: 14818
+        pcode_start: 16322
+    - name: Nas
+      kind: procedural
+      stream: Nas
+      sha256: 1ac12436a9be89bd026c5116a687ae91dc22962a1b8df1a35a018c38cbf6a3cb
+      stream_size: 2353
+      stream_sha256: c4b4a26a76e8dba0fe245ae4128d0ad93080a421d08b9a5c7a7bbe5f6eca5e1d
+      source_offset: 2028
+      pcode:
+        compiled_sha256: b9c0f986cddddd9fa2498be954bb98c511a832a02b28f2bfb0f5e65ced53794d
+        version: 121
+        vba_version: 6
+        line_count: 34
+        line_table_offset: 1038
+        pcode_start: 1462
+    - name: PI_e_CF
+      kind: procedural
+      stream: PI_e_CF
+      sha256: a2288bc5b7c21d96a3cd574ecff9e98060c708c93c81541fd110e5c2deaf9cf7
+      stream_size: 22014
+      stream_sha256: 02c338da1ccd415196991b5a90fccaa8da40a2bddc50b81ccb7675c1d8de50a9
+      source_offset: 17286
+      pcode:
+        compiled_sha256: feaf7fd1903b23bfdcd66e78e1e56394af5764a2bd1028022ff64535713322ac
+        version: 121
+        vba_version: 6
+        line_count: 322
+        line_table_offset: 5064
+        pcode_start: 8944
+    - name: Modulo_Vari
+      kind: procedural
+      stream: Modulo_Vari
+      sha256: ddc0450c2482e950d1ce8b06f98eeaf8974103091f6b3e52fc941bd8d9bf5a80
+      stream_size: 50717
+      stream_sha256: 7f3ee8edf86c68eea7e37c8510395ea5bf576493a9e5db890dd7cc2b85ad13f3
+      source_offset: 39735
+      pcode:
+        compiled_sha256: 723cffeba05e4702b45f8d18d471dcc94758edf5eb3112427f7b8dca4c396925
+        version: 121
+        vba_version: 6
+        line_count: 612
+        line_table_offset: 16249
+        pcode_start: 23609
+    - name: PNC_e_Agg_formule
+      kind: procedural
+      stream: PNC_e_Agg_formule
+      sha256: 8566818f78dadcd00cf6705f72b51bb86b1ea90cf7749287a81bdac2e8e61d21
+      stream_size: 5102
+      stream_sha256: 030bccf2a39bcd7e8134c0f7a981b08069b85e32e4f6c45d13f0844e46262252
+      source_offset: 3821
+      pcode:
+        compiled_sha256: 1a9d0aa7f25e0b5e149dcc1b405b9361a110f66ff305903f5dc561c727154ae5
+        version: 121
+        vba_version: 6
+        line_count: 78
+        line_table_offset: 1695
+        pcode_start: 2647
+    - name: frmImmissione
+      kind: document_or_class
+      stream: frmImmissione
+      sha256: 1b1f01c7f4311083d4eb4d591a55351757a97c961bdba1993c7024708510afa1
+      stream_size: 22653
+      stream_sha256: 2c7359f29c03f572fe1b178ae59f342e19f845854b27798faf04aff824d91546
+      source_offset: 17214
+      pcode:
+        compiled_sha256: 6d197c5006fc073fb980b5bbef9b11783a4465eada2858382e9676c16506bae9
+        version: 121
+        vba_version: 6
+        line_count: 225
+        line_table_offset: 4092
+        pcode_start: 6808
+    - name: formPreventivi_Premio
+      kind: document_or_class
+      stream: formPreventivi_Premio
+      sha256: 6fedfdc929f3a2432ccbbb6549939d59ca6a118798009e75409527f05cc3459c
+      stream_size: 17903
+      stream_sha256: 05c0a34abe2ce1af093980b93b99e3a7b8418333a780c59daf57bca00bc306ac
+      source_offset: 13178
+      pcode:
+        compiled_sha256: b298533f29eec57a7bb6c9d2689d33c265e0261739357f8addf424998a14b5e6
+        version: 121
+        vba_version: 6
+        line_count: 230
+        line_table_offset: 2436
+        pcode_start: 5212
+    - name: Comandi_per_fogli_e_nomi_hidden
+      kind: procedural
+      stream: Comandi_per_fogli_e_nomi_hidden
+      sha256: a7d5a13fc849a164cec32de524fde25908a1244b8d620619e5d6935a9c8a1b7f
+      stream_size: 3553
+      stream_sha256: 1cd9ff745ea619addad71e13613fdc42375ae28e07626451e4eaa5539f34d274
+      source_offset: 2977
+      pcode:
+        compiled_sha256: b83ed2a247d9bb8c777d2d86e9a6fef60e8764dc772047196d512ba70657a7de
+        version: 121
+        vba_version: 6
+        line_count: 61
+        line_table_offset: 1495
+        pcode_start: 2243
+    - name: Foglio2
+      kind: document_or_class
+      stream: Foglio2
+      sha256: 2ad33e6eb09161651095b70e813b18dad25e38d45650f4769c5e98e24078f26e
+      stream_size: 39142
+      stream_sha256: f11e447bcaa0cf367778bb632d3db0b3a48a200f1f6ffdfb94258a95a1135537
+      source_offset: 38637
+      pcode:
+        compiled_sha256: 5c7f9fb7605f328af3b761ae9ac41b272a7f4b65068e5841111b75bf9d3f16a1
+        version: 121
+        vba_version: 6
+        line_count: 3152
+        line_table_offset: 783
+        pcode_start: 38623
+    - name: Macro_per_Scatolatrice
+      kind: procedural
+      stream: Macro_per_Scatolatrice
+      sha256: 44d776354cdee756218eee487596e5cc9ef13a39cf730dd9db1e4ea1a7274196
+      stream_size: 14488
+      stream_sha256: 2ced8dba27d8aff5ddd6282797c17e2ac535809ec0f715f08161a5f795fb2622
+      source_offset: 10073
+      pcode:
+        compiled_sha256: 9635b80f2fc56ee5f34ccdd1bbb15f8e5a3a8640202259135e4345aec3fc2491
+        version: 121
+        vba_version: 6
+        line_count: 189
+        line_table_offset: 1575
+        pcode_start: 3859
+    - name: Test
+      kind: procedural
+      stream: Test
+      sha256: 8e50203fd250c833f719e670eb6c27b3ae4bec09e128239617dc6051329b7a9e
+      stream_size: 3226
+      stream_sha256: 9d2ca330d199dd86e1394bfcaa10bbf21f6c73da310055ec48567da1bf13299d
+      source_offset: 2548
+      pcode:
+        compiled_sha256: 1e6a4b3f99e31966c579eee4bc5845d82a918d62878c93e152f4b8883193c89a
+        version: 121
+        vba_version: 6
+        line_count: 37
+        line_table_offset: 1218
+        pcode_start: 1678
+    - name: Amazon_Macro_Rapporti_Amazon
+      kind: procedural
+      stream: Amazon_Macro_Rapporti_Amazon
+      sha256: cb5b9ed77ce4d811bfc927b9342d8d0d069b45d42846338d8a7c53f32b8ff704
+      stream_size: 34199
+      stream_sha256: 363d0673609b98a15758a5e6794856f5445d8c811f95799745bed6936bd7e8ef
+      source_offset: 25464
+      pcode:
+        compiled_sha256: 37c31b426f9c0a1d1e567dd82ef37e6044cfbb233385167944b2edde98cbf33b
+        version: 121
+        vba_version: 6
+        line_count: 459
+        line_table_offset: 2934
+        pcode_start: 8458
+    - name: Macro_su_CC
+      kind: procedural
+      stream: Macro_su_CC
+      sha256: e7033223672335d0074c1c4f1196e413598bf1c065f07ff74290fd7d6379d62a
+      stream_size: 128700
+      stream_sha256: e7679aad11c56a8ddcd97457bfdfc1eb4827c753ad0fe8e7f4a1ab0fdc5a3882
+      source_offset: 104278
+      pcode:
+        compiled_sha256: 72c262e474b25ca89977a4b3e63b2768ebc38b04bc6c03e39ec9a5d71585301c
+        version: 121
+        vba_version: 6
+        line_count: 1078
+        line_table_offset: 25776
+        pcode_start: 38728
+    - name: Funzioni
+      kind: procedural
+      stream: Funzioni
+      sha256: 39584d7afa500590122086ace2e8c78f1ec4986ed5aafc3773b5dc2e82b4a218
+      stream_size: 15345
+      stream_sha256: d5b380869196ad5f526902e0e3c1d25e3d3359b622e5451690377778acd1e6d9
+      source_offset: 12677
+      pcode:
+        compiled_sha256: 33e5c2298cd87c3550b40ff2b5cb64420beb5477cb42078a6f6a43f3de943bd8
+        version: 121
+        vba_version: 6
+        line_count: 126
+        line_table_offset: 7903
+        pcode_start: 9431
+    - name: Amazon
+      kind: procedural
+      stream: Amazon
+      sha256: 05c07d08aded3f59e4fc6057d1986afb8b72ff7163ed04021cad73573aef1e35
+      stream_size: 6131
+      stream_sha256: f63da7152d11b76a0f8f82768cde35493cfb2b73f48b7d2baf9de5b6b8787e0a
+      source_offset: 4904
+      pcode:
+        compiled_sha256: 69e9202b723a088a2fa799995634eae0640db5db210b75bcb984eebde5fff8fb
+        version: 121
+        vba_version: 6
+        line_count: 49
+        line_table_offset: 982
+        pcode_start: 1586
+    - name: Bolle_Fatture
+      kind: procedural
+      stream: Bolle_Fatture
+      sha256: 0b57df524ef4520b0e32c7cb700a3d55332bb3a051940dd70918de00b815b7d5
+      stream_size: 33263
+      stream_sha256: 3ee0b16036bf010eff6e0f3b66984d289037dcc036b65d4cbe5658e1a99806a6
+      source_offset: 25271
+      pcode:
+        compiled_sha256: 1068060a8ad978a9ec5619099cc478557b078da95229252da2adfb6393530240
+        version: 121
+        vba_version: 6
+        line_count: 489
+        line_table_offset: 6333
+        pcode_start: 12217
+    - name: Comandi_VB_utili
+      kind: procedural
+      stream: Comandi_VB_utili
+      sha256: f58aaee1e66217e31a48695bfe5757a15c45498e01bfbfabfd9e6268f4371812
+      stream_size: 4278
+      stream_sha256: 88c8e22b7086660d758b022654573cc0286947c63a29191335281d9aba2e4a20
+      source_offset: 3114
+      pcode:
+        compiled_sha256: 3dae4674f33a72020df96db64f86bba815fc26c035497777c88916b35714dfa6
+        version: 121
+        vba_version: 6
+        line_count: 43
+        line_table_offset: 1080
+        pcode_start: 1612
+    - name: Creazione_Recap
+      kind: procedural
+      stream: Creazione_Recap
+      sha256: e29b2c62cf9a6c86757c0f802a69646da7aa68112e2c4912d8247dd4ca85b1a0
+      stream_size: 4672
+      stream_sha256: 28aa69ab1a28cad742be2226b2ad5383c4f058995e1b3fff45b9662365751c51
+      source_offset: 3876
+      pcode:
+        compiled_sha256: b9ae61c431ca944d85a9b28a9870f4d366968eab678f66a92787d1cdb96ec791
+        version: 121
+        vba_version: 6
+        line_count: 35
+        line_table_offset: 2714
+        pcode_start: 3150
+    - name: Amazon_preparazione_spedizioni
+      kind: procedural
+      stream: Amazon_preparazione_spedizioni
+      sha256: f2ee72094dcaf742cca5103c81251d221d89e6d4caf57d316ba904e0fab144a6
+      stream_size: 14463
+      stream_sha256: 5e232591c02530d05e980710452844e4b342cf804e7aed8e3734ab1bbbb24f7d
+      source_offset: 10984
+      pcode:
+        compiled_sha256: d8254d317f113596d991f4dc0cb67d3322dbc6d2331f5e6811978ea2ebba62b4
+        version: 121
+        vba_version: 6
+        line_count: 141
+        line_table_offset: 4814
+        pcode_start: 6522
+    - name: Copia_Incolla
+      kind: procedural
+      stream: Copia_Incolla
+      sha256: b1febb1992a30a33c193bc379d2f22dfc11279dc036398c1efe777b9e84c5728
+      stream_size: 14151
+      stream_sha256: 380e90bfd9d32efbef21c19e7e6e33421070fe30b11da810832ea2c0d9c4e50c
+      source_offset: 11215
+      pcode:
+        compiled_sha256: d946b84cc970778165a42b00865aae9d2d5164f4d70703e52e691482ba8136cf
+        version: 121
+        vba_version: 6
+        line_count: 165
+        line_table_offset: 4485
+        pcode_start: 6481
+    - name: UserForm_Stampare
+      kind: document_or_class
+      stream: UserForm_Stampare
+      sha256: b4b55cc46453cf02dba733eb89a3140430a417e9f5f85815aefb48766a1b7f1a
+      stream_size: 4173
+      stream_sha256: aa6e206b4a9faa3157d1ae7dcdae1dc641df3c997fdf5a85aec7d6bc27ba1e9a
+      source_offset: 3656
+      pcode:
+        compiled_sha256: 6e89a550ca1825d9721ba73baf1c9c7018901ec8e7dd49c04e022be35cb29b10
+        version: 121
+        vba_version: 6
+        line_count: 31
+        line_table_offset: 2518
+        pcode_start: 2906
+    - name: Form_Pareti_Scorrevoli
+      kind: document_or_class
+      stream: Form_Pareti_Scorrevoli
+      sha256: edd38947aed64ab3bd6f4cc7944845b5001bd020519f39cf686fbf0d5cd889e5
+      stream_size: 34189
+      stream_sha256: 11d36aa336f1a28f87256bcf68424a648e7486aea2fccaade4e40dfc544d60c3
+      source_offset: 28135
+      pcode:
+        compiled_sha256: 01f58ba04c3080c45ddfdbbb80938fda50b3a7a30a3d5569fb20833ca25b663c
+        version: 121
+        vba_version: 6
+        line_count: 454
+        line_table_offset: 12833
+        pcode_start: 18297
+    - name: Macro_su_CC_compilaz_ord
+      kind: procedural
+      stream: Macro_su_CC_compilaz_ord
+      sha256: 400dd7674a8c953b6e2e1eee6d97a937aa269bd6ffdc338a3d40a2592c1fa0d2
+      stream_size: 9507
+      stream_sha256: 49e344483c3e609c8e60f62774b54be0689b37bf176a085845712176e4830ae2
+      source_offset: 8575
+      pcode:
+        compiled_sha256: d5eeced3f084094d96bb16784a70c0fcd140cbb8c52f8186c216b9cb8994591c
+        version: 121
+        vba_version: 6
+        line_count: 45
+        line_table_offset: 5997
+        pcode_start: 6553
+    - name: Form_Rising_Yen_CSA
+      kind: document_or_class
+      stream: Form_Rising_Yen_CSA
+      sha256: 7cf78f51af58ed5bf5d7afc8ec99b30db08adedc60fa482f5522c90efb19a256
+      stream_size: 20115
+      stream_sha256: 5d4d943a6aa5fef542c4cfc76bc6f5018b4a509199764f149334c8db24fae610
+      source_offset: 17190
+      pcode:
+        compiled_sha256: a4819db565521e10e285fec59ead3bc70d29600ffbda136b688b2563e7863dc2
+        version: 121
+        vba_version: 6
+        line_count: 250
+        line_table_offset: 8560
+        pcode_start: 11576
+    - name: Form_Spieg_Prezzo_Parapetto
+      kind: document_or_class
+      stream: Form_Spieg_Prezzo_Parapetto
+      sha256: bd6648971c96401f8ac4f4735ebaf5eca0bfb7bb110da153cba6fa946c84cbc7
+      stream_size: 4151
+      stream_sha256: 30e1a3b39968dff5cc707385b327057c9dc9b1c6d40d6cb97b52556bcda899ed
+      source_offset: 3620
+      pcode:
+        compiled_sha256: 125cd304482850e7acaf931a35821b0d7ffce45c6b67e49f009282d67533fce6
+        version: 121
+        vba_version: 6
+        line_count: 32
+        line_table_offset: 2478
+        pcode_start: 2878
+    form_properties:
+    - form: frmImmissione
+      property: Caption
+      value: Immissione Dati
+    - form: UserForm_Stampare
+      property: Caption
+      value: Avviso Parapetto
+    - form: Form_Rising_Yen_CSA
+      property: Caption
+      value: Form Compilazione Letti Soppalco
+    - form: formPreventivi_Premio
+      property: Caption
+      value: Form Preventivi
+    - form: Form_Pareti_Scorrevoli
+      property: Caption
+      value: Form per compilazione ordine Pareti Scorrevoli
+    - form: Form_Spieg_Prezzo_Parapetto
+      property: Caption
+      value: Avviso Parapetto con prezzo
+    form_strings:
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 0
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 1
+      value: ' Ante'
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 2
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 3
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 4
+      value: Altezza aproxttoq
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 5
+      value: Tahoma2l
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 6
+      value: 'se ad esempio la deisinenza '
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 7
+      value: '  PAOLO il codice principale della parete sar'
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 8
+      value: ' PARPAOLON.'
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 9
+      value: Tahoma8
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 10
+      value: Colorazione (se grezzo lasciare non compilato)
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 11
+      value: Desinenza codice parete
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 12
+      value: Larghezza aproxo
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 13
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 14
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 15
+      value: Tipo Antealo
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 16
+      value: 'NOTA: Le misure possono essere aprossimative in quanto saranno poi le misure messe nella scheda produzione a valere.'
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 17
+      value: OKho
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 18
+      value: ANNULLA
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 19
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 20
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 21
+      value: per clienti con pi
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 22
+      value: ' pareti meglio aggiungere una lettera tipo -A, -B al nome es: PAOLO-AN.'
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli
+      index: 23
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 0
+      value: 0ahoTessuto
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 1
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 2
+      value: 0essnel caso di PCV + carta indicare se ci vuole anche il tessuto sul retro
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 3
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 4
+      value: ' APVC+ carta su un lato PUL'
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 5
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 6
+      value: 0ahoPVC+ carta su due lati PUL
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 7
+      value: Nel caso di carta PUL specificare il codice colore
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 8
+      value: 0ahoNessuna foderatura (come ad esempio nel caso di ante in Listex)
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 9
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i37
+      index: 10
+      value: 0ahoaltro tipo di fodearatura (Specificare)
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i41
+      index: 0
+      value: 0ahoAlluminio ap
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i41
+      index: 1
+      value: 0ahoLegnoa3
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      index: 0
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      index: 1
+      value: 0ahoEsiste un TOP ?e
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      index: 2
+      value: Prof.a
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      index: 3
+      value: Largh.
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      index: 4
+      value: 0ahoFg26
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      index: 5
+      value: 0ahoFg19
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i79
+      index: 6
+      value: 0g19Listex
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      index: 0
+      value: 0abeEsiste un Fianco ?i
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      index: 1
+      value: Fg26
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      index: 2
+      value: 0ahoFg19
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      index: 3
+      value: 0ahoListex
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      index: 4
+      value: Prof.
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      index: 5
+      value: H.ho#
+    - form: _VBA_PROJECT_CUR/Form_Pareti_Scorrevoli/i80
+      index: 6
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 0
+      value: Larghezza (Esterna) *x
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 1
+      value: Colorazione (se grezzo lasciare non compilato)
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 2
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 3
+      value: Lunghezza (Esterna) *
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 4
+      value: OKho
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 5
+      value: Tahoma0
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 6
+      value: ANNULLA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 7
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 8
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 9
+      value: H sotto quando tutto alzato *
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 10
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 11
+      value: ' Muri su cui appoggia il letto'
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 12
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 13
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 14
+      value: Altezza Parapetto
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 15
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 16
+      value: ' Lati con parapetto'
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 17
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 18
+      value: ' elementi orizzontali parapetto'
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 19
+      value: Tahoma0
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 20
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 21
+      value: i campi con asterisco (*) sono obbligatori
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 22
+      value: H Soffitto (circa) *
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 23
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 24
+      value: YEN, YEN-E, CSA9
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 25
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 26
+      value: Tahoma0
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 27
+      value: H sotto *me.
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 28
+      value: H piano Tatami *
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 29
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 30
+      value: YEN, YEN-E, CSA*
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 31
+      value: RISING
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 32
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 33
+      value: H sotto quando tutto abbassato *
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 34
+      value: Tahoma0
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA
+      index: 35
+      value: RISING0
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130
+      index: 0
+      value: 0ahoYeno
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130
+      index: 1
+      value: 0enoRising6
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130
+      index: 2
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130
+      index: 3
+      value: 0isiYen-EaA
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130
+      index: 4
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/Form_Rising_Yen_CSA/i130
+      index: 5
+      value: 0ahoCasa sul'AlberoH
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 0
+      value: ATTENZIONEit
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 1
+      value: Tahoma0
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 2
+      value: Tahoma5
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 3
+      value: Tahoma5
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 4
+      value: SIhok
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 5
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 6
+      value: C'E' BISOGNO DI AGGIUNGERE LA FRASE QUINDI INTERROMPI PER AGGIUNGERLA CON IL PULSANTE APPOSITO
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 7
+      value: Tahoma5
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 8
+      value: SEMBRA che questo ordine include una riga specifica per parapetto con il suo  prezzo
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 9
+      value: Si suggerisce di aggiungere a fondo ordine la frase di spiegazione con il pulsante apposito
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 10
+      value: Tahoma5
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 11
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 12
+      value: NON C'E' BISOGNO DI AGGIUNGERE LA FRASE QUINDI PROCEDI CON LA STAMPA
+    - form: _VBA_PROJECT_CUR/Form_Spieg_Prezzo_Parapetto
+      index: 13
+      value: Tahoma7
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 0
+      value: Tahoma2l
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 1
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 2
+      value: Tahoma8
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 3
+      value: ATTENZIONEto
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 4
+      value: Tahoma2l
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 5
+      value: MA MANCA LA NOTA SUI PARAPETTI
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 6
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 7
+      value: SIhok
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 8
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 9
+      value: C'E' BISOGNO DI PARAPETTO QUINDI INTERROMPI PER AGGIUNGERE LA NOTA CON IL PULSANTE APPOSITO
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 10
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 11
+      value: NON C'E' BISOGNO DI PARAPETTO QUINDI PROCEDI CON LA STAMPA
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 12
+      value: Tahoma2l
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 13
+      value: SEMBRA che questo ordine include
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 14
+      value: Tahoma8
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 15
+      value: 'che necessita di un parapetto '
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 16
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/UserForm_Stampare
+      index: 17
+      value: Tahoma2l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 0
+      value: Tahoma6l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 1
+      value: OKho
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 2
+      value: Tahoma8
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 3
+      value: ANNULLAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 4
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 5
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 6
+      value: ' prev.='
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 7
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 8
+      value: Qlt
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 9
+      value: JFIF
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 10
+      value: LEAD Technologies Inc. V1.01
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 11
+      value: '@.0&4LCPOKCIHT_yfTYr[HIi'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 12
+      value: jr}
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 13
+      value: WIW
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 14
+      value: '!1A'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 15
+      value: $3br
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 16
+      value: '%&''()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 17
+      value: '#3R'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 18
+      value: '&''()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 19
+      value: buI%
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 20
+      value: '>pIm'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 21
+      value: HsCn
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 22
+      value: )e +
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 23
+      value: 0pm
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 24
+      value: CXT
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 25
+      value: MKJsM
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 26
+      value: Gij~
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 27
+      value: 9i[
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 28
+      value: tXt
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 29
+      value: W1.
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 30
+      value: LEWRv
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 31
+      value: E%a
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 32
+      value: 5(u8Y
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 33
+      value: b(F
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 34
+      value: QKi$a
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 35
+      value: 6w&G
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 36
+      value: Eso
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 37
+      value: '[M&'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 38
+      value: kej
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 39
+      value: El.
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 40
+      value: '''''v'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 41
+      value: Z6N?
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 42
+      value: wIf
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 43
+      value: '}CN'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 44
+      value: '|=UJ'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 45
+      value: Ehe
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 46
+      value: '*aU7'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 47
+      value: -VK
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 48
+      value: ' TP'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 49
+      value: '@gx'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 50
+      value: ?\sY
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 51
+      value: 3F@u|
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 52
+      value: 7g#
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 53
+      value: '@yb'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 54
+      value: hT0#
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 55
+      value: r}~
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 56
+      value: S[8
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 57
+      value: WE?
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 58
+      value: '[c)'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 59
+      value: h-<e,
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 60
+      value: h6s
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 61
+      value: t91
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 62
+      value: rov
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 63
+      value: $r?
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 64
+      value: '[9aV'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 65
+      value: 00z
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 66
+      value: h1'@
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 67
+      value: gf,
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 68
+      value: ',Q"'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 69
+      value: Richiesta eliminazione o correzione riga per motivo
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio
+      index: 70
+      value: Tahoma7
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 0
+      value: Tahoma7
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 1
+      value: Importo Ordine prezzo pieno
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 2
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 3
+      value: Importo Ordine
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 4
+      value: prezzo applicato;
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 5
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 6
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 7
+      value: Venditore che ha
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 8
+      value: fatto l'ordine;
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 9
+      value: Tahomav.
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 10
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 11
+      value: Data
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 12
+      value: Ordine!
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 13
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 14
+      value: ' Conferma Ordinent'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 15
+      value: Tahoma9
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 16
+      value: Tahoma7
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 17
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 18
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 19
+      value: Tahoma7
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 20
+      value: .abe
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 21
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 22
+      value: .aho
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 23
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 24
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i276
+      index: 25
+      value: TahomaAl
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 0
+      value: Importo preventivota
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 1
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 2
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 3
+      value: Nome
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 4
+      value: Clientenee
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 5
+      value: Tahoma3
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 6
+      value: Cognome
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 7
+      value: ClienteE
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 8
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 9
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 10
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 11
+      value: Data
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 12
+      value: Preventivo
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 13
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 14
+      value: Venditore che ha
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 15
+      value: fatto il preventivo
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 16
+      value: Arial25l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 17
+      value: Tahoma2
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 18
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 19
+      value: Filiale
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 20
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 21
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 22
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 23
+      value: Descrizione sommaria prodotti
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 24
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 25
+      value: CellulareCliq
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 26
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 27
+      value: Emaila3
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 28
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 29
+      value: ',&B'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 30
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 31
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 32
+      value: Tahoma4l
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 33
+      value: ' Cellulare'
+    - form: _VBA_PROJECT_CUR/formPreventivi_Premio/i287
+      index: 34
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 0
+      value: Tahoma7
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 1
+      value: Cognome
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 2
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 3
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 4
+      value: NomeN
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 5
+      value: Indirizzo
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 6
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 7
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 8
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 9
+      value: CAPo
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 10
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 11
+      value: Citt
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 12
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 13
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 14
+      value: PRho{
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 15
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 16
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 17
+      value: Tel.
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 18
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 19
+      value: Celo
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 20
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 21
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 22
+      value: E-mail
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 23
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 24
+      value: Importo preventivo
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 25
+      value: Art.1ae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 26
+      value: Art.2ae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 27
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 28
+      value: Art.3a
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 29
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 30
+      value: Data 1
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 31
+      value: ' contatto'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 32
+      value: DataN
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 33
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 34
+      value: cosa abbiamo detto, offerto
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 35
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 36
+      value: venditore di riferimento+
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 37
+      value: Ariala
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 38
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 39
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 40
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 41
+      value: 'Richiamare il:'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 42
+      value: NR = non richiamare
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 43
+      value: Ariala4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 44
+      value: 'Note: Richieste esplicite del cliente'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 45
+      value: Arialae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 46
+      value: Tahoma6
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 47
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 48
+      value: Motivo per cui non richiamare
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 49
+      value: Tahomae
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 50
+      value: OKho
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 51
+      value: ANNULLA
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 52
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 53
+      value: ' prev.='
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 54
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 55
+      value: Qlt
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 56
+      value: JFIF
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 57
+      value: LEAD Technologies Inc. V1.01
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 58
+      value: '@.0&4LCPOKCIHT_yfTYr[HIi'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 59
+      value: jr}
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 60
+      value: WIW
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 61
+      value: '!1A'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 62
+      value: $3br
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 63
+      value: '%&''()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 64
+      value: '#3R'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 65
+      value: '&''()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 66
+      value: buI%
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 67
+      value: '>pIm'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 68
+      value: HsCn
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 69
+      value: )e +
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 70
+      value: 0pm
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 71
+      value: CXT
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 72
+      value: MKJsM
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 73
+      value: Gij~
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 74
+      value: 9i[
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 75
+      value: tXt
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 76
+      value: W1.
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 77
+      value: LEWRv
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 78
+      value: E%a
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 79
+      value: 5(u8Y
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 80
+      value: b(F
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 81
+      value: QKi$a
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 82
+      value: 6w&G
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 83
+      value: Eso
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 84
+      value: '[M&'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 85
+      value: kej
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 86
+      value: El.
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 87
+      value: '''''v'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 88
+      value: Z6N?
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 89
+      value: wIf
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 90
+      value: '}CN'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 91
+      value: '|=UJ'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 92
+      value: Ehe
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 93
+      value: '*aU7'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 94
+      value: -VK
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 95
+      value: ' TP'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 96
+      value: '@gx'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 97
+      value: ?\sY
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 98
+      value: 3F@u|
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 99
+      value: 7g#
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 100
+      value: '@yb'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 101
+      value: hT0#
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 102
+      value: r}~
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 103
+      value: S[8
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 104
+      value: WE?
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 105
+      value: '[c)'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 106
+      value: h-<e,
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 107
+      value: h6s
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 108
+      value: t91
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 109
+      value: rov
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 110
+      value: $r?
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 111
+      value: '[9aV'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 112
+      value: 00z
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 113
+      value: h1'@
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 114
+      value: gf,
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 115
+      value: ',Q"'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 116
+      value: TahomaA
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 117
+      value: Tahoma4
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 118
+      value: 'chiamato il:'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 119
+      value: Non risponde
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 120
+      value: 'Risposta:'
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 121
+      value: Filiale
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 122
+      value: Richiesta eliminazione o correzione riga per motivo
+    - form: _VBA_PROJECT_CUR/frmImmissione
+      index: 123
+      value: Tahomav.
+    - form: _VBA_PROJECT_CUR/frmImmissione/i55
+      index: 0
+      value: Importo Ordine prezzo pieno
+    - form: _VBA_PROJECT_CUR/frmImmissione/i55
+      index: 1
+      value: TahomaL
+    - form: _VBA_PROJECT_CUR/frmImmissione/i55
+      index: 2
+      value: Importo prezzo applicatoC
+    - form: _VBA_PROJECT_CUR/frmImmissione/i55
+      index: 3
+      value: Venditore
+    - form: _VBA_PROJECT_CUR/frmImmissione/i55
+      index: 4
+      value: ilho
+    - form: _VBA_PROJECT_CUR/frmImmissione/i55
+      index: 5
+      value: ' CCa'
+    - form: _VBA_PROJECT_CUR/frmImmissione/i55
+      index: 6
+      value: TahomaL

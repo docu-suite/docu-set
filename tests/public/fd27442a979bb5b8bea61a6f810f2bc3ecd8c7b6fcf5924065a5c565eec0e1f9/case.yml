@@ -1,0 +1,5 @@
+sha256: "fd27442a979bb5b8bea61a6f810f2bc3ecd8c7b6fcf5924065a5c565eec0e1f9"
+format: "docm"
+references:
+  - "https://github.com/decalage2/oletools/issues/534"
+description: "DOCM sample where compiled P-code decodes shellcode bytes and stages them through VirtualAlloc and RtlMoveMemory calls."

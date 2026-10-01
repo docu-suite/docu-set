@@ -1,0 +1,5 @@
+sha256: "4ac794017dc5fcbb90b384a098e7d5b3132e22ffede45d353334de2f0111784b"
+format: "xlsx"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/88"
+description: "Scalar worksheet-padding sample around macro calls; verifies noisy wrappers evaluate away while CALL/EXEC side effects stay visible."

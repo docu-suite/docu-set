@@ -1,0 +1,164 @@
+file:
+  name: b047c4e4fcdcac2dc022c7abd1fdfe5948c79e41131ccaf0fcabb22d513f2194
+  sha256: b047c4e4fcdcac2dc022c7abd1fdfe5948c79e41131ccaf0fcabb22d513f2194
+  size: 203264
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1251
+    author: admin
+    last_saved_by: admin
+    company: admin
+    application: Microsoft Office Word
+    created: 05.12.2016 10:08:00 UTC
+    modified: 05.12.2016 10:08:00 UTC
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 4
+    first_directory_sector: 115
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 15
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 38552
+      sha256: 75f090c9b493bc8a12b3eb1c4b8b31ab61f1ef5f9fbd8e0092b3aa3d457249ae
+    - path: /1Table
+      type: stream
+      size: 7142
+      sha256: 237df5119d26a8598d06db46a8f5e6474deda29defc0b3092330892174c78ba5
+      embedded_documents:
+      - offset: 1832
+        sha256: 918b94bd8b77921e74adf3ac583e876b6a2205be6ba7537541402d79c906796d
+        size: 3181
+        file:
+          sha256: 918b94bd8b77921e74adf3ac583e876b6a2205be6ba7537541402d79c906796d
+          size: 3181
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: 506455ae2e3a6f1c629b15b732ec89a77e67b015f5000af0b117d511c4f684e6
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: /Macros
+      type: storage
+    - path: /Macros/VBA
+      type: storage
+    - path: /Macros/VBA/dir
+      type: stream
+      size: 521
+      sha256: 6dee6c71ac0c5278a9aa28dc1fc7df9ffebe0c8a8d7d8cca4545912efa50545a
+    - path: /Macros/VBA/__SRP_0
+      type: stream
+      size: 1297
+      sha256: 24a3015be1a31323dd1c8bbae286a09e0b06763c3f5ab5b3aa2f4c27bbe9f2a3
+    - path: /Macros/VBA/__SRP_1
+      type: stream
+      size: 190
+      sha256: c6cfa6171785845770ab7a6a14c6d636f5bba2e384cde6b0af915eb29c37e13a
+    - path: /Macros/VBA/__SRP_2
+      type: stream
+      size: 592
+      sha256: c1e3aa4c68edf35f1c08083d9c572c9ae9bc1d4b5831d9c2cbfeb6f51df376a4
+    - path: /Macros/VBA/__SRP_3
+      type: stream
+      size: 316
+      sha256: 65c3796898ab09871bdc4343a734b849a7b1100816cfe8e87fa723e84ba63f73
+    - path: /Macros/VBA/ThisDocument
+      type: stream
+      size: 113596
+      sha256: c68cac5efb0f4bf398afe14ef21f795567574d1208c02c9b4b8fe358d0cab3e9
+    - path: /Macros/VBA/_VBA_PROJECT
+      type: stream
+      size: 21166
+      sha256: 8b298b0ab4865e64d0acf822e861c3a690be1f0bf4cd8393d0279801038b1792
+    - path: /Macros/PROJECT
+      type: stream
+      size: 367
+      sha256: 549d6607371d2fd2cbd42d50d95beec0f02c58d8fd0203d34b7aef0dae35bbf5
+    - path: /Macros/PROJECTwm
+      type: stream
+      size: 41
+      sha256: ce49436dec0282ca0c2acb2966441b42d2620cd614f363ac0b43420dfdd687ed
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: 842a6c0c37b9c95b5522ca4b4358d621e73e93b3b22e936676df5785fee2a536
+    - path: /WordDocument
+      type: stream
+      size: 4096
+      sha256: c1f709f0f8a452d83366af8f2c99a4778e36f6a075fb4b008ddb295c30db3bb9
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 9b9fe5516b0fcb873f9cca0ab002b77d5c2246bf0df5db46b706e6b756be5d76
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: f8c40d29c2f8f219e99d3669dc1fafd739a6922d207f2045a00086894ad635d2
+  vba_projects:
+  - source: b047c4e4fcdcac2dc022c7abd1fdfe5948c79e41131ccaf0fcabb22d513f2194
+    source_sha256: b047c4e4fcdcac2dc022c7abd1fdfe5948c79e41131ccaf0fcabb22d513f2194
+    codepage: 1251
+    name: Project
+    id: '{83EE5537-8CEB-9909-A035-0FBC6C845511}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 22
+      gc_len: 16
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: f8f0a2365f80f18bb1ca32b337ea3e3185ba9d18d5585f15b3fcbf8f2c460bb1
+      stream_size: 113596
+      stream_sha256: c68cac5efb0f4bf398afe14ef21f795567574d1208c02c9b4b8fe358d0cab3e9
+      source_offset: 78532
+    warnings:
+    - 'dir stream decompression failed: invalid input: VBA copy token points before current chunk'
+    - recovered orphan VBA source from "/Macros/VBA/ThisDocument" at offset 78532

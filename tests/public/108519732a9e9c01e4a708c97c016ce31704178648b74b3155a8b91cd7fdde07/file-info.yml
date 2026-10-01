@@ -1,0 +1,265 @@
+file:
+  name: 108519732a9e9c01e4a708c97c016ce31704178648b74b3155a8b91cd7fdde07
+  sha256: 108519732a9e9c01e4a708c97c016ce31704178648b74b3155a8b91cd7fdde07
+  size: 31078
+  container: ooxml_zip
+  format: docm
+  office_family: word
+  metadata:
+    author: '1'
+    last_saved_by: '1'
+    application: Microsoft Office Word
+    created: 2016-07-26T10:41:00Z
+    modified: 2016-07-26T10:41:00Z
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  warnings:
+  - OPC package has no readable [Content_Types].xml; inferred Office format from part names
+  - 'ZIP central-directory parsing failed (invalid Zip archive: Invalid CDFH offset in EOCD); recovered entries from local file headers'
+  struct:
+  - path: docProps/app.xml
+    sha256: cb4aec4b386b9b4ceb983a0a86f5dacaa4dbd7759191f45415ece4cb4b4bd2e2
+  - path: docProps/core.xml
+    sha256: 710a998a3dda50cf8b850357ab187f02cf764cba932b7f718ffc72baac2615c7
+  - path: word/_rels/document.xml.rels
+    sha256: 49d2bc305daf1fcca84d6a282e52d1dfd2d79e9ca9f96a3a435d058ae2d8f755
+    part_kind: relationships
+  - path: word/_rels/vbaProject.bin.rels
+    sha256: c97833e6456aa2bfe9be614f9c3ae41a8ef764b1cc3af92c6a6f273c62309122
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: c3c26d04af2bae4beec6e7368507e9b9d4245cdabb4ba3a014fbd2ecc5fa8deb
+    relationships:
+    - id: rId1
+      type: vbaProject
+      target: word/vbaProject.bin
+    - id: rId2
+      type: styles
+      target: word/styles.xml
+    - id: rId3
+      type: settings
+      target: word/settings.xml
+    - id: rId4
+      type: webSettings
+      role: settings
+      target: word/webSettings.xml
+    - id: rId5
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId6
+      type: theme
+      target: word/theme/theme1.xml
+  - path: word/fontTable.xml
+    sha256: abaf65fbdd3fa7d6c2cccc8406d2bdd583fce13e080920a62bccf6ca6b55de98
+  - path: word/settings.xml
+    sha256: 352ab53afdcdee2ba7521c5a366fa4753f6dc7c101871fef2324d02f2394cd46
+  - path: word/styles.xml
+    sha256: ed9233eb2f6d051685a25768b9f2b1d0cf466b1fc50cb2fd82d9099bbcd5d312
+  - path: word/theme/theme1.xml
+    sha256: 506455ae2e3a6f1c629b15b732ec89a77e67b015f5000af0b117d511c4f684e6
+  - path: word/vbaData.xml
+    sha256: 3327fd0e78c63c81f46c670a2211614e15ca6aac03c2154eca7c2d76ee35c8a2
+  - path: word/vbaProject.bin
+    sha256: 0f8e87d52e35a4f667964241ae594ab59f457a62054f592a9bfd500ee3c8e991
+    part_kind: vba_project
+    relationships:
+    - id: rId1
+      type: wordVbaData
+      target: word/vbaData.xml
+  - path: word/webSettings.xml
+    sha256: f096acb67339b77d0e2dd9afd8fc8f34e7b563101773f433d0ed540859d6cb13
+  vba_projects:
+  - source: word/vbaProject.bin
+    source_sha256: 0f8e87d52e35a4f667964241ae594ab59f457a62054f592a9bfd500ee3c8e991
+    codepage: 1251
+    name: Project
+    id: '{5855D11B-4C2F-4765-8FC6-7857EE52253D}'
+    protected: true
+    protection:
+      cmg_len: 22
+      dpb_len: 22
+      gc_len: 18
+    entries:
+    - kind: document
+      name: ThisDocument
+      raw_value: ThisDocument/&H00000000
+    - kind: module
+      name: Module1
+      raw_value: Module1
+    - kind: class
+      name: Class1
+      raw_value: Class1
+    - kind: package
+      name: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+      raw_value: '{AC9F2F90-E877-11CE-9F68-00AA00574A4F}'
+    - kind: base_class
+      name: UserForm1
+      raw_value: UserForm1
+    - kind: module
+      name: Module
+      raw_value: Module
+    - kind: module
+      name: Module2
+      raw_value: Module2
+    - kind: module
+      name: 225, 225, 1713, 705,
+      raw_value: 225, 225, 1713, 705,
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\SysWOW64\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\SysWOW64\stdole2.tlb
+      description: OLE Automation
+    - kind: project
+      name: Normal
+      raw_value: '*\CNormal'
+      version: '1499521203.4'
+      path: Normal
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\Windows\SysWOW64\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\Windows\SysWOW64\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisDocument
+      kind: document_or_class
+      stream: ThisDocument
+      sha256: 85c9ff803e0acfc392bcb25b798150672af9c792b29ecbd10d099480b99af538
+      stream_size: 1290
+      stream_sha256: 04721f94e050d316f8f7fb4bd5bf85d6c336a5945f59866ecbf9f97173b8e5ca
+      source_offset: 1092
+      pcode:
+        compiled_sha256: b902d1b5238fb061231c697e5ca936fadc46bd80aeca9276d55ffab38fdf0de3
+        version: 175
+        vba_version: 7
+        line_count: 4
+        line_table_offset: 990
+        pcode_start: 1054
+    - name: Module1
+      kind: procedural
+      stream: Module1
+      sha256: bc4adb49890073cc9b0a5e11c86b84857bacfaa8b421d1ae9f07e09227e7d593
+      stream_size: 10651
+      stream_sha256: eb202d1a3757e60432ac41bb2ac6cdb1042c0e8a1feba8cf5d2519db03edeb76
+      source_offset: 8341
+      pcode:
+        compiled_sha256: 6106b305febd4ff835e2eae97c88d28d6015a3d4fd9589f0dad962a3f892980c
+        version: 175
+        vba_version: 7
+        line_count: 192
+        line_table_offset: 3159
+        pcode_start: 5479
+    - name: Class1
+      kind: document_or_class
+      stream: Class1
+      sha256: c36749e6135762a7df7c41dafc638bac03bf58e67b5c0b6600bcdd9945fa41b0
+      stream_size: 1154
+      stream_sha256: ceee8aa781742628e4af8be44c01c8246afb552d54c41dc4bc75bba6fc42736e
+      source_offset: 941
+      pcode:
+        compiled_sha256: ddb7cfac38b3ba650e233578de2ed72d25838ef267fe0ca1cf433647d97338e6
+        version: 175
+        vba_version: 7
+        line_count: 4
+        line_table_offset: 847
+        pcode_start: 911
+    - name: UserForm1
+      kind: document_or_class
+      stream: UserForm1
+      sha256: 653467bf008930c7929b73c4a874be38236afff7d1767ff0ab49da64f367dcd4
+      stream_size: 1657
+      stream_sha256: 18b6aefedaab5fd743c3203b65f6875d8cc25d1cbb4b0ededa40dc0bde1623cf
+      source_offset: 1357
+      pcode:
+        compiled_sha256: c2ecbe39d72bca990244c66d5360ff5a415d3d9028f43013797cc678267a06a4
+        version: 175
+        vba_version: 7
+        line_count: 11
+        line_table_offset: 1147
+        pcode_start: 1295
+    - name: Module
+      kind: procedural
+      stream: Module
+      sha256: 666afa64162a66af2794f131a92319394de58b30584732963fe4e565c36a5b2c
+      stream_size: 6263
+      stream_sha256: 518b5cb483bc1909dada3a509df2fd61b2d4c8b60f4f032044d9f0ff23b3b64f
+      source_offset: 4809
+      pcode:
+        compiled_sha256: 37755ab098bad2218f289be2d402bc3a856ccf6a16c2031eeddb672eb931db0e
+        version: 175
+        vba_version: 7
+        line_count: 69
+        line_table_offset: 1543
+        pcode_start: 2387
+    - name: Module2
+      kind: procedural
+      stream: Module2
+      sha256: 1ec18f7244f3474d69448950974a49faef50a51704e4de8a85a07100e60480a9
+      stream_size: 6754
+      stream_sha256: 2f3e2aee318fe41b0710142bf6a4f0a0c58b6b9d7a92327049cb308066b6a6b7
+      source_offset: 5237
+      pcode:
+        compiled_sha256: d10d5559917e845639bd76c975cf8eda1d973d00cee211e07d93784e1f8e0271
+        version: 175
+        vba_version: 7
+        line_count: 118
+        line_table_offset: 1807
+        pcode_start: 3239
+    form_properties:
+    - form: UserForm1
+      property: Caption
+      value: UserForm1
+    form_strings:
+    - form: UserForm1
+      index: 0
+      value: Label1_
+    - form: UserForm1
+      index: 1
+      value: Tahoma_
+    - form: UserForm1
+      index: 2
+      value: Tab1
+    - form: UserForm1
+      index: 3
+      value: Tab2
+    - form: UserForm1
+      index: 4
+      value: Tab1
+    - form: UserForm1
+      index: 5
+      value: Tab2
+    - form: UserForm1
+      index: 6
+      value: Tahomab2
+    - form: UserForm1/i02/i04
+      index: 0
+      value: Page1
+    - form: UserForm1/i02/i04
+      index: 1
+      value: Page2
+    - form: UserForm1/i02/i04
+      index: 2
+      value: Tab3
+    - form: UserForm1/i02/i04
+      index: 3
+      value: Tab4
+    - form: UserForm1/i02/i04
+      index: 4
+      value: Tahomab4

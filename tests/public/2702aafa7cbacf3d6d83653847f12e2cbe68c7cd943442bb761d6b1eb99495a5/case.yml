@@ -1,0 +1,5 @@
+sha256: "2702aafa7cbacf3d6d83653847f12e2cbe68c7cd943442bb761d6b1eb99495a5"
+format: "xls"
+environment:
+  day: "25"
+description: "XLM downloader whose string decoder is keyed by DAY(NOW()) and only reaches payload formulas with the matching emulated day."

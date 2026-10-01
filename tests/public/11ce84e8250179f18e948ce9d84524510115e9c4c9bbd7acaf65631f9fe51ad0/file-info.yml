@@ -1,0 +1,131 @@
+file:
+  name: 11ce84e8250179f18e948ce9d84524510115e9c4c9bbd7acaf65631f9fe51ad0
+  sha256: 11ce84e8250179f18e948ce9d84524510115e9c4c9bbd7acaf65631f9fe51ad0
+  size: 14336
+  container: ooxml_encrypted_package
+  format: ooxml_encrypted
+  office_family: unknown
+  encryption:
+    encrypted: true
+    scheme: OOXML encrypted package
+    password_provided: true
+  decrypted_package:
+    password: encrypted
+    file:
+      name: 11ce84e8250179f18e948ce9d84524510115e9c4c9bbd7acaf65631f9fe51ad0.xlsx
+      sha256: b6fdc9613067069bb60d64669d070e17cbe5fce549e439e69947fe9552091927
+      size: 7793
+      container: ooxml_zip
+      format: xlsx
+      office_family: excel
+      metadata:
+        author: user
+        last_saved_by: user
+        application: Microsoft Excel
+        created: 2018-10-17T12:30:05Z
+        modified: 2018-10-17T12:31:06Z
+      relationships:
+      - id: rId1
+        type: officeDocument
+        target: xl/workbook.xml
+      - id: rId2
+        type: core-properties
+        target: docProps/core.xml
+      - id: rId3
+        type: extended-properties
+        target: docProps/app.xml
+      struct:
+      - path: '[Content_Types].xml'
+        sha256: bfa02ea1994b73dca866ea3b6596340fe00063d19eab5957c7d8e6a5fa10599a
+        content_type: application/vnd.openxmlformats-package.content-types+xml
+        part_kind: content_types
+      - path: _rels/.rels
+        sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: docProps/app.xml
+        sha256: 10cff67d483a58939e0c2a7861dc5c93b94639078497ad93643c2223760e1b5e
+        content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+        part_kind: extended_properties
+      - path: docProps/core.xml
+        sha256: c5cf46873258afa408f810c5e2c8e959f785c73e9e7594bd7c0e072d19ce18c4
+        content_type: application/vnd.openxmlformats-package.core-properties+xml
+        part_kind: core_properties
+      - path: xl/_rels/workbook.xml.rels
+        sha256: 353383fbe90f202be596bdf0a86439c704d7024f4f8c19ebc9d06b42a341dba1
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: xl/sharedStrings.xml
+        sha256: e2f6104116e457d1c6ef6b4c766f943bc09757da4795e231c83350b3166a23c8
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+        part_kind: shared_strings
+      - path: xl/styles.xml
+        sha256: 6ed69fe37e3efdfee90fc073254fa67acba9c57c9a4c13fc4da71747519f4862
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+        part_kind: styles
+      - path: xl/theme/theme1.xml
+        sha256: 596f33990655064b277dfb37181f8ae0ac92154d22f91e5c5357969f87e40fd6
+        content_type: application/vnd.openxmlformats-officedocument.theme+xml
+        part_kind: theme
+      - path: xl/workbook.xml
+        sha256: e0cc32d62d6cbf628d600f39398dce0a88095375151141d5f240c14cef09170e
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml
+        part_kind: workbook
+        relationships:
+        - id: rId1
+          type: worksheet
+          target: xl/worksheets/sheet1.xml
+        - id: rId2
+          type: theme
+          target: xl/theme/theme1.xml
+        - id: rId3
+          type: styles
+          target: xl/styles.xml
+        - id: rId4
+          type: sharedStrings
+          target: xl/sharedStrings.xml
+      - path: xl/worksheets/sheet1.xml
+        sha256: 09d3710f20ec4c74ca400b7942d67c38b298f1611a38dc4ccbafe84cab89bbc0
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+        part_kind: worksheet
+  cfb:
+    sector_size: 512
+    fat_sector_count: 3
+    first_directory_sector: 1
+    stream_count: 6
+    storage_count: 5
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x06DataSpaces"
+      type: storage
+    - path: "/\x06DataSpaces/Version"
+      type: stream
+      size: 76
+      sha256: e81d2d7f4d8b4aa96a9d1ac9aad489caa06f24c3de2b66471479daf34672ce3a
+    - path: "/\x06DataSpaces/DataSpaceMap"
+      type: stream
+      size: 112
+      sha256: b520d7662070c97304b0bbff09af9f61baaa6872976663ed1a886abc7c29cb15
+    - path: "/\x06DataSpaces/DataSpaceInfo"
+      type: storage
+    - path: "/\x06DataSpaces/DataSpaceInfo/StrongEncryptionDataSpace"
+      type: stream
+      size: 64
+      sha256: 167181108f6fd083cd67d569e9906a592ca923bc2d4c571ed1242caf92ed48f8
+    - path: "/\x06DataSpaces/TransformInfo"
+      type: storage
+    - path: "/\x06DataSpaces/TransformInfo/StrongEncryptionTransform"
+      type: storage
+    - path: "/\x06DataSpaces/TransformInfo/StrongEncryptionTransform/\x06Primary"
+      type: stream
+      size: 200
+      sha256: 990349482cd707ba3093d6fff5bb72167a38f0831e58789a92c25cdeb01f7f93
+    - path: /EncryptionInfo
+      type: stream
+      size: 1057
+      sha256: aac6aa82ff7cf3ea64f87d716ea7e90a8c4b214d7ee37d6e26c1d28bacdb4da1
+    - path: /EncryptedPackage
+      type: stream
+      size: 7816
+      sha256: befe492a4a971e360d6f56826a6c514d9116f273cf7f581812f9c4de9a9dae35

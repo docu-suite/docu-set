@@ -1,0 +1,5 @@
+sha256: "16216501ce582e0a109f0b5546c4d498dbebfcdaa0723c99b5a3267f3b928c1f"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/75"
+description: "TypeError regression when a Boundsheet value was concatenated with a string."

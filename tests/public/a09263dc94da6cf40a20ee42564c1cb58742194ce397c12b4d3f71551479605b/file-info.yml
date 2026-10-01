@@ -1,0 +1,120 @@
+file:
+  name: a09263dc94da6cf40a20ee42564c1cb58742194ce397c12b4d3f71551479605b
+  sha256: a09263dc94da6cf40a20ee42564c1cb58742194ce397c12b4d3f71551479605b
+  size: 12288
+  container: ooxml_encrypted_package
+  format: ooxml_encrypted
+  office_family: unknown
+  encryption:
+    encrypted: true
+    scheme: OOXML encrypted package
+    password_provided: true
+  decrypted_package:
+    password: '123456'
+    file:
+      name: a09263dc94da6cf40a20ee42564c1cb58742194ce397c12b4d3f71551479605b.xlsx
+      sha256: e2ccb7d1def24349eb724a2fde50c29ceb978ce9b88946b4c2968768ba7067df
+      size: 9647
+      container: ooxml_zip
+      format: xlsx
+      office_family: excel
+      metadata:
+        last_saved_by: Juan
+        application: Microsoft Excel
+        created: 2023-04-25T06:35:13Z
+        modified: 2023-04-25T06:35:23Z
+      relationships:
+      - id: rId1
+        type: officeDocument
+        target: xl/workbook.xml
+      - id: rId2
+        type: extended-properties
+        target: docProps/app.xml
+      - id: rId3
+        type: core-properties
+        target: docProps/core.xml
+      - id: rId4
+        type: custom-properties
+        target: docProps/custom.xml
+      struct:
+      - path: '[Content_Types].xml'
+        sha256: 214b913fe089f195e63d7da8a2de4c58f3ad78d723f201e65468569aba29eb1d
+        content_type: application/vnd.openxmlformats-package.content-types+xml
+        part_kind: content_types
+      - path: _rels/.rels
+        sha256: 9f3d3fa493e6b805e946eabc8dc04efdbaf9a923921285d01679082eb0f2cf68
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: docProps/app.xml
+        sha256: 795fe8acc9bd17f57051b7f98158f0b9e6bf5118f45f3da9d02e7dc061ebe1ac
+        content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+        part_kind: extended_properties
+      - path: docProps/core.xml
+        sha256: b09e60187d27d3f075bb938bd8cb0569746398d2c264c5f0d0e053a26871e0c4
+        content_type: application/vnd.openxmlformats-package.core-properties+xml
+        part_kind: core_properties
+      - path: docProps/custom.xml
+        sha256: 9cb6c9d3b2a4268d7987d47591e525ff9082e2c0c364b9b9af63c4e725d69bda
+        content_type: application/vnd.openxmlformats-officedocument.custom-properties+xml
+        part_kind: custom_properties
+      - path: xl/_rels/workbook.xml.rels
+        sha256: 449aabaa03df3ee9605415a5aa61ba71f0bc4b320b61b3a6aa37a0bdc8ba84b6
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: xl/styles.xml
+        sha256: 1767cb0e5d74caa54f9fa1bef5991e47e3d8a8635ff7156cb9e3520d846390ba
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+        part_kind: styles
+      - path: xl/theme/theme1.xml
+        sha256: b8693143b258ed55dcda4f78733726b25ac64f51f2fac74c50c4b975053c6325
+        content_type: application/vnd.openxmlformats-officedocument.theme+xml
+        part_kind: theme
+      - path: xl/workbook.xml
+        sha256: bf8a6029b80eec40cbf7d3cb8cf79f5f0dfad6c66fffdf6d8412560af561fa59
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml
+        part_kind: workbook
+        relationships:
+        - id: rId1
+          type: worksheet
+          target: xl/worksheets/sheet1.xml
+        - id: rId2
+          type: worksheet
+          target: xl/worksheets/sheet2.xml
+        - id: rId3
+          type: worksheet
+          target: xl/worksheets/sheet3.xml
+        - id: rId4
+          type: theme
+          target: xl/theme/theme1.xml
+        - id: rId5
+          type: styles
+          target: xl/styles.xml
+      - path: xl/worksheets/sheet1.xml
+        sha256: fb2ebf2d22d41c39cc06275858d98e1aded5540b0ace22f6fc5cd0ea72703ad1
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+        part_kind: worksheet
+      - path: xl/worksheets/sheet2.xml
+        sha256: 08aba265bf82390f03241ca032237a4cfc6196d94bf01a1547f4b27e4798cc52
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+        part_kind: worksheet
+      - path: xl/worksheets/sheet3.xml
+        sha256: 08aba265bf82390f03241ca032237a4cfc6196d94bf01a1547f4b27e4798cc52
+        content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+        part_kind: worksheet
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    stream_count: 2
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /EncryptionInfo
+      type: stream
+      size: 224
+      sha256: ff4dca8b1e536a57d0c5ca9f24bb825cda8fba29ea9dcba11b622bd2c597511d
+    - path: /EncryptedPackage
+      type: stream
+      size: 9656
+      sha256: 78cd53369745dfea27a6f6fe105a799be96a192ff426c961d67a7a4880be54c8

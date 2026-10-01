@@ -1,0 +1,5 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Auto_Open
+VBA:Modul1.bas:3::Auto_Open                      , EnvEmulation      , MsgBox("Hello World") -> 1
+DOC:document                                     , Load              , XLM workbook loaded; entry point: unknown
+DOC:document                                     , EmulationFlow     , XLM flow: no-entrypoint

@@ -1,0 +1,6 @@
+sha256: "5c68c0a32a8c59271afe3456430125f77b02b240fe578da6b7f398656f6cf972"
+format: "rtf"
+references:
+  - "https://x.com/MalwareParty/status/943861206288302080"
+  - "https://www.reversinglabs.com/blog/reversinglabs-yara-rule-detects-cobalt-payload-exploiting-cve-2017-11882"
+description: "Public Equation Editor RTF sample listed in CVE-2017-11882 reporting; it contains a Package-dropped executable and an Equation.3 CFB object whose Equation Native FONT record has a non-terminated cmd /c start %TEMP% launch string."

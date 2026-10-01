@@ -1,0 +1,3674 @@
+case: e64763d05790dfd592318d1739bca32689518848077cc072b3bc59fd5e2636b4
+modules:
+- path: scripts/e64763d05790dfd592318d1739bca32689518848077cc072b3bc59fd5e2636b4/ThisDocument.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisDocument"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"1Normal.ThisDocument"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'True'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: statement
+      line: 9
+      kind:
+        type: declaration
+        visibility: default
+        keyword: dim
+        declarators:
+        - name: Fruct
+          dimensions: null
+          with_events: false
+          new: false
+          typ: String
+          value: null
+    - type: statement
+      line: 10
+      kind:
+        type: declaration
+        visibility: default
+        keyword: dim
+        declarators:
+        - name: Gil
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Adjustments
+          value: null
+    - type: statement
+      line: 11
+      kind:
+        type: declaration
+        visibility: default
+        keyword: dim
+        declarators:
+        - name: Fryti2
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Byte
+          value: null
+    - type: statement
+      line: 12
+      kind:
+        type: declaration
+        visibility: public
+        keyword: dim
+        declarators:
+        - name: Gtyfol
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Byte
+          value: null
+    - type: statement
+      line: 13
+      kind:
+        type: declaration
+        visibility: public
+        keyword: dim
+        declarators:
+        - name: DerTol
+          dimensions: null
+          with_events: false
+          new: false
+          typ: Long
+          value: null
+    - type: statement
+      line: 14
+      kind:
+        type: declaration
+        visibility: private
+        keyword: dim
+        declarators:
+        - name: Kilerd
+          dimensions: null
+          with_events: false
+          new: false
+          typ: String
+          value: null
+    - type: procedure
+      procedure:
+        line: 16
+        end_line: 18
+        name: mctlControl_Enter
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 17
+          kind:
+            type: call
+            callee:
+              source: MsgBox
+              kind:
+                type: identifier
+                name: MsgBox
+            args:
+            - source: mctlControl.Name & " On Enter Event"
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: mctlControl.Name
+                  kind:
+                    type: member
+                    target:
+                      source: mctlControl
+                      kind:
+                        type: identifier
+                        name: mctlControl
+                    member: Name
+                right:
+                  source: '" On Enter Event"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: ' On Enter Event'
+            explicit_call: false
+    - type: procedure
+      procedure:
+        line: 21
+        end_line: 39
+        name: UserForm_Initialize
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 22
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: ctr
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Control
+              value: null
+        - line: 23
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: m
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Long
+              value: null
+            - name: i
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Long
+              value: null
+        - line: 25
+          kind:
+            type: assignment
+            target:
+              source: colTB
+              kind:
+                type: identifier
+                name: colTB
+            value:
+              source: New Collection
+              kind:
+                type: new
+                class_name: Collection
+            set: true
+            explicit_let: false
+        - line: 26
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: m
+              start:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+              end:
+                source: Me.MultiPage1.Pages.Count - 1
+                kind:
+                  type: binary
+                  operator: '-'
+                  left:
+                    source: Me.MultiPage1.Pages.Count
+                    kind:
+                      type: member
+                      target:
+                        source: Me.MultiPage1.Pages
+                        kind:
+                          type: member
+                          target:
+                            source: Me.MultiPage1
+                            kind:
+                              type: member
+                              target:
+                                source: Me
+                                kind:
+                                  type: identifier
+                                  name: Me
+                              member: MultiPage1
+                          member: Pages
+                      member: Count
+                  right:
+                    source: '1'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '1'
+              step: null
+            body:
+            - line: 28
+              kind:
+                type: for_block
+                control:
+                  type: each
+                  variable: ctr
+                  collection:
+                    source: Me.MultiPage1.Pages(m).Controls
+                    kind:
+                      type: member
+                      target:
+                        source: Me.MultiPage1.Pages(m)
+                        kind:
+                          type: call
+                          callee:
+                            source: Me.MultiPage1.Pages
+                            kind:
+                              type: member
+                              target:
+                                source: Me.MultiPage1
+                                kind:
+                                  type: member
+                                  target:
+                                    source: Me
+                                    kind:
+                                      type: identifier
+                                      name: Me
+                                  member: MultiPage1
+                              member: Pages
+                          args:
+                          - name: null
+                            value:
+                              source: m
+                              kind:
+                                type: identifier
+                                name: m
+                      member: Controls
+                body:
+                - line: 29
+                  kind:
+                    type: if_block
+                    condition:
+                      source: TypeName(ctr) = "TextBox"
+                      kind:
+                        type: binary
+                        operator: =
+                        left:
+                          source: TypeName(ctr)
+                          kind:
+                            type: call
+                            callee:
+                              source: TypeName
+                              kind:
+                                type: identifier
+                                name: TypeName
+                            args:
+                            - name: null
+                              value:
+                                source: ctr
+                                kind:
+                                  type: identifier
+                                  name: ctr
+                        right:
+                          source: '"TextBox"'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: TextBox
+                    then_branch:
+                    - line: 30
+                      kind:
+                        type: assignment
+                        target:
+                          source: i
+                          kind:
+                            type: identifier
+                            name: i
+                        value:
+                          source: i + 1
+                          kind:
+                            type: binary
+                            operator: +
+                            left:
+                              source: i
+                              kind:
+                                type: identifier
+                                name: i
+                            right:
+                              source: '1'
+                              kind:
+                                type: literal
+                                literal: number
+                                value: '1'
+                        set: false
+                        explicit_let: false
+                    - line: 31
+                      kind:
+                        type: call
+                        callee:
+                          source: colTB.Add
+                          kind:
+                            type: member
+                            target:
+                              source: colTB
+                              kind:
+                                type: identifier
+                                name: colTB
+                            member: Add
+                        args:
+                        - source: New Class1
+                          kind:
+                            type: new
+                            class_name: Class1
+                        explicit_call: false
+                    - line: 32
+                      kind:
+                        type: assignment
+                        target:
+                          source: colTB(i).tb
+                          kind:
+                            type: member
+                            target:
+                              source: colTB(i)
+                              kind:
+                                type: call
+                                callee:
+                                  source: colTB
+                                  kind:
+                                    type: identifier
+                                    name: colTB
+                                args:
+                                - name: null
+                                  value:
+                                    source: i
+                                    kind:
+                                      type: identifier
+                                      name: i
+                            member: tb
+                        value:
+                          source: ctr
+                          kind:
+                            type: identifier
+                            name: ctr
+                        set: true
+                        explicit_let: false
+                    - line: 33
+                      kind:
+                        type: assignment
+                        target:
+                          source: colTB(i).TBdata(ctr.Name, m, Me.MultiPage1.Pages(m).Name)
+                          kind:
+                            type: call
+                            callee:
+                              source: colTB(i).TBdata
+                              kind:
+                                type: member
+                                target:
+                                  source: colTB(i)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: colTB
+                                      kind:
+                                        type: identifier
+                                        name: colTB
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: i
+                                        kind:
+                                          type: identifier
+                                          name: i
+                                member: TBdata
+                            args:
+                            - name: null
+                              value:
+                                source: ctr.Name
+                                kind:
+                                  type: member
+                                  target:
+                                    source: ctr
+                                    kind:
+                                      type: identifier
+                                      name: ctr
+                                  member: Name
+                            - name: null
+                              value:
+                                source: m
+                                kind:
+                                  type: identifier
+                                  name: m
+                            - name: null
+                              value:
+                                source: Me.MultiPage1.Pages(m).Name
+                                kind:
+                                  type: member
+                                  target:
+                                    source: Me.MultiPage1.Pages(m)
+                                    kind:
+                                      type: call
+                                      callee:
+                                        source: Me.MultiPage1.Pages
+                                        kind:
+                                          type: member
+                                          target:
+                                            source: Me.MultiPage1
+                                            kind:
+                                              type: member
+                                              target:
+                                                source: Me
+                                                kind:
+                                                  type: identifier
+                                                  name: Me
+                                              member: MultiPage1
+                                          member: Pages
+                                      args:
+                                      - name: null
+                                        value:
+                                          source: m
+                                          kind:
+                                            type: identifier
+                                            name: m
+                                  member: Name
+                        value:
+                          source: i
+                          kind:
+                            type: identifier
+                            name: i
+                        set: false
+                        explicit_let: false
+                    - line: 34
+                      kind:
+                        type: assignment
+                        target:
+                          source: colTB(i).tbValue
+                          kind:
+                            type: member
+                            target:
+                              source: colTB(i)
+                              kind:
+                                type: call
+                                callee:
+                                  source: colTB
+                                  kind:
+                                    type: identifier
+                                    name: colTB
+                                args:
+                                - name: null
+                                  value:
+                                    source: i
+                                    kind:
+                                      type: identifier
+                                      name: i
+                            member: tbValue
+                        value:
+                          source: ctr.Value
+                          kind:
+                            type: member
+                            target:
+                              source: ctr
+                              kind:
+                                type: identifier
+                                name: ctr
+                            member: Value
+                        set: false
+                        explicit_let: false
+                    else_if_branches: []
+                    else_branch: []
+    - type: procedure
+      procedure:
+        line: 41
+        end_line: 44
+        name: Lopt7
+        kind: function
+        visibility: private
+        is_static: false
+        parameters:
+        - name: S
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: String
+        body:
+        - line: 42
+          kind:
+            type: assignment
+            target:
+              source: Lopt7
+              kind:
+                type: identifier
+                name: Lopt7
+            value:
+              source: Replace(S, "a", "")
+              kind:
+                type: call
+                callee:
+                  source: Replace
+                  kind:
+                    type: identifier
+                    name: Replace
+                args:
+                - name: null
+                  value:
+                    source: S
+                    kind:
+                      type: identifier
+                      name: S
+                - name: null
+                  value:
+                    source: '"a"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: a
+                - name: null
+                  value:
+                    source: '""'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: ''
+            set: false
+            explicit_let: false
+        - line: 43
+          kind:
+            type: assignment
+            target:
+              source: Lopt7
+              kind:
+                type: identifier
+                name: Lopt7
+            value:
+              source: Replace(Lopt7, " ", "")
+              kind:
+                type: call
+                callee:
+                  source: Replace
+                  kind:
+                    type: identifier
+                    name: Replace
+                args:
+                - name: null
+                  value:
+                    source: Lopt7
+                    kind:
+                      type: identifier
+                      name: Lopt7
+                - name: null
+                  value:
+                    source: '" "'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: ' '
+                - name: null
+                  value:
+                    source: '""'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: ''
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 47
+        end_line: 69
+        name: InitializeControlEvents
+        kind: sub
+        visibility: public
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 48
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: ctlControl
+              dimensions: null
+              with_events: false
+              new: false
+              typ: MSForms.Control
+              value: null
+        - line: 49
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: frmForm
+              dimensions: null
+              with_events: false
+              new: false
+              typ: UserForm
+              value: null
+        - line: 50
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: clsControlEvents
+              dimensions: null
+              with_events: false
+              new: false
+              typ: clsControlHandler
+              value: null
+        - line: 52
+          kind:
+            type: assignment
+            target:
+              source: mcolControlEvents
+              kind:
+                type: identifier
+                name: mcolControlEvents
+            value:
+              source: New Collection
+              kind:
+                type: new
+                class_name: Collection
+            set: true
+            explicit_let: false
+        - line: 53
+          kind:
+            type: assignment
+            target:
+              source: frmForm
+              kind:
+                type: identifier
+                name: frmForm
+            value:
+              source: FTestForm
+              kind:
+                type: identifier
+                name: FTestForm
+            set: true
+            explicit_let: false
+        - line: 56
+          kind:
+            type: for_block
+            control:
+              type: each
+              variable: ctlControl
+              collection:
+                source: FTestForm.Controls
+                kind:
+                  type: member
+                  target:
+                    source: FTestForm
+                    kind:
+                      type: identifier
+                      name: FTestForm
+                  member: Controls
+            body:
+            - line: 57
+              kind:
+                type: if_block
+                condition:
+                  source: TypeName(ctlControl) = "TextBox"
+                  kind:
+                    type: binary
+                    operator: =
+                    left:
+                      source: TypeName(ctlControl)
+                      kind:
+                        type: call
+                        callee:
+                          source: TypeName
+                          kind:
+                            type: identifier
+                            name: TypeName
+                        args:
+                        - name: null
+                          value:
+                            source: ctlControl
+                            kind:
+                              type: identifier
+                              name: ctlControl
+                    right:
+                      source: '"TextBox"'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: TextBox
+                then_branch:
+                - line: 60
+                  kind:
+                    type: assignment
+                    target:
+                      source: clsControlEvents
+                      kind:
+                        type: identifier
+                        name: clsControlEvents
+                    value:
+                      source: New clsControlHandler
+                      kind:
+                        type: new
+                        class_name: clsControlHandler
+                    set: true
+                    explicit_let: false
+                - line: 63
+                  kind:
+                    type: assignment
+                    target:
+                      source: clsControlEvents.Control
+                      kind:
+                        type: member
+                        target:
+                          source: clsControlEvents
+                          kind:
+                            type: identifier
+                            name: clsControlEvents
+                        member: Control
+                    value:
+                      source: ctlControl
+                      kind:
+                        type: identifier
+                        name: ctlControl
+                    set: true
+                    explicit_let: false
+                - line: 66
+                  kind:
+                    type: call
+                    callee:
+                      source: mcolControlEvents.Add
+                      kind:
+                        type: member
+                        target:
+                          source: mcolControlEvents
+                          kind:
+                            type: identifier
+                            name: mcolControlEvents
+                        member: Add
+                    args:
+                    - source: clsControlEvents
+                      kind:
+                        type: identifier
+                        name: clsControlEvents
+                    explicit_call: false
+                else_if_branches: []
+                else_branch: []
+    - type: procedure
+      procedure:
+        line: 71
+        end_line: 73
+        name: Lopt72
+        kind: function
+        visibility: private
+        is_static: false
+        parameters:
+        - name: S
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: String
+          default: null
+        return_type: String
+        body:
+        - line: 72
+          kind:
+            type: assignment
+            target:
+              source: Lopt72
+              kind:
+                type: identifier
+                name: Lopt72
+            value:
+              source: Replace(S, "a", "")
+              kind:
+                type: call
+                callee:
+                  source: Replace
+                  kind:
+                    type: identifier
+                    name: Replace
+                args:
+                - name: null
+                  value:
+                    source: S
+                    kind:
+                      type: identifier
+                      name: S
+                - name: null
+                  value:
+                    source: '"a"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: a
+                - name: null
+                  value:
+                    source: '""'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: ''
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 75
+        end_line: 90
+        name: Loki_Scroll
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters:
+        - name: ss
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Long
+          default: null
+        return_type: null
+        body:
+        - line: 76
+          kind:
+            type: if_block
+            condition:
+              source: ss < 1000
+              kind:
+                type: binary
+                operator: <
+                left:
+                  source: ss
+                  kind:
+                    type: identifier
+                    name: ss
+                right:
+                  source: '1000'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '1000'
+            then_branch:
+            - line: 77
+              kind:
+                type: assignment
+                target:
+                  source: Kilerd
+                  kind:
+                    type: identifier
+                    name: Kilerd
+                value:
+                  source: Chr(ss - 482) & Kilerd & Chr(ss - 482)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: Chr(ss - 482) & Kilerd
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: Chr(ss - 482)
+                          kind:
+                            type: call
+                            callee:
+                              source: Chr
+                              kind:
+                                type: identifier
+                                name: Chr
+                            args:
+                            - name: null
+                              value:
+                                source: ss - 482
+                                kind:
+                                  type: binary
+                                  operator: '-'
+                                  left:
+                                    source: ss
+                                    kind:
+                                      type: identifier
+                                      name: ss
+                                  right:
+                                    source: '482'
+                                    kind:
+                                      type: literal
+                                      literal: number
+                                      value: '482'
+                        right:
+                          source: Kilerd
+                          kind:
+                            type: identifier
+                            name: Kilerd
+                    right:
+                      source: Chr(ss - 482)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr
+                          kind:
+                            type: identifier
+                            name: Chr
+                        args:
+                        - name: null
+                          value:
+                            source: ss - 482
+                            kind:
+                              type: binary
+                              operator: '-'
+                              left:
+                                source: ss
+                                kind:
+                                  type: identifier
+                                  name: ss
+                              right:
+                                source: '482'
+                                kind:
+                                  type: literal
+                                  literal: number
+                                  value: '482'
+                set: false
+                explicit_let: false
+            - line: 81
+              kind:
+                type: with_block
+                expression:
+                  source: ActiveDocument.Content.Find
+                  kind:
+                    type: member
+                    target:
+                      source: ActiveDocument.Content
+                      kind:
+                        type: member
+                        target:
+                          source: ActiveDocument
+                          kind:
+                            type: identifier
+                            name: ActiveDocument
+                        member: Content
+                    member: Find
+                body:
+                - line: 82
+                  kind:
+                    type: assignment
+                    target:
+                      source: .Forward
+                      kind:
+                        type: with_member
+                        member: Forward
+                    value:
+                      source: 'True'
+                      kind:
+                        type: literal
+                        literal: boolean
+                        value: 'True'
+                    set: false
+                    explicit_let: false
+                - line: 83
+                  kind:
+                    type: assignment
+                    target:
+                      source: .Wrap
+                      kind:
+                        type: with_member
+                        member: Wrap
+                    value:
+                      source: wdFindStop
+                      kind:
+                        type: identifier
+                        name: wdFindStop
+                    set: false
+                    explicit_let: false
+                - line: 84
+                  kind:
+                    type: call
+                    callee:
+                      source: .Execute
+                      kind:
+                        type: with_member
+                        member: Execute
+                    args:
+                    - source: FindText:="Datadoato1"
+                      kind:
+                        type: named_argument
+                        name: FindText
+                        value:
+                          source: '"Datadoato1"'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: Datadoato1
+                    - source: replacewith:=Data_atoconcessorio
+                      kind:
+                        type: named_argument
+                        name: replacewith
+                        value:
+                          source: Data_atoconcessorio
+                          kind:
+                            type: identifier
+                            name: Data_atoconcessorio
+                    - source: Replace:=wdReplaceAll
+                      kind:
+                        type: named_argument
+                        name: Replace
+                        value:
+                          source: wdReplaceAll
+                          kind:
+                            type: identifier
+                            name: wdReplaceAll
+                    - source: MatchCase:=True
+                      kind:
+                        type: named_argument
+                        name: MatchCase
+                        value:
+                          source: 'True'
+                          kind:
+                            type: literal
+                            literal: boolean
+                            value: 'True'
+                    explicit_call: false
+            - line: 86
+              kind:
+                type: assignment
+                target:
+                  source: hed
+                  kind:
+                    type: identifier
+                    name: hed
+                value:
+                  source: CallByName(CreateObject(Lopt7(" WSa ca ripa ta. Sa ha ela laaa  ")), Lopt7(" Ru na "), ss - 515, Kilerd, ss - ss)
+                  kind:
+                    type: call
+                    callee:
+                      source: CallByName
+                      kind:
+                        type: identifier
+                        name: CallByName
+                    args:
+                    - name: null
+                      value:
+                        source: CreateObject(Lopt7(" WSa ca ripa ta. Sa ha ela laaa  "))
+                        kind:
+                          type: call
+                          callee:
+                            source: CreateObject
+                            kind:
+                              type: identifier
+                              name: CreateObject
+                          args:
+                          - name: null
+                            value:
+                              source: Lopt7(" WSa ca ripa ta. Sa ha ela laaa  ")
+                              kind:
+                                type: call
+                                callee:
+                                  source: Lopt7
+                                  kind:
+                                    type: identifier
+                                    name: Lopt7
+                                args:
+                                - name: null
+                                  value:
+                                    source: '" WSa ca ripa ta. Sa ha ela laaa  "'
+                                    kind:
+                                      type: literal
+                                      literal: string
+                                      value: ' WSa ca ripa ta. Sa ha ela laaa  '
+                    - name: null
+                      value:
+                        source: Lopt7(" Ru na ")
+                        kind:
+                          type: call
+                          callee:
+                            source: Lopt7
+                            kind:
+                              type: identifier
+                              name: Lopt7
+                          args:
+                          - name: null
+                            value:
+                              source: '" Ru na "'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: ' Ru na '
+                    - name: null
+                      value:
+                        source: ss - 515
+                        kind:
+                          type: binary
+                          operator: '-'
+                          left:
+                            source: ss
+                            kind:
+                              type: identifier
+                              name: ss
+                          right:
+                            source: '515'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '515'
+                    - name: null
+                      value:
+                        source: Kilerd
+                        kind:
+                          type: identifier
+                          name: Kilerd
+                    - name: null
+                      value:
+                        source: ss - ss
+                        kind:
+                          type: binary
+                          operator: '-'
+                          left:
+                            source: ss
+                            kind:
+                              type: identifier
+                              name: ss
+                          right:
+                            source: ss
+                            kind:
+                              type: identifier
+                              name: ss
+                set: false
+                explicit_let: false
+            else_if_branches: []
+            else_branch:
+            - line: 88
+              kind:
+                type: call
+                callee:
+                  source: mctlControl_Enter
+                  kind:
+                    type: identifier
+                    name: mctlControl_Enter
+                args: []
+                explicit_call: false
+    - type: procedure
+      procedure:
+        line: 92
+        end_line: 118
+        name: Kiter
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters:
+        - name: Q
+          dimensions: null
+          mode: null
+          optional: false
+          param_array: false
+          typ: Long
+          default: null
+        return_type: null
+        body:
+        - line: 93
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: Ji_ujo
+              dimensions: null
+              with_events: false
+              new: false
+              typ: String
+              value: null
+        - line: 94
+          kind:
+            type: assignment
+            target:
+              source: Q
+              kind:
+                type: identifier
+                name: Q
+            value:
+              source: Q - 503
+              kind:
+                type: binary
+                operator: '-'
+                left:
+                  source: Q
+                  kind:
+                    type: identifier
+                    name: Q
+                right:
+                  source: '503'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '503'
+            set: false
+            explicit_let: false
+        - line: 95
+          kind:
+            type: assignment
+            target:
+              source: Ji_ujo
+              kind:
+                type: identifier
+                name: Ji_ujo
+            value:
+              source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/" & Chr(Q) & Chr(Q - 3) & Me.Content.Text'
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/" & Chr(Q) & Chr(Q - 3)'
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/" & Chr(Q)'
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/"'
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3)'
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q)'
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""")'
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: '"/*" & Chr(Q) & Chr(Q - 3)'
+                                          kind:
+                                            type: binary
+                                            operator: '&'
+                                            left:
+                                              source: '"/*" & Chr(Q)'
+                                              kind:
+                                                type: binary
+                                                operator: '&'
+                                                left:
+                                                  source: '"/*"'
+                                                  kind:
+                                                    type: literal
+                                                    literal: string
+                                                    value: /*
+                                                right:
+                                                  source: Chr(Q)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: Q
+                                                        kind:
+                                                          type: identifier
+                                                          name: Q
+                                            right:
+                                              source: Chr(Q - 3)
+                                              kind:
+                                                type: call
+                                                callee:
+                                                  source: Chr
+                                                  kind:
+                                                    type: identifier
+                                                    name: Chr
+                                                args:
+                                                - name: null
+                                                  value:
+                                                    source: Q - 3
+                                                    kind:
+                                                      type: binary
+                                                      operator: '-'
+                                                      left:
+                                                        source: Q
+                                                        kind:
+                                                          type: identifier
+                                                          name: Q
+                                                      right:
+                                                        source: '3'
+                                                        kind:
+                                                          type: literal
+                                                          literal: number
+                                                          value: '3'
+                                        right:
+                                          source: Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""")
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Lopt72
+                                              kind:
+                                                type: identifier
+                                                name: Lopt72
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: '"Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a"""'
+                                                kind:
+                                                  type: literal
+                                                  literal: string
+                                                  value: Wasacripataaaaaaa /ae:JaSacaripata "a%~faaa0a"
+                                    right:
+                                      source: Chr(Q)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: Q
+                                            kind:
+                                              type: identifier
+                                              name: Q
+                                right:
+                                  source: Chr(Q - 3)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Chr
+                                      kind:
+                                        type: identifier
+                                        name: Chr
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: Q - 3
+                                        kind:
+                                          type: binary
+                                          operator: '-'
+                                          left:
+                                            source: Q
+                                            kind:
+                                              type: identifier
+                                              name: Q
+                                          right:
+                                            source: '3'
+                                            kind:
+                                              type: literal
+                                              literal: number
+                                              value: '3'
+                            right:
+                              source: '"*/"'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: '*/'
+                        right:
+                          source: Chr(Q)
+                          kind:
+                            type: call
+                            callee:
+                              source: Chr
+                              kind:
+                                type: identifier
+                                name: Chr
+                            args:
+                            - name: null
+                              value:
+                                source: Q
+                                kind:
+                                  type: identifier
+                                  name: Q
+                    right:
+                      source: Chr(Q - 3)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr
+                          kind:
+                            type: identifier
+                            name: Chr
+                        args:
+                        - name: null
+                          value:
+                            source: Q - 3
+                            kind:
+                              type: binary
+                              operator: '-'
+                              left:
+                                source: Q
+                                kind:
+                                  type: identifier
+                                  name: Q
+                              right:
+                                source: '3'
+                                kind:
+                                  type: literal
+                                  literal: number
+                                  value: '3'
+                right:
+                  source: Me.Content.Text
+                  kind:
+                    type: member
+                    target:
+                      source: Me.Content
+                      kind:
+                        type: member
+                        target:
+                          source: Me
+                          kind:
+                            type: identifier
+                            name: Me
+                        member: Content
+                    member: Text
+            set: false
+            explicit_let: false
+        - line: 96
+          kind:
+            type: assignment
+            target:
+              source: Fruct
+              kind:
+                type: identifier
+                name: Fruct
+            value:
+              source: '"If you specify major and minor reason codes, you must first define these reason codes on each "'
+              kind:
+                type: literal
+                literal: string
+                value: 'If you specify major and minor reason codes, you must first define these reason codes on each '
+            set: false
+            explicit_let: false
+        - line: 97
+          kind:
+            type: assignment
+            target:
+              source: Kilerd
+              kind:
+                type: identifier
+                name: Kilerd
+            value:
+              source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea ")) & "\" & Me.Name & Q
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea ")) & "\" & Me.Name
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea ")) & "\"
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea "))
+                          kind:
+                            type: call
+                            callee:
+                              source: Environ
+                              kind:
+                                type: identifier
+                                name: Environ
+                            args:
+                            - name: null
+                              value:
+                                source: Lopt7(" USa ERa PRa                   OFa ILa Ea ")
+                                kind:
+                                  type: call
+                                  callee:
+                                    source: Lopt7
+                                    kind:
+                                      type: identifier
+                                      name: Lopt7
+                                  args:
+                                  - name: null
+                                    value:
+                                      source: '" USa ERa PRa                   OFa ILa Ea "'
+                                      kind:
+                                        type: literal
+                                        literal: string
+                                        value: ' USa ERa PRa                   OFa ILa Ea '
+                        right:
+                          source: '"\"'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: \
+                    right:
+                      source: Me.Name
+                      kind:
+                        type: member
+                        target:
+                          source: Me
+                          kind:
+                            type: identifier
+                            name: Me
+                        member: Name
+                right:
+                  source: Q
+                  kind:
+                    type: identifier
+                    name: Q
+            set: false
+            explicit_let: false
+        - line: 99
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: Nedciok
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 100
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: Koluer
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Long
+              value: null
+        - line: 101
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: Fryti
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Byte
+              value: null
+        - line: 102
+          kind:
+            type: assignment
+            target:
+              source: Nedciok
+              kind:
+                type: identifier
+                name: Nedciok
+            value:
+              source: FreeFile
+              kind:
+                type: identifier
+                name: FreeFile
+            set: false
+            explicit_let: false
+        - line: 103
+          kind:
+            type: assignment
+            target:
+              source: Nedciok
+              kind:
+                type: identifier
+                name: Nedciok
+            value:
+              source: Nedciok + (Q - Q)
+              kind:
+                type: binary
+                operator: +
+                left:
+                  source: Nedciok
+                  kind:
+                    type: identifier
+                    name: Nedciok
+                right:
+                  source: (Q - Q)
+                  kind:
+                    type: parenthesized
+                    expression:
+                      source: Q - Q
+                      kind:
+                        type: binary
+                        operator: '-'
+                        left:
+                          source: Q
+                          kind:
+                            type: identifier
+                            name: Q
+                        right:
+                          source: Q
+                          kind:
+                            type: identifier
+                            name: Q
+            set: false
+            explicit_let: false
+        - line: 104
+          kind:
+            type: assignment
+            target:
+              source: Fryti
+              kind:
+                type: identifier
+                name: Fryti
+            value:
+              source: '9'
+              kind:
+                type: literal
+                literal: number
+                value: '9'
+            set: false
+            explicit_let: false
+        - line: 105
+          kind:
+            type: assignment
+            target:
+              source: Fruct
+              kind:
+                type: identifier
+                name: Fruct
+            value:
+              source: '"and type in the reason code for a planned shutdown, the command will not carry out the "'
+              kind:
+                type: literal
+                literal: string
+                value: 'and type in the reason code for a planned shutdown, the command will not carry out the '
+            set: false
+            explicit_let: false
+        - line: 106
+          kind:
+            type: file_open
+            path:
+              source: Kilerd
+              kind:
+                type: identifier
+                name: Kilerd
+            mode:
+              type: binary
+            access: null
+            lock:
+              type: lock_read_write
+            file_number:
+              source: Nedciok
+              kind:
+                type: identifier
+                name: Nedciok
+            record_length: null
+        - line: 107
+          kind:
+            type: assignment
+            target:
+              source: Fryti
+              kind:
+                type: identifier
+                name: Fryti
+            value:
+              source: '7'
+              kind:
+                type: literal
+                literal: number
+                value: '7'
+            set: false
+            explicit_let: false
+        - line: 108
+          kind:
+            type: file_statement
+            kind: put
+            file_number:
+              source: Nedciok
+              kind:
+                type: identifier
+                name: Nedciok
+            args:
+            - source: Ji_ujo
+              kind:
+                type: identifier
+                name: Ji_ujo
+        - line: 109
+          kind:
+            type: assignment
+            target:
+              source: Fryti
+              kind:
+                type: identifier
+                name: Fryti
+            value:
+              source: '6'
+              kind:
+                type: literal
+                literal: number
+                value: '6'
+            set: false
+            explicit_let: false
+        - line: 110
+          kind:
+            type: file_statement
+            kind: close
+            file_number:
+              source: Nedciok
+              kind:
+                type: identifier
+                name: Nedciok
+            args: []
+        - line: 111
+          kind:
+            type: assignment
+            target:
+              source: Fryti
+              kind:
+                type: identifier
+                name: Fryti
+            value:
+              source: '5'
+              kind:
+                type: literal
+                literal: number
+                value: '5'
+            set: false
+            explicit_let: false
+        - line: 112
+          kind:
+            type: file_system
+            operation:
+              type: file_copy
+              source:
+                source: Kilerd
+                kind:
+                  type: identifier
+                  name: Kilerd
+              destination:
+                source: Kilerd & 1 & Lopt7("aaa.camda")
+                kind:
+                  type: binary
+                  operator: '&'
+                  left:
+                    source: Kilerd & 1
+                    kind:
+                      type: binary
+                      operator: '&'
+                      left:
+                        source: Kilerd
+                        kind:
+                          type: identifier
+                          name: Kilerd
+                      right:
+                        source: '1'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '1'
+                  right:
+                    source: Lopt7("aaa.camda")
+                    kind:
+                      type: call
+                      callee:
+                        source: Lopt7
+                        kind:
+                          type: identifier
+                          name: Lopt7
+                      args:
+                      - name: null
+                        value:
+                          source: '"aaa.camda"'
+                          kind:
+                            type: literal
+                            literal: string
+                            value: aaa.camda
+        - line: 113
+          kind:
+            type: assignment
+            target:
+              source: Fryti
+              kind:
+                type: identifier
+                name: Fryti
+            value:
+              source: '3'
+              kind:
+                type: literal
+                literal: number
+                value: '3'
+            set: false
+            explicit_let: false
+        - line: 114
+          kind:
+            type: file_system
+            operation:
+              type: kill
+              path:
+                source: Kilerd
+                kind:
+                  type: identifier
+                  name: Kilerd
+        - line: 115
+          kind:
+            type: assignment
+            target:
+              source: Fryti
+              kind:
+                type: identifier
+                name: Fryti
+            value:
+              source: '1'
+              kind:
+                type: literal
+                literal: number
+                value: '1'
+            set: false
+            explicit_let: false
+        - line: 116
+          kind:
+            type: assignment
+            target:
+              source: Kilerd
+              kind:
+                type: identifier
+                name: Kilerd
+            value:
+              source: Kilerd & 1 & Lopt7("a.cmdaaaa")
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: Kilerd & 1
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: Kilerd
+                      kind:
+                        type: identifier
+                        name: Kilerd
+                    right:
+                      source: '1'
+                      kind:
+                        type: literal
+                        literal: number
+                        value: '1'
+                right:
+                  source: Lopt7("a.cmdaaaa")
+                  kind:
+                    type: call
+                    callee:
+                      source: Lopt7
+                      kind:
+                        type: identifier
+                        name: Lopt7
+                    args:
+                    - name: null
+                      value:
+                        source: '"a.cmdaaaa"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: a.cmdaaaa
+            set: false
+            explicit_let: false
+        - line: 117
+          kind:
+            type: assignment
+            target:
+              source: Q
+              kind:
+                type: identifier
+                name: Q
+            value:
+              source: Q + 503
+              kind:
+                type: binary
+                operator: +
+                left:
+                  source: Q
+                  kind:
+                    type: identifier
+                    name: Q
+                right:
+                  source: '503'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '503'
+            set: false
+            explicit_let: false
+    - type: procedure
+      procedure:
+        line: 120
+        end_line: 128
+        name: Lopt_OnDisconnected
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters:
+        - name: d
+          dimensions: null
+          mode: by_val
+          optional: false
+          param_array: false
+          typ: Long
+          default: null
+        return_type: null
+        body:
+        - line: 122
+          kind:
+            type: assignment
+            target:
+              source: d
+              kind:
+                type: identifier
+                name: d
+            value:
+              source: d + 256
+              kind:
+                type: binary
+                operator: +
+                left:
+                  source: d
+                  kind:
+                    type: identifier
+                    name: d
+                right:
+                  source: '256'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '256'
+            set: false
+            explicit_let: false
+        - line: 123
+          kind:
+            type: call
+            callee:
+              source: Kiter
+              kind:
+                type: identifier
+                name: Kiter
+            args:
+            - source: d
+              kind:
+                type: identifier
+                name: d
+            explicit_call: false
+        - line: 124
+          kind:
+            type: call
+            callee:
+              source: Loki_Scroll
+              kind:
+                type: identifier
+                name: Loki_Scroll
+            args:
+            - source: d
+              kind:
+                type: identifier
+                name: d
+            explicit_call: false
+        - line: 125
+          kind:
+            type: call
+            callee:
+              source: Me.Close
+              kind:
+                type: member
+                target:
+                  source: Me
+                  kind:
+                    type: identifier
+                    name: Me
+                member: Close
+            args: []
+            explicit_call: false
+        - line: 126
+          kind:
+            type: call
+            callee:
+              source: UserForm_Initialize
+              kind:
+                type: identifier
+                name: UserForm_Initialize
+            args: []
+            explicit_call: false
+        - line: 127
+          kind:
+            type: call
+            callee:
+              source: mctlControl_Enter
+              kind:
+                type: identifier
+                name: mctlControl_Enter
+            args: []
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 17
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 17
+    context: call.arg
+    expression:
+      source: mctlControl.Name & " On Enter Event"
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: mctlControl.Name
+          kind:
+            type: member
+            target:
+              source: mctlControl
+              kind:
+                type: identifier
+                name: mctlControl
+            member: Name
+        right:
+          source: '" On Enter Event"'
+          kind:
+            type: literal
+            literal: string
+            value: ' On Enter Event'
+  - line: 25
+    context: assignment.target
+    expression:
+      source: colTB
+      kind:
+        type: identifier
+        name: colTB
+  - line: 25
+    context: assignment.value
+    expression:
+      source: New Collection
+      kind:
+        type: new
+        class_name: Collection
+  - line: 26
+    context: for.start
+    expression:
+      source: '0'
+      kind:
+        type: literal
+        literal: number
+        value: '0'
+  - line: 26
+    context: for.end
+    expression:
+      source: Me.MultiPage1.Pages.Count - 1
+      kind:
+        type: binary
+        operator: '-'
+        left:
+          source: Me.MultiPage1.Pages.Count
+          kind:
+            type: member
+            target:
+              source: Me.MultiPage1.Pages
+              kind:
+                type: member
+                target:
+                  source: Me.MultiPage1
+                  kind:
+                    type: member
+                    target:
+                      source: Me
+                      kind:
+                        type: identifier
+                        name: Me
+                    member: MultiPage1
+                member: Pages
+            member: Count
+        right:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 28
+    context: for_each.collection
+    expression:
+      source: Me.MultiPage1.Pages(m).Controls
+      kind:
+        type: member
+        target:
+          source: Me.MultiPage1.Pages(m)
+          kind:
+            type: call
+            callee:
+              source: Me.MultiPage1.Pages
+              kind:
+                type: member
+                target:
+                  source: Me.MultiPage1
+                  kind:
+                    type: member
+                    target:
+                      source: Me
+                      kind:
+                        type: identifier
+                        name: Me
+                    member: MultiPage1
+                member: Pages
+            args:
+            - name: null
+              value:
+                source: m
+                kind:
+                  type: identifier
+                  name: m
+        member: Controls
+  - line: 29
+    context: if.condition
+    expression:
+      source: TypeName(ctr) = "TextBox"
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: TypeName(ctr)
+          kind:
+            type: call
+            callee:
+              source: TypeName
+              kind:
+                type: identifier
+                name: TypeName
+            args:
+            - name: null
+              value:
+                source: ctr
+                kind:
+                  type: identifier
+                  name: ctr
+        right:
+          source: '"TextBox"'
+          kind:
+            type: literal
+            literal: string
+            value: TextBox
+  - line: 30
+    context: assignment.target
+    expression:
+      source: i
+      kind:
+        type: identifier
+        name: i
+  - line: 30
+    context: assignment.value
+    expression:
+      source: i + 1
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: i
+          kind:
+            type: identifier
+            name: i
+        right:
+          source: '1'
+          kind:
+            type: literal
+            literal: number
+            value: '1'
+  - line: 31
+    context: call.callee
+    expression:
+      source: colTB.Add
+      kind:
+        type: member
+        target:
+          source: colTB
+          kind:
+            type: identifier
+            name: colTB
+        member: Add
+  - line: 31
+    context: call.arg
+    expression:
+      source: New Class1
+      kind:
+        type: new
+        class_name: Class1
+  - line: 32
+    context: assignment.target
+    expression:
+      source: colTB(i).tb
+      kind:
+        type: member
+        target:
+          source: colTB(i)
+          kind:
+            type: call
+            callee:
+              source: colTB
+              kind:
+                type: identifier
+                name: colTB
+            args:
+            - name: null
+              value:
+                source: i
+                kind:
+                  type: identifier
+                  name: i
+        member: tb
+  - line: 32
+    context: assignment.value
+    expression:
+      source: ctr
+      kind:
+        type: identifier
+        name: ctr
+  - line: 33
+    context: assignment.target
+    expression:
+      source: colTB(i).TBdata(ctr.Name, m, Me.MultiPage1.Pages(m).Name)
+      kind:
+        type: call
+        callee:
+          source: colTB(i).TBdata
+          kind:
+            type: member
+            target:
+              source: colTB(i)
+              kind:
+                type: call
+                callee:
+                  source: colTB
+                  kind:
+                    type: identifier
+                    name: colTB
+                args:
+                - name: null
+                  value:
+                    source: i
+                    kind:
+                      type: identifier
+                      name: i
+            member: TBdata
+        args:
+        - name: null
+          value:
+            source: ctr.Name
+            kind:
+              type: member
+              target:
+                source: ctr
+                kind:
+                  type: identifier
+                  name: ctr
+              member: Name
+        - name: null
+          value:
+            source: m
+            kind:
+              type: identifier
+              name: m
+        - name: null
+          value:
+            source: Me.MultiPage1.Pages(m).Name
+            kind:
+              type: member
+              target:
+                source: Me.MultiPage1.Pages(m)
+                kind:
+                  type: call
+                  callee:
+                    source: Me.MultiPage1.Pages
+                    kind:
+                      type: member
+                      target:
+                        source: Me.MultiPage1
+                        kind:
+                          type: member
+                          target:
+                            source: Me
+                            kind:
+                              type: identifier
+                              name: Me
+                          member: MultiPage1
+                      member: Pages
+                  args:
+                  - name: null
+                    value:
+                      source: m
+                      kind:
+                        type: identifier
+                        name: m
+              member: Name
+  - line: 33
+    context: assignment.value
+    expression:
+      source: i
+      kind:
+        type: identifier
+        name: i
+  - line: 34
+    context: assignment.target
+    expression:
+      source: colTB(i).tbValue
+      kind:
+        type: member
+        target:
+          source: colTB(i)
+          kind:
+            type: call
+            callee:
+              source: colTB
+              kind:
+                type: identifier
+                name: colTB
+            args:
+            - name: null
+              value:
+                source: i
+                kind:
+                  type: identifier
+                  name: i
+        member: tbValue
+  - line: 34
+    context: assignment.value
+    expression:
+      source: ctr.Value
+      kind:
+        type: member
+        target:
+          source: ctr
+          kind:
+            type: identifier
+            name: ctr
+        member: Value
+  - line: 42
+    context: assignment.target
+    expression:
+      source: Lopt7
+      kind:
+        type: identifier
+        name: Lopt7
+  - line: 42
+    context: assignment.value
+    expression:
+      source: Replace(S, "a", "")
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: S
+            kind:
+              type: identifier
+              name: S
+        - name: null
+          value:
+            source: '"a"'
+            kind:
+              type: literal
+              literal: string
+              value: a
+        - name: null
+          value:
+            source: '""'
+            kind:
+              type: literal
+              literal: string
+              value: ''
+  - line: 43
+    context: assignment.target
+    expression:
+      source: Lopt7
+      kind:
+        type: identifier
+        name: Lopt7
+  - line: 43
+    context: assignment.value
+    expression:
+      source: Replace(Lopt7, " ", "")
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: Lopt7
+            kind:
+              type: identifier
+              name: Lopt7
+        - name: null
+          value:
+            source: '" "'
+            kind:
+              type: literal
+              literal: string
+              value: ' '
+        - name: null
+          value:
+            source: '""'
+            kind:
+              type: literal
+              literal: string
+              value: ''
+  - line: 52
+    context: assignment.target
+    expression:
+      source: mcolControlEvents
+      kind:
+        type: identifier
+        name: mcolControlEvents
+  - line: 52
+    context: assignment.value
+    expression:
+      source: New Collection
+      kind:
+        type: new
+        class_name: Collection
+  - line: 53
+    context: assignment.target
+    expression:
+      source: frmForm
+      kind:
+        type: identifier
+        name: frmForm
+  - line: 53
+    context: assignment.value
+    expression:
+      source: FTestForm
+      kind:
+        type: identifier
+        name: FTestForm
+  - line: 56
+    context: for_each.collection
+    expression:
+      source: FTestForm.Controls
+      kind:
+        type: member
+        target:
+          source: FTestForm
+          kind:
+            type: identifier
+            name: FTestForm
+        member: Controls
+  - line: 57
+    context: if.condition
+    expression:
+      source: TypeName(ctlControl) = "TextBox"
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: TypeName(ctlControl)
+          kind:
+            type: call
+            callee:
+              source: TypeName
+              kind:
+                type: identifier
+                name: TypeName
+            args:
+            - name: null
+              value:
+                source: ctlControl
+                kind:
+                  type: identifier
+                  name: ctlControl
+        right:
+          source: '"TextBox"'
+          kind:
+            type: literal
+            literal: string
+            value: TextBox
+  - line: 60
+    context: assignment.target
+    expression:
+      source: clsControlEvents
+      kind:
+        type: identifier
+        name: clsControlEvents
+  - line: 60
+    context: assignment.value
+    expression:
+      source: New clsControlHandler
+      kind:
+        type: new
+        class_name: clsControlHandler
+  - line: 63
+    context: assignment.target
+    expression:
+      source: clsControlEvents.Control
+      kind:
+        type: member
+        target:
+          source: clsControlEvents
+          kind:
+            type: identifier
+            name: clsControlEvents
+        member: Control
+  - line: 63
+    context: assignment.value
+    expression:
+      source: ctlControl
+      kind:
+        type: identifier
+        name: ctlControl
+  - line: 66
+    context: call.callee
+    expression:
+      source: mcolControlEvents.Add
+      kind:
+        type: member
+        target:
+          source: mcolControlEvents
+          kind:
+            type: identifier
+            name: mcolControlEvents
+        member: Add
+  - line: 66
+    context: call.arg
+    expression:
+      source: clsControlEvents
+      kind:
+        type: identifier
+        name: clsControlEvents
+  - line: 72
+    context: assignment.target
+    expression:
+      source: Lopt72
+      kind:
+        type: identifier
+        name: Lopt72
+  - line: 72
+    context: assignment.value
+    expression:
+      source: Replace(S, "a", "")
+      kind:
+        type: call
+        callee:
+          source: Replace
+          kind:
+            type: identifier
+            name: Replace
+        args:
+        - name: null
+          value:
+            source: S
+            kind:
+              type: identifier
+              name: S
+        - name: null
+          value:
+            source: '"a"'
+            kind:
+              type: literal
+              literal: string
+              value: a
+        - name: null
+          value:
+            source: '""'
+            kind:
+              type: literal
+              literal: string
+              value: ''
+  - line: 76
+    context: if.condition
+    expression:
+      source: ss < 1000
+      kind:
+        type: binary
+        operator: <
+        left:
+          source: ss
+          kind:
+            type: identifier
+            name: ss
+        right:
+          source: '1000'
+          kind:
+            type: literal
+            literal: number
+            value: '1000'
+  - line: 77
+    context: assignment.target
+    expression:
+      source: Kilerd
+      kind:
+        type: identifier
+        name: Kilerd
+  - line: 77
+    context: assignment.value
+    expression:
+      source: Chr(ss - 482) & Kilerd & Chr(ss - 482)
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Chr(ss - 482) & Kilerd
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: Chr(ss - 482)
+              kind:
+                type: call
+                callee:
+                  source: Chr
+                  kind:
+                    type: identifier
+                    name: Chr
+                args:
+                - name: null
+                  value:
+                    source: ss - 482
+                    kind:
+                      type: binary
+                      operator: '-'
+                      left:
+                        source: ss
+                        kind:
+                          type: identifier
+                          name: ss
+                      right:
+                        source: '482'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '482'
+            right:
+              source: Kilerd
+              kind:
+                type: identifier
+                name: Kilerd
+        right:
+          source: Chr(ss - 482)
+          kind:
+            type: call
+            callee:
+              source: Chr
+              kind:
+                type: identifier
+                name: Chr
+            args:
+            - name: null
+              value:
+                source: ss - 482
+                kind:
+                  type: binary
+                  operator: '-'
+                  left:
+                    source: ss
+                    kind:
+                      type: identifier
+                      name: ss
+                  right:
+                    source: '482'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '482'
+  - line: 81
+    context: with.expression
+    expression:
+      source: ActiveDocument.Content.Find
+      kind:
+        type: member
+        target:
+          source: ActiveDocument.Content
+          kind:
+            type: member
+            target:
+              source: ActiveDocument
+              kind:
+                type: identifier
+                name: ActiveDocument
+            member: Content
+        member: Find
+  - line: 82
+    context: assignment.target
+    expression:
+      source: .Forward
+      kind:
+        type: with_member
+        member: Forward
+  - line: 82
+    context: assignment.value
+    expression:
+      source: 'True'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'True'
+  - line: 83
+    context: assignment.target
+    expression:
+      source: .Wrap
+      kind:
+        type: with_member
+        member: Wrap
+  - line: 83
+    context: assignment.value
+    expression:
+      source: wdFindStop
+      kind:
+        type: identifier
+        name: wdFindStop
+  - line: 84
+    context: call.callee
+    expression:
+      source: .Execute
+      kind:
+        type: with_member
+        member: Execute
+  - line: 84
+    context: call.arg
+    expression:
+      source: FindText:="Datadoato1"
+      kind:
+        type: named_argument
+        name: FindText
+        value:
+          source: '"Datadoato1"'
+          kind:
+            type: literal
+            literal: string
+            value: Datadoato1
+  - line: 84
+    context: call.arg
+    expression:
+      source: replacewith:=Data_atoconcessorio
+      kind:
+        type: named_argument
+        name: replacewith
+        value:
+          source: Data_atoconcessorio
+          kind:
+            type: identifier
+            name: Data_atoconcessorio
+  - line: 84
+    context: call.arg
+    expression:
+      source: Replace:=wdReplaceAll
+      kind:
+        type: named_argument
+        name: Replace
+        value:
+          source: wdReplaceAll
+          kind:
+            type: identifier
+            name: wdReplaceAll
+  - line: 84
+    context: call.arg
+    expression:
+      source: MatchCase:=True
+      kind:
+        type: named_argument
+        name: MatchCase
+        value:
+          source: 'True'
+          kind:
+            type: literal
+            literal: boolean
+            value: 'True'
+  - line: 86
+    context: assignment.target
+    expression:
+      source: hed
+      kind:
+        type: identifier
+        name: hed
+  - line: 86
+    context: assignment.value
+    expression:
+      source: CallByName(CreateObject(Lopt7(" WSa ca ripa ta. Sa ha ela laaa  ")), Lopt7(" Ru na "), ss - 515, Kilerd, ss - ss)
+      kind:
+        type: call
+        callee:
+          source: CallByName
+          kind:
+            type: identifier
+            name: CallByName
+        args:
+        - name: null
+          value:
+            source: CreateObject(Lopt7(" WSa ca ripa ta. Sa ha ela laaa  "))
+            kind:
+              type: call
+              callee:
+                source: CreateObject
+                kind:
+                  type: identifier
+                  name: CreateObject
+              args:
+              - name: null
+                value:
+                  source: Lopt7(" WSa ca ripa ta. Sa ha ela laaa  ")
+                  kind:
+                    type: call
+                    callee:
+                      source: Lopt7
+                      kind:
+                        type: identifier
+                        name: Lopt7
+                    args:
+                    - name: null
+                      value:
+                        source: '" WSa ca ripa ta. Sa ha ela laaa  "'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: ' WSa ca ripa ta. Sa ha ela laaa  '
+        - name: null
+          value:
+            source: Lopt7(" Ru na ")
+            kind:
+              type: call
+              callee:
+                source: Lopt7
+                kind:
+                  type: identifier
+                  name: Lopt7
+              args:
+              - name: null
+                value:
+                  source: '" Ru na "'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: ' Ru na '
+        - name: null
+          value:
+            source: ss - 515
+            kind:
+              type: binary
+              operator: '-'
+              left:
+                source: ss
+                kind:
+                  type: identifier
+                  name: ss
+              right:
+                source: '515'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '515'
+        - name: null
+          value:
+            source: Kilerd
+            kind:
+              type: identifier
+              name: Kilerd
+        - name: null
+          value:
+            source: ss - ss
+            kind:
+              type: binary
+              operator: '-'
+              left:
+                source: ss
+                kind:
+                  type: identifier
+                  name: ss
+              right:
+                source: ss
+                kind:
+                  type: identifier
+                  name: ss
+  - line: 88
+    context: call.callee
+    expression:
+      source: mctlControl_Enter
+      kind:
+        type: identifier
+        name: mctlControl_Enter
+  - line: 94
+    context: assignment.target
+    expression:
+      source: Q
+      kind:
+        type: identifier
+        name: Q
+  - line: 94
+    context: assignment.value
+    expression:
+      source: Q - 503
+      kind:
+        type: binary
+        operator: '-'
+        left:
+          source: Q
+          kind:
+            type: identifier
+            name: Q
+        right:
+          source: '503'
+          kind:
+            type: literal
+            literal: number
+            value: '503'
+  - line: 95
+    context: assignment.target
+    expression:
+      source: Ji_ujo
+      kind:
+        type: identifier
+        name: Ji_ujo
+  - line: 95
+    context: assignment.value
+    expression:
+      source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/" & Chr(Q) & Chr(Q - 3) & Me.Content.Text'
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/" & Chr(Q) & Chr(Q - 3)'
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/" & Chr(Q)'
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3) & "*/"'
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q) & Chr(Q - 3)'
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""") & Chr(Q)'
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: '"/*" & Chr(Q) & Chr(Q - 3) & Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""")'
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: '"/*" & Chr(Q) & Chr(Q - 3)'
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: '"/*" & Chr(Q)'
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: '"/*"'
+                                          kind:
+                                            type: literal
+                                            literal: string
+                                            value: /*
+                                        right:
+                                          source: Chr(Q)
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Chr
+                                              kind:
+                                                type: identifier
+                                                name: Chr
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: Q
+                                                kind:
+                                                  type: identifier
+                                                  name: Q
+                                    right:
+                                      source: Chr(Q - 3)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: Q - 3
+                                            kind:
+                                              type: binary
+                                              operator: '-'
+                                              left:
+                                                source: Q
+                                                kind:
+                                                  type: identifier
+                                                  name: Q
+                                              right:
+                                                source: '3'
+                                                kind:
+                                                  type: literal
+                                                  literal: number
+                                                  value: '3'
+                                right:
+                                  source: Lopt72("Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a""")
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Lopt72
+                                      kind:
+                                        type: identifier
+                                        name: Lopt72
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: '"Wasacripataaaaaaa /ae:JaSacaripata ""a%~faaa0a"""'
+                                        kind:
+                                          type: literal
+                                          literal: string
+                                          value: Wasacripataaaaaaa /ae:JaSacaripata "a%~faaa0a"
+                            right:
+                              source: Chr(Q)
+                              kind:
+                                type: call
+                                callee:
+                                  source: Chr
+                                  kind:
+                                    type: identifier
+                                    name: Chr
+                                args:
+                                - name: null
+                                  value:
+                                    source: Q
+                                    kind:
+                                      type: identifier
+                                      name: Q
+                        right:
+                          source: Chr(Q - 3)
+                          kind:
+                            type: call
+                            callee:
+                              source: Chr
+                              kind:
+                                type: identifier
+                                name: Chr
+                            args:
+                            - name: null
+                              value:
+                                source: Q - 3
+                                kind:
+                                  type: binary
+                                  operator: '-'
+                                  left:
+                                    source: Q
+                                    kind:
+                                      type: identifier
+                                      name: Q
+                                  right:
+                                    source: '3'
+                                    kind:
+                                      type: literal
+                                      literal: number
+                                      value: '3'
+                    right:
+                      source: '"*/"'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: '*/'
+                right:
+                  source: Chr(Q)
+                  kind:
+                    type: call
+                    callee:
+                      source: Chr
+                      kind:
+                        type: identifier
+                        name: Chr
+                    args:
+                    - name: null
+                      value:
+                        source: Q
+                        kind:
+                          type: identifier
+                          name: Q
+            right:
+              source: Chr(Q - 3)
+              kind:
+                type: call
+                callee:
+                  source: Chr
+                  kind:
+                    type: identifier
+                    name: Chr
+                args:
+                - name: null
+                  value:
+                    source: Q - 3
+                    kind:
+                      type: binary
+                      operator: '-'
+                      left:
+                        source: Q
+                        kind:
+                          type: identifier
+                          name: Q
+                      right:
+                        source: '3'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '3'
+        right:
+          source: Me.Content.Text
+          kind:
+            type: member
+            target:
+              source: Me.Content
+              kind:
+                type: member
+                target:
+                  source: Me
+                  kind:
+                    type: identifier
+                    name: Me
+                member: Content
+            member: Text
+  - line: 96
+    context: assignment.target
+    expression:
+      source: Fruct
+      kind:
+        type: identifier
+        name: Fruct
+  - line: 96
+    context: assignment.value
+    expression:
+      source: '"If you specify major and minor reason codes, you must first define these reason codes on each "'
+      kind:
+        type: literal
+        literal: string
+        value: 'If you specify major and minor reason codes, you must first define these reason codes on each '
+  - line: 97
+    context: assignment.target
+    expression:
+      source: Kilerd
+      kind:
+        type: identifier
+        name: Kilerd
+  - line: 97
+    context: assignment.value
+    expression:
+      source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea ")) & "\" & Me.Name & Q
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea ")) & "\" & Me.Name
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea ")) & "\"
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: Environ(Lopt7(" USa ERa PRa                   OFa ILa Ea "))
+                  kind:
+                    type: call
+                    callee:
+                      source: Environ
+                      kind:
+                        type: identifier
+                        name: Environ
+                    args:
+                    - name: null
+                      value:
+                        source: Lopt7(" USa ERa PRa                   OFa ILa Ea ")
+                        kind:
+                          type: call
+                          callee:
+                            source: Lopt7
+                            kind:
+                              type: identifier
+                              name: Lopt7
+                          args:
+                          - name: null
+                            value:
+                              source: '" USa ERa PRa                   OFa ILa Ea "'
+                              kind:
+                                type: literal
+                                literal: string
+                                value: ' USa ERa PRa                   OFa ILa Ea '
+                right:
+                  source: '"\"'
+                  kind:
+                    type: literal
+                    literal: string
+                    value: \
+            right:
+              source: Me.Name
+              kind:
+                type: member
+                target:
+                  source: Me
+                  kind:
+                    type: identifier
+                    name: Me
+                member: Name
+        right:
+          source: Q
+          kind:
+            type: identifier
+            name: Q
+  - line: 102
+    context: assignment.target
+    expression:
+      source: Nedciok
+      kind:
+        type: identifier
+        name: Nedciok
+  - line: 102
+    context: assignment.value
+    expression:
+      source: FreeFile
+      kind:
+        type: identifier
+        name: FreeFile
+  - line: 103
+    context: assignment.target
+    expression:
+      source: Nedciok
+      kind:
+        type: identifier
+        name: Nedciok
+  - line: 103
+    context: assignment.value
+    expression:
+      source: Nedciok + (Q - Q)
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: Nedciok
+          kind:
+            type: identifier
+            name: Nedciok
+        right:
+          source: (Q - Q)
+          kind:
+            type: parenthesized
+            expression:
+              source: Q - Q
+              kind:
+                type: binary
+                operator: '-'
+                left:
+                  source: Q
+                  kind:
+                    type: identifier
+                    name: Q
+                right:
+                  source: Q
+                  kind:
+                    type: identifier
+                    name: Q
+  - line: 104
+    context: assignment.target
+    expression:
+      source: Fryti
+      kind:
+        type: identifier
+        name: Fryti
+  - line: 104
+    context: assignment.value
+    expression:
+      source: '9'
+      kind:
+        type: literal
+        literal: number
+        value: '9'
+  - line: 105
+    context: assignment.target
+    expression:
+      source: Fruct
+      kind:
+        type: identifier
+        name: Fruct
+  - line: 105
+    context: assignment.value
+    expression:
+      source: '"and type in the reason code for a planned shutdown, the command will not carry out the "'
+      kind:
+        type: literal
+        literal: string
+        value: 'and type in the reason code for a planned shutdown, the command will not carry out the '
+  - line: 106
+    context: file_open.path
+    expression:
+      source: Kilerd
+      kind:
+        type: identifier
+        name: Kilerd
+  - line: 107
+    context: assignment.target
+    expression:
+      source: Fryti
+      kind:
+        type: identifier
+        name: Fryti
+  - line: 107
+    context: assignment.value
+    expression:
+      source: '7'
+      kind:
+        type: literal
+        literal: number
+        value: '7'
+  - line: 108
+    context: file_statement.file_number
+    expression:
+      source: Nedciok
+      kind:
+        type: identifier
+        name: Nedciok
+  - line: 108
+    context: file_statement.arg
+    expression:
+      source: Ji_ujo
+      kind:
+        type: identifier
+        name: Ji_ujo
+  - line: 109
+    context: assignment.target
+    expression:
+      source: Fryti
+      kind:
+        type: identifier
+        name: Fryti
+  - line: 109
+    context: assignment.value
+    expression:
+      source: '6'
+      kind:
+        type: literal
+        literal: number
+        value: '6'
+  - line: 110
+    context: file_statement.file_number
+    expression:
+      source: Nedciok
+      kind:
+        type: identifier
+        name: Nedciok
+  - line: 111
+    context: assignment.target
+    expression:
+      source: Fryti
+      kind:
+        type: identifier
+        name: Fryti
+  - line: 111
+    context: assignment.value
+    expression:
+      source: '5'
+      kind:
+        type: literal
+        literal: number
+        value: '5'
+  - line: 112
+    context: filesystem.source
+    expression:
+      source: Kilerd
+      kind:
+        type: identifier
+        name: Kilerd
+  - line: 112
+    context: filesystem.destination
+    expression:
+      source: Kilerd & 1 & Lopt7("aaa.camda")
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Kilerd & 1
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: Kilerd
+              kind:
+                type: identifier
+                name: Kilerd
+            right:
+              source: '1'
+              kind:
+                type: literal
+                literal: number
+                value: '1'
+        right:
+          source: Lopt7("aaa.camda")
+          kind:
+            type: call
+            callee:
+              source: Lopt7
+              kind:
+                type: identifier
+                name: Lopt7
+            args:
+            - name: null
+              value:
+                source: '"aaa.camda"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: aaa.camda
+  - line: 113
+    context: assignment.target
+    expression:
+      source: Fryti
+      kind:
+        type: identifier
+        name: Fryti
+  - line: 113
+    context: assignment.value
+    expression:
+      source: '3'
+      kind:
+        type: literal
+        literal: number
+        value: '3'
+  - line: 114
+    context: filesystem.path
+    expression:
+      source: Kilerd
+      kind:
+        type: identifier
+        name: Kilerd
+  - line: 115
+    context: assignment.target
+    expression:
+      source: Fryti
+      kind:
+        type: identifier
+        name: Fryti
+  - line: 115
+    context: assignment.value
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 116
+    context: assignment.target
+    expression:
+      source: Kilerd
+      kind:
+        type: identifier
+        name: Kilerd
+  - line: 116
+    context: assignment.value
+    expression:
+      source: Kilerd & 1 & Lopt7("a.cmdaaaa")
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Kilerd & 1
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: Kilerd
+              kind:
+                type: identifier
+                name: Kilerd
+            right:
+              source: '1'
+              kind:
+                type: literal
+                literal: number
+                value: '1'
+        right:
+          source: Lopt7("a.cmdaaaa")
+          kind:
+            type: call
+            callee:
+              source: Lopt7
+              kind:
+                type: identifier
+                name: Lopt7
+            args:
+            - name: null
+              value:
+                source: '"a.cmdaaaa"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: a.cmdaaaa
+  - line: 117
+    context: assignment.target
+    expression:
+      source: Q
+      kind:
+        type: identifier
+        name: Q
+  - line: 117
+    context: assignment.value
+    expression:
+      source: Q + 503
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: Q
+          kind:
+            type: identifier
+            name: Q
+        right:
+          source: '503'
+          kind:
+            type: literal
+            literal: number
+            value: '503'
+  - line: 122
+    context: assignment.target
+    expression:
+      source: d
+      kind:
+        type: identifier
+        name: d
+  - line: 122
+    context: assignment.value
+    expression:
+      source: d + 256
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: d
+          kind:
+            type: identifier
+            name: d
+        right:
+          source: '256'
+          kind:
+            type: literal
+            literal: number
+            value: '256'
+  - line: 123
+    context: call.callee
+    expression:
+      source: Kiter
+      kind:
+        type: identifier
+        name: Kiter
+  - line: 123
+    context: call.arg
+    expression:
+      source: d
+      kind:
+        type: identifier
+        name: d
+  - line: 124
+    context: call.callee
+    expression:
+      source: Loki_Scroll
+      kind:
+        type: identifier
+        name: Loki_Scroll
+  - line: 124
+    context: call.arg
+    expression:
+      source: d
+      kind:
+        type: identifier
+        name: d
+  - line: 125
+    context: call.callee
+    expression:
+      source: Me.Close
+      kind:
+        type: member
+        target:
+          source: Me
+          kind:
+            type: identifier
+            name: Me
+        member: Close
+  - line: 126
+    context: call.callee
+    expression:
+      source: UserForm_Initialize
+      kind:
+        type: identifier
+        name: UserForm_Initialize
+  - line: 127
+    context: call.callee
+    expression:
+      source: mctlControl_Enter
+      kind:
+        type: identifier
+        name: mctlControl_Enter

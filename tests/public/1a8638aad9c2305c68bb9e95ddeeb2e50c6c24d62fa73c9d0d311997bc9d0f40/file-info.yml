@@ -1,0 +1,50 @@
+file:
+  name: 1a8638aad9c2305c68bb9e95ddeeb2e50c6c24d62fa73c9d0d311997bc9d0f40
+  sha256: 1a8638aad9c2305c68bb9e95ddeeb2e50c6c24d62fa73c9d0d311997bc9d0f40
+  size: 43520
+  container: cfb
+  format: ppt
+  office_family: power_point
+  encryption:
+    encrypted: true
+    scheme: PowerPoint 97-2003 RC4 CryptoAPI
+    password_provided: true
+  metadata:
+    codepage: 1252
+  powerpoint_decryption:
+    password: encrypted
+    decrypted_persist_objects: 3
+    current_user_stream_sha256: 41420f296d8a031d2d8d3c7c4411608502f6c239376955161da3d5737638a10f
+    current_user_stream_size: 44
+    document_stream_sha256: c29654f88b514168fb9c1b7798da67114c4d71483722dd3b8e72d3d2dcca6614
+    document_stream_size: 39120
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 64818D10-4F9B-11CF-86EA-00AA00B929E8
+    root_clsid_info:
+      name: Microsoft PowerPoint.Show.8
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_64818D10-4F9B-11CF-86EA-00AA00B929E8.html
+    stream_count: 4
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Current User
+      type: stream
+      size: 44
+      sha256: b00cf9037e7e2b435746504b74e2b427200bdd482412907b84410fe2f13e69d1
+    - path: /EncryptedSummary
+      type: stream
+      size: 908
+      sha256: 85f20f809aaac5365c493faceddace28feca7b980d5b6ec4880c8021e12f7d8e
+    - path: /PowerPoint Document
+      type: stream
+      size: 39120
+      sha256: 95a088970cf93b4e395574cfa6889fda7a399e47aef98305c27315195c2228e0
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 72
+      sha256: 076be0ceef24fe9bac09f335f8e363815e529c23d9e2f4fbbb32d93479f2ff17

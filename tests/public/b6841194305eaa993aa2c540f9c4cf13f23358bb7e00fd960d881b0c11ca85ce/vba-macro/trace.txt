@@ -1,0 +1,87 @@
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:35::CMDCanCel_Click , FullEvaluation    , CMDCanCel_Click()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:36::CMDCanCel_Click , FullEvaluation    , Unload Empty
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:41::CMDOK_Click , FullEvaluation    , CMDOK_Click()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:42::CMDOK_Click , FullEvaluation    , On Error GoTo { target: "cuoi" }
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:48::CMDOK_Click , PartialEvaluation , Gop.Hide()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:49::CMDOK_Click , PartialEvaluation , Object(Workbooks).Add("C:\\Dutoan97\\Tonghop.xlt")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:51::CMDOK_Click , PartialEvaluation , s(1)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:51::CMDOK_Click , PartialEvaluation , s1 = "=\'" & s(1) & "Tong hop kinh phi\'!D7"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:52::CMDOK_Click , PartialEvaluation , s(1)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:52::CMDOK_Click , PartialEvaluation , s2 = "=\'" & s(1) & "Tong hop kinh phi\'!D8"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:53::CMDOK_Click , PartialEvaluation , s(1)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:53::CMDOK_Click , PartialEvaluation , s3 = "=\'" & s(1) & "Tong hop kinh phi\'!D9"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:54::CMDOK_Click , PartialEvaluation , s(1)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:54::CMDOK_Click , PartialEvaluation , s4 = "=\'" & s(1) & "Tong hop kinh phi\'!D10"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:55::CMDOK_Click , PartialEvaluation , s(1)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:55::CMDOK_Click , PartialEvaluation , s5 = "=\'" & s(1) & "Tong hop kinh phi\'!A2"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:65::CMDOK_Click , PartialEvaluation , Worksheets(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:65::CMDOK_Click , UnresolvedValue   , host-data: Sheets(...) has no configured workbook sheet; using symbolic Sheets(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:65::CMDOK_Click , PartialEvaluation , Worksheets(...).Range("D7")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:65::CMDOK_Click , PartialEvaluation , Worksheets("Tong hop kinh phi").Range("D7").Formula = "=\'" & s(1) & "Tong hop kinh phi\'!D7"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:66::CMDOK_Click , PartialEvaluation , Worksheets(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:66::CMDOK_Click , PartialEvaluation , Worksheets(...).Range("D8")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:66::CMDOK_Click , PartialEvaluation , Worksheets("Tong hop kinh phi").Range("D8").Formula = "=\'" & s(1) & "Tong hop kinh phi\'!D8"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:67::CMDOK_Click , PartialEvaluation , Worksheets(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:67::CMDOK_Click , PartialEvaluation , Worksheets(...).Range("D9")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:67::CMDOK_Click , PartialEvaluation , Worksheets("Tong hop kinh phi").Range("D9").Formula = "=\'" & s(1) & "Tong hop kinh phi\'!D9"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:68::CMDOK_Click , PartialEvaluation , Worksheets(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:68::CMDOK_Click , PartialEvaluation , Worksheets(...).Range("D10")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:68::CMDOK_Click , PartialEvaluation , Worksheets("Tong hop kinh phi").Range("D10").Formula = "=\'" & s(1) & "Tong hop kinh phi\'!D10"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:69::CMDOK_Click , PartialEvaluation , Worksheets(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:69::CMDOK_Click , PartialEvaluation , Worksheets(...).Range("A2")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:69::CMDOK_Click , PartialEvaluation , Worksheets("Tong hop kinh phi").Range("A2").Formula = "=\'" & s(1) & "Tong hop kinh phi\'!A2"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:70::CMDOK_Click , FullEvaluation    , Unload Empty
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:71::CMDOK_Click , PartialEvaluation , GoTo { target: "cuoi1" }
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:72::CMDOK_Click , FullEvaluation    , cuoi:
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:73::CMDOK_Click , EnvEmulation      , MsgBox("C\u{e3} l\u{e7}i") -> 1
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls:74::CMDOK_Click , FullEvaluation    , cuoi1:
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:32::OPENDIALOG , FullEvaluation    , OPENDIALOG()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:37::OPENDIALOG , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du lieu DBF,*.dbf,All Files,*.*\",\"Open\",\"Open DBF\",1)")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:37::OPENDIALOG , PartialEvaluation , OPENDIALOG = ExecuteExcel4Macro(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:41::OPENDIALOGDUTOAN , FullEvaluation    , OPENDIALOGDUTOAN()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:46::OPENDIALOGDUTOAN , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du toan 97 - Phien ban 2012,*.xls,Du toan 97 - VKT,*.vkt,All Files,*.*\",\"Open\",\"Open Du toan 2012\",1)")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:46::OPENDIALOGDUTOAN , PartialEvaluation , OPENDIALOGDUTOAN = ExecuteExcel4Macro(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:51::RUN_PROGRESS , FullEvaluation    , RUN_PROGRESS()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:53::RUN_PROGRESS , FullEvaluation    , On Error ResumeNext
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas:54::RUN_PROGRESS , HostAction        , Shell("C:\\DUTOAN97\\Progress")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:111::MainDutoanOpen082003 , FullEvaluation    , MainDutoanOpen082003()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:115::MainDutoanOpen082003 , HostAction        , ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),4)")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:115::MainDutoanOpen082003 , HostAction        , ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),3)")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:115::MainDutoanOpen082003 , PartialEvaluation , IF (ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),4)") <> "." Or ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),3)") <> ",") -> ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),4)") <> "." Or ExecuteExcel4Macro("INDEX(GET.WORKSPACE(37),3)") <> ","
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:118::MainDutoanOpen082003 , HostAction        , Object(Application).Run("dt972000.xla!MainDutoan")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:121::Auto_Close , FullEvaluation    , Auto_Close()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:123::Auto_Close , FullEvaluation    , On Error GoTo { target: "clearerror" }
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:124::Auto_Close , PartialEvaluation , Toolbars("Du Toan 2012")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:124::Auto_Close , PartialEvaluation , Toolbars("Du Toan 2012").Delete()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:125::Auto_Close , HostAction        , Object(Application).Run("dt972000.xla!ExitDutoan")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:454::Hien_DMTHEP , FullEvaluation    , Hien_DMTHEP()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:456::Hien_DMTHEP , FullEvaluation    , On Error GoTo { target: "KetthucSUB" }
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:457::Hien_DMTHEP , HostAction        , ExecuteExcel4Macro("WINDOWS()")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:457::Hien_DMTHEP , PartialEvaluation , IF ExecuteExcel4Macro("WINDOWS()") = "" -> ExecuteExcel4Macro("WINDOWS()") = ""
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:462::Hien_DMTHEP , FullEvaluation    , On Error GoTo { target: "InputErrHandler" }
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:467::Hien_DMTHEP , FullEvaluation    , InputErrHandler10:
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:469::Hien_DMTHEP , HostAction        , ExecuteExcel4Macro("ECHO(FALSE)")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:470::Hien_DMTHEP , HostAction        , ExecuteExcel4Macro("GET.NOTE(\"R1C1\")")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:470::Hien_DMTHEP , PartialEvaluation , IF ExecuteExcel4Macro("GET.NOTE(""R1C1"")") = "Du toan" -> ExecuteExcel4Macro("GET.NOTE(""R1C1"")") = "Du toan"
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:560::FAn_DMTHEP , FullEvaluation    , FAn_DMTHEP()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:564::FAn_DMTHEP , HostAction        , ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:564::FAn_DMTHEP , PartialEvaluation , SCOT = ExecuteExcel4Macro(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:565::FAn_DMTHEP , HostAction        , ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:565::FAn_DMTHEP , PartialEvaluation , SDONG = ExecuteExcel4Macro(...)
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:567::FAn_DMTHEP , PartialEvaluation , ActiveSheet.ListBoxes("list Box")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:567::FAn_DMTHEP , PartialEvaluation , Set lbMenus = ActiveSheet.ListBoxes("list Box")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:568::FAn_DMTHEP , PartialEvaluation , THUTUTHEP = ActiveSheet.ListBoxes("list Box").Value
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:578::FAn_DMTHEP , HostAction        , ExecuteExcel4Macro("SELECT(\"R" & ExecuteExcel4Macro(...) & "C" & ExecuteExcel4Macro(...) & "\")")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:579::FAn_DMTHEP , PartialEvaluation , FAn_DMTHEP = ActiveSheet.ListBoxes("list Box").Value
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:585::Khoidong , FullEvaluation    , Khoidong()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:586::Khoidong , FullEvaluation    , On Error ResumeNext
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:587::Khoidong , HostAction        , Shell("C:\\DUTOAN97\\gioithieu")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:777::PhantichCM , FullEvaluation    , PhantichCM()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:778::PhantichCM , HostAction        , Object(Application).Run("DT97.xla!Phantichcamay")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:781::ChenhlechCM , FullEvaluation    , ChenhlechCM()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:782::ChenhlechCM , HostAction        , Object(Application).Run("DT97.xla!ChenhlechVTCM")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:785::ChiettinhCM , FullEvaluation    , ChiettinhCM()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:786::ChiettinhCM , HostAction        , Object(Application).Run("DT97.xla!ChiettinhDGCM")
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:789::Dutoanchiettinh , FullEvaluation    , Dutoanchiettinh()
+VBA:b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas:790::Dutoanchiettinh , HostAction        , Object(Application).Run("DT97.xla!DuaDGCTsangbangDutoan")
+warning: entry point unknown; running callgraph-inferred entrypoints: b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls::CMDCanCel_Click, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Gop.cls::CMDOK_Click, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas::OPENDIALOG, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas::OPENDIALOGDUTOAN, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Module1.bas::RUN_PROGRESS, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::MainDutoanOpen082003, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::Auto_Close, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::Hien_DMTHEP, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::FAn_DMTHEP, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::Khoidong, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::PhantichCM, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::ChenhlechCM, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::ChiettinhCM, b6841194305eaa993aa2c540f9c4cf13f23358bb7e00fd960d881b0c11ca85ce/Program.bas::Dutoanchiettinh

@@ -1,0 +1,7 @@
+sha256: "1a8638aad9c2305c68bb9e95ddeeb2e50c6c24d62fa73c9d0d311997bc9d0f40"
+format: "ppt"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.ppt"
+passwords:
+  1a8638aad9c2305c68bb9e95ddeeb2e50c6c24d62fa73c9d0d311997bc9d0f40: "encrypted"
+description: "Encrypted legacy PowerPoint presentation; covers MS-PPT CryptSession10Container detection, RC4 CryptoAPI password verification, and persist-object stream decryption."

@@ -1,0 +1,5 @@
+sha256: "031b486981fb8797ae204b3ff84c9c9d4dc82082f9857d320d3c553f8f61fc6a"
+format: "docm"
+references:
+  - "https://github.com/decalage2/oletools/issues/534"
+description: "Sample with OOXML ZIP entries stored with backslash-separated VBA project paths; verifies VBA project extraction does not depend on slash-normalized ZIP lookup."

@@ -1,0 +1,243 @@
+file:
+  name: 519312a969094294202a2ebe197bb4c563ba506fffbd45000f0f9cc2923695ce
+  sha256: 519312a969094294202a2ebe197bb4c563ba506fffbd45000f0f9cc2923695ce
+  size: 57493
+  container: ooxml_zip
+  format: xlsm
+  office_family: excel
+  metadata:
+    application: Microsoft Excel
+    created: 2020-07-22T12:58:45Z
+    modified: 2020-07-22T13:00:51Z
+  features:
+    vba_project: true
+    embedded_objects: true
+  inherited_features:
+    vba_project: true
+    embedded_objects: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 6cc1538dd1c6568b29078aa34fd56696999c5808ef4f3eefbdaa004149f657f9
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 3f8a580e85af2d871dcedb1c80f07882c0967a1a1ee22c4319b3a7c538548303
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 07d5ef2f2bcecf06bd612de6472042132117e2c1d26de27c65978f803eeab237
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: 152a228d6da956fa315b3415bc61ec9ec62f4aae1e1fabf0fdefc635b72e7579
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/activeX/_rels/activeX1.xml.rels
+    sha256: c5e167c0d08f05b44180e12194ba6471b195fb039ccbf4e0fe981bdee97f080d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/activeX/activeX1.bin
+    sha256: 677a8faee4bf294bda1f1fc6facdf603db0c7e9959399526c9ffcb07ab5370ce
+    content_type: application/vnd.ms-office.activeX
+    part_kind: active_x
+  - path: xl/activeX/activeX1.xml
+    sha256: 25c5657139ec31efeaaac18d6e33ccf9077411d37d5981c66d211a12a8958b0f
+    content_type: application/vnd.ms-office.activeX+xml
+    part_kind: active_x
+    relationships:
+    - id: rId1
+      type: activeXControlBinary
+      target: xl/activeX/activeX1.bin
+  - path: xl/drawings/_rels/drawing1.xml.rels
+    sha256: 64584d07f97e7000c140b88a980468e6ac4f5c1bc0295008be946f0f2652d569
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/vmlDrawing1.vml.rels
+    sha256: ceb2fad16f86f8d9dd968e74240a0efefe004b5a7e3f9402ca76eb378e1dda24
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/drawing1.xml
+    sha256: 6d56d1703cbc13ee03599b3b777c191439c633cda764c719800b25adb0d33e33
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image2.png
+    - id: rId2
+      type: image
+      target: xl/media/image3.png
+  - path: xl/drawings/vmlDrawing1.vml
+    sha256: 4a7b2c887c79ef14dd9366252100567264d89676ebda371b4f6006ef7f04f4b9
+    content_type: application/vnd.openxmlformats-officedocument.vmlDrawing
+    part_kind: vml_drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image1.emf
+  - path: xl/media/image1.emf
+    sha256: 6f6019f4c212e659cfc373492fd3295dfeb2173aa7e19673efcf65539049af00
+    content_type: image/x-emf
+    part_kind: image
+  - path: xl/media/image2.png
+    sha256: 7849a72d362b203944d843ca029b9b0417232cfafa1d5b18f82e3e7a6de74334
+    content_type: image/png
+    part_kind: image
+  - path: xl/media/image3.png
+    sha256: 36a5fc101cf83f3011503c12efdef1396fc873097287bc555db9cc4e68b03b13
+    content_type: image/png
+    part_kind: image
+  - path: xl/printerSettings/printerSettings1.bin
+    sha256: 516f4262019c02e5a4484c21f3f6dd58dad5221373c5dd27909c6f55239f7a22
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.printerSettings
+    part_kind: printer_settings
+  - path: xl/sharedStrings.xml
+    sha256: 41210fb7dcd10b296f06840e9411de48e64352f7c5f1f098b5e8a283fb1b792f
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+    part_kind: shared_strings
+  - path: xl/styles.xml
+    sha256: 3713fbffecd2426e979528cff57819210b510fa80fa7e84911cb7a5d1c50fb0f
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: b16106f4229f6ece6d74426b3e73ff6a677df2908d2a06f76ef0329fa27c0282
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/vbaProject.bin
+    sha256: 7d1112f1994beeeb354351e35b259f4e8f79905a5e86928068bd164191afeb91
+    content_type: application/vnd.ms-office.vbaProject
+    part_kind: vba_project
+  - path: xl/workbook.xml
+    sha256: 0026d033603e7939936a85cab3706b0b060e769937ee11984dd93d58392ccc42
+    content_type: application/vnd.ms-excel.sheet.macroEnabled.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+    - id: rId2
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId3
+      type: styles
+      target: xl/styles.xml
+    - id: rId4
+      type: sharedStrings
+      target: xl/sharedStrings.xml
+    - id: rId5
+      type: vbaProject
+      target: xl/vbaProject.bin
+  - path: xl/worksheets/_rels/sheet1.xml.rels
+    sha256: 890ca31f351c9a6c3de3cdd0d531b3254ef7b6f1dc7a6cc4c7680c5a0371e60e
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/sheet1.xml
+    sha256: 9934f62cbb7cf65690b6c6c9f1352c51884e46c1dc3bd736b76e8e79223ccadc
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+    relationships:
+    - id: rId1
+      type: printerSettings
+      target: xl/printerSettings/printerSettings1.bin
+    - id: rId2
+      type: drawing
+      target: xl/drawings/drawing1.xml
+    - id: rId3
+      type: vmlDrawing
+      target: xl/drawings/vmlDrawing1.vml
+    - id: rId4
+      type: control
+      role: active_x
+      target: xl/activeX/activeX1.xml
+    - id: rId5
+      type: image
+      target: xl/media/image1.emf
+  vba_projects:
+  - source: xl/vbaProject.bin
+    source_sha256: 7d1112f1994beeeb354351e35b259f4e8f79905a5e86928068bd164191afeb91
+    codepage: 1252
+    name: VBAProject
+    id: '{897BB5ED-FA13-4B37-9AE4-8937490127A4}'
+    protected: true
+    protection:
+      cmg_len: 24
+      dpb_len: 16
+      gc_len: 16
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: Sheet1
+      raw_value: Sheet1/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\System32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\System32\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{0D452EE1-E08F-101A-852E-02608C4D0BB4}#2.0#0#C:\Windows\system32\FM20.DLL#Microsoft Forms 2.0 Object Library'
+      guid: 0D452EE1-E08F-101A-852E-02608C4D0BB4
+      version: '2.0'
+      lcid: '0'
+      cookie: '2'
+      path: C:\Windows\system32\FM20.DLL
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 14de0425a62586687c3d59b7d3d7dc60268f989ab7e07a61403525064d98502a
+      stream_size: 1007
+      stream_sha256: 3d8674869edfd20504f214037196f9833261194e42b2b721230a45cfa03aca39
+      source_offset: 827
+      pcode:
+        compiled_sha256: 02cd89d560baa92bc1b122b84c16e2bfd128a82a5a4b75d649d1cff6271341d4
+        version: 178
+        vba_version: 7
+        is_64bit: true
+        line_count: 0
+        line_table_offset: 797
+        pcode_start: 813
+    - name: Sheet1
+      kind: document_or_class
+      stream: Sheet1
+      sha256: dd273f5734b020974d65d8924f422f6c6be2a48c3ee9f81aed31a6534f218272
+      stream_size: 4781
+      stream_sha256: fbe409c7bd9558d6cdeb3de35bb6e89e206f43aec48fc27c3b62ef0dbcb57d30
+      source_offset: 3764
+      pcode:
+        compiled_sha256: 74427b00e5d19bd5e30d605745962c90d6cb4eb38762d7e41b60a3d2a1de978d
+        version: 178
+        vba_version: 7
+        is_64bit: true
+        line_count: 51
+        line_table_offset: 2234
+        pcode_start: 2862

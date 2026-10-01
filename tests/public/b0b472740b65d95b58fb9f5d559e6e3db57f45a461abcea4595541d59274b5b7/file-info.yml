@@ -1,0 +1,140 @@
+file:
+  name: b0b472740b65d95b58fb9f5d559e6e3db57f45a461abcea4595541d59274b5b7
+  sha256: b0b472740b65d95b58fb9f5d559e6e3db57f45a461abcea4595541d59274b5b7
+  size: 146432
+  container: cfb
+  format: unknown
+  office_family: unknown
+  features:
+    vba_project: true
+  inherited_features:
+    vba_project: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 3
+    first_directory_sector: 1
+    stream_count: 12
+    storage_count: 2
+    entries:
+    - path: /
+      type: storage
+    - path: /VBA
+      type: storage
+    - path: /VBA/dir
+      type: stream
+      size: 515
+      sha256: bf7d17ae679a228b1e8c916f851e9919329906e4f1cd747a569b97ef2db514b9
+    - path: /VBA/ورقة1
+      type: stream
+      size: 1178
+      sha256: ca88b87354ddc6f09d83175d16d5bffcd5fc3f66ceb7e948f6ca7f22bed8f8db
+    - path: /VBA/__SRP_0
+      type: stream
+      size: 3096
+      sha256: 2c943debbc1033a54e3ddf29ec8bcd0a0b703ef06b5266aa96098acb748dcef1
+    - path: /VBA/__SRP_1
+      type: stream
+      size: 339
+      sha256: 97043a9ed6bc8c9ee4a50c157a7f3927beecd2878c93d82cb7e9d19d583581ad
+    - path: /VBA/__SRP_2
+      type: stream
+      size: 3651
+      sha256: 604cc0429dff7e32641c9e031c6289b813d31b0fda56dacf596baee3f158e422
+    - path: /VBA/__SRP_3
+      type: stream
+      size: 820
+      sha256: c6f297abf41eaf9040552d9768c39845c6344d196d22fbf535307f20e755541b
+    - path: /VBA/__SRP_4
+      type: stream
+      size: 464
+      sha256: e31fed881d00607c983c41ea95c25a4a6d089704b51913a4c25a430c0af82a22
+    - path: /VBA/__SRP_5
+      type: stream
+      size: 106
+      sha256: 06aac36e141fdece45fd9df1154198840becbeecc3f194af9770ed8247c4e07b
+    - path: /VBA/ThisWorkbook
+      type: stream
+      size: 126111
+      sha256: 7de00a6b18b43fea4c9272e439fd2e676aa3063471d55dba9db1bf25531fa007
+    - path: /VBA/_VBA_PROJECT
+      type: stream
+      size: 3505
+      sha256: a136f142be4b31c05c32d59eb3f1f7be800e6a79539ed0abe5275c976f57e240
+    - path: /PROJECT
+      type: stream
+      size: 420
+      sha256: 7f449f8e1370a5c730a472542a11f76861be0558e2a36b85ae80810bcc2e578b
+    - path: /PROJECTwm
+      type: stream
+      size: 59
+      sha256: 90eac0cdb1f620ec69919b26982448dda63674dfddba9b4c362fa02e4172ddaa
+  vba_projects:
+  - source: b0b472740b65d95b58fb9f5d559e6e3db57f45a461abcea4595541d59274b5b7
+    source_sha256: b0b472740b65d95b58fb9f5d559e6e3db57f45a461abcea4595541d59274b5b7
+    codepage: 1252
+    name: VBAProject
+    id: '{26694EAF-7314-4B89-915A-7593E13213AB}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 18
+      gc_len: 22
+    entries:
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    - kind: document
+      name: æÑÞÉ1
+      raw_value: æÑÞÉ1/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\Windows\System32\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: C:\Windows\System32\stdole2.tlb
+      description: OLE Automation
+    - kind: registered
+      name: Office
+      raw_value: '*\G{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}#2.0#0#C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL#Microsoft Office 16.0 Object Library'
+      guid: 2DF8D04C-5BFA-101B-BDE5-00AA0044DE52
+      version: '2.0'
+      lcid: '0'
+      path: C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
+      description: Microsoft Office 16.0 Object Library
+    modules:
+    - name: ورقة1
+      kind: document_or_class
+      stream: ورقة1
+      sha256: b8c159b5fea2bcfb894bc2677045da1aef7625c85b8913b29b2f62d6b962bdc8
+      stream_size: 1178
+      stream_sha256: ca88b87354ddc6f09d83175d16d5bffcd5fc3f66ceb7e948f6ca7f22bed8f8db
+      source_offset: 1008
+      pcode:
+        compiled_sha256: 0b84ae1b75a759e5f2f7f8607d10857f320345c05d8b5ada613550e56a27cbd7
+        version: 181
+        vba_version: 7
+        is_64bit: true
+        line_count: 0
+        line_table_offset: 978
+        pcode_start: 994
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 8e372fb101ce0b704b83855ed7afb1d4b92ac68398610628d7c8e1e07bc0faaa
+      stream_size: 126111
+      stream_sha256: 7de00a6b18b43fea4c9272e439fd2e676aa3063471d55dba9db1bf25531fa007
+      source_offset: 94313
+      pcode:
+        compiled_sha256: 59204dbaeeb31b2536a894ef9502c080495f4199d47637d4419df63c7f86d6b2
+        version: 181
+        vba_version: 7
+        is_64bit: true
+        line_count: 1318
+        line_table_offset: 4235
+        pcode_start: 20067
+        warnings:
+        - module recovered from PROJECT entry without dir MODULEOFFSET; recovered orphan compressed source at offset 94313
+    warnings:
+    - module "ThisWorkbook" recovered from PROJECT entry without dir MODULEOFFSET using orphan compressed source at offset 94313

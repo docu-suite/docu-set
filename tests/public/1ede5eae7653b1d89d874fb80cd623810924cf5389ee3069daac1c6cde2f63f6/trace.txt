@@ -1,0 +1,83 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , EmulationFlow     , VBA P-code flow: callgraph; entrypoint: Module1::PasswordBreaker
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; running callgraph-inferred entrypoint: Module1::PasswordBreaker
+VBA-PCode:Module1:8::PasswordBreaker             , FullEvaluation    , i -> 65
+VBA-PCode:Module1:8::PasswordBreaker             , FullEvaluation    , j -> 65
+VBA-PCode:Module1:8::PasswordBreaker             , FullEvaluation    , k -> 65
+VBA-PCode:Module1:9::PasswordBreaker             , FullEvaluation    , l -> 65
+VBA-PCode:Module1:9::PasswordBreaker             , FullEvaluation    , m -> 65
+VBA-PCode:Module1:9::PasswordBreaker             , FullEvaluation    , i1 -> 65
+VBA-PCode:Module1:10::PasswordBreaker            , FullEvaluation    , i2 -> 65
+VBA-PCode:Module1:10::PasswordBreaker            , FullEvaluation    , i3 -> 65
+VBA-PCode:Module1:10::PasswordBreaker            , FullEvaluation    , i4 -> 65
+VBA-PCode:Module1:11::PasswordBreaker            , FullEvaluation    , i5 -> 65
+VBA-PCode:Module1:11::PasswordBreaker            , FullEvaluation    , i6 -> 65
+VBA-PCode:Module1:11::PasswordBreaker            , FullEvaluation    , n -> 32
+VBA-PCode:Module1:14::PasswordBreaker            , HostAction        , ActiveSheet.Unprotect("AAAAAAAAAAA ")
+VBA-PCode:Module1:16::PasswordBreaker            , HostAction        , MsgBox("One usable password is AAAAAAAAAAA ")
+VBA-PCode:Module1:17::PasswordBreaker            , HostAction        , ActiveWorkbook.Sheets(1).Select
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macros!B58
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macros!B58
+XLM:B59                                          , PartialEvaluation , ECHO(false)
+XLM:B60                                          , FullEvaluation    , SET.VALUE(I14,"")
+XLM:B61                                          , FullEvaluation    , SET.VALUE(I16,"")
+XLM:B62                                          , FullEvaluation    , SET.VALUE(I18,"")
+XLM:B63                                          , FullEvaluation    , SET.VALUE(I20,"")
+XLM:B64                                          , FullEvaluation    , SET.VALUE(I24,"")
+XLM:B65                                          , FullEvaluation    , SET.VALUE(I29,"")
+XLM:B66                                          , FullEvaluation    , SET.VALUE(I31,"")
+XLM:B67                                          , FullEvaluation    , SET.VALUE(I33,"")
+XLM:B68                                          , FullEvaluation    , SET.VALUE(I40,"")
+XLM:B69                                          , FullEvaluation    , SET.VALUE(I42,"")
+XLM:B70                                          , FullEvaluation    , SET.VALUE(I44,"")
+XLM:B71                                          , FullEvaluation    , SET.VALUE(I46,"")
+XLM:B72                                          , FullEvaluation    , SET.VALUE(I48,"")
+XLM:B73                                          , FullEvaluation    , SET.VALUE(I50,"")
+XLM:B74                                          , FullEvaluation    , SET.VALUE(I52,"Nok")
+XLM:B75                                          , FullEvaluation    , SET.VALUE(I54,"")
+XLM:B76                                          , FullEvaluation    , SET.VALUE(I56,"")
+XLM:B77                                          , FullEvaluation    , RETURN()
+XLM:B132                                         , FullEvaluation    , 4
+XLM:B133                                         , FullEvaluation    , IF(NOT(B132),RETURN())
+XLM:B134                                         , PartialEvaluation , ECHO(false)
+XLM:B135                                         , PartialEvaluation , PROTECT.DOCUMENT(false,,,false,false)
+XLM:B136                                         , FullEvaluation    , SELECT("Text 43")
+XLM:B137                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B138                                         , FullEvaluation    , #N/A
+XLM:B139                                         , FullEvaluation    , SELECT("Text 187")
+XLM:B140                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B141                                         , FullEvaluation    , #N/A
+XLM:B142                                         , FullEvaluation    , SELECT("Text 523")
+XLM:B143                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B144                                         , FullEvaluation    , #N/A
+XLM:B145                                         , FullEvaluation    , SELECT("Text 58")
+XLM:B146                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B147                                         , FullEvaluation    , #N/A
+XLM:B148                                         , FullEvaluation    , SELECT("Text 45")
+XLM:B149                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B150                                         , FullEvaluation    , #N/A
+XLM:B151                                         , FullEvaluation    , SELECT("Text 47")
+XLM:B152                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B153                                         , FullEvaluation    , #N/A
+XLM:B154                                         , FullEvaluation    , SELECT("Text 49")
+XLM:B155                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B156                                         , FullEvaluation    , #N/A
+XLM:B157                                         , FullEvaluation    , SELECT("Text 51")
+XLM:B158                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B159                                         , FullEvaluation    , #N/A
+XLM:B160                                         , FullEvaluation    , SELECT("Text 53")
+XLM:B161                                         , PartialEvaluation , TEXT.BOX("Nok")
+XLM:B162                                         , FullEvaluation    , #N/A
+XLM:B163                                         , FullEvaluation    , SELECT("Currency")
+XLM:B164                                         , FullEvaluation    , FORMULA("Nok",'SPIR No.1'!C324)
+XLM:B165                                         , FullEvaluation    , #NULL!
+XLM:B166                                         , FullEvaluation    , FORMULA("Unit price in Nok",'SPIR No.1'!C324)
+XLM:B167                                         , FullEvaluation    , SELECT("Text 55")
+XLM:B168                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B169                                         , FullEvaluation    , #N/A
+XLM:B170                                         , FullEvaluation    , SELECT("Text 57")
+XLM:B171                                         , PartialEvaluation , TEXT.BOX("")
+XLM:B172                                         , FullEvaluation    , #N/A
+XLM:B173                                         , FullEvaluation    , #NULL!
+XLM:B174                                         , PartialEvaluation , PROTECT.DOCUMENT(true,,,true,true)
+XLM:B175                                         , FullEvaluation    , RETURN()

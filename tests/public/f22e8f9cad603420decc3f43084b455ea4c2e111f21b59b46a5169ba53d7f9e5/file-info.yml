@@ -1,0 +1,95 @@
+file:
+  name: f22e8f9cad603420decc3f43084b455ea4c2e111f21b59b46a5169ba53d7f9e5
+  sha256: f22e8f9cad603420decc3f43084b455ea4c2e111f21b59b46a5169ba53d7f9e5
+  size: 61952
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    author: CrazyMan of NoMercyVirusTeam
+    last_saved_by: admin CloudSocket
+    company: Div. of VX Programmer
+    application: Microsoft Excel
+    created: 13.11.1998 15:47:39 UTC
+    modified: 09.02.2016 09:12:42 UTC
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    stream_count: 7
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01Ole"
+      type: stream
+      size: 20
+      sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+    - path: "/\x03EPRINT"
+      type: stream
+      size: 25024
+      sha256: 95a2bbada965fcb1ea59e27b1f35e3e2d4cdc7b43c55d93d2df37a95c26d9f2c
+    - path: "/\x01CompObj"
+      type: stream
+      size: 107
+      sha256: 87ade35570052baa0206f10a3fb754b7bb427fe019f2450989f6ba329254566e
+    - path: "/\x03ObjInfo"
+      type: stream
+      size: 6
+      sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+    - path: /Workbook
+      type: stream
+      size: 32776
+      sha256: 1a1c66a04ea3c1f6bce73cba277ba51940fb182acb15e6f59a5f8fa8695b70cd
+      embedded_documents:
+      - offset: 15374
+        sha256: bed8b3455ec60e9b65d5fc077e7a844f7af46a080b94ecd1068445d355ec3c1e
+        size: 3121
+        file:
+          sha256: bed8b3455ec60e9b65d5fc077e7a844f7af46a080b94ecd1068445d355ec3c1e
+          size: 3121
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: e6029ab4958414b8bb862b17ffed3a708d1513e61a07d88e966071cca31d1bd4
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 244
+      sha256: 4e4af999e488eb3dd6dd2de1160432a64cc120dd2b6efa83c909301ba19a8c51
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 484
+      sha256: 20588b184725e324b3602a3edfbac28d54b01b51c506eee0f9a6a11babc0aa3f

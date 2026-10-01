@@ -1,0 +1,7 @@
+sha256: "05f3e35090741d53a4afcedc8e6614061ca7f1ec4dfb822eb4cd2cfe3fbd6fca"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.xlsm"
+passwords:
+  05f3e35090741d53a4afcedc8e6614061ca7f1ec4dfb822eb4cd2cfe3fbd6fca: "encrypted"
+description: "Encrypted XLSM package with an explicit password; covers OOXML wrapper decryption for macro-enabled Excel workbooks."

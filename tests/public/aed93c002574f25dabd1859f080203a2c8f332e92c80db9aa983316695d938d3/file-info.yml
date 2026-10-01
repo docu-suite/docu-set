@@ -1,0 +1,1909 @@
+file:
+  name: aed93c002574f25dabd1859f080203a2c8f332e92c80db9aa983316695d938d3
+  sha256: aed93c002574f25dabd1859f080203a2c8f332e92c80db9aa983316695d938d3
+  size: 560752
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2017-11826
+    location: rtf/objdata[2]!/Package!/word/document.xml
+    evidence:
+    - OOXML o:OLEObject contains an unterminated w:font element
+    - unterminated w:font contains nested o:idmap trigger element
+    - font name contains the public LincerCharChar/font/batang exploit marker
+  rtf:
+    object_groups: 3
+    objdata_groups: 3
+    objects:
+    - id: 0
+      index: 0003972Dh
+      sha256: 083c2e8b44386e792363878581e7e6cc02382e07194162f33517c429dfbcec43
+      size: 45
+    - id: 1
+      index: 00039807h
+      sha256: b990036fc6897a709f0e1e362d1d2deb67bf245985f7cbc125271ad1ce116388
+      size: 53297
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Word.Document.12
+        data_size: 53248
+        data_sha256: a9677969769136d027bfcf0025a4a163a0e89ea2ce1a7376ca24054fd794bf18
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: F4754C9B-64F5-4B40-8AF4-679732AC0607
+        root_clsid_info:
+          name: Microsoft Word Document
+          references:
+          - https://github.com/cuckoosandbox/community/blob/14864b9fa2ba2576ca11887caf37616eaec6d941/modules/signatures/windows/office.py#L334
+          notes:
+          - 'ProgID: Word.Document.12'
+        stream_count: 3
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: /Package
+          type: stream
+          size: 50517
+          sha256: 8c81eb0fb49c40a1fa5474f45ff638961330ff73198dc7d537667455e5273bb8
+        - path: "/\x01CompObj"
+          type: stream
+          size: 114
+          sha256: e4632afff525b53344091b56d4686c6f4325ae0299baf530d98a9ef91de0a18d
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+        embedded_package:
+          stream: /Package
+          sha256: 8c81eb0fb49c40a1fa5474f45ff638961330ff73198dc7d537667455e5273bb8
+          size: 50517
+          file:
+            name: Package
+            sha256: 8c81eb0fb49c40a1fa5474f45ff638961330ff73198dc7d537667455e5273bb8
+            size: 50517
+            container: ooxml_zip
+            format: docx
+            office_family: word
+            metadata:
+              author: Windows User
+              last_saved_by: Windows User
+              application: Microsoft Office Word
+              created: 2017-09-15T11:55:00Z
+              modified: 2017-09-15T11:56:00Z
+            features:
+              embedded_objects: true
+            inherited_features:
+              embedded_objects: true
+            relationships:
+            - id: rId1
+              type: officeDocument
+              target: word/document.xml
+            - id: rId2
+              type: core-properties
+              target: docProps/core.xml
+            - id: rId3
+              type: extended-properties
+              target: docProps/app.xml
+            struct:
+            - path: '[Content_Types].xml'
+              sha256: 7cdcd8bead49e6720e0e9a51d0b2f5c8b74ce67f8aea61e795b18b3645e7385b
+              content_type: application/vnd.openxmlformats-package.content-types+xml
+              part_kind: content_types
+            - path: _rels/.rels
+              sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: docProps/app.xml
+              sha256: 47a32995e9d62778f1210863a46e428004497fec01c92acf77feeb0e51a121e2
+              content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+              part_kind: extended_properties
+            - path: docProps/core.xml
+              sha256: c211eb7db43ad4083d266973f909416ca0e9cec062a08e8c7c17d4da5a2d02d3
+              content_type: application/vnd.openxmlformats-package.core-properties+xml
+              part_kind: core_properties
+            - path: word/_rels/document.xml.rels
+              sha256: 1c560cbff065322ab0624ea58782bab094b3f7c4ba3c27b6a9c50ea1e20316fc
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX1.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX10.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX11.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX12.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX13.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX14.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX15.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX16.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX17.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX18.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX19.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX2.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX20.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX21.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX22.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX23.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX24.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX25.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX26.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX27.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX28.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX29.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX3.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX30.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX31.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX32.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX33.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX34.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX35.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX36.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX37.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX38.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX39.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX4.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX40.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX5.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX6.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX7.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX8.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/_rels/activeX9.xml.rels
+              sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/activeX/activeX1.bin
+              sha256: 49852d9a490aa77536beface5542bb03fd45df69f328a97e925be42e73f94dbe
+              content_type: application/vnd.ms-office.activeX
+              part_kind: active_x
+            - path: word/activeX/activeX1.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX10.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX11.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX12.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX13.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX14.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX15.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX16.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX17.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX18.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX19.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX2.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX20.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX21.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX22.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX23.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX24.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX25.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX26.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX27.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX28.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX29.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX3.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX30.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX31.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX32.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX33.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX34.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX35.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX36.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX37.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX38.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX39.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX4.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX40.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX5.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX6.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX7.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX8.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/activeX/activeX9.xml
+              sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+              content_type: application/vnd.ms-office.activeX+xml
+              part_kind: active_x
+              relationships:
+              - id: rId1
+                type: activeXControlBinary
+                target: word/activeX/activeX1.bin
+            - path: word/document.xml
+              sha256: 03c5668138583485442c7043b829a4baae875c6c2d5cd28642f133be4c9d5058
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+              part_kind: main_document
+              relationships:
+              - id: rId1
+                type: styles
+                target: word/styles.xml
+              - id: rId10
+                type: control
+                role: active_x
+                target: word/activeX/activeX6.xml
+              - id: rId11
+                type: control
+                role: active_x
+                target: word/activeX/activeX7.xml
+              - id: rId12
+                type: control
+                role: active_x
+                target: word/activeX/activeX8.xml
+              - id: rId13
+                type: control
+                role: active_x
+                target: word/activeX/activeX9.xml
+              - id: rId14
+                type: control
+                role: active_x
+                target: word/activeX/activeX10.xml
+              - id: rId15
+                type: control
+                role: active_x
+                target: word/activeX/activeX11.xml
+              - id: rId16
+                type: control
+                role: active_x
+                target: word/activeX/activeX12.xml
+              - id: rId17
+                type: control
+                role: active_x
+                target: word/activeX/activeX13.xml
+              - id: rId18
+                type: control
+                role: active_x
+                target: word/activeX/activeX14.xml
+              - id: rId19
+                type: control
+                role: active_x
+                target: word/activeX/activeX15.xml
+              - id: rId2
+                type: settings
+                target: word/settings.xml
+              - id: rId20
+                type: control
+                role: active_x
+                target: word/activeX/activeX16.xml
+              - id: rId21
+                type: control
+                role: active_x
+                target: word/activeX/activeX17.xml
+              - id: rId22
+                type: control
+                role: active_x
+                target: word/activeX/activeX18.xml
+              - id: rId23
+                type: control
+                role: active_x
+                target: word/activeX/activeX19.xml
+              - id: rId24
+                type: control
+                role: active_x
+                target: word/activeX/activeX20.xml
+              - id: rId25
+                type: control
+                role: active_x
+                target: word/activeX/activeX21.xml
+              - id: rId26
+                type: control
+                role: active_x
+                target: word/activeX/activeX22.xml
+              - id: rId27
+                type: control
+                role: active_x
+                target: word/activeX/activeX23.xml
+              - id: rId28
+                type: control
+                role: active_x
+                target: word/activeX/activeX24.xml
+              - id: rId29
+                type: control
+                role: active_x
+                target: word/activeX/activeX25.xml
+              - id: rId3
+                type: webSettings
+                role: settings
+                target: word/webSettings.xml
+              - id: rId30
+                type: control
+                role: active_x
+                target: word/activeX/activeX26.xml
+              - id: rId31
+                type: control
+                role: active_x
+                target: word/activeX/activeX27.xml
+              - id: rId32
+                type: control
+                role: active_x
+                target: word/activeX/activeX28.xml
+              - id: rId33
+                type: control
+                role: active_x
+                target: word/activeX/activeX29.xml
+              - id: rId34
+                type: control
+                role: active_x
+                target: word/activeX/activeX30.xml
+              - id: rId35
+                type: control
+                role: active_x
+                target: word/activeX/activeX31.xml
+              - id: rId36
+                type: control
+                role: active_x
+                target: word/activeX/activeX32.xml
+              - id: rId37
+                type: control
+                role: active_x
+                target: word/activeX/activeX33.xml
+              - id: rId38
+                type: control
+                role: active_x
+                target: word/activeX/activeX34.xml
+              - id: rId39
+                type: control
+                role: active_x
+                target: word/activeX/activeX35.xml
+              - id: rId4
+                type: image
+                target: word/media/image1.wmf
+              - id: rId40
+                type: control
+                role: active_x
+                target: word/activeX/activeX36.xml
+              - id: rId41
+                type: control
+                role: active_x
+                target: word/activeX/activeX37.xml
+              - id: rId42
+                type: control
+                role: active_x
+                target: word/activeX/activeX38.xml
+              - id: rId43
+                type: control
+                role: active_x
+                target: word/activeX/activeX39.xml
+              - id: rId44
+                type: control
+                role: active_x
+                target: word/activeX/activeX40.xml
+              - id: rId45
+                type: fontTable
+                target: word/fontTable.xml
+              - id: rId46
+                type: theme
+                target: word/theme/theme1.xml
+              - id: rId5
+                type: control
+                role: active_x
+                target: word/activeX/activeX1.xml
+              - id: rId6
+                type: control
+                role: active_x
+                target: word/activeX/activeX2.xml
+              - id: rId7
+                type: control
+                role: active_x
+                target: word/activeX/activeX3.xml
+              - id: rId8
+                type: control
+                role: active_x
+                target: word/activeX/activeX4.xml
+              - id: rId9
+                type: control
+                role: active_x
+                target: word/activeX/activeX5.xml
+            - path: word/fontTable.xml
+              sha256: 8e3969c55abeb4eac5256a14dcdef47cf029bb0f941716a02812903628d83f36
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+              part_kind: font_table
+            - path: word/media/image1.wmf
+              sha256: deb718f7a2f8cfd88b863e11cdef330543282cf8947a807efe8514ed48e1c907
+              content_type: image/x-wmf
+              part_kind: image
+            - path: word/settings.xml
+              sha256: a87feb1b7ee78b50068f4140b90ae81d543f7fd7da16d0df00972e77566f9b03
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+              part_kind: settings
+            - path: word/styles.xml
+              sha256: 8f590f608f0719404a1731bb70a6ce2db420fd61e5a387d5b3091d47c7e21ac9
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+              part_kind: styles
+            - path: word/theme/theme1.xml
+              sha256: 95e9db2278364c40d924d624dc9865105d277c22ddee7b3f459b069338b8c56a
+              content_type: application/vnd.openxmlformats-officedocument.theme+xml
+              part_kind: theme
+            - path: word/webSettings.xml
+              sha256: e11ebe0889ebff05d314864417a50934efcf197349d9f3a89802be3076fa2a73
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+              part_kind: settings
+      file:
+        sha256: a9677969769136d027bfcf0025a4a163a0e89ea2ce1a7376ca24054fd794bf18
+        size: 53248
+        container: cfb
+        format: docx
+        office_family: word
+        inherited_features:
+          embedded_objects: true
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: F4754C9B-64F5-4B40-8AF4-679732AC0607
+          root_clsid_info:
+            name: Microsoft Word Document
+            references:
+            - https://github.com/cuckoosandbox/community/blob/14864b9fa2ba2576ca11887caf37616eaec6d941/modules/signatures/windows/office.py#L334
+            notes:
+            - 'ProgID: Word.Document.12'
+          stream_count: 3
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: /Package
+            type: stream
+            size: 50517
+            sha256: 8c81eb0fb49c40a1fa5474f45ff638961330ff73198dc7d537667455e5273bb8
+          - path: "/\x01CompObj"
+            type: stream
+            size: 114
+            sha256: e4632afff525b53344091b56d4686c6f4325ae0299baf530d98a9ef91de0a18d
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+          embedded_package:
+            stream: /Package
+            sha256: 8c81eb0fb49c40a1fa5474f45ff638961330ff73198dc7d537667455e5273bb8
+            size: 50517
+            file:
+              name: Package
+              sha256: 8c81eb0fb49c40a1fa5474f45ff638961330ff73198dc7d537667455e5273bb8
+              size: 50517
+              container: ooxml_zip
+              format: docx
+              office_family: word
+              metadata:
+                author: Windows User
+                last_saved_by: Windows User
+                application: Microsoft Office Word
+                created: 2017-09-15T11:55:00Z
+                modified: 2017-09-15T11:56:00Z
+              features:
+                embedded_objects: true
+              inherited_features:
+                embedded_objects: true
+              relationships:
+              - id: rId1
+                type: officeDocument
+                target: word/document.xml
+              - id: rId2
+                type: core-properties
+                target: docProps/core.xml
+              - id: rId3
+                type: extended-properties
+                target: docProps/app.xml
+              struct:
+              - path: '[Content_Types].xml'
+                sha256: 7cdcd8bead49e6720e0e9a51d0b2f5c8b74ce67f8aea61e795b18b3645e7385b
+                content_type: application/vnd.openxmlformats-package.content-types+xml
+                part_kind: content_types
+              - path: _rels/.rels
+                sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: docProps/app.xml
+                sha256: 47a32995e9d62778f1210863a46e428004497fec01c92acf77feeb0e51a121e2
+                content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+                part_kind: extended_properties
+              - path: docProps/core.xml
+                sha256: c211eb7db43ad4083d266973f909416ca0e9cec062a08e8c7c17d4da5a2d02d3
+                content_type: application/vnd.openxmlformats-package.core-properties+xml
+                part_kind: core_properties
+              - path: word/_rels/document.xml.rels
+                sha256: 1c560cbff065322ab0624ea58782bab094b3f7c4ba3c27b6a9c50ea1e20316fc
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX1.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX10.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX11.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX12.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX13.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX14.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX15.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX16.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX17.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX18.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX19.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX2.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX20.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX21.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX22.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX23.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX24.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX25.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX26.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX27.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX28.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX29.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX3.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX30.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX31.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX32.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX33.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX34.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX35.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX36.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX37.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX38.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX39.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX4.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX40.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX5.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX6.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX7.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX8.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/_rels/activeX9.xml.rels
+                sha256: c391863cad862bcd41d0a6ed523093d4791f7b4ea55d22db0fe46327229228a6
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/activeX/activeX1.bin
+                sha256: 49852d9a490aa77536beface5542bb03fd45df69f328a97e925be42e73f94dbe
+                content_type: application/vnd.ms-office.activeX
+                part_kind: active_x
+              - path: word/activeX/activeX1.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX10.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX11.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX12.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX13.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX14.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX15.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX16.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX17.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX18.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX19.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX2.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX20.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX21.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX22.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX23.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX24.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX25.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX26.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX27.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX28.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX29.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX3.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX30.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX31.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX32.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX33.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX34.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX35.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX36.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX37.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX38.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX39.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX4.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX40.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX5.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX6.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX7.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX8.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/activeX/activeX9.xml
+                sha256: 45cbd12838a5c3083357bc8be8e3ef65291494fbc108c89e85436b645cfb1b18
+                content_type: application/vnd.ms-office.activeX+xml
+                part_kind: active_x
+                relationships:
+                - id: rId1
+                  type: activeXControlBinary
+                  target: word/activeX/activeX1.bin
+              - path: word/document.xml
+                sha256: 03c5668138583485442c7043b829a4baae875c6c2d5cd28642f133be4c9d5058
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+                part_kind: main_document
+                relationships:
+                - id: rId1
+                  type: styles
+                  target: word/styles.xml
+                - id: rId10
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX6.xml
+                - id: rId11
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX7.xml
+                - id: rId12
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX8.xml
+                - id: rId13
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX9.xml
+                - id: rId14
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX10.xml
+                - id: rId15
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX11.xml
+                - id: rId16
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX12.xml
+                - id: rId17
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX13.xml
+                - id: rId18
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX14.xml
+                - id: rId19
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX15.xml
+                - id: rId2
+                  type: settings
+                  target: word/settings.xml
+                - id: rId20
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX16.xml
+                - id: rId21
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX17.xml
+                - id: rId22
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX18.xml
+                - id: rId23
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX19.xml
+                - id: rId24
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX20.xml
+                - id: rId25
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX21.xml
+                - id: rId26
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX22.xml
+                - id: rId27
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX23.xml
+                - id: rId28
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX24.xml
+                - id: rId29
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX25.xml
+                - id: rId3
+                  type: webSettings
+                  role: settings
+                  target: word/webSettings.xml
+                - id: rId30
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX26.xml
+                - id: rId31
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX27.xml
+                - id: rId32
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX28.xml
+                - id: rId33
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX29.xml
+                - id: rId34
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX30.xml
+                - id: rId35
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX31.xml
+                - id: rId36
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX32.xml
+                - id: rId37
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX33.xml
+                - id: rId38
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX34.xml
+                - id: rId39
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX35.xml
+                - id: rId4
+                  type: image
+                  target: word/media/image1.wmf
+                - id: rId40
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX36.xml
+                - id: rId41
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX37.xml
+                - id: rId42
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX38.xml
+                - id: rId43
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX39.xml
+                - id: rId44
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX40.xml
+                - id: rId45
+                  type: fontTable
+                  target: word/fontTable.xml
+                - id: rId46
+                  type: theme
+                  target: word/theme/theme1.xml
+                - id: rId5
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX1.xml
+                - id: rId6
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX2.xml
+                - id: rId7
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX3.xml
+                - id: rId8
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX4.xml
+                - id: rId9
+                  type: control
+                  role: active_x
+                  target: word/activeX/activeX5.xml
+              - path: word/fontTable.xml
+                sha256: 8e3969c55abeb4eac5256a14dcdef47cf029bb0f941716a02812903628d83f36
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+                part_kind: font_table
+              - path: word/media/image1.wmf
+                sha256: deb718f7a2f8cfd88b863e11cdef330543282cf8947a807efe8514ed48e1c907
+                content_type: image/x-wmf
+                part_kind: image
+              - path: word/settings.xml
+                sha256: a87feb1b7ee78b50068f4140b90ae81d543f7fd7da16d0df00972e77566f9b03
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+                part_kind: settings
+              - path: word/styles.xml
+                sha256: 8f590f608f0719404a1731bb70a6ce2db420fd61e5a387d5b3091d47c7e21ac9
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+                part_kind: styles
+              - path: word/theme/theme1.xml
+                sha256: 95e9db2278364c40d924d624dc9865105d277c22ddee7b3f459b069338b8c56a
+                content_type: application/vnd.openxmlformats-officedocument.theme+xml
+                part_kind: theme
+              - path: word/webSettings.xml
+                sha256: e11ebe0889ebff05d314864417a50934efcf197349d9f3a89802be3076fa2a73
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+                part_kind: settings
+    - id: 2
+      index: 000538E9h
+      sha256: 5dc51ec81e3463c6839ab957f9d74072710c4a47473574d15ad1ef301d54b882
+      size: 14385
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Word.Document.12
+        data_size: 14336
+        data_sha256: a7f488662d5840bd90f9b9cd1ce0ed6792b6c6bc1e6881f44bdeccca407622b7
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: F4754C9B-64F5-4B40-8AF4-679732AC0607
+        root_clsid_info:
+          name: Microsoft Word Document
+          references:
+          - https://github.com/cuckoosandbox/community/blob/14864b9fa2ba2576ca11887caf37616eaec6d941/modules/signatures/windows/office.py#L334
+          notes:
+          - 'ProgID: Word.Document.12'
+        stream_count: 3
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: /Package
+          type: stream
+          size: 11304
+          sha256: 0839d3dbbe54516bfe74b36646b3aba7b5737b4bb85630c256c232a54ea446f5
+        - path: "/\x01CompObj"
+          type: stream
+          size: 114
+          sha256: e4632afff525b53344091b56d4686c6f4325ae0299baf530d98a9ef91de0a18d
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+        embedded_package:
+          stream: /Package
+          sha256: 0839d3dbbe54516bfe74b36646b3aba7b5737b4bb85630c256c232a54ea446f5
+          size: 11304
+          file:
+            name: Package
+            sha256: 0839d3dbbe54516bfe74b36646b3aba7b5737b4bb85630c256c232a54ea446f5
+            size: 11304
+            container: ooxml_zip
+            format: docx
+            office_family: word
+            metadata:
+              author: Windows User
+              last_saved_by: Windows User
+              application: Microsoft Office Word
+              created: 2017-09-13T11:54:00Z
+              modified: 2017-09-13T11:54:00Z
+            features:
+              exploit_indicators: true
+            inherited_features:
+              exploit_indicators: true
+            exploits:
+            - cve: CVE-2017-11826
+              location: word/document.xml
+              evidence:
+              - OOXML o:OLEObject contains an unterminated w:font element
+              - unterminated w:font contains nested o:idmap trigger element
+              - font name contains the public LincerCharChar/font/batang exploit marker
+            relationships:
+            - id: rId1
+              type: officeDocument
+              target: word/document.xml
+            - id: rId2
+              type: core-properties
+              target: docProps/core.xml
+            - id: rId3
+              type: extended-properties
+              target: docProps/app.xml
+            struct:
+            - path: '[Content_Types].xml'
+              sha256: 548fe4881cb75b9303351de7616565b21613b4b3b8cd385ef3e4bae32a5f60e3
+              content_type: application/vnd.openxmlformats-package.content-types+xml
+              part_kind: content_types
+            - path: _rels/.rels
+              sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: docProps/app.xml
+              sha256: 57997571e36d5a5e8bd8ae3740616e774181d48b042427e3184025e7ca82766c
+              content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+              part_kind: extended_properties
+            - path: docProps/core.xml
+              sha256: 1080ddba46b13ef67cead12cb87a11e76f4df6f622239cfc39aab50a02f06cc4
+              content_type: application/vnd.openxmlformats-package.core-properties+xml
+              part_kind: core_properties
+            - path: word/_rels/document.xml.rels
+              sha256: 72b318b561797ad6c748023eeea9b06924c678abe0eef406998ae10d6fb9f154
+              content_type: application/vnd.openxmlformats-package.relationships+xml
+              part_kind: relationships
+            - path: word/document.xml
+              sha256: 0d971b2d6550a6f6528cdb2287187d9ffaf42b7d24a126cea86b1def70d1bf61
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+              part_kind: main_document
+              relationships:
+              - id: rId1
+                type: styles
+                target: word/styles.xml
+              - id: rId2
+                type: settings
+                target: word/settings.xml
+              - id: rId3
+                type: webSettings
+                role: settings
+                target: word/webSettings.xml
+              - id: rId4
+                type: footnotes
+                role: header_footer
+                target: word/footnotes.xml
+              - id: rId5
+                type: endnotes
+                role: header_footer
+                target: word/endnotes.xml
+              - id: rId6
+                type: fontTable
+                target: word/fontTable.xml
+              - id: rId7
+                type: theme
+                target: word/theme/theme1.xml
+            - path: word/endnotes.xml
+              sha256: 9d3aca276ecd0de1a5f2eb70d7b46e75bf4dfe526a49dddd4555448159bf57ae
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml
+              part_kind: header_footer
+            - path: word/fontTable.xml
+              sha256: 8ddd641dc6fab556c4ae29e13dd61d00e23f63aae06c2b3e9f3426ca6a22bede
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+              part_kind: font_table
+            - path: word/footnotes.xml
+              sha256: ab644128dc4d0ef7e6a1a025891851d7679f4e313aaf8715e84aa9e2f4a83d72
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml
+              part_kind: header_footer
+            - path: word/settings.xml
+              sha256: 3f598955dc3d99a5437880c8622c5a89a93158078f5d51ec24ffc353f4c466ad
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+              part_kind: settings
+            - path: word/styles.xml
+              sha256: 5d0ef38a5396679553ca21bb39fe944ce11691ff3290ae4388cc6a9d5aeb39c2
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+              part_kind: styles
+            - path: word/theme/theme1.xml
+              sha256: b443b4992c880de6bfc55f392991860f73f6ace85674ec47b0f0995ff6859e20
+              content_type: application/vnd.openxmlformats-officedocument.theme+xml
+              part_kind: theme
+            - path: word/webSettings.xml
+              sha256: cbc26fa167e8052d5ddfb37bd843233f1e61843cce11c730ca50b27afc60cf93
+              content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+              part_kind: settings
+      file:
+        sha256: a7f488662d5840bd90f9b9cd1ce0ed6792b6c6bc1e6881f44bdeccca407622b7
+        size: 14336
+        container: cfb
+        format: docx
+        office_family: word
+        features:
+          exploit_indicators: true
+        inherited_features:
+          exploit_indicators: true
+        exploits:
+        - cve: CVE-2017-11826
+          location: cfb!/Package!/word/document.xml
+          evidence:
+          - OOXML o:OLEObject contains an unterminated w:font element
+          - unterminated w:font contains nested o:idmap trigger element
+          - font name contains the public LincerCharChar/font/batang exploit marker
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: F4754C9B-64F5-4B40-8AF4-679732AC0607
+          root_clsid_info:
+            name: Microsoft Word Document
+            references:
+            - https://github.com/cuckoosandbox/community/blob/14864b9fa2ba2576ca11887caf37616eaec6d941/modules/signatures/windows/office.py#L334
+            notes:
+            - 'ProgID: Word.Document.12'
+          stream_count: 3
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: /Package
+            type: stream
+            size: 11304
+            sha256: 0839d3dbbe54516bfe74b36646b3aba7b5737b4bb85630c256c232a54ea446f5
+          - path: "/\x01CompObj"
+            type: stream
+            size: 114
+            sha256: e4632afff525b53344091b56d4686c6f4325ae0299baf530d98a9ef91de0a18d
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: f6003eb02d6a63bf4275ef417fc1db1398647de46f841a08b7cbfb3d1be9f079
+          embedded_package:
+            stream: /Package
+            sha256: 0839d3dbbe54516bfe74b36646b3aba7b5737b4bb85630c256c232a54ea446f5
+            size: 11304
+            file:
+              name: Package
+              sha256: 0839d3dbbe54516bfe74b36646b3aba7b5737b4bb85630c256c232a54ea446f5
+              size: 11304
+              container: ooxml_zip
+              format: docx
+              office_family: word
+              metadata:
+                author: Windows User
+                last_saved_by: Windows User
+                application: Microsoft Office Word
+                created: 2017-09-13T11:54:00Z
+                modified: 2017-09-13T11:54:00Z
+              features:
+                exploit_indicators: true
+              inherited_features:
+                exploit_indicators: true
+              exploits:
+              - cve: CVE-2017-11826
+                location: word/document.xml
+                evidence:
+                - OOXML o:OLEObject contains an unterminated w:font element
+                - unterminated w:font contains nested o:idmap trigger element
+                - font name contains the public LincerCharChar/font/batang exploit marker
+              relationships:
+              - id: rId1
+                type: officeDocument
+                target: word/document.xml
+              - id: rId2
+                type: core-properties
+                target: docProps/core.xml
+              - id: rId3
+                type: extended-properties
+                target: docProps/app.xml
+              struct:
+              - path: '[Content_Types].xml'
+                sha256: 548fe4881cb75b9303351de7616565b21613b4b3b8cd385ef3e4bae32a5f60e3
+                content_type: application/vnd.openxmlformats-package.content-types+xml
+                part_kind: content_types
+              - path: _rels/.rels
+                sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: docProps/app.xml
+                sha256: 57997571e36d5a5e8bd8ae3740616e774181d48b042427e3184025e7ca82766c
+                content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+                part_kind: extended_properties
+              - path: docProps/core.xml
+                sha256: 1080ddba46b13ef67cead12cb87a11e76f4df6f622239cfc39aab50a02f06cc4
+                content_type: application/vnd.openxmlformats-package.core-properties+xml
+                part_kind: core_properties
+              - path: word/_rels/document.xml.rels
+                sha256: 72b318b561797ad6c748023eeea9b06924c678abe0eef406998ae10d6fb9f154
+                content_type: application/vnd.openxmlformats-package.relationships+xml
+                part_kind: relationships
+              - path: word/document.xml
+                sha256: 0d971b2d6550a6f6528cdb2287187d9ffaf42b7d24a126cea86b1def70d1bf61
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+                part_kind: main_document
+                relationships:
+                - id: rId1
+                  type: styles
+                  target: word/styles.xml
+                - id: rId2
+                  type: settings
+                  target: word/settings.xml
+                - id: rId3
+                  type: webSettings
+                  role: settings
+                  target: word/webSettings.xml
+                - id: rId4
+                  type: footnotes
+                  role: header_footer
+                  target: word/footnotes.xml
+                - id: rId5
+                  type: endnotes
+                  role: header_footer
+                  target: word/endnotes.xml
+                - id: rId6
+                  type: fontTable
+                  target: word/fontTable.xml
+                - id: rId7
+                  type: theme
+                  target: word/theme/theme1.xml
+              - path: word/endnotes.xml
+                sha256: 9d3aca276ecd0de1a5f2eb70d7b46e75bf4dfe526a49dddd4555448159bf57ae
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml
+                part_kind: header_footer
+              - path: word/fontTable.xml
+                sha256: 8ddd641dc6fab556c4ae29e13dd61d00e23f63aae06c2b3e9f3426ca6a22bede
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+                part_kind: font_table
+              - path: word/footnotes.xml
+                sha256: ab644128dc4d0ef7e6a1a025891851d7679f4e313aaf8715e84aa9e2f4a83d72
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml
+                part_kind: header_footer
+              - path: word/settings.xml
+                sha256: 3f598955dc3d99a5437880c8622c5a89a93158078f5d51ec24ffc353f4c466ad
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+                part_kind: settings
+              - path: word/styles.xml
+                sha256: 5d0ef38a5396679553ca21bb39fe944ce11691ff3290ae4388cc6a9d5aeb39c2
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+                part_kind: styles
+              - path: word/theme/theme1.xml
+                sha256: b443b4992c880de6bfc55f392991860f73f6ace85674ec47b0f0995ff6859e20
+                content_type: application/vnd.openxmlformats-officedocument.theme+xml
+                part_kind: theme
+              - path: word/webSettings.xml
+                sha256: cbc26fa167e8052d5ddfb37bd843233f1e61843cce11c730ca50b27afc60cf93
+                content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+                part_kind: settings

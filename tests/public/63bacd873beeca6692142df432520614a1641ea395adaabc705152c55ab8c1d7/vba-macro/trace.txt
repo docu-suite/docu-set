@@ -1,0 +1,46 @@
+VBA:xl/vbaProject.bin/Makra.bas:127::Auto_Open   , FullEvaluation    , Auto_Open()
+VBA:xl/vbaProject.bin/Makra.bas:131::Auto_Open   , FullEvaluation    , Application.ScreenUpdating = false
+VBA:xl/vbaProject.bin/Makra.bas:134::Auto_Open   , FullEvaluation    , MacXL = false
+VBA:xl/vbaProject.bin/Makra.bas:1107::CheckBars  , FullEvaluation    , CheckBars()
+VBA:xl/vbaProject.bin/Makra.bas:1111::CheckBars  , FullEvaluation    , CheckBars = false
+VBA:xl/vbaProject.bin/Makra.bas:1112::CheckBars  , FullEvaluation    , On Error ResumeNext
+VBA:xl/vbaProject.bin/Makra.bas:1113::CheckBars  , PartialEvaluation , Toolbars("Objedn\u{e1}vka")
+VBA:xl/vbaProject.bin/Makra.bas:1113::CheckBars  , PartialEvaluation , Set ThisToolbar = Toolbars("Objedn\u{e1}vka")
+VBA:xl/vbaProject.bin/Makra.bas:1114::CheckBars  , PartialEvaluation , TypeName(Toolbars("Objedn\u{e1}vka"))
+VBA:xl/vbaProject.bin/Makra.bas:1114::CheckBars  , PartialEvaluation , IF TypeName(ThisToolbar) <> cEmpty -> TypeName(ThisToolbar) <> cEmpty
+VBA:xl/vbaProject.bin/Makra.bas:1121::CheckAddIns , FullEvaluation    , CheckAddIns()
+VBA:xl/vbaProject.bin/Makra.bas:1125::CheckAddIns , FullEvaluation    , CheckAddIns = false
+VBA:xl/vbaProject.bin/Makra.bas:1126::CheckAddIns , FullEvaluation    , On Error GoTo { target: "NotLoadedTrap" }
+VBA:xl/vbaProject.bin/Makra.bas:1127::CheckAddIns , PartialEvaluation , Workbooks("TMPLTNUM.XLA")
+VBA:xl/vbaProject.bin/Makra.bas:1127::CheckAddIns , PartialEvaluation , AddInTitle = Workbooks("TMPLTNUM.XLA").Title
+VBA:xl/vbaProject.bin/Makra.bas:1128::CheckAddIns , FullEvaluation    , CheckAddIns = true
+VBA:xl/vbaProject.bin/Makra.bas:152::Auto_Open   , FullEvaluation    , ActiveWorkbook.OnSheetActivate = "CheckSheet"
+VBA:xl/vbaProject.bin/Makra.bas:153::Auto_Open   , FullEvaluation    , ActiveWorkbook.OnSheetDeactivate = "CloakSheet"
+VBA:xl/vbaProject.bin/Makra.bas:154::Auto_Open   , FullEvaluation    , ActiveWindow.OnWindow = "CheckWindow"
+VBA:xl/vbaProject.bin/Makra.bas:156::Auto_Open   , PartialEvaluation , FOR Each ThisSheet in Empty
+VBA:xl/vbaProject.bin/Makra.bas:162::Auto_Open   , FullEvaluation    , LetterFont = "Arial CE"
+VBA:xl/vbaProject.bin/Makra.bas:163::Auto_Open   , FullEvaluation    , Application.DisplayNoteIndicator = true
+VBA:xl/vbaProject.bin/Makra.bas:165::Auto_Open   , FullEvaluation    , FullBookName = "Book1.xlsm"
+VBA:xl/vbaProject.bin/Makra.bas:1029::ParentWorkbook , FullEvaluation    , ParentWorkbook()
+VBA:xl/vbaProject.bin/Makra.bas:1038::ParentWorkbook , PartialEvaluation , IsNumeric("m")
+VBA:xl/vbaProject.bin/Makra.bas:1038::ParentWorkbook , PartialEvaluation , IF IsNumeric(Right(WorkbookName, 1)) -> IsNumeric("m")
+VBA:xl/vbaProject.bin/Makra.bas:166::Auto_Open   , FullEvaluation    , BookName = Empty
+VBA:xl/vbaProject.bin/Makra.bas:442::AutoScale   , FullEvaluation    , AutoScale()
+VBA:xl/vbaProject.bin/Makra.bas:446::AutoScale   , PartialEvaluation , FOR Each ThisSheet in Empty
+VBA:xl/vbaProject.bin/Makra.bas:453::AutoScale   , PartialEvaluation , ActiveWindow.ScrollWorkbookTabs(Position:=xlFirst)
+VBA:xl/vbaProject.bin/Makra.bas:454::AutoScale   , PartialEvaluation , Sheets("Objedn\u{e1}vka").Activate()
+VBA:xl/vbaProject.bin/Makra.bas:170::Auto_Open   , PartialEvaluation , Object(Application).International(1)
+VBA:xl/vbaProject.bin/Makra.bas:170::Auto_Open   , PartialEvaluation , Range(LocalizationCell) = Object(Application).International(1)
+VBA:xl/vbaProject.bin/Makra.bas:171::Auto_Open   , FullEvaluation    , Range(ContentSheetCell) = Object(WorkbookSheet(Objednávka).Name)
+VBA:xl/vbaProject.bin/Makra.bas:1074::CheckSheets , FullEvaluation    , CheckSheets()
+VBA:xl/vbaProject.bin/Makra.bas:1078::CheckSheets , PartialEvaluation , Workbooks("Book1.xlsm")
+VBA:xl/vbaProject.bin/Makra.bas:1078::CheckSheets , PartialEvaluation , NumberofSheets = Workbooks("Book1.xlsm").Sheets.Count
+VBA:xl/vbaProject.bin/Makra.bas:1079::CheckSheets , FullEvaluation    , CheckSheets = false
+VBA:xl/vbaProject.bin/Makra.bas:1080::CheckSheets , FullEvaluation    , On Error ResumeNext
+VBA:xl/vbaProject.bin/Makra.bas:1081::CheckSheets , FullEvaluation    , Set ThisSheet = Object(WorkbookSheet(TemplateInformation))
+VBA:xl/vbaProject.bin/Makra.bas:1082::CheckSheets , PartialEvaluation , TypeName(Object(WorkbookSheet(TemplateInformation)))
+VBA:xl/vbaProject.bin/Makra.bas:1082::CheckSheets , PartialEvaluation , IF TypeName(ThisSheet) <> cEmpty -> TypeName(ThisSheet) <> cEmpty
+VBA:xl/vbaProject.bin/Makra.bas:1243::Specific_AutoStart , FullEvaluation    , Specific_AutoStart()
+VBA:xl/vbaProject.bin/Makra.bas:1246::Specific_AutoStart , PartialEvaluation , Range(...)
+VBA:xl/vbaProject.bin/Makra.bas:1246::Specific_AutoStart , UnresolvedValue   , host-data: Range(...) has no configured workbook value; using symbolic Range(...)
+VBA:xl/vbaProject.bin/Makra.bas:1246::Specific_AutoStart , FullEvaluation    , Range("data101").Value = Empty

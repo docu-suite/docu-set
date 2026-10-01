@@ -1,0 +1,5 @@
+sha256: "01761b06c24baa818b0a75059e745871246a5e9c6ce0243ad96e8632342cbb59"
+format: "xls"
+references:
+  - "oletools/thirdparty/oledump/plugin_biff.py"
+description: "Legacy BIFF XLM workbook with a display-space formula attribute marker that should not stop formula parsing."

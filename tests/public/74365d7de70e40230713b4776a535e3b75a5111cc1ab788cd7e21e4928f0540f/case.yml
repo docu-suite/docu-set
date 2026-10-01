@@ -1,0 +1,5 @@
+sha256: "74365d7de70e40230713b4776a535e3b75a5111cc1ab788cd7e21e4928f0540f"
+format: "rtf"
+references:
+  - "https://github.com/0vercl0k/CVE-2022-21971"
+description: "Public CVE-2022-21971 RTF PoC with an embedded OLE1 SecProviders.WAPXMLSecProvider object that triggers the WapAuthProvider uninitialized-pointer free path."

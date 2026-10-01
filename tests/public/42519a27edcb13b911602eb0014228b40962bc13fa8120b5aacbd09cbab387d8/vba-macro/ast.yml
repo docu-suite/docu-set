@@ -1,0 +1,944 @@
+case: 42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8
+modules:
+- path: scripts/42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/ThisDocument.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisDocument"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{09FD2EFF-5669-11D3-B65F-00C04F8EF32D}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    - type: procedure
+      procedure:
+        line: 10
+        end_line: 36
+        name: Document_Open
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 11
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: msOfficeOnlineLeague
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 11
+          kind:
+            type: assignment
+            target:
+              source: msOfficeOnlineLeague
+              kind:
+                type: identifier
+                name: msOfficeOnlineLeague
+            value:
+              source: CreateObject(UserForm1.Tag)
+              kind:
+                type: call
+                callee:
+                  source: CreateObject
+                  kind:
+                    type: identifier
+                    name: CreateObject
+                args:
+                - name: null
+                  value:
+                    source: UserForm1.Tag
+                    kind:
+                      type: member
+                      target:
+                        source: UserForm1
+                        kind:
+                          type: identifier
+                          name: UserForm1
+                      member: Tag
+            set: true
+            explicit_let: false
+        - line: 12
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: ck1s
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 12
+          kind:
+            type: assignment
+            target:
+              source: ck1s
+              kind:
+                type: identifier
+                name: ck1s
+            value:
+              source: CreateObject("Adodb.Stream")
+              kind:
+                type: call
+                callee:
+                  source: CreateObject
+                  kind:
+                    type: identifier
+                    name: CreateObject
+                args:
+                - name: null
+                  value:
+                    source: '"Adodb.Stream"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: Adodb.Stream
+            set: true
+            explicit_let: false
+        - line: 13
+          kind:
+            type: call
+            callee:
+              source: msOfficeOnlineLeague.Open
+              kind:
+                type: member
+                target:
+                  source: msOfficeOnlineLeague
+                  kind:
+                    type: identifier
+                    name: msOfficeOnlineLeague
+                member: Open
+            args:
+            - source: '"GET"'
+              kind:
+                type: literal
+                literal: string
+                value: GET
+            - source: UserForm1.Frame1.Tag
+              kind:
+                type: member
+                target:
+                  source: UserForm1.Frame1
+                  kind:
+                    type: member
+                    target:
+                      source: UserForm1
+                      kind:
+                        type: identifier
+                        name: UserForm1
+                    member: Frame1
+                member: Tag
+            - source: 'False'
+              kind:
+                type: literal
+                literal: boolean
+                value: 'False'
+            explicit_call: false
+        - line: 14
+          kind:
+            type: call
+            callee:
+              source: msOfficeOnlineLeague.Send
+              kind:
+                type: member
+                target:
+                  source: msOfficeOnlineLeague
+                  kind:
+                    type: identifier
+                    name: msOfficeOnlineLeague
+                member: Send
+            args: []
+            explicit_call: false
+        - line: 15
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: pest
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 16
+          kind:
+            type: assignment
+            target:
+              source: pest
+              kind:
+                type: identifier
+                name: pest
+            value:
+              source: UserForm1.ToggleButton1.Tag + UserForm1.ToggleButton2.Tag
+              kind:
+                type: binary
+                operator: +
+                left:
+                  source: UserForm1.ToggleButton1.Tag
+                  kind:
+                    type: member
+                    target:
+                      source: UserForm1.ToggleButton1
+                      kind:
+                        type: member
+                        target:
+                          source: UserForm1
+                          kind:
+                            type: identifier
+                            name: UserForm1
+                        member: ToggleButton1
+                    member: Tag
+                right:
+                  source: UserForm1.ToggleButton2.Tag
+                  kind:
+                    type: member
+                    target:
+                      source: UserForm1.ToggleButton2
+                      kind:
+                        type: member
+                        target:
+                          source: UserForm1
+                          kind:
+                            type: identifier
+                            name: UserForm1
+                        member: ToggleButton2
+                    member: Tag
+            set: false
+            explicit_let: false
+        - line: 17
+          kind:
+            type: with_block
+            expression:
+              source: ck1s
+              kind:
+                type: identifier
+                name: ck1s
+            body:
+            - line: 18
+              kind:
+                type: assignment
+                target:
+                  source: .Type
+                  kind:
+                    type: with_member
+                    member: Type
+                value:
+                  source: '1'
+                  kind:
+                    type: literal
+                    literal: number
+                    value: '1'
+                set: false
+                explicit_let: false
+            - line: 19
+              kind:
+                type: call
+                callee:
+                  source: .Open
+                  kind:
+                    type: with_member
+                    member: Open
+                args: []
+                explicit_call: false
+        - line: 21
+          kind:
+            type: with_block
+            expression:
+              source: ck1s
+              kind:
+                type: identifier
+                name: ck1s
+            body:
+            - line: 22
+              kind:
+                type: call
+                callee:
+                  source: .write
+                  kind:
+                    type: with_member
+                    member: write
+                args:
+                - source: msOfficeOnlineLeague.responseBody
+                  kind:
+                    type: member
+                    target:
+                      source: msOfficeOnlineLeague
+                      kind:
+                        type: identifier
+                        name: msOfficeOnlineLeague
+                    member: responseBody
+                explicit_call: false
+        - line: 25
+          kind:
+            type: declaration
+            visibility: default
+            keyword: const
+            declarators:
+            - name: ssfAPPDATA
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value:
+                source: '&H1A'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '&H1A'
+        - line: 26
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: oShell
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 27
+          kind:
+            type: assignment
+            target:
+              source: oShell
+              kind:
+                type: identifier
+                name: oShell
+            value:
+              source: CreateObject("Shell.Application")
+              kind:
+                type: call
+                callee:
+                  source: CreateObject
+                  kind:
+                    type: identifier
+                    name: CreateObject
+                args:
+                - name: null
+                  value:
+                    source: '"Shell.Application"'
+                    kind:
+                      type: literal
+                      literal: string
+                      value: Shell.Application
+            set: true
+            explicit_let: false
+        - line: 29
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: pathfind
+              dimensions: null
+              with_events: false
+              new: false
+              typ: null
+              value: null
+        - line: 30
+          kind:
+            type: assignment
+            target:
+              source: pathfind
+              kind:
+                type: identifier
+                name: pathfind
+            value:
+              source: oShell.NameSpace(ssfAPPDATA).Self.Path
+              kind:
+                type: member
+                target:
+                  source: oShell.NameSpace(ssfAPPDATA).Self
+                  kind:
+                    type: member
+                    target:
+                      source: oShell.NameSpace(ssfAPPDATA)
+                      kind:
+                        type: call
+                        callee:
+                          source: oShell.NameSpace
+                          kind:
+                            type: member
+                            target:
+                              source: oShell
+                              kind:
+                                type: identifier
+                                name: oShell
+                            member: NameSpace
+                        args:
+                        - name: null
+                          value:
+                            source: ssfAPPDATA
+                            kind:
+                              type: identifier
+                              name: ssfAPPDATA
+                    member: Self
+                member: Path
+            set: false
+            explicit_let: false
+        - line: 32
+          kind:
+            type: call
+            callee:
+              source: CallByName
+              kind:
+                type: identifier
+                name: CallByName
+            args:
+            - source: ck1s
+              kind:
+                type: identifier
+                name: ck1s
+            - source: pest
+              kind:
+                type: identifier
+                name: pest
+            - source: VbMethod
+              kind:
+                type: identifier
+                name: VbMethod
+            - source: pathfind & "\" + UserForm1.Label3
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: pathfind
+                  kind:
+                    type: identifier
+                    name: pathfind
+                right:
+                  source: '"\" + UserForm1.Label3'
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: '"\"'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: \
+                    right:
+                      source: UserForm1.Label3
+                      kind:
+                        type: member
+                        target:
+                          source: UserForm1
+                          kind:
+                            type: identifier
+                            name: UserForm1
+                        member: Label3
+            - source: '2'
+              kind:
+                type: literal
+                literal: number
+                value: '2'
+            explicit_call: false
+        - line: 34
+          kind:
+            type: call
+            callee:
+              source: Shell
+              kind:
+                type: identifier
+                name: Shell
+            args:
+            - source: pathfind & "\" + UserForm1.Label3
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: pathfind
+                  kind:
+                    type: identifier
+                    name: pathfind
+                right:
+                  source: '"\" + UserForm1.Label3'
+                  kind:
+                    type: binary
+                    operator: +
+                    left:
+                      source: '"\"'
+                      kind:
+                        type: literal
+                        literal: string
+                        value: \
+                    right:
+                      source: UserForm1.Label3
+                      kind:
+                        type: member
+                        target:
+                          source: UserForm1
+                          kind:
+                            type: identifier
+                            name: UserForm1
+                        member: Label3
+            explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 11
+    context: assignment.target
+    expression:
+      source: msOfficeOnlineLeague
+      kind:
+        type: identifier
+        name: msOfficeOnlineLeague
+  - line: 11
+    context: assignment.value
+    expression:
+      source: CreateObject(UserForm1.Tag)
+      kind:
+        type: call
+        callee:
+          source: CreateObject
+          kind:
+            type: identifier
+            name: CreateObject
+        args:
+        - name: null
+          value:
+            source: UserForm1.Tag
+            kind:
+              type: member
+              target:
+                source: UserForm1
+                kind:
+                  type: identifier
+                  name: UserForm1
+              member: Tag
+  - line: 12
+    context: assignment.target
+    expression:
+      source: ck1s
+      kind:
+        type: identifier
+        name: ck1s
+  - line: 12
+    context: assignment.value
+    expression:
+      source: CreateObject("Adodb.Stream")
+      kind:
+        type: call
+        callee:
+          source: CreateObject
+          kind:
+            type: identifier
+            name: CreateObject
+        args:
+        - name: null
+          value:
+            source: '"Adodb.Stream"'
+            kind:
+              type: literal
+              literal: string
+              value: Adodb.Stream
+  - line: 13
+    context: call.callee
+    expression:
+      source: msOfficeOnlineLeague.Open
+      kind:
+        type: member
+        target:
+          source: msOfficeOnlineLeague
+          kind:
+            type: identifier
+            name: msOfficeOnlineLeague
+        member: Open
+  - line: 13
+    context: call.arg
+    expression:
+      source: '"GET"'
+      kind:
+        type: literal
+        literal: string
+        value: GET
+  - line: 13
+    context: call.arg
+    expression:
+      source: UserForm1.Frame1.Tag
+      kind:
+        type: member
+        target:
+          source: UserForm1.Frame1
+          kind:
+            type: member
+            target:
+              source: UserForm1
+              kind:
+                type: identifier
+                name: UserForm1
+            member: Frame1
+        member: Tag
+  - line: 13
+    context: call.arg
+    expression:
+      source: 'False'
+      kind:
+        type: literal
+        literal: boolean
+        value: 'False'
+  - line: 14
+    context: call.callee
+    expression:
+      source: msOfficeOnlineLeague.Send
+      kind:
+        type: member
+        target:
+          source: msOfficeOnlineLeague
+          kind:
+            type: identifier
+            name: msOfficeOnlineLeague
+        member: Send
+  - line: 16
+    context: assignment.target
+    expression:
+      source: pest
+      kind:
+        type: identifier
+        name: pest
+  - line: 16
+    context: assignment.value
+    expression:
+      source: UserForm1.ToggleButton1.Tag + UserForm1.ToggleButton2.Tag
+      kind:
+        type: binary
+        operator: +
+        left:
+          source: UserForm1.ToggleButton1.Tag
+          kind:
+            type: member
+            target:
+              source: UserForm1.ToggleButton1
+              kind:
+                type: member
+                target:
+                  source: UserForm1
+                  kind:
+                    type: identifier
+                    name: UserForm1
+                member: ToggleButton1
+            member: Tag
+        right:
+          source: UserForm1.ToggleButton2.Tag
+          kind:
+            type: member
+            target:
+              source: UserForm1.ToggleButton2
+              kind:
+                type: member
+                target:
+                  source: UserForm1
+                  kind:
+                    type: identifier
+                    name: UserForm1
+                member: ToggleButton2
+            member: Tag
+  - line: 17
+    context: with.expression
+    expression:
+      source: ck1s
+      kind:
+        type: identifier
+        name: ck1s
+  - line: 18
+    context: assignment.target
+    expression:
+      source: .Type
+      kind:
+        type: with_member
+        member: Type
+  - line: 18
+    context: assignment.value
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 19
+    context: call.callee
+    expression:
+      source: .Open
+      kind:
+        type: with_member
+        member: Open
+  - line: 21
+    context: with.expression
+    expression:
+      source: ck1s
+      kind:
+        type: identifier
+        name: ck1s
+  - line: 22
+    context: call.callee
+    expression:
+      source: .write
+      kind:
+        type: with_member
+        member: write
+  - line: 22
+    context: call.arg
+    expression:
+      source: msOfficeOnlineLeague.responseBody
+      kind:
+        type: member
+        target:
+          source: msOfficeOnlineLeague
+          kind:
+            type: identifier
+            name: msOfficeOnlineLeague
+        member: responseBody
+  - line: 25
+    context: declarator.value
+    expression:
+      source: '&H1A'
+      kind:
+        type: literal
+        literal: number
+        value: '&H1A'
+  - line: 27
+    context: assignment.target
+    expression:
+      source: oShell
+      kind:
+        type: identifier
+        name: oShell
+  - line: 27
+    context: assignment.value
+    expression:
+      source: CreateObject("Shell.Application")
+      kind:
+        type: call
+        callee:
+          source: CreateObject
+          kind:
+            type: identifier
+            name: CreateObject
+        args:
+        - name: null
+          value:
+            source: '"Shell.Application"'
+            kind:
+              type: literal
+              literal: string
+              value: Shell.Application
+  - line: 30
+    context: assignment.target
+    expression:
+      source: pathfind
+      kind:
+        type: identifier
+        name: pathfind
+  - line: 30
+    context: assignment.value
+    expression:
+      source: oShell.NameSpace(ssfAPPDATA).Self.Path
+      kind:
+        type: member
+        target:
+          source: oShell.NameSpace(ssfAPPDATA).Self
+          kind:
+            type: member
+            target:
+              source: oShell.NameSpace(ssfAPPDATA)
+              kind:
+                type: call
+                callee:
+                  source: oShell.NameSpace
+                  kind:
+                    type: member
+                    target:
+                      source: oShell
+                      kind:
+                        type: identifier
+                        name: oShell
+                    member: NameSpace
+                args:
+                - name: null
+                  value:
+                    source: ssfAPPDATA
+                    kind:
+                      type: identifier
+                      name: ssfAPPDATA
+            member: Self
+        member: Path
+  - line: 32
+    context: call.callee
+    expression:
+      source: CallByName
+      kind:
+        type: identifier
+        name: CallByName
+  - line: 32
+    context: call.arg
+    expression:
+      source: ck1s
+      kind:
+        type: identifier
+        name: ck1s
+  - line: 32
+    context: call.arg
+    expression:
+      source: pest
+      kind:
+        type: identifier
+        name: pest
+  - line: 32
+    context: call.arg
+    expression:
+      source: VbMethod
+      kind:
+        type: identifier
+        name: VbMethod
+  - line: 32
+    context: call.arg
+    expression:
+      source: pathfind & "\" + UserForm1.Label3
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: pathfind
+          kind:
+            type: identifier
+            name: pathfind
+        right:
+          source: '"\" + UserForm1.Label3'
+          kind:
+            type: binary
+            operator: +
+            left:
+              source: '"\"'
+              kind:
+                type: literal
+                literal: string
+                value: \
+            right:
+              source: UserForm1.Label3
+              kind:
+                type: member
+                target:
+                  source: UserForm1
+                  kind:
+                    type: identifier
+                    name: UserForm1
+                member: Label3
+  - line: 32
+    context: call.arg
+    expression:
+      source: '2'
+      kind:
+        type: literal
+        literal: number
+        value: '2'
+  - line: 34
+    context: call.callee
+    expression:
+      source: Shell
+      kind:
+        type: identifier
+        name: Shell
+  - line: 34
+    context: call.arg
+    expression:
+      source: pathfind & "\" + UserForm1.Label3
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: pathfind
+          kind:
+            type: identifier
+            name: pathfind
+        right:
+          source: '"\" + UserForm1.Label3'
+          kind:
+            type: binary
+            operator: +
+            left:
+              source: '"\"'
+              kind:
+                type: literal
+                literal: string
+                value: \
+            right:
+              source: UserForm1.Label3
+              kind:
+                type: member
+                target:
+                  source: UserForm1
+                  kind:
+                    type: identifier
+                    name: UserForm1
+                member: Label3
+- path: scripts/42519a27edcb13b911602eb0014228b40962bc13fa8120b5aacbd09cbab387d8/UserForm1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"UserForm1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{96B3AE12-D4EA-44D9-8565-B290FEC45337}{B67FC55D-C605-46A9-8FBD-E8E8B1AC036E}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'False'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'False'
+    diagnostics: []
+  expressions: []

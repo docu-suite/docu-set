@@ -1,0 +1,5 @@
+sha256: "70195e390a5cb92c2e32ded9ef80a935ad7bdda6d6d8e21cc4cf74e98998de32"
+format: "rtf"
+references:
+  - "https://www.anomali.com/blog/multiple-chinese-threat-groups-exploiting-cve-2018-0798-equation-editor-vulnerability-since-late-2018"
+description: "RTF with nested objdata and an escaped half-nibble boundary. Recovered Equation Native contains a traversed MTEF MATRIX record whose row partition exceeds the eight-byte buffer, proving CVE-2018-0798."

@@ -1,0 +1,5 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: sgd7t!O322
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: sgd7t!O322
+XLM:O322                                         , Branching         , IF(OR(AND(AND(OR(MAX(APP.MAXIMIZE(),FALSE),MAX(GET.WORKSPACE(13),-1)>770,MIN(GET.WORKSPACE(14),10000)>390,OR(GET.WORKSPACE(31)=FALSE),AND(GET.WORKSPACE(19),TRUE))))),MIN(50),HALT())
+XLM:O322                                         , FullEvaluation    , [TRUE] 50

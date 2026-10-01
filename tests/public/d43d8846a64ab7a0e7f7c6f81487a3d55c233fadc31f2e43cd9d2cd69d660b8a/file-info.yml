@@ -1,0 +1,186 @@
+file:
+  name: d43d8846a64ab7a0e7f7c6f81487a3d55c233fadc31f2e43cd9d2cd69d660b8a
+  sha256: d43d8846a64ab7a0e7f7c6f81487a3d55c233fadc31f2e43cd9d2cd69d660b8a
+  size: 244677
+  container: ooxml_zip
+  format: docx
+  office_family: word
+  metadata:
+    author: Microsoft
+    last_saved_by: John
+    company: Microsoft
+    application: Microsoft Office Word
+    created: 2020-01-30T08:31:00Z
+    modified: 2026-01-10T16:56:00Z
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 22e080eca7a12acd7b97a05825f0fcbbab88e6edbf70b8934a7484528198c4fe
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 3ac820835a80a45bfb477b782380606042a0861ed0dfc5beaaff7f7c3b1c9309
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 690681acc9b3e47b24971eb8afc66de7873d617b069b9e7662e2476f1b16523c
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: word/_rels/document.xml.rels
+    sha256: 35e0bae0fb5ec62a788df7212004f06b9da89edaff3e3c9be158d22018aef7be
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: 8c22548a28bd6ce0ef12e237af7a974a9749005b67f837163b384bc30c390b54
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+    part_kind: main_document
+    relationships:
+    - id: XdK9
+      type: aFChunk
+      role: alternative_format_import
+      target: word/sages.xml
+    - id: rId1
+      type: styles
+      target: word/styles.xml
+    - id: rId2
+      type: settings
+      target: word/settings.xml
+    - id: rId3
+      type: webSettings
+      role: settings
+      target: word/webSettings.xml
+    - id: rId4
+      type: fontTable
+      target: word/fontTable.xml
+    - id: rId5
+      type: theme
+      target: word/theme/theme1.xml
+  - path: word/fontTable.xml
+    sha256: e877da89c93276c5da8d82ac5eac98d28942c32637454a266385522933716af1
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+    part_kind: font_table
+  - path: word/sages.xml
+    sha256: a1ce65b27ce4c78e180d6d07b7ebd813ebd3c45422ee10eaa68568145e71f6e0
+    content_type: application/rtf
+    part_kind: rtf
+    file:
+      name: sages.xml
+      sha256: a1ce65b27ce4c78e180d6d07b7ebd813ebd3c45422ee10eaa68568145e71f6e0
+      size: 3839064
+      container: rtf
+      format: rtf
+      office_family: word
+      features:
+        embedded_objects: true
+      inherited_features:
+        embedded_objects: true
+      rtf:
+        object_groups: 2
+        objdata_groups: 2
+        has_obfuscated_objdata: true
+        objects:
+        - id: 0
+          index: 000A965Ch
+          sha256: 14c5c13cf47bc9198e99067d7b7246e30b8b073695e85bfab1e4853d99af68c8
+          size: 189733
+          ole:
+            ole_version: 1281
+            format_id: 2
+            format: embedded
+            class_name: Package
+            class_clsid: 0003000C-0000-0000-C000-000000000046
+            class_clsid_info:
+              name: OLE Package Object
+              references:
+              - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+              notes:
+              - may contain and run an embedded file
+            data_size: 189693
+            data_sha256: c43a543a88b84390b5e1e9ddb7c19eefe5415b4f76e9defdb91c2559233818f5
+            package:
+              filename: 863918.vbs
+              source_path: C:\Path\863918.vbs
+              temp_path: C:\Path\863918.vbs
+              sha256: 36285a3e033f3be6fe71814df86a8bbccb0268baebf9fb78e2938e00db387a32
+              size: 189526
+              file:
+                name: 863918.vbs
+                sha256: 36285a3e033f3be6fe71814df86a8bbccb0268baebf9fb78e2938e00db387a32
+                size: 189526
+                container: text
+                format: vba_source
+                office_family: unknown
+        - id: 1
+          index: 00116E87h
+          sha256: 97011fb09c7170598dde10329f5cc883e559fedca748af008372d1d01d2d3fac
+          size: 3546
+          ole:
+            ole_version: 1281
+            format_id: 2
+            format: embedded
+            class_name: Equation.3
+            class_clsid: 0002CE02-0000-0000-C000-000000000046
+            class_clsid_info:
+              name: Microsoft Equation 3.0
+              references:
+              - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+            data_size: 3072
+            data_sha256: eabe409073122160b97238bace60a7d7b645301f9832ddfd850eae0686e32983
+          cfb_offset: 0
+          cfb:
+            sector_size: 512
+            fat_sector_count: 1
+            first_directory_sector: 1
+            stream_count: 0
+            storage_count: 0
+            warnings:
+            - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 24577)'
+          file:
+            sha256: eabe409073122160b97238bace60a7d7b645301f9832ddfd850eae0686e32983
+            size: 3072
+            container: cfb
+            format: unknown
+            office_family: unknown
+            warnings:
+            - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 24577)'
+            cfb:
+              sector_size: 512
+              fat_sector_count: 1
+              first_directory_sector: 1
+              stream_count: 0
+              storage_count: 0
+              warnings:
+              - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 24577)'
+  - path: word/settings.xml
+    sha256: 5524d70d2940a52063849e01cdbe95980b04ccd731e04e764de57a4b2d300b4f
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+  - path: word/styles.xml
+    sha256: d88d56cd6692377908ac52ffa9e575ca54bf502397197f55e5cf54a3f4e1d900
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+    part_kind: styles
+  - path: word/theme/theme1.xml
+    sha256: 95e9db2278364c40d924d624dc9865105d277c22ddee7b3f459b069338b8c56a
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: word/webSettings.xml
+    sha256: f096acb67339b77d0e2dd9afd8fc8f34e7b563101773f433d0ed540859d6cb13
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+    part_kind: settings

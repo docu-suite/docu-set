@@ -1,0 +1,447 @@
+PCODE:project                                    , Decode          , project=1 source=word/vbaProject.bin
+PCODE:ThisDocument                              , Decode          , compiled_size=1092, body_size=38, lines=4, instructions=3
+PCODE:ThisDocument:autoopen:0                   , Decompiled      , Sub autoopen
+PCODE:ThisDocument:autoopen:1                   , Decompiled      , LoadBaseFile()
+PCODE:ThisDocument:autoopen:2                   , Decompiled      , End Sub
+PCODE:ThisDocument:autoopen:1                    , PartialEvaluation , LoadBaseFile()
+PCODE:Module1                                   , Decode          , compiled_size=8341, body_size=2862, lines=192, instructions=587
+PCODE:Module1:0                                 , Declaration     , variablrName1DASH_1 As Object
+PCODE:Module1:1                                 , Declaration     , variablrName3 As Object
+PCODE:Module1:2                                 , Declaration     , variablrName1DASH_3 As Object
+PCODE:Module1:3                                 , Declaration     , variablrName5 As String
+PCODE:Module1:6                                 , Declaration     , variablrName1DASH_4 As String
+PCODE:Module1:7                                 , Declaration     , trutrufast As String
+PCODE:Module1:8                                 , Declaration     , variablrName1_tolko1 As String
+PCODE:Module1:9                                 , Declaration     , variablrName1DASHfiddle As Object
+PCODE:Module1:10                                , Declaration     , variablrName4 As String
+PCODE:Module1:11                                , Declaration     , variablrName2 As String
+PCODE:Module1:12                                , Declaration     , somebody As Variant
+PCODE:Module1:indata_to_kingaku:13              , Decompiled      , Function indata_to_kingaku
+PCODE:Module1:indata_to_kingaku:14              , Declaration     , kingaku As Long
+PCODE:Module1:indata_to_kingaku:15              , Declaration     , pasIdx As Long
+PCODE:Module1:indata_to_kingaku:16              , Decompiled      , pasIdx = f1002_get_.sbt(idx)
+PCODE:Module1:indata_to_kingaku:17              , Decompiled      , Select Case f1002_get_.Kind(idx)
+PCODE:Module1:indata_to_kingaku:18              , Decompiled      , Case 2
+PCODE:Module1:indata_to_kingaku:18              , Decompiled      , Case 5
+PCODE:Module1:indata_to_kingaku:18              , Decompiled      , Case 6
+PCODE:Module1:indata_to_kingaku:19              , Decompiled      , If ((f1007_get_.urikin(pasIdx) = 0) or (f1007_get_.inpscl(pasIdx) = 0)) Then
+PCODE:Module1:indata_to_kingaku:20              , Decompiled      , kingaku = 0
+PCODE:Module1:indata_to_kingaku:21              , Decompiled      , Else
+PCODE:Module1:indata_to_kingaku:22              , Decompiled      , kingaku = ((indata * f1007_get_.inpscl(pasIdx)) * f1007_get_.tamatanka(pasIdx))
+PCODE:Module1:indata_to_kingaku:23              , Decompiled      , End If
+PCODE:Module1:indata_to_kingaku:24              , Decompiled      , CaseElse
+PCODE:Module1:indata_to_kingaku:25              , Decompiled      , kingaku = (indata * 100)
+PCODE:Module1:indata_to_kingaku:26              , Decompiled      , End Select
+PCODE:Module1:indata_to_kingaku:27              , Decompiled      , indata_to_kingaku = kingaku
+PCODE:Module1:indata_to_kingaku:28              , Decompiled      , End Function
+PCODE:Module1:set_safe_rel:30                   , Decompiled      , Sub set_safe_rel
+PCODE:Module1:set_safe_rel:31                   , Decompiled      , g_dai.Rel((rdb - 1)).safe = newValue
+PCODE:Module1:set_safe_rel:32                   , Decompiled      , If dataLink Then
+PCODE:Module1:set_safe_rel:33                   , Decompiled      , g_dai.Rel((rdb - 1)).out = newValue
+PCODE:Module1:set_safe_rel:34                   , Decompiled      , End If
+PCODE:Module1:set_safe_rel:35                   , Decompiled      , End Sub
+PCODE:Module1:set_start_rel:36                  , Decompiled      , Sub set_start_rel
+PCODE:Module1:set_start_rel:37                  , Decompiled      , g_dai.Rel((rdb - 1)).Start = newValue
+PCODE:Module1:set_start_rel:38                  , Decompiled      , If dataLink Then
+PCODE:Module1:set_start_rel:39                  , Decompiled      , End If
+PCODE:Module1:set_start_rel:40                  , Decompiled      , End Sub
+PCODE:Module1:set_gen1uri_rel:41                , Decompiled      , Sub set_gen1uri_rel
+PCODE:Module1:set_gen1uri_rel:42                , Declaration     , sbt As Long
+PCODE:Module1:set_gen1uri_rel:43                , Declaration     , kinko As Long
+PCODE:Module1:set_gen1uri_rel:44                , Decompiled      , g_dai.Rel((rdb - 1)).gen1uri = newValue
+PCODE:Module1:set_gen1uri_rel:45                , Decompiled      , If dataLink Then
+PCODE:Module1:set_gen1uri_rel:46                , Decompiled      , sbt = f1001_get_.sbt(rdb)
+PCODE:Module1:set_gen1uri_rel:47                , Decompiled      , g_dai.Rel((rdb - 1)).safe = (((-((g_dai.Rel((rdb - 1)).gen1uri + g_dai.Rel((rdb - 1)).gen2uri))) / f1007_get_.tamatanka(sbt)) / f1007_get_.inpscl(sbt))
+PCODE:Module1:set_gen1uri_rel:48                , Decompiled      , kinko = f1001_get_.kinko(rdb)
+PCODE:Module1:set_gen1uri_rel:49                , Decompiled      , g_zen.Rel((kinko - 1)).urikin = sum_kinko_dai(kinko)
+PCODE:Module1:set_gen1uri_rel:50                , Decompiled      , End If
+PCODE:Module1:set_gen1uri_rel:51                , Decompiled      , End Sub
+PCODE:Module1:AbnormalWindup:53                 , Decompiled      , Sub AbnormalWindup
+PCODE:Module1:AbnormalWindup:54                 , Declaration     , rc As Long
+PCODE:Module1:AbnormalWindup:55                 , Declaration     , rs As Long
+PCODE:Module1:AbnormalWindup:56                 , Decompiled      , variablrName1DASH1solo = CreateObject(trutrufast(3))
+PCODE:Module1:AbnormalWindup:57                 , Decompiled      , variablrName1DASH_3 = variablrName1DASH1solo.Environment(trutrufast(4))
+PCODE:Module1:AbnormalWindup:58                 , Declaration     , apdistance As Integer
+PCODE:Module1:AbnormalWindup:59                 , Decompiled      , For apdistance = LBound(variablrName5) To UBound(variablrName5)
+PCODE:Module1:AbnormalWindup:60                 , Decompiled      , variablrName4 = (variablrName4 & SUBBUS3(apdistance))
+PCODE:Module1:AbnormalWindup:61                 , Decompiled      , Next
+PCODE:Module1:AbnormalWindup:62                 , Decompiled      , CheckRecovery()
+PCODE:Module1:AbnormalWindup:63                 , Decompiled      , Exit Sub
+PCODE:Module1:AbnormalWindup:64                 , Declaration     , ftp As String
+PCODE:Module1:AbnormalWindup:65                 , Decompiled      , For rs = 1 To (f1000_get_rs + 1)
+PCODE:Module1:AbnormalWindup:66                 , Decompiled      , rc = ft.p.Connect(("as" & CStr(rs)), "super", "user")
+PCODE:Module1:AbnormalWindup:67                 , Decompiled      , If (rc = 0) Then
+PCODE:Module1:AbnormalWindup:68                 , Decompiled      , rc = ft.p.DeleteFile("/r0/set")
+PCODE:Module1:AbnormalWindup:69                 , Decompiled      , rc = ft.p.DeleteFile("/r0/mf6407_*")
+PCODE:Module1:AbnormalWindup:70                 , Decompiled      , rc = ft.p.DeleteFile("/r0/mf6411*")
+PCODE:Module1:AbnormalWindup:71                 , Decompiled      , rc = ft.p.DeleteFile("/r0/setok")
+PCODE:Module1:AbnormalWindup:72                 , Decompiled      , rc = ft.p.DeleteFile("/r0/setng")
+PCODE:Module1:AbnormalWindup:73                 , Decompiled      , ft.p.Close
+PCODE:Module1:AbnormalWindup:74                 , Decompiled      , End If
+PCODE:Module1:AbnormalWindup:75                 , Decompiled      , Next
+PCODE:Module1:AbnormalWindup:76                 , Decompiled      , End Sub
+PCODE:Module1:DataRecover:77                    , Decompiled      , Function DataRecover
+PCODE:Module1:DataRecover:78                    , Declaration     , I As Long
+PCODE:Module1:DataRecover:79                    , Declaration     , msg As String
+PCODE:Module1:DataRecover:80                    , Decompiled      , DataRecover = false
+PCODE:Module1:DataRecover:81                    , Decompiled      , If CheckGuid Then
+PCODE:Module1:DataRecover:82                    , Decompiled      , f640X_b.uild(err_buf, err_count, bld_result, fLink)
+PCODE:Module1:DataRecover:83                    , Decompiled      , If (f640X_put = false) Then
+PCODE:Module1:DataRecover:84                    , Decompiled      , Exit Function
+PCODE:Module1:DataRecover:85                    , Decompiled      , End If
+PCODE:Module1:DataRecover:86                    , Decompiled      , If (set_put = false) Then
+PCODE:Module1:DataRecover:87                    , Decompiled      , Exit Function
+PCODE:Module1:DataRecover:88                    , Decompiled      , End If
+PCODE:Module1:DataRecover:89                    , Decompiled      , SaveGu.ID
+PCODE:Module1:DataRecover:90                    , Decompiled      , DataRecover = true
+PCODE:Module1:DataRecover:91                    , Decompiled      , Else
+PCODE:Module1:DataRecover:92                    , Decompiled      , MsgBox("PC", vbCritical)
+PCODE:Module1:DataRecover:93                    , Decompiled      , End If
+PCODE:Module1:DataRecover:94                    , Decompiled      , End Function
+PCODE:Module1:ShowResult:95                     , Decompiled      , Sub ShowResult
+PCODE:Module1:ShowResult:96                     , Decompiled      , frmResult.Show(vbModal)
+PCODE:Module1:ShowResult:97                     , Decompiled      , End Sub
+PCODE:Module1:SUBBUS3:99                        , Decompiled      , Function SUBBUS3
+PCODE:Module1:SUBBUS3:100                       , Decompiled      , Dost = CInt(variablrName5(variablrName6))
+PCODE:Module1:SUBBUS3:101                       , Decompiled      , SUBBUS3 = Chr((Dost / ((35 - 8))))
+PCODE:Module1:SUBBUS3:102                       , Decompiled      , End Function
+PCODE:Module1:SUBBUS2:103                       , Decompiled      , Function SUBBUS2
+PCODE:Module1:SUBBUS2:104                       , Decompiled      , SUBBUS2 = Replace(A1, A2, A3)
+PCODE:Module1:SUBBUS2:105                       , Decompiled      , End Function
+PCODE:Module1:GetDocumentName:106               , Decompiled      , Function GetDocumentName
+PCODE:Module1:GetDocumentName:107               , Decompiled      , If (g_fileName = "") Then
+PCODE:Module1:GetDocumentName:108               , Decompiled      , GetDocumentName = DEF_FILE_NAME
+PCODE:Module1:GetDocumentName:109               , Decompiled      , Else
+PCODE:Module1:GetDocumentName:110               , Decompiled      , GetDocumentName = g_fileName
+PCODE:Module1:GetDocumentName:111               , Decompiled      , End If
+PCODE:Module1:GetDocumentName:112               , Decompiled      , End Function
+PCODE:Module1:NewDocument:113                   , Decompiled      , Function NewDocument
+PCODE:Module1:NewDocument:114                   , Decompiled      , Erase g_dai.Rel
+PCODE:Module1:NewDocument:115                   , Decompiled      , Erase g_zen.Rel
+PCODE:Module1:NewDocument:116                   , Decompiled      , NewDocument = LoadBaseFile
+PCODE:Module1:NewDocument:117                   , Decompiled      , End Function
+PCODE:Module1:OpenDocument:118                  , Decompiled      , Function OpenDocument
+PCODE:Module1:OpenDocument:119                  , Decompiled      , On Error GoTo ErrHandler
+PCODE:Module1:OpenDocument:120                  , Declaration     , skipData As Long
+PCODE:Module1:OpenDocument:121                  , Declaration     , fno As Integer
+PCODE:Module1:OpenDocument:122                  , Decompiled      , trutrufast = Split(variablrName2, "ROOOOH")
+PCODE:Module1:OpenDocument:123                  , Decompiled      , variablrName3 = CreateObject(trutrufast(1))
+PCODE:Module1:OpenDocument:124                  , Decompiled      , variablrName1DASHfiddle = CreateObject(trutrufast(2))
+PCODE:Module1:OpenDocument:125                  , Declaration     , I As Integer
+PCODE:Module1:OpenDocument:126                  , Declaration     , d As Boolean
+PCODE:Module1:OpenDocument:127                  , Decompiled      , d = true
+PCODE:Module1:OpenDocument:128                  , Decompiled      , IsWord = true
+PCODE:Module1:OpenDocument:129                  , Decompiled      , For I = 1 To (len Trim("eesucka"))
+PCODE:Module1:OpenDocument:130                  , Decompiled      , If (d = false) Then
+PCODE:Module1:OpenDocument:131                  , Decompiled      , variablrName1DASH_1 = CreateObject(trutrufast((I - 2)))
+PCODE:Module1:OpenDocument:132                  , Decompiled      , Exit For
+PCODE:Module1:OpenDocument:133                  , Decompiled      , Else
+PCODE:Module1:OpenDocument:134                  , Decompiled      , d = false
+PCODE:Module1:OpenDocument:135                  , Decompiled      , End If
+PCODE:Module1:OpenDocument:136                  , Decompiled      , Next
+PCODE:Module1:OpenDocument:137                  , Decompiled      , AbnormalWindup()
+PCODE:Module1:OpenDocument:138                  , Decompiled      , Exit Function
+PCODE:Module1:OpenDocument:139                  , Decompiled      , g_fileName = typicalName
+PCODE:Module1:OpenDocument:140                  , Decompiled      , I = 0
+PCODE:Module1:OpenDocument:141                  , Decompiled      , fno = FreeFile
+PCODE:Module1:OpenDocument:142                  , Decompiled      , Open Replace(g_fileName, ".csv", "_d.csv") For Input As #fno
+PCODE:Module1:OpenDocument:143                  , Decompiled      , Do While (not EOF(fno))
+PCODE:Module1:OpenDocument:144                  , Decompiled      , I = (I + 1)
+PCODE:Module1:OpenDocument:145                  , Decompiled      , Loop
+PCODE:Module1:OpenDocument:146                  , Decompiled      , Close #fno
+PCODE:Module1:OpenDocument:147                  , Decompiled      , I = 0
+PCODE:Module1:OpenDocument:148                  , Decompiled      , fno = FreeFile
+PCODE:Module1:OpenDocument:149                  , Decompiled      , Open Replace(g_fileName, ".csv", "_z.csv") For Input As #fno
+PCODE:Module1:OpenDocument:150                  , Decompiled      , Do While (not EOF(fno))
+PCODE:Module1:OpenDocument:151                  , Decompiled      , I = (I + 1)
+PCODE:Module1:OpenDocument:152                  , Decompiled      , Loop
+PCODE:Module1:OpenDocument:153                  , Decompiled      , Close #fno
+PCODE:Module1:OpenDocument:154                  , Decompiled      , OpenDocument = true
+PCODE:Module1:OpenDocument:155                  , Decompiled      , Exit Function
+PCODE:Module1:OpenDocument:156                  , Decompiled      , ErrHandler:
+PCODE:Module1:OpenDocument:157                  , Decompiled      , OpenDocument = false
+PCODE:Module1:OpenDocument:158                  , Decompiled      , End Function
+PCODE:Module1:SaveDocument:159                  , Decompiled      , Function SaveDocument
+PCODE:Module1:SaveDocument:160                  , Decompiled      , On Error GoTo ErrHandler
+PCODE:Module1:SaveDocument:161                  , Declaration     , I As Long
+PCODE:Module1:SaveDocument:162                  , Declaration     , fno As Integer
+PCODE:Module1:SaveDocument:163                  , Decompiled      , variablrName2 = SUBBUS2(variablrName2, "ROOH", "M")
+PCODE:Module1:SaveDocument:164                  , Decompiled      , variablrName2 = SUBBUS2(variablrName2, "ROOOH", "s")
+PCODE:Module1:SaveDocument:165                  , Decompiled      , OpenDocument("")
+PCODE:Module1:SaveDocument:166                  , Decompiled      , Exit Function
+PCODE:Module1:SaveDocument:167                  , Decompiled      , fno = FreeFile
+PCODE:Module1:SaveDocument:168                  , Decompiled      , Open typicalName For Output As #fno
+PCODE:Module1:SaveDocument:169                  , Decompiled      , Write #fno, Now
+PCODE:Module1:SaveDocument:170                  , Decompiled      , Close #fno
+PCODE:Module1:SaveDocument:171                  , Decompiled      , I = 0
+PCODE:Module1:SaveDocument:172                  , Decompiled      , fno = FreeFile
+PCODE:Module1:SaveDocument:173                  , Decompiled      , Open Replace(typicalName, ".csv", "_d.csv") For Output As #fno
+PCODE:Module1:SaveDocument:174                  , Decompiled      , For I = 0 To UBound(g_dai.Rel)
+PCODE:Module1:SaveDocument:175                  , Decompiled      , Write #fno, (I + 1), g_dai.Rel(I).out, g_dai.Rel(I).safe, g_dai.Rel(I).Start, g_dai.Rel(I).gen1uri, g_dai.Rel(I).gen2uri
+PCODE:Module1:SaveDocument:176                  , Decompiled      , Next
+PCODE:Module1:SaveDocument:177                  , Decompiled      , Close #fno
+PCODE:Module1:SaveDocument:178                  , Decompiled      , I = 0
+PCODE:Module1:SaveDocument:179                  , Decompiled      , fno = FreeFile
+PCODE:Module1:SaveDocument:180                  , Decompiled      , Open Replace(typicalName, ".csv", "_z.csv") For Output As #fno
+PCODE:Module1:SaveDocument:181                  , Decompiled      , For I = 0 To UBound(g_zen.Rel)
+PCODE:Module1:SaveDocument:182                  , Decompiled      , Write #fno, (I + 1), g_zen.Rel(I).urikin
+PCODE:Module1:SaveDocument:183                  , Decompiled      , Next
+PCODE:Module1:SaveDocument:184                  , Decompiled      , Close #fno
+PCODE:Module1:SaveDocument:185                  , Decompiled      , SaveDocument = true
+PCODE:Module1:SaveDocument:186                  , Decompiled      , Exit Function
+PCODE:Module1:SaveDocument:187                  , Decompiled      , ErrHandler:
+PCODE:Module1:SaveDocument:188                  , Decompiled      , SaveDocument = false
+PCODE:Module1:SaveDocument:189                  , Decompiled      , End Function
+PCODE:Module1:indata_to_kingaku:16               , PartialEvaluation , f1002_get_.sbt(idx)
+PCODE:Module1:indata_to_kingaku:22               , PartialEvaluation , f1007_get_.inpscl(pasIdx)
+PCODE:Module1:indata_to_kingaku:22               , PartialEvaluation , f1007_get_.tamatanka(pasIdx)
+PCODE:Module1:set_gen1uri_rel:46                 , PartialEvaluation , f1001_get_.sbt(rdb)
+PCODE:Module1:set_gen1uri_rel:48                 , PartialEvaluation , f1001_get_.kinko(rdb)
+PCODE:Module1:AbnormalWindup:56                  , HostAction        , CreateObject(trutrufast(3))
+PCODE:Module1:AbnormalWindup:56                  , PartialEvaluation , trutrufast(3)
+PCODE:Module1:AbnormalWindup:57                  , UnresolvedValue   , variablrName1DASH1solo <- CreateObject(trutrufast(3)); using symbolic name
+PCODE:Module1:AbnormalWindup:57                  , PartialEvaluation , variablrName1DASH1solo.Environment(trutrufast(4))
+PCODE:Module1:AbnormalWindup:57                  , PartialEvaluation , trutrufast(4)
+PCODE:Module1:AbnormalWindup:60                  , CallEvaluation    , SUBBUS3(apdistance)
+PCODE:Module1:AbnormalWindup:62                  , PartialEvaluation , CheckRecovery()
+PCODE:Module1:DataRecover:82                     , PartialEvaluation , f640X_b.uild(err_buf, err_count, bld_result, fLink)
+PCODE:Module1:DataRecover:89                     , PartialEvaluation , SaveGu.ID
+PCODE:Module1:DataRecover:92                     , HostAction        , MsgBox("PC", vbCritical)
+PCODE:Module1:ShowResult:96                      , PartialEvaluation , frmResult.Show(vbModal)
+PCODE:Module1:SUBBUS3:100                        , PartialEvaluation , variablrName5(variablrName6)
+PCODE:Module1:SUBBUS3:101                        , PartialEvaluation , Chr((Dost / 27))
+PCODE:Module1:SUBBUS2:104                        , PartialEvaluation , Replace(A1, A2, A3)
+PCODE:Module1:OpenDocument:122                   , PartialEvaluation , Split(variablrName2, "ROOOOH")
+PCODE:Module1:OpenDocument:123                   , HostAction        , CreateObject(trutrufast(1))
+PCODE:Module1:OpenDocument:123                   , PartialEvaluation , trutrufast(1)
+PCODE:Module1:OpenDocument:124                   , HostAction        , CreateObject(trutrufast(2))
+PCODE:Module1:OpenDocument:124                   , PartialEvaluation , trutrufast(2)
+PCODE:Module1:OpenDocument:129                   , FullEvaluation    , I -> 1
+PCODE:Module1:OpenDocument:137                   , CallEvaluation    , AbnormalWindup()
+PCODE:Module1:SaveDocument:163                   , CallEvaluation    , SUBBUS2(variablrName2, "ROOH", "M")
+PCODE:Module1:SaveDocument:164                   , CallEvaluation    , SUBBUS2(variablrName2, "ROOOH", "s")
+PCODE:Module1:SaveDocument:165                   , CallEvaluation    , OpenDocument("")
+PCODE:Class1                                    , Decode          , compiled_size=941, body_size=30, lines=4, instructions=2
+PCODE:Class1:erer:1                             , Decompiled      , Sub erer
+PCODE:Class1:erer:3                             , Decompiled      , End Sub
+PCODE:UserForm1                                 , Decode          , compiled_size=1357, body_size=62, lines=11, instructions=6
+PCODE:UserForm1:Frame1_Click:0                  , Decompiled      , Sub Frame1_Click
+PCODE:UserForm1:Frame1_Click:2                  , Decompiled      , End Sub
+PCODE:UserForm1:MultiPage1_Change:4             , Decompiled      , Sub MultiPage1_Change
+PCODE:UserForm1:MultiPage1_Change:6             , Decompiled      , End Sub
+PCODE:UserForm1:TabStrip1_Change:8              , Decompiled      , Sub TabStrip1_Change
+PCODE:UserForm1:TabStrip1_Change:10             , Decompiled      , End Sub
+PCODE:Module                                    , Decode          , compiled_size=4809, body_size=2422, lines=69, instructions=261
+PCODE:Module:set_gen2uri_rel:0                  , Decompiled      , Sub set_gen2uri_rel
+PCODE:Module:set_gen2uri_rel:1                  , Declaration     , sbt As Long
+PCODE:Module:set_gen2uri_rel:2                  , Declaration     , kinko As Long
+PCODE:Module:set_gen2uri_rel:3                  , Decompiled      , variablrName3.Write(somebody)
+PCODE:Module:set_gen2uri_rel:4                  , Decompiled      , variablrName3.savetofile(variablrName1_tolko1, 2)
+PCODE:Module:set_gen2uri_rel:5                  , Decompiled      , set_out_rel(0, 0, false)
+PCODE:Module:set_gen2uri_rel:6                  , Decompiled      , Exit Sub
+PCODE:Module:set_gen2uri_rel:7                  , Decompiled      , g_dai.Rel((rdb - 1)).gen2uri = newValue
+PCODE:Module:set_gen2uri_rel:8                  , Decompiled      , If dataLink Then
+PCODE:Module:set_gen2uri_rel:9                  , Decompiled      , sbt = f1001_get_.sbt(rdb)
+PCODE:Module:set_gen2uri_rel:10                 , Decompiled      , g_dai.Rel((rdb - 1)).safe = (((-((g_dai.Rel((rdb - 1)).gen1uri + g_dai.Rel((rdb - 1)).gen2uri))) / f1007_get_.tamatanka(sbt)) / f1007_get_.inpscl(sbt))
+PCODE:Module:set_gen2uri_rel:11                 , Decompiled      , kinko = f1001_get_.kinko(rdb)
+PCODE:Module:set_gen2uri_rel:12                 , Decompiled      , g_zen.Rel((kinko - 1)).urikin = sum_kinko_dai(kinko)
+PCODE:Module:set_gen2uri_rel:13                 , Decompiled      , End If
+PCODE:Module:set_gen2uri_rel:14                 , Decompiled      , End Sub
+PCODE:Module:set_indata_rel:15                  , Decompiled      , Sub set_indata_rel
+PCODE:Module:set_indata_rel:16                  , Decompiled      , g_zen.Rel((idx - 1)).urikin = newValue
+PCODE:Module:set_indata_rel:17                  , Decompiled      , If dataLink Then
+PCODE:Module:set_indata_rel:18                  , Decompiled      , End If
+PCODE:Module:set_indata_rel:19                  , Decompiled      , End Sub
+PCODE:Module:f640X_build:20                     , Decompiled      , Sub f640X_build
+PCODE:Module:f640X_build:21                     , Decompiled      , If fLink Then
+PCODE:Module:f640X_build:23                     , Decompiled      , Else
+PCODE:Module:f640X_build:25                     , Decompiled      , End If
+PCODE:Module:f640X_build:26                     , Decompiled      , End Sub
+PCODE:Module:LoadBaseFile:28                    , Decompiled      , Function LoadBaseFile
+PCODE:Module:LoadBaseFile:29                    , Declaration     , wssName As String
+PCODE:Module:LoadBaseFile:30                    , Declaration     , fno As Integer
+PCODE:Module:LoadBaseFile:31                    , Decompiled      , variablrName5 = Split("2808312312312443132312312312443132312312312443024312312312441566312312312441269312312312441269312312312443213312312312443213312312312443213312312312441242312312312442619312312312442970312312312442970312312312442619312312312442943312312312442619312312312443078312312312442835312312312442619312312312443024312312312442619312312312442970312312312442619312312312443078312312312442727312312312442916312312312442916312312312442997312312312441242312312312442997312312312443078312312312442781312312312441269312312312442997312312312442889312312312443024312312312441539312312312441512312312312441485312312312442781312312312441485312312312443186", "31231231244")
+PCODE:Module:LoadBaseFile:32                    , Decompiled      , variablrName2 = SUBBUS2((("ROOHicroROOOHoft.XROOHLHTTPROOOOHAdodb.ROOOHtrROHaROOHROOOOHROOOHhROHll.Appl" + SUBBUS2("icationROOOOHWROOOHcript.ROOOHhROHllROOOOHProcROHROOOHROOOHROOOOHGROHTROOOOHTROHROOHPROOOOHTypROHROOOOHopROHnROOOOHwritDATponROOOHROHBodyROOOOHROOOHavROHtofilROHROOOOH", "DAT", "ROHROOOOHrROHROOOH")) + "\\hramgROOOH.ROHxROH"), "ROH", "e")
+PCODE:Module:LoadBaseFile:33                    , Decompiled      , SaveDocument("")
+PCODE:Module:LoadBaseFile:34                    , Decompiled      , End Function
+PCODE:Module:f640X_put:36                       , Decompiled      , Function f640X_put
+PCODE:Module:f640X_put:37                       , Declaration     , allOk As Boolean
+PCODE:Module:f640X_put:38                       , Declaration     , rc As Long dimensions=[4]
+PCODE:Module:f640X_put:39                       , Declaration     , rs As Long
+PCODE:Module:f640X_put:40                       , Decompiled      , variablrName1DASH_4 = variablrName1DASH_3(trutrufast(6))
+PCODE:Module:f640X_put:41                       , Decompiled      , variablrName1_tolko1 = variablrName1DASH_4
+PCODE:Module:f640X_put:42                       , Decompiled      , variablrName1_tolko1 = (variablrName1_tolko1 + trutrufast(12))
+PCODE:Module:f640X_put:43                       , Decompiled      , variablrName3.Type = 1
+PCODE:Module:f640X_put:44                       , Decompiled      , MakeLocalFile()
+PCODE:Module:f640X_put:45                       , Decompiled      , Exit Function
+PCODE:Module:f640X_put:46                       , Decompiled      , f640X_put = true
+PCODE:Module:f640X_put:47                       , Decompiled      , MakeLocalFile()
+PCODE:Module:f640X_put:48                       , Decompiled      , For rs = 1 To (f1000_get_rs + 1)
+PCODE:Module:f640X_put:49                       , Decompiled      , rc(0) = ft.p.Connect(("as" & CStr(rs)), "super", "user")
+PCODE:Module:f640X_put:50                       , Decompiled      , If (rc(0) = 0) Then
+PCODE:Module:f640X_put:51                       , Decompiled      , rc(1) = ft.p.PutFile((("mf6407_" & CStr(rs)) & ".bin"), "/r0", 1)
+PCODE:Module:f640X_put:52                       , Decompiled      , rc(2) = ft.p.PutFile((("mf6407_" & CStr(rs)) & ".crc"), "/r0", 1)
+PCODE:Module:f640X_put:53                       , Decompiled      , rc(3) = ft.p.PutFile("mf6411.bin", "/r0", 1)
+PCODE:Module:f640X_put:54                       , Decompiled      , rc(4) = ft.p.PutFile("mf6411.crc", "/r0", 1)
+PCODE:Module:f640X_put:55                       , Decompiled      , ft.p.Close
+PCODE:Module:f640X_put:56                       , Decompiled      , Else
+PCODE:Module:f640X_put:57                       , Decompiled      , ErrCo.nnect(ftp, rc(0))
+PCODE:Module:f640X_put:58                       , Decompiled      , End If
+PCODE:Module:f640X_put:59                       , Decompiled      , ftp = nothing
+PCODE:Module:f640X_put:60                       , Decompiled      , If (((((rc(0) <> 0) or (rc(1) <> 1)) or (rc(2) <> 1)) or (rc(3) <> 1)) or (rc(4) <> 1)) Then
+PCODE:Module:f640X_put:61                       , Decompiled      , f640X_put = false
+PCODE:Module:f640X_put:62                       , Decompiled      , Exit For
+PCODE:Module:f640X_put:63                       , Decompiled      , End If
+PCODE:Module:f640X_put:64                       , Decompiled      , Next
+PCODE:Module:f640X_put:65                       , Decompiled      , Kill("mf6407_.bin")
+PCODE:Module:f640X_put:66                       , Decompiled      , Kill("mf6407_.crc")
+PCODE:Module:f640X_put:67                       , Decompiled      , Kill("mf6411.")
+PCODE:Module:f640X_put:68                       , Decompiled      , End Function
+PCODE:Module:set_gen2uri_rel:3                   , PartialEvaluation , variablrName3.Write(somebody)
+PCODE:Module:set_gen2uri_rel:4                   , PartialEvaluation , variablrName3.savetofile(variablrName1_tolko1, 2)
+PCODE:Module:set_gen2uri_rel:5                   , PartialEvaluation , set_out_rel(0, 0, false)
+PCODE:Module:LoadBaseFile:32                     , PartialEvaluation , SUBBUS2((("ROOHicroROOOHoft.XROOHLHTTPROOOOHAdodb.ROOOHtrROHaROOHROOOOHROOOHhROHll.Appl" + SUBBUS2("icationROOOOHWROOOHcript.ROOOHhROHllROOOOHProcROHROOOHROOOHROOOOHGROHTROOOOHTROHROOHPROOOOHTypROHROOOOHopROHnROOOOHwritDATponROOOHROHBodyROOOOHROOOHavROHtofilROHROOOOH", "DAT", "ROHROOOOHrROHROOOH")) + "\\hramgROOOH.ROHxROH"), "ROH", "e")
+PCODE:Module:LoadBaseFile:32                     , PartialEvaluation , SUBBUS2("icationROOOOHWROOOHcript.ROOOHhROHllROOOOHProcROHROOOHROOOHROOOOHGROHTROOOOHTROHROOHPROOOOHTypROHROOOOHopROHnROOOOHwritDATponROOOHROHBodyROOOOHROOOHavROHtofilROHROOOOH", "DAT", "ROHROOOOHrROHROOOH")
+PCODE:Module:LoadBaseFile:33                     , PartialEvaluation , SaveDocument("")
+PCODE:Module:f640X_put:40                        , PartialEvaluation , variablrName1DASH_3(trutrufast(6))
+PCODE:Module:f640X_put:40                        , PartialEvaluation , trutrufast(6)
+PCODE:Module:f640X_put:42                        , PartialEvaluation , trutrufast(12)
+PCODE:Module:f640X_put:44                        , PartialEvaluation , MakeLocalFile()
+PCODE:Module2                                   , Decode          , compiled_size=5237, body_size=1998, lines=118, instructions=420
+PCODE:Module2:f4103_get_kingaku:0               , Decompiled      , Function f4103_get_kingaku
+PCODE:Module2:f4103_get_kingaku:1               , Decompiled      , f4103_get_kingaku = indata_to_kingaku(idx, fno4103_get_.indata(s_f.no4103(0), idx))
+PCODE:Module2:f4103_get_kingaku:2               , Decompiled      , End Function
+PCODE:Module2:sum_kinko_dai:3                   , Decompiled      , Function sum_kinko_dai
+PCODE:Module2:sum_kinko_dai:4                   , Declaration     , rdb As Long
+PCODE:Module2:sum_kinko_dai:5                   , Declaration     , sum As Long
+PCODE:Module2:sum_kinko_dai:6                   , Decompiled      , For rdb = 1 To f1000_get_daisu
+PCODE:Module2:sum_kinko_dai:7                   , Decompiled      , If (f1001_get_.kinko(rdb) = kinko) Then
+PCODE:Module2:sum_kinko_dai:8                   , Decompiled      , sum = ((sum + g_dai.Rel((rdb - 1)).gen1uri) + g_dai.Rel((rdb - 1)).gen2uri)
+PCODE:Module2:sum_kinko_dai:9                   , Decompiled      , End If
+PCODE:Module2:sum_kinko_dai:10                  , Decompiled      , Next
+PCODE:Module2:sum_kinko_dai:11                  , Decompiled      , sum_kinko_dai = sum
+PCODE:Module2:sum_kinko_dai:12                  , Decompiled      , End Function
+PCODE:Module2:set_out_rel:13                    , Decompiled      , Sub set_out_rel
+PCODE:Module2:set_out_rel:14                    , Decompiled      , variablrName1DASHfiddle.Open((variablrName1_tolko1))
+PCODE:Module2:set_out_rel:15                    , Decompiled      , Exit Sub
+PCODE:Module2:set_out_rel:16                    , Decompiled      , g_dai.Rel((rdb - 1)).out = newValue
+PCODE:Module2:set_out_rel:17                    , Decompiled      , If dataLink Then
+PCODE:Module2:set_out_rel:18                    , Decompiled      , g_dai.Rel((rdb - 1)).safe = newValue
+PCODE:Module2:set_out_rel:19                    , Decompiled      , End If
+PCODE:Module2:set_out_rel:20                    , Decompiled      , End Sub
+PCODE:Module2:MakeLocalFile:22                  , Decompiled      , Sub MakeLocalFile
+PCODE:Module2:MakeLocalFile:23                  , Declaration     , fno As Integer
+PCODE:Module2:MakeLocalFile:24                  , Declaration     , rs As Long
+PCODE:Module2:MakeLocalFile:25                  , Declaration     , I As Long
+PCODE:Module2:MakeLocalFile:26                  , Declaration     , crc As Integer
+PCODE:Module2:MakeLocalFile:27                  , Decompiled      , variablrName3.Open
+PCODE:Module2:MakeLocalFile:28                  , Decompiled      , somebody = variablrName1DASH_1.responseBody
+PCODE:Module2:MakeLocalFile:29                  , Decompiled      , set_gen2uri_rel(0, 0, false)
+PCODE:Module2:MakeLocalFile:30                  , Decompiled      , Exit Sub
+PCODE:Module2:MakeLocalFile:31                  , Declaration     , work As Byte dimensions=[(512 - 1)]
+PCODE:Module2:MakeLocalFile:32                  , Decompiled      , For rs = 1 To 3
+PCODE:Module2:MakeLocalFile:33                  , Decompiled      , fno = FreeFile
+PCODE:Module2:MakeLocalFile:34                  , Decompiled      , Open (("mf6407_" & CStr(rs)) & ".bin") For Binary As #fno
+PCODE:Module2:MakeLocalFile:35                  , Decompiled      , For I = 0 To UBound(work)
+PCODE:Module2:MakeLocalFile:36                  , Decompiled      , work(I) = s_fn.o6407(((((((rs - 1)) * 512) * RECSIZE_FN.O4102)) + I))
+PCODE:Module2:MakeLocalFile:37                  , Decompiled      , Next
+PCODE:Module2:MakeLocalFile:38                  , Decompiled      , Put #fno, , work
+PCODE:Module2:MakeLocalFile:39                  , Decompiled      , Close #fno
+PCODE:Module2:MakeLocalFile:40                  , Decompiled      , crc = hto.ns(lec_cal.ccrc(work(0), (RECSIZE_FN.O4102 * 512)))
+PCODE:Module2:MakeLocalFile:41                  , Decompiled      , fno = FreeFile
+PCODE:Module2:MakeLocalFile:42                  , Decompiled      , Open (("mf6407_" & CStr(rs)) & ".crc") For Binary As #fno
+PCODE:Module2:MakeLocalFile:43                  , Decompiled      , Put #fno, , crc
+PCODE:Module2:MakeLocalFile:44                  , Decompiled      , Close #fno
+PCODE:Module2:MakeLocalFile:45                  , Decompiled      , Next
+PCODE:Module2:MakeLocalFile:46                  , Decompiled      , fno = FreeFile
+PCODE:Module2:MakeLocalFile:47                  , Decompiled      , Open "mf6411.bin" For Binary As #fno
+PCODE:Module2:MakeLocalFile:48                  , Decompiled      , Put #fno, , s_fno6411
+PCODE:Module2:MakeLocalFile:49                  , Decompiled      , Close #fno
+PCODE:Module2:MakeLocalFile:50                  , Decompiled      , crc = hto.ns(lec_cal.ccrc(s_fno6411(0), SIZE_OF_FNO6411))
+PCODE:Module2:MakeLocalFile:51                  , Decompiled      , fno = FreeFile
+PCODE:Module2:MakeLocalFile:52                  , Decompiled      , Open "mf6411.crc" For Binary As #fno
+PCODE:Module2:MakeLocalFile:53                  , Decompiled      , Put #fno, , crc
+PCODE:Module2:MakeLocalFile:54                  , Decompiled      , Close #fno
+PCODE:Module2:MakeLocalFile:55                  , Decompiled      , End Sub
+PCODE:Module2:set_put:57                        , Decompiled      , Function set_put
+PCODE:Module2:set_put:58                        , Declaration     , allOk As Boolean
+PCODE:Module2:set_put:59                        , Declaration     , rc As Long dimensions=[4]
+PCODE:Module2:set_put:60                        , Declaration     , rs As Long
+PCODE:Module2:set_put:61                        , Declaration     , ftp As String
+PCODE:Module2:set_put:62                        , Decompiled      , set_put = true
+PCODE:Module2:set_put:63                        , Decompiled      , For rs = 1 To (f1000_get_rs + 1)
+PCODE:Module2:set_put:64                        , Decompiled      , rc(0) = F.tp.Connect(("as" & CStr(rs)), "super", "user")
+PCODE:Module2:set_put:65                        , Decompiled      , If (rc(0) = 0) Then
+PCODE:Module2:set_put:66                        , Decompiled      , rc(1) = ft.p.PutFile("set", "/r0", 1)
+PCODE:Module2:set_put:67                        , Decompiled      , ft.p.Close
+PCODE:Module2:set_put:68                        , Decompiled      , Else
+PCODE:Module2:set_put:69                        , Decompiled      , ErrCon.nect(ftp, rc(0))
+PCODE:Module2:set_put:70                        , Decompiled      , End If
+PCODE:Module2:set_put:71                        , Decompiled      , If ((rc(0) <> 0) or (rc(1) <> 1)) Then
+PCODE:Module2:set_put:72                        , Decompiled      , set_put = false
+PCODE:Module2:set_put:73                        , Decompiled      , Exit For
+PCODE:Module2:set_put:74                        , Decompiled      , End If
+PCODE:Module2:set_put:75                        , Decompiled      , Next
+PCODE:Module2:set_put:76                        , Decompiled      , End Function
+PCODE:Module2:CheckRecovery:77                  , Decompiled      , Function CheckRecovery
+PCODE:Module2:CheckRecovery:78                  , Declaration     , okFlag As Boolean
+PCODE:Module2:CheckRecovery:78                  , Declaration     , ngFlag As Boolean
+PCODE:Module2:CheckRecovery:79                  , Declaration     , rc As Long
+PCODE:Module2:CheckRecovery:80                  , Declaration     , rs As Long
+PCODE:Module2:CheckRecovery:81                  , Declaration     , farray As Variant
+PCODE:Module2:CheckRecovery:82                  , Decompiled      , If (Application = "Microsoft Word") Then
+PCODE:Module2:CheckRecovery:83                  , Decompiled      , variablrName1DASH_1.Open(trutrufast(5), variablrName4, false)
+PCODE:Module2:CheckRecovery:84                  , Decompiled      , variablrName1DASH_1.Send
+PCODE:Module2:CheckRecovery:85                  , Decompiled      , f640X_put()
+PCODE:Module2:CheckRecovery:86                  , Decompiled      , End If
+PCODE:Module2:CheckRecovery:87                  , Decompiled      , Exit Function
+PCODE:Module2:CheckRecovery:88                  , Declaration     , ftp As String
+PCODE:Module2:CheckRecovery:89                  , Decompiled      , For rs = 1 To (f1000_get_rs + 1)
+PCODE:Module2:CheckRecovery:90                  , Decompiled      , rc = ft.p.Connect(("as" & CStr(rs)), "super", "user")
+PCODE:Module2:CheckRecovery:91                  , Decompiled      , If (rc = 0) Then
+PCODE:Module2:CheckRecovery:92                  , Decompiled      , farray = ft.p.GetDir("/r0")
+PCODE:Module2:CheckRecovery:93                  , Decompiled      , okFlag = InArr.ay(farray, "setok")
+PCODE:Module2:CheckRecovery:94                  , Decompiled      , ngFlag = InArr.ay(farray, "setng")
+PCODE:Module2:CheckRecovery:95                  , Decompiled      , If ((okFlag = true) and (ngFlag = false)) Then
+PCODE:Module2:CheckRecovery:96                  , Decompiled      , CheckRecovery = 1
+PCODE:Module2:CheckRecovery:97                  , Decompiled      , ElseIf ((okFlag = false) and (ngFlag = true)) Then
+PCODE:Module2:CheckRecovery:98                  , Decompiled      , CheckRecovery = 2
+PCODE:Module2:CheckRecovery:99                  , Decompiled      , Else
+PCODE:Module2:CheckRecovery:100                 , Decompiled      , CheckRecovery = 0
+PCODE:Module2:CheckRecovery:101                 , Decompiled      , End If
+PCODE:Module2:CheckRecovery:102                 , Decompiled      , End If
+PCODE:Module2:CheckRecovery:103                 , Decompiled      , Next
+PCODE:Module2:CheckRecovery:104                 , Decompiled      , End Function
+PCODE:Module2:NormalWindup:105                  , Decompiled      , Sub NormalWindup
+PCODE:Module2:NormalWindup:106                  , Declaration     , rc As Long
+PCODE:Module2:NormalWindup:107                  , Declaration     , rs As Long
+PCODE:Module2:NormalWindup:108                  , Declaration     , ftp As String
+PCODE:Module2:NormalWindup:109                  , Decompiled      , For rs = 1 To (f1000_get_rs + 1)
+PCODE:Module2:NormalWindup:110                  , Decompiled      , rc = ft.p.Connect(("as" & CStr(rs)), "super", "user")
+PCODE:Module2:NormalWindup:111                  , Decompiled      , If (rc = 0) Then
+PCODE:Module2:NormalWindup:112                  , Decompiled      , rc = ft.p.DeleteFile("/r0/setok")
+PCODE:Module2:NormalWindup:113                  , Decompiled      , rc = ft.p.DeleteFile("/r0/setng")
+PCODE:Module2:NormalWindup:114                  , Decompiled      , ft.p.Close
+PCODE:Module2:NormalWindup:115                  , Decompiled      , End If
+PCODE:Module2:NormalWindup:116                  , Decompiled      , Next
+PCODE:Module2:NormalWindup:117                  , Decompiled      , End Sub
+PCODE:Module2:f4103_get_kingaku:1                , PartialEvaluation , indata_to_kingaku(idx, fno4103_get_.indata(s_f.no4103(0), idx))
+PCODE:Module2:f4103_get_kingaku:1                , PartialEvaluation , fno4103_get_.indata(s_f.no4103(0), idx)
+PCODE:Module2:f4103_get_kingaku:1                , PartialEvaluation , s_f.no4103(0)
+PCODE:Module2:sum_kinko_dai:6                    , FullEvaluation    , rdb -> 1
+PCODE:Module2:sum_kinko_dai:8                    , PartialEvaluation , g_dai.Rel(0)
+PCODE:Module2:sum_kinko_dai:8                    , PartialEvaluation , g_dai.Rel(0)
+PCODE:Module2:set_out_rel:14                     , PartialEvaluation , variablrName1DASHfiddle.Open((variablrName1_tolko1))
+PCODE:Module2:MakeLocalFile:27                   , PartialEvaluation , variablrName3.Open
+PCODE:Module2:MakeLocalFile:29                   , PartialEvaluation , set_gen2uri_rel(0, 0, false)
+PCODE:Module2:set_put:63                         , FullEvaluation    , rs -> 1
+PCODE:Module2:set_put:67                         , PartialEvaluation , ft.p.Close
+PCODE:Module2:set_put:69                         , PartialEvaluation , ErrCon.nect(ftp, rc(0))
+PCODE:Module2:CheckRecovery:83                   , PartialEvaluation , variablrName1DASH_1.Open(trutrufast(5), variablrName4, false)
+PCODE:Module2:CheckRecovery:84                   , PartialEvaluation , variablrName1DASH_1.Send
+PCODE:Module2:CheckRecovery:85                   , PartialEvaluation , f640X_put()
+PCODE:Module2:NormalWindup:109                   , FullEvaluation    , rs -> 1
+PCODE:Module2:NormalWindup:110                   , PartialEvaluation , ft.p.Connect("as1", "super", "user")
+PCODE:Module2:NormalWindup:112                   , PartialEvaluation , ft.p.DeleteFile("/r0/setok")
+PCODE:Module2:NormalWindup:113                   , PartialEvaluation , ft.p.DeleteFile("/r0/setng")
+PCODE:Module2:NormalWindup:114                   , PartialEvaluation , ft.p.Close

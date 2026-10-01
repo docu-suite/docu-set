@@ -1,0 +1,2477 @@
+case: 1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6
+modules:
+- path: scripts/1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Module1"'
+    - type: procedure
+      procedure:
+        line: 2
+        end_line: 33
+        name: PasswordBreaker
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 5
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: i
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: j
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: k
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 6
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: l
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: m
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: n
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 7
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: i1
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: i2
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: i3
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 8
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: i4
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: i5
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+            - name: i6
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Integer
+              value: null
+        - line: 9
+          kind:
+            type: on_error
+            mode:
+              type: resume_next
+        - line: 10
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: i
+              start:
+                source: '65'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '65'
+              end:
+                source: '66'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '66'
+              step: null
+            body:
+            - line: 11
+              kind:
+                type: for_block
+                control:
+                  type: counter
+                  variable: l
+                  start:
+                    source: '65'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '65'
+                  end:
+                    source: '66'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '66'
+                  step: null
+                body:
+                - line: 12
+                  kind:
+                    type: for_block
+                    control:
+                      type: counter
+                      variable: i2
+                      start:
+                        source: '65'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '65'
+                      end:
+                        source: '66'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '66'
+                      step: null
+                    body:
+                    - line: 13
+                      kind:
+                        type: for_block
+                        control:
+                          type: counter
+                          variable: i5
+                          start:
+                            source: '65'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '65'
+                          end:
+                            source: '66'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '66'
+                          step: null
+                        body:
+                        - line: 16
+                          kind:
+                            type: call
+                            callee:
+                              source: ActiveSheet.Unprotect
+                              kind:
+                                type: member
+                                target:
+                                  source: ActiveSheet
+                                  kind:
+                                    type: identifier
+                                    name: ActiveSheet
+                                member: Unprotect
+                            args:
+                            - source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4) & Chr(i5) & Chr(i6) & Chr(n)
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4) & Chr(i5) & Chr(i6)
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4) & Chr(i5)
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4)
+                                          kind:
+                                            type: binary
+                                            operator: '&'
+                                            left:
+                                              source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3)
+                                              kind:
+                                                type: binary
+                                                operator: '&'
+                                                left:
+                                                  source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2)
+                                                  kind:
+                                                    type: binary
+                                                    operator: '&'
+                                                    left:
+                                                      source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1)
+                                                      kind:
+                                                        type: binary
+                                                        operator: '&'
+                                                        left:
+                                                          source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m)
+                                                          kind:
+                                                            type: binary
+                                                            operator: '&'
+                                                            left:
+                                                              source: Chr(i) & Chr(j) & Chr(k) &       Chr(l)
+                                                              kind:
+                                                                type: binary
+                                                                operator: '&'
+                                                                left:
+                                                                  source: Chr(i) & Chr(j) & Chr(k)
+                                                                  kind:
+                                                                    type: binary
+                                                                    operator: '&'
+                                                                    left:
+                                                                      source: Chr(i) & Chr(j)
+                                                                      kind:
+                                                                        type: binary
+                                                                        operator: '&'
+                                                                        left:
+                                                                          source: Chr(i)
+                                                                          kind:
+                                                                            type: call
+                                                                            callee:
+                                                                              source: Chr
+                                                                              kind:
+                                                                                type: identifier
+                                                                                name: Chr
+                                                                            args:
+                                                                            - name: null
+                                                                              value:
+                                                                                source: i
+                                                                                kind:
+                                                                                  type: identifier
+                                                                                  name: i
+                                                                        right:
+                                                                          source: Chr(j)
+                                                                          kind:
+                                                                            type: call
+                                                                            callee:
+                                                                              source: Chr
+                                                                              kind:
+                                                                                type: identifier
+                                                                                name: Chr
+                                                                            args:
+                                                                            - name: null
+                                                                              value:
+                                                                                source: j
+                                                                                kind:
+                                                                                  type: identifier
+                                                                                  name: j
+                                                                    right:
+                                                                      source: Chr(k)
+                                                                      kind:
+                                                                        type: call
+                                                                        callee:
+                                                                          source: Chr
+                                                                          kind:
+                                                                            type: identifier
+                                                                            name: Chr
+                                                                        args:
+                                                                        - name: null
+                                                                          value:
+                                                                            source: k
+                                                                            kind:
+                                                                              type: identifier
+                                                                              name: k
+                                                                right:
+                                                                  source: Chr(l)
+                                                                  kind:
+                                                                    type: call
+                                                                    callee:
+                                                                      source: Chr
+                                                                      kind:
+                                                                        type: identifier
+                                                                        name: Chr
+                                                                    args:
+                                                                    - name: null
+                                                                      value:
+                                                                        source: l
+                                                                        kind:
+                                                                          type: identifier
+                                                                          name: l
+                                                            right:
+                                                              source: Chr(m)
+                                                              kind:
+                                                                type: call
+                                                                callee:
+                                                                  source: Chr
+                                                                  kind:
+                                                                    type: identifier
+                                                                    name: Chr
+                                                                args:
+                                                                - name: null
+                                                                  value:
+                                                                    source: m
+                                                                    kind:
+                                                                      type: identifier
+                                                                      name: m
+                                                        right:
+                                                          source: Chr(i1)
+                                                          kind:
+                                                            type: call
+                                                            callee:
+                                                              source: Chr
+                                                              kind:
+                                                                type: identifier
+                                                                name: Chr
+                                                            args:
+                                                            - name: null
+                                                              value:
+                                                                source: i1
+                                                                kind:
+                                                                  type: identifier
+                                                                  name: i1
+                                                    right:
+                                                      source: Chr(i2)
+                                                      kind:
+                                                        type: call
+                                                        callee:
+                                                          source: Chr
+                                                          kind:
+                                                            type: identifier
+                                                            name: Chr
+                                                        args:
+                                                        - name: null
+                                                          value:
+                                                            source: i2
+                                                            kind:
+                                                              type: identifier
+                                                              name: i2
+                                                right:
+                                                  source: Chr(i3)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: i3
+                                                        kind:
+                                                          type: identifier
+                                                          name: i3
+                                            right:
+                                              source: Chr(i4)
+                                              kind:
+                                                type: call
+                                                callee:
+                                                  source: Chr
+                                                  kind:
+                                                    type: identifier
+                                                    name: Chr
+                                                args:
+                                                - name: null
+                                                  value:
+                                                    source: i4
+                                                    kind:
+                                                      type: identifier
+                                                      name: i4
+                                        right:
+                                          source: Chr(i5)
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Chr
+                                              kind:
+                                                type: identifier
+                                                name: Chr
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: i5
+                                                kind:
+                                                  type: identifier
+                                                  name: i5
+                                    right:
+                                      source: Chr(i6)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: i6
+                                            kind:
+                                              type: identifier
+                                              name: i6
+                                right:
+                                  source: Chr(n)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Chr
+                                      kind:
+                                        type: identifier
+                                        name: Chr
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: n
+                                        kind:
+                                          type: identifier
+                                          name: n
+                            explicit_call: false
+                        - line: 19
+                          kind:
+                            type: if_block
+                            condition:
+                              source: ActiveSheet.ProtectContents = False
+                              kind:
+                                type: binary
+                                operator: =
+                                left:
+                                  source: ActiveSheet.ProtectContents
+                                  kind:
+                                    type: member
+                                    target:
+                                      source: ActiveSheet
+                                      kind:
+                                        type: identifier
+                                        name: ActiveSheet
+                                    member: ProtectContents
+                                right:
+                                  source: 'False'
+                                  kind:
+                                    type: literal
+                                    literal: boolean
+                                    value: 'False'
+                            then_branch:
+                            - line: 20
+                              kind:
+                                type: call
+                                callee:
+                                  source: MsgBox
+                                  kind:
+                                    type: identifier
+                                    name: MsgBox
+                                args:
+                                - source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6) & Chr(n)'
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6)'
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5)'
+                                          kind:
+                                            type: binary
+                                            operator: '&'
+                                            left:
+                                              source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4)'
+                                              kind:
+                                                type: binary
+                                                operator: '&'
+                                                left:
+                                                  source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3)'
+                                                  kind:
+                                                    type: binary
+                                                    operator: '&'
+                                                    left:
+                                                      source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2)'
+                                                      kind:
+                                                        type: binary
+                                                        operator: '&'
+                                                        left:
+                                                          source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1)'
+                                                          kind:
+                                                            type: binary
+                                                            operator: '&'
+                                                            left:
+                                                              source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m)'
+                                                              kind:
+                                                                type: binary
+                                                                operator: '&'
+                                                                left:
+                                                                  source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l)'
+                                                                  kind:
+                                                                    type: binary
+                                                                    operator: '&'
+                                                                    left:
+                                                                      source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k)'
+                                                                      kind:
+                                                                        type: binary
+                                                                        operator: '&'
+                                                                        left:
+                                                                          source: '"One usable password is " & Chr(i) & Chr(j)'
+                                                                          kind:
+                                                                            type: binary
+                                                                            operator: '&'
+                                                                            left:
+                                                                              source: '"One usable password is " & Chr(i)'
+                                                                              kind:
+                                                                                type: binary
+                                                                                operator: '&'
+                                                                                left:
+                                                                                  source: '"One usable password is "'
+                                                                                  kind:
+                                                                                    type: literal
+                                                                                    literal: string
+                                                                                    value: 'One usable password is '
+                                                                                right:
+                                                                                  source: Chr(i)
+                                                                                  kind:
+                                                                                    type: call
+                                                                                    callee:
+                                                                                      source: Chr
+                                                                                      kind:
+                                                                                        type: identifier
+                                                                                        name: Chr
+                                                                                    args:
+                                                                                    - name: null
+                                                                                      value:
+                                                                                        source: i
+                                                                                        kind:
+                                                                                          type: identifier
+                                                                                          name: i
+                                                                            right:
+                                                                              source: Chr(j)
+                                                                              kind:
+                                                                                type: call
+                                                                                callee:
+                                                                                  source: Chr
+                                                                                  kind:
+                                                                                    type: identifier
+                                                                                    name: Chr
+                                                                                args:
+                                                                                - name: null
+                                                                                  value:
+                                                                                    source: j
+                                                                                    kind:
+                                                                                      type: identifier
+                                                                                      name: j
+                                                                        right:
+                                                                          source: Chr(k)
+                                                                          kind:
+                                                                            type: call
+                                                                            callee:
+                                                                              source: Chr
+                                                                              kind:
+                                                                                type: identifier
+                                                                                name: Chr
+                                                                            args:
+                                                                            - name: null
+                                                                              value:
+                                                                                source: k
+                                                                                kind:
+                                                                                  type: identifier
+                                                                                  name: k
+                                                                    right:
+                                                                      source: Chr(l)
+                                                                      kind:
+                                                                        type: call
+                                                                        callee:
+                                                                          source: Chr
+                                                                          kind:
+                                                                            type: identifier
+                                                                            name: Chr
+                                                                        args:
+                                                                        - name: null
+                                                                          value:
+                                                                            source: l
+                                                                            kind:
+                                                                              type: identifier
+                                                                              name: l
+                                                                right:
+                                                                  source: Chr(m)
+                                                                  kind:
+                                                                    type: call
+                                                                    callee:
+                                                                      source: Chr
+                                                                      kind:
+                                                                        type: identifier
+                                                                        name: Chr
+                                                                    args:
+                                                                    - name: null
+                                                                      value:
+                                                                        source: m
+                                                                        kind:
+                                                                          type: identifier
+                                                                          name: m
+                                                            right:
+                                                              source: Chr(i1)
+                                                              kind:
+                                                                type: call
+                                                                callee:
+                                                                  source: Chr
+                                                                  kind:
+                                                                    type: identifier
+                                                                    name: Chr
+                                                                args:
+                                                                - name: null
+                                                                  value:
+                                                                    source: i1
+                                                                    kind:
+                                                                      type: identifier
+                                                                      name: i1
+                                                        right:
+                                                          source: Chr(i2)
+                                                          kind:
+                                                            type: call
+                                                            callee:
+                                                              source: Chr
+                                                              kind:
+                                                                type: identifier
+                                                                name: Chr
+                                                            args:
+                                                            - name: null
+                                                              value:
+                                                                source: i2
+                                                                kind:
+                                                                  type: identifier
+                                                                  name: i2
+                                                    right:
+                                                      source: Chr(i3)
+                                                      kind:
+                                                        type: call
+                                                        callee:
+                                                          source: Chr
+                                                          kind:
+                                                            type: identifier
+                                                            name: Chr
+                                                        args:
+                                                        - name: null
+                                                          value:
+                                                            source: i3
+                                                            kind:
+                                                              type: identifier
+                                                              name: i3
+                                                right:
+                                                  source: Chr(i4)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: i4
+                                                        kind:
+                                                          type: identifier
+                                                          name: i4
+                                            right:
+                                              source: Chr(i5)
+                                              kind:
+                                                type: call
+                                                callee:
+                                                  source: Chr
+                                                  kind:
+                                                    type: identifier
+                                                    name: Chr
+                                                args:
+                                                - name: null
+                                                  value:
+                                                    source: i5
+                                                    kind:
+                                                      type: identifier
+                                                      name: i5
+                                        right:
+                                          source: Chr(i6)
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Chr
+                                              kind:
+                                                type: identifier
+                                                name: Chr
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: i6
+                                                kind:
+                                                  type: identifier
+                                                  name: i6
+                                    right:
+                                      source: Chr(n)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: n
+                                            kind:
+                                              type: identifier
+                                              name: n
+                                explicit_call: false
+                            - line: 23
+                              kind:
+                                type: call
+                                callee:
+                                  source: ActiveWorkbook.Sheets(1).Select
+                                  kind:
+                                    type: member
+                                    target:
+                                      source: ActiveWorkbook.Sheets(1)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: ActiveWorkbook.Sheets
+                                          kind:
+                                            type: member
+                                            target:
+                                              source: ActiveWorkbook
+                                              kind:
+                                                type: identifier
+                                                name: ActiveWorkbook
+                                            member: Sheets
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: '1'
+                                            kind:
+                                              type: literal
+                                              literal: number
+                                              value: '1'
+                                    member: Select
+                                args: []
+                                explicit_call: false
+                            - line: 24
+                              kind:
+                                type: assignment
+                                target:
+                                  source: Range("a1").FormulaR1C1
+                                  kind:
+                                    type: member
+                                    target:
+                                      source: Range("a1")
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Range
+                                          kind:
+                                            type: identifier
+                                            name: Range
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: '"a1"'
+                                            kind:
+                                              type: literal
+                                              literal: string
+                                              value: a1
+                                    member: FormulaR1C1
+                                value:
+                                  source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6) & Chr(n)
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6)
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5)
+                                          kind:
+                                            type: binary
+                                            operator: '&'
+                                            left:
+                                              source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4)
+                                              kind:
+                                                type: binary
+                                                operator: '&'
+                                                left:
+                                                  source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3)
+                                                  kind:
+                                                    type: binary
+                                                    operator: '&'
+                                                    left:
+                                                      source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2)
+                                                      kind:
+                                                        type: binary
+                                                        operator: '&'
+                                                        left:
+                                                          source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1)
+                                                          kind:
+                                                            type: binary
+                                                            operator: '&'
+                                                            left:
+                                                              source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m)
+                                                              kind:
+                                                                type: binary
+                                                                operator: '&'
+                                                                left:
+                                                                  source: Chr(i) & Chr(j) &           Chr(k) & Chr(l)
+                                                                  kind:
+                                                                    type: binary
+                                                                    operator: '&'
+                                                                    left:
+                                                                      source: Chr(i) & Chr(j) &           Chr(k)
+                                                                      kind:
+                                                                        type: binary
+                                                                        operator: '&'
+                                                                        left:
+                                                                          source: Chr(i) & Chr(j)
+                                                                          kind:
+                                                                            type: binary
+                                                                            operator: '&'
+                                                                            left:
+                                                                              source: Chr(i)
+                                                                              kind:
+                                                                                type: call
+                                                                                callee:
+                                                                                  source: Chr
+                                                                                  kind:
+                                                                                    type: identifier
+                                                                                    name: Chr
+                                                                                args:
+                                                                                - name: null
+                                                                                  value:
+                                                                                    source: i
+                                                                                    kind:
+                                                                                      type: identifier
+                                                                                      name: i
+                                                                            right:
+                                                                              source: Chr(j)
+                                                                              kind:
+                                                                                type: call
+                                                                                callee:
+                                                                                  source: Chr
+                                                                                  kind:
+                                                                                    type: identifier
+                                                                                    name: Chr
+                                                                                args:
+                                                                                - name: null
+                                                                                  value:
+                                                                                    source: j
+                                                                                    kind:
+                                                                                      type: identifier
+                                                                                      name: j
+                                                                        right:
+                                                                          source: Chr(k)
+                                                                          kind:
+                                                                            type: call
+                                                                            callee:
+                                                                              source: Chr
+                                                                              kind:
+                                                                                type: identifier
+                                                                                name: Chr
+                                                                            args:
+                                                                            - name: null
+                                                                              value:
+                                                                                source: k
+                                                                                kind:
+                                                                                  type: identifier
+                                                                                  name: k
+                                                                    right:
+                                                                      source: Chr(l)
+                                                                      kind:
+                                                                        type: call
+                                                                        callee:
+                                                                          source: Chr
+                                                                          kind:
+                                                                            type: identifier
+                                                                            name: Chr
+                                                                        args:
+                                                                        - name: null
+                                                                          value:
+                                                                            source: l
+                                                                            kind:
+                                                                              type: identifier
+                                                                              name: l
+                                                                right:
+                                                                  source: Chr(m)
+                                                                  kind:
+                                                                    type: call
+                                                                    callee:
+                                                                      source: Chr
+                                                                      kind:
+                                                                        type: identifier
+                                                                        name: Chr
+                                                                    args:
+                                                                    - name: null
+                                                                      value:
+                                                                        source: m
+                                                                        kind:
+                                                                          type: identifier
+                                                                          name: m
+                                                            right:
+                                                              source: Chr(i1)
+                                                              kind:
+                                                                type: call
+                                                                callee:
+                                                                  source: Chr
+                                                                  kind:
+                                                                    type: identifier
+                                                                    name: Chr
+                                                                args:
+                                                                - name: null
+                                                                  value:
+                                                                    source: i1
+                                                                    kind:
+                                                                      type: identifier
+                                                                      name: i1
+                                                        right:
+                                                          source: Chr(i2)
+                                                          kind:
+                                                            type: call
+                                                            callee:
+                                                              source: Chr
+                                                              kind:
+                                                                type: identifier
+                                                                name: Chr
+                                                            args:
+                                                            - name: null
+                                                              value:
+                                                                source: i2
+                                                                kind:
+                                                                  type: identifier
+                                                                  name: i2
+                                                    right:
+                                                      source: Chr(i3)
+                                                      kind:
+                                                        type: call
+                                                        callee:
+                                                          source: Chr
+                                                          kind:
+                                                            type: identifier
+                                                            name: Chr
+                                                        args:
+                                                        - name: null
+                                                          value:
+                                                            source: i3
+                                                            kind:
+                                                              type: identifier
+                                                              name: i3
+                                                right:
+                                                  source: Chr(i4)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: i4
+                                                        kind:
+                                                          type: identifier
+                                                          name: i4
+                                            right:
+                                              source: Chr(i5)
+                                              kind:
+                                                type: call
+                                                callee:
+                                                  source: Chr
+                                                  kind:
+                                                    type: identifier
+                                                    name: Chr
+                                                args:
+                                                - name: null
+                                                  value:
+                                                    source: i5
+                                                    kind:
+                                                      type: identifier
+                                                      name: i5
+                                        right:
+                                          source: Chr(i6)
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Chr
+                                              kind:
+                                                type: identifier
+                                                name: Chr
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: i6
+                                                kind:
+                                                  type: identifier
+                                                  name: i6
+                                    right:
+                                      source: Chr(n)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: n
+                                            kind:
+                                              type: identifier
+                                              name: n
+                                set: false
+                                explicit_let: false
+                            - line: 27
+                              kind:
+                                type: exit
+                                target: Sub
+                            else_if_branches: []
+                            else_branch: []
+                    - line: 13
+                      kind:
+                        type: for_block
+                        control:
+                          type: counter
+                          variable: i6
+                          start:
+                            source: '65'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '65'
+                          end:
+                            source: '66'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '66'
+                          step: null
+                        body: []
+                    - line: 13
+                      kind:
+                        type: for_block
+                        control:
+                          type: counter
+                          variable: n
+                          start:
+                            source: '32'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '32'
+                          end:
+                            source: '126'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '126'
+                          step: null
+                        body: []
+                - line: 12
+                  kind:
+                    type: for_block
+                    control:
+                      type: counter
+                      variable: i3
+                      start:
+                        source: '65'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '65'
+                      end:
+                        source: '66'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '66'
+                      step: null
+                    body: []
+                - line: 12
+                  kind:
+                    type: for_block
+                    control:
+                      type: counter
+                      variable: i4
+                      start:
+                        source: '65'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '65'
+                      end:
+                        source: '66'
+                        kind:
+                          type: literal
+                          literal: number
+                          value: '66'
+                      step: null
+                    body: []
+            - line: 11
+              kind:
+                type: for_block
+                control:
+                  type: counter
+                  variable: m
+                  start:
+                    source: '65'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '65'
+                  end:
+                    source: '66'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '66'
+                  step: null
+                body: []
+            - line: 11
+              kind:
+                type: for_block
+                control:
+                  type: counter
+                  variable: i1
+                  start:
+                    source: '65'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '65'
+                  end:
+                    source: '66'
+                    kind:
+                      type: literal
+                      literal: number
+                      value: '66'
+                  step: null
+                body: []
+        - line: 10
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: j
+              start:
+                source: '65'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '65'
+              end:
+                source: '66'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '66'
+              step: null
+            body: []
+        - line: 10
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: k
+              start:
+                source: '65'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '65'
+              end:
+                source: '66'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '66'
+              step: null
+            body: []
+    diagnostics:
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+    - message: For block is missing Next
+      span: null
+  expressions:
+  - line: 10
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 10
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 11
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 11
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 12
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 12
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 13
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 13
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 16
+    context: call.callee
+    expression:
+      source: ActiveSheet.Unprotect
+      kind:
+        type: member
+        target:
+          source: ActiveSheet
+          kind:
+            type: identifier
+            name: ActiveSheet
+        member: Unprotect
+  - line: 16
+    context: call.arg
+    expression:
+      source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4) & Chr(i5) & Chr(i6) & Chr(n)
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4) & Chr(i5) & Chr(i6)
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4) & Chr(i5)
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3) &       Chr(i4)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2) & Chr(i3)
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1) & Chr(i2)
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m) & Chr(i1)
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: Chr(i) & Chr(j) & Chr(k) &       Chr(l) & Chr(m)
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: Chr(i) & Chr(j) & Chr(k) &       Chr(l)
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: Chr(i) & Chr(j) & Chr(k)
+                                          kind:
+                                            type: binary
+                                            operator: '&'
+                                            left:
+                                              source: Chr(i) & Chr(j)
+                                              kind:
+                                                type: binary
+                                                operator: '&'
+                                                left:
+                                                  source: Chr(i)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: i
+                                                        kind:
+                                                          type: identifier
+                                                          name: i
+                                                right:
+                                                  source: Chr(j)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: j
+                                                        kind:
+                                                          type: identifier
+                                                          name: j
+                                            right:
+                                              source: Chr(k)
+                                              kind:
+                                                type: call
+                                                callee:
+                                                  source: Chr
+                                                  kind:
+                                                    type: identifier
+                                                    name: Chr
+                                                args:
+                                                - name: null
+                                                  value:
+                                                    source: k
+                                                    kind:
+                                                      type: identifier
+                                                      name: k
+                                        right:
+                                          source: Chr(l)
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Chr
+                                              kind:
+                                                type: identifier
+                                                name: Chr
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: l
+                                                kind:
+                                                  type: identifier
+                                                  name: l
+                                    right:
+                                      source: Chr(m)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: m
+                                            kind:
+                                              type: identifier
+                                              name: m
+                                right:
+                                  source: Chr(i1)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Chr
+                                      kind:
+                                        type: identifier
+                                        name: Chr
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: i1
+                                        kind:
+                                          type: identifier
+                                          name: i1
+                            right:
+                              source: Chr(i2)
+                              kind:
+                                type: call
+                                callee:
+                                  source: Chr
+                                  kind:
+                                    type: identifier
+                                    name: Chr
+                                args:
+                                - name: null
+                                  value:
+                                    source: i2
+                                    kind:
+                                      type: identifier
+                                      name: i2
+                        right:
+                          source: Chr(i3)
+                          kind:
+                            type: call
+                            callee:
+                              source: Chr
+                              kind:
+                                type: identifier
+                                name: Chr
+                            args:
+                            - name: null
+                              value:
+                                source: i3
+                                kind:
+                                  type: identifier
+                                  name: i3
+                    right:
+                      source: Chr(i4)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr
+                          kind:
+                            type: identifier
+                            name: Chr
+                        args:
+                        - name: null
+                          value:
+                            source: i4
+                            kind:
+                              type: identifier
+                              name: i4
+                right:
+                  source: Chr(i5)
+                  kind:
+                    type: call
+                    callee:
+                      source: Chr
+                      kind:
+                        type: identifier
+                        name: Chr
+                    args:
+                    - name: null
+                      value:
+                        source: i5
+                        kind:
+                          type: identifier
+                          name: i5
+            right:
+              source: Chr(i6)
+              kind:
+                type: call
+                callee:
+                  source: Chr
+                  kind:
+                    type: identifier
+                    name: Chr
+                args:
+                - name: null
+                  value:
+                    source: i6
+                    kind:
+                      type: identifier
+                      name: i6
+        right:
+          source: Chr(n)
+          kind:
+            type: call
+            callee:
+              source: Chr
+              kind:
+                type: identifier
+                name: Chr
+            args:
+            - name: null
+              value:
+                source: n
+                kind:
+                  type: identifier
+                  name: n
+  - line: 19
+    context: if.condition
+    expression:
+      source: ActiveSheet.ProtectContents = False
+      kind:
+        type: binary
+        operator: =
+        left:
+          source: ActiveSheet.ProtectContents
+          kind:
+            type: member
+            target:
+              source: ActiveSheet
+              kind:
+                type: identifier
+                name: ActiveSheet
+            member: ProtectContents
+        right:
+          source: 'False'
+          kind:
+            type: literal
+            literal: boolean
+            value: 'False'
+  - line: 20
+    context: call.callee
+    expression:
+      source: MsgBox
+      kind:
+        type: identifier
+        name: MsgBox
+  - line: 20
+    context: call.arg
+    expression:
+      source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6) & Chr(n)'
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6)'
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5)'
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4)'
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3)'
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2)'
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1)'
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m)'
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k) & Chr(l)'
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: '"One usable password is " & Chr(i) & Chr(j) &           Chr(k)'
+                                          kind:
+                                            type: binary
+                                            operator: '&'
+                                            left:
+                                              source: '"One usable password is " & Chr(i) & Chr(j)'
+                                              kind:
+                                                type: binary
+                                                operator: '&'
+                                                left:
+                                                  source: '"One usable password is " & Chr(i)'
+                                                  kind:
+                                                    type: binary
+                                                    operator: '&'
+                                                    left:
+                                                      source: '"One usable password is "'
+                                                      kind:
+                                                        type: literal
+                                                        literal: string
+                                                        value: 'One usable password is '
+                                                    right:
+                                                      source: Chr(i)
+                                                      kind:
+                                                        type: call
+                                                        callee:
+                                                          source: Chr
+                                                          kind:
+                                                            type: identifier
+                                                            name: Chr
+                                                        args:
+                                                        - name: null
+                                                          value:
+                                                            source: i
+                                                            kind:
+                                                              type: identifier
+                                                              name: i
+                                                right:
+                                                  source: Chr(j)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: j
+                                                        kind:
+                                                          type: identifier
+                                                          name: j
+                                            right:
+                                              source: Chr(k)
+                                              kind:
+                                                type: call
+                                                callee:
+                                                  source: Chr
+                                                  kind:
+                                                    type: identifier
+                                                    name: Chr
+                                                args:
+                                                - name: null
+                                                  value:
+                                                    source: k
+                                                    kind:
+                                                      type: identifier
+                                                      name: k
+                                        right:
+                                          source: Chr(l)
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Chr
+                                              kind:
+                                                type: identifier
+                                                name: Chr
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: l
+                                                kind:
+                                                  type: identifier
+                                                  name: l
+                                    right:
+                                      source: Chr(m)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: m
+                                            kind:
+                                              type: identifier
+                                              name: m
+                                right:
+                                  source: Chr(i1)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Chr
+                                      kind:
+                                        type: identifier
+                                        name: Chr
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: i1
+                                        kind:
+                                          type: identifier
+                                          name: i1
+                            right:
+                              source: Chr(i2)
+                              kind:
+                                type: call
+                                callee:
+                                  source: Chr
+                                  kind:
+                                    type: identifier
+                                    name: Chr
+                                args:
+                                - name: null
+                                  value:
+                                    source: i2
+                                    kind:
+                                      type: identifier
+                                      name: i2
+                        right:
+                          source: Chr(i3)
+                          kind:
+                            type: call
+                            callee:
+                              source: Chr
+                              kind:
+                                type: identifier
+                                name: Chr
+                            args:
+                            - name: null
+                              value:
+                                source: i3
+                                kind:
+                                  type: identifier
+                                  name: i3
+                    right:
+                      source: Chr(i4)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr
+                          kind:
+                            type: identifier
+                            name: Chr
+                        args:
+                        - name: null
+                          value:
+                            source: i4
+                            kind:
+                              type: identifier
+                              name: i4
+                right:
+                  source: Chr(i5)
+                  kind:
+                    type: call
+                    callee:
+                      source: Chr
+                      kind:
+                        type: identifier
+                        name: Chr
+                    args:
+                    - name: null
+                      value:
+                        source: i5
+                        kind:
+                          type: identifier
+                          name: i5
+            right:
+              source: Chr(i6)
+              kind:
+                type: call
+                callee:
+                  source: Chr
+                  kind:
+                    type: identifier
+                    name: Chr
+                args:
+                - name: null
+                  value:
+                    source: i6
+                    kind:
+                      type: identifier
+                      name: i6
+        right:
+          source: Chr(n)
+          kind:
+            type: call
+            callee:
+              source: Chr
+              kind:
+                type: identifier
+                name: Chr
+            args:
+            - name: null
+              value:
+                source: n
+                kind:
+                  type: identifier
+                  name: n
+  - line: 23
+    context: call.callee
+    expression:
+      source: ActiveWorkbook.Sheets(1).Select
+      kind:
+        type: member
+        target:
+          source: ActiveWorkbook.Sheets(1)
+          kind:
+            type: call
+            callee:
+              source: ActiveWorkbook.Sheets
+              kind:
+                type: member
+                target:
+                  source: ActiveWorkbook
+                  kind:
+                    type: identifier
+                    name: ActiveWorkbook
+                member: Sheets
+            args:
+            - name: null
+              value:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+        member: Select
+  - line: 24
+    context: assignment.target
+    expression:
+      source: Range("a1").FormulaR1C1
+      kind:
+        type: member
+        target:
+          source: Range("a1")
+          kind:
+            type: call
+            callee:
+              source: Range
+              kind:
+                type: identifier
+                name: Range
+            args:
+            - name: null
+              value:
+                source: '"a1"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: a1
+        member: FormulaR1C1
+  - line: 24
+    context: assignment.value
+    expression:
+      source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6) & Chr(n)
+      kind:
+        type: binary
+        operator: '&'
+        left:
+          source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5) & Chr(i6)
+          kind:
+            type: binary
+            operator: '&'
+            left:
+              source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4) & Chr(i5)
+              kind:
+                type: binary
+                operator: '&'
+                left:
+                  source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3) & Chr(i4)
+                  kind:
+                    type: binary
+                    operator: '&'
+                    left:
+                      source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2) &           Chr(i3)
+                      kind:
+                        type: binary
+                        operator: '&'
+                        left:
+                          source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1) & Chr(i2)
+                          kind:
+                            type: binary
+                            operator: '&'
+                            left:
+                              source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m) & Chr(i1)
+                              kind:
+                                type: binary
+                                operator: '&'
+                                left:
+                                  source: Chr(i) & Chr(j) &           Chr(k) & Chr(l) & Chr(m)
+                                  kind:
+                                    type: binary
+                                    operator: '&'
+                                    left:
+                                      source: Chr(i) & Chr(j) &           Chr(k) & Chr(l)
+                                      kind:
+                                        type: binary
+                                        operator: '&'
+                                        left:
+                                          source: Chr(i) & Chr(j) &           Chr(k)
+                                          kind:
+                                            type: binary
+                                            operator: '&'
+                                            left:
+                                              source: Chr(i) & Chr(j)
+                                              kind:
+                                                type: binary
+                                                operator: '&'
+                                                left:
+                                                  source: Chr(i)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: i
+                                                        kind:
+                                                          type: identifier
+                                                          name: i
+                                                right:
+                                                  source: Chr(j)
+                                                  kind:
+                                                    type: call
+                                                    callee:
+                                                      source: Chr
+                                                      kind:
+                                                        type: identifier
+                                                        name: Chr
+                                                    args:
+                                                    - name: null
+                                                      value:
+                                                        source: j
+                                                        kind:
+                                                          type: identifier
+                                                          name: j
+                                            right:
+                                              source: Chr(k)
+                                              kind:
+                                                type: call
+                                                callee:
+                                                  source: Chr
+                                                  kind:
+                                                    type: identifier
+                                                    name: Chr
+                                                args:
+                                                - name: null
+                                                  value:
+                                                    source: k
+                                                    kind:
+                                                      type: identifier
+                                                      name: k
+                                        right:
+                                          source: Chr(l)
+                                          kind:
+                                            type: call
+                                            callee:
+                                              source: Chr
+                                              kind:
+                                                type: identifier
+                                                name: Chr
+                                            args:
+                                            - name: null
+                                              value:
+                                                source: l
+                                                kind:
+                                                  type: identifier
+                                                  name: l
+                                    right:
+                                      source: Chr(m)
+                                      kind:
+                                        type: call
+                                        callee:
+                                          source: Chr
+                                          kind:
+                                            type: identifier
+                                            name: Chr
+                                        args:
+                                        - name: null
+                                          value:
+                                            source: m
+                                            kind:
+                                              type: identifier
+                                              name: m
+                                right:
+                                  source: Chr(i1)
+                                  kind:
+                                    type: call
+                                    callee:
+                                      source: Chr
+                                      kind:
+                                        type: identifier
+                                        name: Chr
+                                    args:
+                                    - name: null
+                                      value:
+                                        source: i1
+                                        kind:
+                                          type: identifier
+                                          name: i1
+                            right:
+                              source: Chr(i2)
+                              kind:
+                                type: call
+                                callee:
+                                  source: Chr
+                                  kind:
+                                    type: identifier
+                                    name: Chr
+                                args:
+                                - name: null
+                                  value:
+                                    source: i2
+                                    kind:
+                                      type: identifier
+                                      name: i2
+                        right:
+                          source: Chr(i3)
+                          kind:
+                            type: call
+                            callee:
+                              source: Chr
+                              kind:
+                                type: identifier
+                                name: Chr
+                            args:
+                            - name: null
+                              value:
+                                source: i3
+                                kind:
+                                  type: identifier
+                                  name: i3
+                    right:
+                      source: Chr(i4)
+                      kind:
+                        type: call
+                        callee:
+                          source: Chr
+                          kind:
+                            type: identifier
+                            name: Chr
+                        args:
+                        - name: null
+                          value:
+                            source: i4
+                            kind:
+                              type: identifier
+                              name: i4
+                right:
+                  source: Chr(i5)
+                  kind:
+                    type: call
+                    callee:
+                      source: Chr
+                      kind:
+                        type: identifier
+                        name: Chr
+                    args:
+                    - name: null
+                      value:
+                        source: i5
+                        kind:
+                          type: identifier
+                          name: i5
+            right:
+              source: Chr(i6)
+              kind:
+                type: call
+                callee:
+                  source: Chr
+                  kind:
+                    type: identifier
+                    name: Chr
+                args:
+                - name: null
+                  value:
+                    source: i6
+                    kind:
+                      type: identifier
+                      name: i6
+        right:
+          source: Chr(n)
+          kind:
+            type: call
+            callee:
+              source: Chr
+              kind:
+                type: identifier
+                name: Chr
+            args:
+            - name: null
+              value:
+                source: n
+                kind:
+                  type: identifier
+                  name: n
+  - line: 13
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 13
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 13
+    context: for.start
+    expression:
+      source: '32'
+      kind:
+        type: literal
+        literal: number
+        value: '32'
+  - line: 13
+    context: for.end
+    expression:
+      source: '126'
+      kind:
+        type: literal
+        literal: number
+        value: '126'
+  - line: 12
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 12
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 12
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 12
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 11
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 11
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 11
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 11
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 10
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 10
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+  - line: 10
+    context: for.start
+    expression:
+      source: '65'
+      kind:
+        type: literal
+        literal: number
+        value: '65'
+  - line: 10
+    context: for.end
+    expression:
+      source: '66'
+      kind:
+        type: literal
+        literal: number
+        value: '66'
+- path: scripts/1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module2.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Module2"'
+    - type: procedure
+      procedure:
+        line: 2
+        end_line: 8
+        name: test
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 3
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: wb
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Workbook
+              value: null
+        - line: 4
+          kind:
+            type: declaration
+            visibility: default
+            keyword: dim
+            declarators:
+            - name: ws
+              dimensions: null
+              with_events: false
+              new: false
+              typ: Worksheet
+              value: null
+        - line: 5
+          kind:
+            type: assignment
+            target:
+              source: ws
+              kind:
+                type: identifier
+                name: ws
+            value:
+              source: ActiveSheet
+              kind:
+                type: identifier
+                name: ActiveSheet
+            set: true
+            explicit_let: false
+    diagnostics: []
+  expressions:
+  - line: 5
+    context: assignment.target
+    expression:
+      source: ws
+      kind:
+        type: identifier
+        name: ws
+  - line: 5
+    context: assignment.value
+    expression:
+      source: ActiveSheet
+      kind:
+        type: identifier
+        name: ActiveSheet
+- path: scripts/1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Sheet1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Sheet1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Sheet2.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Sheet2"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/ThisWorkbook.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisWorkbook"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020819-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []

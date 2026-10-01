@@ -1,0 +1,62 @@
+file:
+  name: cba433301b28425d88c3a82bc59c59bc79bcbf5f3b941f7aec293f8f5760a1d1
+  sha256: cba433301b28425d88c3a82bc59c59bc79bcbf5f3b941f7aec293f8f5760a1d1
+  size: 20480
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1256
+    author: captain
+    last_saved_by: captain
+    application: Microsoft Excel
+    created: 28.06.2010 05:54:00 UTC
+    modified: 28.06.2010 06:02:26 UTC
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2010-1245
+    location: cfb/Workbook
+    evidence:
+    - BIFF SxView record 0x00b0 at offset 0x003a28 has iCache 0x77aa
+    - '[MS-XLS] requires SxView.iCache to index an SXStreamID record; workbook has 1 SXStreamID record(s)'
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 5
+    storage_count: 2
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: 67e84247aa56fc6cb4735058bb59260c84a96df6e87ba9aa5aea57a06144871b
+    - path: /Workbook
+      type: stream
+      size: 16484
+      sha256: 9639652234e41bfdc4d2768f955f75824056c8d65804b61a1f1c086688987764
+    - path: /_SX_DB_CUR
+      type: storage
+    - path: /_SX_DB_CUR/0001
+      type: stream
+      size: 176
+      sha256: 4efa7d279c839e2695723c27f5ed80cb2d3aff73a1691f15a3af5546eb2eed86
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 208
+      sha256: d79f07162cdbdb0c5323fe549cdbebef04706b79bea2c81166c7e8a84e710857
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 244
+      sha256: 265b58dadd530000a01d98fb1b3e6076a6b3693684e8c5f8dd4781fcd17c9582

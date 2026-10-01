@@ -1,0 +1,81 @@
+file:
+  name: e5a44febaf818f5acde033abdc531596cd57a536db492cea0d595ff7f43f0199
+  sha256: e5a44febaf818f5acde033abdc531596cd57a536db492cea0d595ff7f43f0199
+  size: 3660686
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 2
+    objdata_groups: 2
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 000039F2h
+      sha256: fd66c4299293d938fa09464d872fbbff23fedf3f301a9fa1b12cfe0b04cc7765
+      size: 730968
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 730928
+        data_sha256: 783052975cc2ac8e4a70b42507fddf6af7d9bb4800751de9875cda2e824d10cd
+        package:
+          filename: license.txt
+          source_path: C:\Path\license.txt
+          temp_path: C:\Path\license.txt
+          sha256: 3cb73b632777106921f184aaad467a865ad9867e74ffa49717ddf98fef0aeb6a
+          size: 730752
+    - id: 1
+      index: 0017A3F8h
+      sha256: b6f9a14ee988586f2d29f0f051c5510d1429a343c122310b3974f7735f582527
+      size: 3546
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Equation.3
+        class_clsid: 0002CE02-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        data_size: 3072
+        data_sha256: 7d873679bcce891573acdd6320c4ebc65ca99cfbec71511696fd6d3ac85d00b9
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        stream_count: 0
+        storage_count: 0
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 24577)'
+      file:
+        sha256: 7d873679bcce891573acdd6320c4ebc65ca99cfbec71511696fd6d3ac85d00b9
+        size: 3072
+        container: cfb
+        format: unknown
+        office_family: unknown
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 24577)'
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          stream_count: 0
+          storage_count: 0
+          warnings:
+          - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed directory entry (name length too large: 24577)'

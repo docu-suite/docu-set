@@ -1,0 +1,5 @@
+sha256: "00bc76898f07f18122f386b890d79c9338d223a5b5c89213a4bbf1040bccfa28"
+format: "rtf"
+references:
+  - "https://github.com/houjingyi233/office-exploit-case-study/tree/master/CVE-2016-7193"
+description: "Public CVE-2016-7193 RTF sample with Otkloadr ASLR-bypass scaffolding, malformed embedded OLE object data, and embedded Word.Document.12 payload bytes; retained as research pressure until the exact RTF control-word trigger is documented."

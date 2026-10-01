@@ -1,0 +1,956 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
+DOC:document                                     , EmulationFlow     , VBA P-code flow: callgraph; entrypoints: Amazon::Apri_ordine_Amazon, Amazon::Apri_ordine_Amazon_Vendor, Amazon::Salva_Additional_Data_in_formato_Unicode, Amazon_Macro_Rapporti_Amazon::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva, Amazon_Macro_Rapporti_Amazon::Sistema_Colonne_e_Valori_Report_IVA_Amazon, Amazon_preparazione_spedizioni::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio, Apri_Documenti::Aggiorna_Casella_discesa_Vai_A_Visual_Basic, Apri_Documenti::Aggiorna_Query, Apri_Documenti::Apri_Bolla, Apri_Documenti::Apri_Bolla_con_Valore, Apri_Documenti::Apri_CC, Apri_Documenti::Apri_CC_con_Scheda, Apri_Documenti::Apri_Costo_Cabina_Soffio, Apri_Documenti::Apri_Costo_Cornici, Apri_Documenti::Apri_Costo_Librerie, Apri_Documenti::Apri_Costo_Parapetto_Elementi_Verticali, Apri_Documenti::Apri_Costo_Pareti, Apri_Documenti::Apri_Costo_Tavoli, Apri_Documenti::Apri_Fatt_Accompagnatoria, Apri_Documenti::Apri_Fattura, Apri_Documenti::Apri_Fattura_Elettronica, Apri_Documenti::Apri_Gestione_Altezze_piano_Rising, Apri_Documenti::Apri_Gestione_Altezze_piano_YEN, Apri_Documenti::Apri_Tariffe_Trasporti, Apri_Documenti::Salva_Bolla_Fattura, Bolle_Fatture::Compilazione_Bolla_Amazon_Default, Bolle_Fatture::Compilazione_Bolla_Default, Bolle_Fatture::Compilazione_Fattura_Default, Bolle_Fatture::Controllo_check_Box_MarcaDaBollo, Bolle_Fatture::Copia_Data_Forzata_nella_cella_Data_nelle_Fatture_Bolle, Bolle_Fatture::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo, Bolle_Fatture::Inserisce_Scritta_Trasp_Porto_Ass, Bolle_Fatture::Modalità_Stampa_bolle_Bozza, Bolle_Fatture::Modalità_Stampa_bolle_normale, Comandi_per_fogli_e_nomi_hidden::DelRefErrors, Comandi_per_fogli_e_nomi_hidden::ListNames, Comandi_VB_utili::Salva_in_formato_testo_con_separatore_a_scelta, Copia_Incolla::Copia_le_celle_in_macro, Copia_Incolla::Incolla_le_celle_da_macro, Creazione_Recap::Crea_Recap_e_Vai_al_Gdrive_Girard, Creazione_Recap::Crea_Recap_e_Vai_al_Gdrive_Nageire, Form_Pareti_Scorrevoli::Box_Altezza_BeforeUpdate, Form_Pareti_Scorrevoli::Box_Desinenza_Change, Form_Pareti_Scorrevoli::Box_Larghezza_BeforeUpdate, Form_Pareti_Scorrevoli::Box_N_Ante_BeforeUpdate, Form_Pareti_Scorrevoli::CommandButton_Annulla_Click, Form_Pareti_Scorrevoli::CommandButton_OK_Click, Form_Pareti_Scorrevoli::TextBox1_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Fianco_H_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Fianco_Prof_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Top_Largh_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Top_Prof_BeforeUpdate, Form_Rising_Yen_CSA::Box_Altezza_Parapetto_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Abbassato_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Alzato_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Piano_Tatami_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Soffitto_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Sotto_BeforeUpdate, Form_Rising_Yen_CSA::Box_Larghezza_BeforeUpdate, Form_Rising_Yen_CSA::Box_Lunghezza_BeforeUpdate, Form_Rising_Yen_CSA::Box_n_Lati_Parapetto_BeforeUpdate, Form_Rising_Yen_CSA::Box_n_Muri_Appoggio_BeforeUpdate, Form_Rising_Yen_CSA::Box_n_Orizzontali_BeforeUpdate, Form_Rising_Yen_CSA::CommandButton_Annulla_Click, Form_Rising_Yen_CSA::CommandButton_OK_Click, formPreventivi_Premio::CommandButton_Annulla_Click, formPreventivi_Premio::CommandButton_OK_Click, formPreventivi_Premio::Text_Cellulare1_BeforeUpdate, formPreventivi_Premio::Text_Cellulare2_BeforeUpdate, formPreventivi_Premio::Text_Data_Ordine_BeforeUpdate, formPreventivi_Premio::Text_DataPrimoContatto_BeforeUpdate, formPreventivi_Premio::Text_Importo_Ordine_PrezzoApplicato_BeforeUpdate, formPreventivi_Premio::Text_Importo_Ordine_PrezzoPieno_BeforeUpdate, formPreventivi_Premio::Text_ImportoPrev_BeforeUpdate, formPreventivi_Premio::Text_Num_Ordine_03_BeforeUpdate, formPreventivi_Premio::Text_Num_Ordine_04_BeforeUpdate, frmImmissione::CommandButton_Annulla_Click, frmImmissione::CommandButton_OK_Click, frmImmissione::Text_chiamato_non_risp_BeforeUpdate, frmImmissione::Text_Data_Ordine_BeforeUpdate, frmImmissione::Text_DataPrimoContatto_BeforeUpdate, frmImmissione::Text_DataRichiamare_BeforeUpdate, frmImmissione::Text_DataUltimoContatto_BeforeUpdate, Funzioni::Cerca_Vert_anche_Fogli_Chiusi, Funzioni::PrelevaMaxValore, Macro_per_Scatolatrice::Macro3, Macro_per_Scatolatrice::Scatolatrice_Macro_Principale, Macro_su_CC::Controlla_Scritta_Soppalco_senza_Letto, Macro_su_CC::Inserisce_Scritta_Costo_Consegna_da_Concordare, Macro_su_CC::Inserisce_Scritta_Costo_Montaggio_Con_Personale_Esterno, Macro_su_CC::Inserisce_Scritta_Curvatura_Ante, Macro_su_CC::Inserisce_Scritta_Legno_Grezzo, Macro_su_CC::Inserisce_Scritta_Parapetto, Macro_su_CC::Inserisce_Scritta_Parapetto_Scale, Macro_su_CC::Inserisce_Scritta_Rateizzazione, Macro_su_CC::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione, Macro_su_CC::Inserisce_Scritta_Sconto, Macro_su_CC::Inserisce_Scritta_Spedizione_a_Montatore, Macro_su_CC::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto, Macro_su_CC::Inserisce_Subtotale, Macro_su_CC::Inserisci_Elimina_Righe_Conferma_Ordine, Macro_su_CC::Modalità_Stampa_CC_normale, Macro_su_CC::Modalità_Stampa_Preventivo, Macro_su_CC::Pulsante_Preventivo_Clic, Macro_su_CC::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard, Macro_su_CC::Trova_se_manca_Nota_Parapetto, Macro_su_CC::Trova_se_manca_Nota_Prezzo_Parapetto, Macro_su_CC_compilaz_ord::Attiva_form_Compilazione_Letti_Soppalco, Macro_su_CC_compilaz_ord::Attiva_form_Compilazione_ordine_Pareti, Modulo_Vari::aggiungi_colonne, Modulo_Vari::Attendi_xxx_secondi, Modulo_Vari::Attiva_Form, Modulo_Vari::Attiva_Form_Preventivi_Premio, Modulo_Vari::Cerca_Codice_nel_File_Produzioni, Modulo_Vari::CercaFileEColora, Modulo_Vari::Colora_scolora_di_Azzurro, Modulo_Vari::Colora_scolora_di_Giallo, Modulo_Vari::Colora_scolora_di_Rosa, Modulo_Vari::Condivisione_Disattiva, Modulo_Vari::Copia_Formato_da_sopra_a_sotto, Modulo_Vari::Esporta_Mod_Cinzia, Modulo_Vari::Incolla_Solo_Valori, Modulo_Vari::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine, Modulo_Vari::Inserisce_Pivot_Fatture, Modulo_Vari::Nuovo_Preventivo, Modulo_Vari::Nuovo_Preventivo_per_premio, Modulo_Vari::Ridimensiona_altezza_Riga, Modulo_Vari::Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro, Modulo_Vari::Salva_formato_testo_con_separatore_a_scelta, Modulo_Vari::Salva_ordini_Imballaggio_come_lotti_in_formato_txt, Modulo_Vari::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso, Modulo_Vari::Trova_New_Macro, Modulo_Vari::Trova_UP_New_Macro, Nas::Macro_Eli, Nas::Macro_nas, Nas::Macro_sco, PI_e_CF::Command1_Click, PNC_e_Agg_formule::Appende_PNC_a_PNCT, PNC_e_Agg_formule::Chiudi_PNC_Iniziale, Test::CommandBarButton_Click
+DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; running callgraph-inferred entrypoints: Amazon::Apri_ordine_Amazon, Amazon::Apri_ordine_Amazon_Vendor, Amazon::Salva_Additional_Data_in_formato_Unicode, Amazon_Macro_Rapporti_Amazon::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva, Amazon_Macro_Rapporti_Amazon::Sistema_Colonne_e_Valori_Report_IVA_Amazon, Amazon_preparazione_spedizioni::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio, Apri_Documenti::Aggiorna_Casella_discesa_Vai_A_Visual_Basic, Apri_Documenti::Aggiorna_Query, Apri_Documenti::Apri_Bolla, Apri_Documenti::Apri_Bolla_con_Valore, Apri_Documenti::Apri_CC, Apri_Documenti::Apri_CC_con_Scheda, Apri_Documenti::Apri_Costo_Cabina_Soffio, Apri_Documenti::Apri_Costo_Cornici, Apri_Documenti::Apri_Costo_Librerie, Apri_Documenti::Apri_Costo_Parapetto_Elementi_Verticali, Apri_Documenti::Apri_Costo_Pareti, Apri_Documenti::Apri_Costo_Tavoli, Apri_Documenti::Apri_Fatt_Accompagnatoria, Apri_Documenti::Apri_Fattura, Apri_Documenti::Apri_Fattura_Elettronica, Apri_Documenti::Apri_Gestione_Altezze_piano_Rising, Apri_Documenti::Apri_Gestione_Altezze_piano_YEN, Apri_Documenti::Apri_Tariffe_Trasporti, Apri_Documenti::Salva_Bolla_Fattura, Bolle_Fatture::Compilazione_Bolla_Amazon_Default, Bolle_Fatture::Compilazione_Bolla_Default, Bolle_Fatture::Compilazione_Fattura_Default, Bolle_Fatture::Controllo_check_Box_MarcaDaBollo, Bolle_Fatture::Copia_Data_Forzata_nella_cella_Data_nelle_Fatture_Bolle, Bolle_Fatture::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo, Bolle_Fatture::Inserisce_Scritta_Trasp_Porto_Ass, Bolle_Fatture::Modalità_Stampa_bolle_Bozza, Bolle_Fatture::Modalità_Stampa_bolle_normale, Comandi_per_fogli_e_nomi_hidden::DelRefErrors, Comandi_per_fogli_e_nomi_hidden::ListNames, Comandi_VB_utili::Salva_in_formato_testo_con_separatore_a_scelta, Copia_Incolla::Copia_le_celle_in_macro, Copia_Incolla::Incolla_le_celle_da_macro, Creazione_Recap::Crea_Recap_e_Vai_al_Gdrive_Girard, Creazione_Recap::Crea_Recap_e_Vai_al_Gdrive_Nageire, Form_Pareti_Scorrevoli::Box_Altezza_BeforeUpdate, Form_Pareti_Scorrevoli::Box_Desinenza_Change, Form_Pareti_Scorrevoli::Box_Larghezza_BeforeUpdate, Form_Pareti_Scorrevoli::Box_N_Ante_BeforeUpdate, Form_Pareti_Scorrevoli::CommandButton_Annulla_Click, Form_Pareti_Scorrevoli::CommandButton_OK_Click, Form_Pareti_Scorrevoli::TextBox1_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Fianco_H_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Fianco_Prof_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Top_Largh_BeforeUpdate, Form_Pareti_Scorrevoli::TextBox_Top_Prof_BeforeUpdate, Form_Rising_Yen_CSA::Box_Altezza_Parapetto_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Abbassato_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Alzato_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Piano_Tatami_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Soffitto_BeforeUpdate, Form_Rising_Yen_CSA::Box_H_Sotto_BeforeUpdate, Form_Rising_Yen_CSA::Box_Larghezza_BeforeUpdate, Form_Rising_Yen_CSA::Box_Lunghezza_BeforeUpdate, Form_Rising_Yen_CSA::Box_n_Lati_Parapetto_BeforeUpdate, Form_Rising_Yen_CSA::Box_n_Muri_Appoggio_BeforeUpdate, Form_Rising_Yen_CSA::Box_n_Orizzontali_BeforeUpdate, Form_Rising_Yen_CSA::CommandButton_Annulla_Click, Form_Rising_Yen_CSA::CommandButton_OK_Click, formPreventivi_Premio::CommandButton_Annulla_Click, formPreventivi_Premio::CommandButton_OK_Click, formPreventivi_Premio::Text_Cellulare1_BeforeUpdate, formPreventivi_Premio::Text_Cellulare2_BeforeUpdate, formPreventivi_Premio::Text_Data_Ordine_BeforeUpdate, formPreventivi_Premio::Text_DataPrimoContatto_BeforeUpdate, formPreventivi_Premio::Text_Importo_Ordine_PrezzoApplicato_BeforeUpdate, formPreventivi_Premio::Text_Importo_Ordine_PrezzoPieno_BeforeUpdate, formPreventivi_Premio::Text_ImportoPrev_BeforeUpdate, formPreventivi_Premio::Text_Num_Ordine_03_BeforeUpdate, formPreventivi_Premio::Text_Num_Ordine_04_BeforeUpdate, frmImmissione::CommandButton_Annulla_Click, frmImmissione::CommandButton_OK_Click, frmImmissione::Text_chiamato_non_risp_BeforeUpdate, frmImmissione::Text_Data_Ordine_BeforeUpdate, frmImmissione::Text_DataPrimoContatto_BeforeUpdate, frmImmissione::Text_DataRichiamare_BeforeUpdate, frmImmissione::Text_DataUltimoContatto_BeforeUpdate, Funzioni::Cerca_Vert_anche_Fogli_Chiusi, Funzioni::PrelevaMaxValore, Macro_per_Scatolatrice::Macro3, Macro_per_Scatolatrice::Scatolatrice_Macro_Principale, Macro_su_CC::Controlla_Scritta_Soppalco_senza_Letto, Macro_su_CC::Inserisce_Scritta_Costo_Consegna_da_Concordare, Macro_su_CC::Inserisce_Scritta_Costo_Montaggio_Con_Personale_Esterno, Macro_su_CC::Inserisce_Scritta_Curvatura_Ante, Macro_su_CC::Inserisce_Scritta_Legno_Grezzo, Macro_su_CC::Inserisce_Scritta_Parapetto, Macro_su_CC::Inserisce_Scritta_Parapetto_Scale, Macro_su_CC::Inserisce_Scritta_Rateizzazione, Macro_su_CC::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione, Macro_su_CC::Inserisce_Scritta_Sconto, Macro_su_CC::Inserisce_Scritta_Spedizione_a_Montatore, Macro_su_CC::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto, Macro_su_CC::Inserisce_Subtotale, Macro_su_CC::Inserisci_Elimina_Righe_Conferma_Ordine, Macro_su_CC::Modalità_Stampa_CC_normale, Macro_su_CC::Modalità_Stampa_Preventivo, Macro_su_CC::Pulsante_Preventivo_Clic, Macro_su_CC::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard, Macro_su_CC::Trova_se_manca_Nota_Parapetto, Macro_su_CC::Trova_se_manca_Nota_Prezzo_Parapetto, Macro_su_CC_compilaz_ord::Attiva_form_Compilazione_Letti_Soppalco, Macro_su_CC_compilaz_ord::Attiva_form_Compilazione_ordine_Pareti, Modulo_Vari::aggiungi_colonne, Modulo_Vari::Attendi_xxx_secondi, Modulo_Vari::Attiva_Form, Modulo_Vari::Attiva_Form_Preventivi_Premio, Modulo_Vari::Cerca_Codice_nel_File_Produzioni, Modulo_Vari::CercaFileEColora, Modulo_Vari::Colora_scolora_di_Azzurro, Modulo_Vari::Colora_scolora_di_Giallo, Modulo_Vari::Colora_scolora_di_Rosa, Modulo_Vari::Condivisione_Disattiva, Modulo_Vari::Copia_Formato_da_sopra_a_sotto, Modulo_Vari::Esporta_Mod_Cinzia, Modulo_Vari::Incolla_Solo_Valori, Modulo_Vari::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine, Modulo_Vari::Inserisce_Pivot_Fatture, Modulo_Vari::Nuovo_Preventivo, Modulo_Vari::Nuovo_Preventivo_per_premio, Modulo_Vari::Ridimensiona_altezza_Riga, Modulo_Vari::Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro, Modulo_Vari::Salva_formato_testo_con_separatore_a_scelta, Modulo_Vari::Salva_ordini_Imballaggio_come_lotti_in_formato_txt, Modulo_Vari::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso, Modulo_Vari::Trova_New_Macro, Modulo_Vari::Trova_UP_New_Macro, Nas::Macro_Eli, Nas::Macro_nas, Nas::Macro_sco, PI_e_CF::Command1_Click, PNC_e_Agg_formule::Appende_PNC_a_PNCT, PNC_e_Agg_formule::Chiudi_PNC_Iniziale, Test::CommandBarButton_Click
+VBA-PCode:Amazon:2::Apri_ordine_Amazon           , HostAction        , ActiveWorkbook.FollowHyperlink(Address: ("https://sellercentral.amazon.it/orders-v3/order/" & Selection.Value))
+VBA-PCode:Amazon:24::Apri_ordine_Amazon_Vendor   , HostAction        , ActiveWorkbook.FollowHyperlink(Address: ("https://vendorcentral.amazon.it/po/vendor/members/po-mgmt/order?poId=" & Selection.Value))
+VBA-PCode:Amazon:43::Salva_Additional_Data_in_formato_Unicode , HostAction        , ActiveSheet.Copy
+VBA-PCode:Amazon:44::Salva_Additional_Data_in_formato_Unicode , HostAction        , ActiveWorkbook.SaveAs(Filename: "\\\\MASTER\\Root_Master\\Document\\Excel\\CARTELLE\\IVA Amazon\\Additional_Data.txt", FileFormat: xlUnicodeText, CreateBackup: false)
+VBA-PCode:Amazon:45::Salva_Additional_Data_in_formato_Unicode , HostAction        , ActiveWindow.Close(SaveChanges: false)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:276::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:2", Shift: xlUp).Delete(<omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:279::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:282::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , Rows("1:1", What: "ITEM_DESCRIPTION", LookIn: xlValues).Find(<omitted>, <omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:282::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , Rows("1:1", What: "ITEM_DESCRIPTION", LookIn: xlValues)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:285::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , Rows("1:1", What: "TAX_COLLECTION_RESPONSIBILITY", LookIn: xlValues).Find(<omitted>, <omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:285::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , Rows("1:1", What: "TAX_COLLECTION_RESPONSIBILITY", LookIn: xlValues)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:292::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , Range("1:1").Cells(1, Range("1:1").Columns.Count).End(xlToLeft).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:296::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:300::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "SALES_CHANNEL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:304::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TRANSACTION_TYPE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:307::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TRANSACTION_EVENT_ID", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:310::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TRANSACTION_COMPLETE_DATE_UTC", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:313::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "ITEM_MANUFACTURE_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:316::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "QTY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:319::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_ACTIVITY_WEIGHT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:322::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_PRICE_OF_ITEMS_AMT_VAT_EXCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:326::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_SHIP_CHARGE_AMT_VAT_EXCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:330::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_GIFT_WRAP_AMT_VAT_EXCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:334::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_PRICE_OF_ITEMS_VAT_AMT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:339::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_SHIP_CHARGE_VAT_AMT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:344::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_GIFT_WRAP_VAT_AMT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:349::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_PRICE_OF_ITEMS_VAT_INCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:353::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_SHIP_CHARGE_AMT_VAT_INCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:357::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TOTAL_GIFT_WRAP_AMT_VAT_INCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:361::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TRANSACTION_CURRENCY_CODE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:365::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "COMMODITY_CODE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:368::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "DEPARTURE_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:371::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "ARRIVAL_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:374::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "BUYER_VAT_NUMBER_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:378::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TAXABLE_JURISDICTION", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:383::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "ITEM_DESCRIPTION", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:386::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TAX_COLLECTION_RESPONSIBILITY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:389::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Rows("1:1", What: "TAX_REPORTING_SCHEME", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:393::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , InputBox(<omitted>, "riga Finale", (ActiveCell.SpecialCells(xlLastCell, <omitted>).Row + 2))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:393::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , ActiveCell.SpecialCells(xlLastCell, <omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:395::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , UnresolvedValue   , Riga_Finale <- InputBox(<omitted>, "riga Finale", (ActiveCell.SpecialCells(xlLastCell, <omitted>).Row + 2)); using symbolic name
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:395::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:397::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:399::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:401::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:403::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:405::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:407::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_VAT_AMT), Cells(Riga_Finale, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_VAT_AMT)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:409::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:411::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_SHIP_CHARGE_VAT_AMT), Cells(Riga_Finale, Colonna_Valori_TOTAL_SHIP_CHARGE_VAT_AMT)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:413::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:415::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_GIFT_WRAP_VAT_AMT), Cells(Riga_Finale, Colonna_Valori_TOTAL_GIFT_WRAP_VAT_AMT)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:417::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:419::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_VAT_INCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_VAT_INCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:421::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:423::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_INCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_INCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:425::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:427::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_INCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_INCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:429::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:431::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_BUYER_VAT_NUMBER_COUNTRY), Cells(Riga_Finale, Colonna_Valori_BUYER_VAT_NUMBER_COUNTRY)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:433::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:435::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Range(Cells(1, Colonna_Valori_TAXABLE_JURISDICTION), Cells(Riga_Finale, Colonna_Valori_TAXABLE_JURISDICTION)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:437::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:439::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:440::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , HostAction        , Selection.AutoFilter
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:444::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , Range("1:1").Cells(1, Range("1:1").Columns.Count).End(xlToLeft).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:450::Sistema_Colonne_e_Valori_Report_IVA_Aggiuntiva , PartialEvaluation , Range("1:1").Cells(1, Range("1:1").Columns.Count).End(xlToLeft).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:6::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", Shift: xlUp).Delete(<omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:9::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:12::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Rows("1:1", What: "ITEM_DESCRIPTION", LookIn: xlValues).Find(<omitted>, <omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:12::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Rows("1:1", What: "ITEM_DESCRIPTION", LookIn: xlValues)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:15::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Rows("1:1", What: "TAX_COLLECTION_RESPONSIBILITY", LookIn: xlValues).Find(<omitted>, <omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:15::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Rows("1:1", What: "TAX_COLLECTION_RESPONSIBILITY", LookIn: xlValues)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:22::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:26::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Range("1:1").Cells(1, Range("1:1").Columns.Count).End(xlToLeft).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:34::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:36::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TRANSACTION_TYPE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:39::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TRANSACTION_EVENT_ID", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:42::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "ACTIVITY_TRANSACTION_ID", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:45::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "VAT_INV_NUMBER", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:48::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TRANSACTION_COMPLETE_DATE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:51::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "SELLER_SKU", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:54::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "ITEM_MANUFACTURE_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:57::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "QTY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:60::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_ACTIVITY_WEIGHT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:64::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_PRICE_OF_ITEMS_AMT_VAT_EXCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:65::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Mid(ActiveCell.Address, 2, (InStr(2, ActiveCell.Address, "$") - 2))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:69::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_SHIP_CHARGE_AMT_VAT_EXCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:73::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_GIFT_WRAP_AMT_VAT_EXCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:77::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_ACTIVITY_VALUE_AMT_VAT_EXCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:78::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Mid(ActiveCell.Address, 2, (InStr(2, ActiveCell.Address, "$") - 2))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:82::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_PRICE_OF_ITEMS_VAT_AMT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:86::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_SHIP_CHARGE_VAT_AMT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:90::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_GIFT_WRAP_VAT_AMT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:94::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_ACTIVITY_VALUE_VAT_AMT", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:98::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_PRICE_OF_ITEMS_AMT_VAT_INCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:102::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_SHIP_CHARGE_AMT_VAT_INCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:106::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_GIFT_WRAP_AMT_VAT_INCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:110::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TOTAL_ACTIVITY_VALUE_AMT_VAT_INCL", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:114::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TRANSACTION_CURRENCY_CODE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:116::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Mid(ActiveCell.Address, 2, (InStr(2, ActiveCell.Address, "$") - 2))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:117::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "COMMODITY_CODE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:120::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "DEPARTURE_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:123::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TRANSACTION_SELLER_VAT_NUMBER", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:126::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TAXABLE_JURISDICTION", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:131::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "VAT_INV_EXCHANGE_RATE", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:133::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Mid(ActiveCell.Address, 2, (InStr(2, ActiveCell.Address, "$") - 2))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:136::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "SALE_DEPART_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:139::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "SALE_ARRIVAL_COUNTRY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:164::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "ITEM_DESCRIPTION", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Activate
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:167::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TAX_COLLECTION_RESPONSIBILITY", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:170::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1", What: "TAX_REPORTING_SCHEME", After: ActiveCell, LookIn: xlFormulas, LookAt: xlWhole, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false, SearchFormat: false).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:173::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , InputBox(<omitted>, "riga Finale", (ActiveCell.SpecialCells(xlLastCell, <omitted>).Row + 2))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:173::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , ActiveCell.SpecialCells(xlLastCell, <omitted>)
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:175::Sistema_Colonne_e_Valori_Report_IVA_Amazon , UnresolvedValue   , Riga_Finale <- InputBox(<omitted>, "riga Finale", (ActiveCell.SpecialCells(xlLastCell, <omitted>).Row + 2)); using symbolic name
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:175::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_ACTIVITY_WEIGHT), Cells(Riga_Finale, Colonna_Valori_TOTAL_ACTIVITY_WEIGHT)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:177::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:179::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:181::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:183::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:185::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:187::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:189::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:191::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_ACTIVITY_VALUE_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_ACTIVITY_VALUE_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:193::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:195::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_VAT_AMT), Cells(Riga_Finale, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_VAT_AMT)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:197::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:199::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_SHIP_CHARGE_VAT_AMT), Cells(Riga_Finale, Colonna_Valori_TOTAL_SHIP_CHARGE_VAT_AMT)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:201::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:203::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_GIFT_WRAP_VAT_AMT), Cells(Riga_Finale, Colonna_Valori_TOTAL_GIFT_WRAP_VAT_AMT)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:205::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:207::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_ACTIVITY_VALUE_AMT_VAT_EXCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_ACTIVITY_VALUE_AMT_VAT_EXCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:209::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:211::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_AMT_VAT_INCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_PRICE_OF_ITEMS_AMT_VAT_INCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:213::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:215::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_INCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_SHIP_CHARGE_AMT_VAT_INCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:217::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:219::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_INCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_GIFT_WRAP_AMT_VAT_INCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:221::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:223::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TOTAL_ACTIVITY_VALUE_AMT_VAT_INCL), Cells(Riga_Finale, Colonna_Valori_TOTAL_ACTIVITY_VALUE_AMT_VAT_INCL)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:225::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:227::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_TAXABLE_JURISDICTION), Cells(Riga_Finale, Colonna_Valori_TAXABLE_JURISDICTION)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:229::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:231::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Range(Cells(1, Colonna_Valori_VAT_INV_EXCHANGE_RATE), Cells(Riga_Finale, Colonna_Valori_VAT_INV_EXCHANGE_RATE)).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:233::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Application.Run(Range("Personal.xls!Trasforma_valore_celle_in_testo"))
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:241::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Rows("1:1").Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:253::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:254::Sistema_Colonne_e_Valori_Report_IVA_Amazon , HostAction        , Selection.AutoFilter
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:258::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Range("1:1").Cells(1, Range("1:1").Columns.Count).End(xlToLeft).Select
+VBA-PCode:Amazon_Macro_Rapporti_Amazon:264::Sistema_Colonne_e_Valori_Report_IVA_Amazon , PartialEvaluation , Range("1:1").Cells(1, Range("1:1").Columns.Count).End(xlToLeft).Select
+VBA-PCode:Amazon_preparazione_spedizioni:29::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , HostAction        , MsgBox("il file spedizioni di Amazon non \u{e8} aperto la macro sar\u{e0} interrotta")
+VBA-PCode:Amazon_preparazione_spedizioni:33::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , HostAction        , Application.Run("Proteggi")
+VBA-PCode:Amazon_preparazione_spedizioni:34::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , HostAction        , Application.Run("Sproteggi")
+VBA-PCode:Amazon_preparazione_spedizioni:45::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , rngFound[Excel.Range] -> ActiveSheet.UsedRange.Find("Quantit\u{e0} Prevista")
+VBA-PCode:Amazon_preparazione_spedizioni:50::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , rngFound[Excel.Range] -> ActiveSheet.UsedRange.Find("Expected quantity")
+VBA-PCode:Amazon_preparazione_spedizioni:55::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , HostAction        , rngFound[Excel.Range].Select
+VBA-PCode:Amazon_preparazione_spedizioni:57::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , HostAction        , MsgBox("Nessuna delle diciture \'Quantit\u{e0} Prevista\' o \'Expected quantity\' trovata.", vbExclamation)
+VBA-PCode:Amazon_preparazione_spedizioni:60::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , Area_da_sommare[Excel.Range] -> Range(ActiveCell.Offset(1, 0), ActiveCell.End(xlDown))
+VBA-PCode:Amazon_preparazione_spedizioni:64::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , PartialEvaluation , Application.Sum(Area_da_sommare)
+VBA-PCode:Amazon_preparazione_spedizioni:66::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , PartialEvaluation , ActiveSheet.UsedRange.Find(" - B1", LookAt: xlPart)
+VBA-PCode:Amazon_preparazione_spedizioni:67::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , CallEvaluation    , Amazon_Riempimento_Celle_Template_Amazon_Imballaggio(Area_da_sommare, Colonna_di_Partenza)
+VBA-PCode:Amazon_preparazione_spedizioni:67::Amazon_Riempimento_Celle_Template_Amazon_Imballaggio , FullEvaluation    , Selezione[Excel.Range] -> Range(ActiveCell.Offset(1, 0), ActiveCell.End(xlDown))
+VBA-PCode:Amazon_preparazione_spedizioni:133::Amazon_Riempimento_Celle_Template_Amazon_Imballaggio , HostAction        , Range(Cells(cella.Row, (Colonna_di_Partenza + Quantità_Progressiva)), Cells(cella.Row, (((Colonna_di_Partenza + Quantità_Progressiva) + Quantità) - 1))).Select
+VBA-PCode:Amazon_preparazione_spedizioni:69::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , Cella_Iniziale[Excel.Range] -> ActiveSheet.UsedRange.Find("- B1")
+VBA-PCode:Amazon_preparazione_spedizioni:70::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , HostAction        , Cella_Iniziale[Excel.Range].Select
+VBA-PCode:Amazon_preparazione_spedizioni:73::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , cellaAttiva[Excel.Range] -> ActiveCell
+VBA-PCode:Amazon_preparazione_spedizioni:75::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , rangeFinoAllUltimo_Cartone[Excel.Range] -> Range(cellaAttiva, cellaAttiva.Offset(0, (NumeroPacchi - 1)))
+VBA-PCode:Amazon_preparazione_spedizioni:82::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , IntervalloRicerca[Excel.Range] -> Workbooks(File_Con_Database_Pesi_Misure).Worksheets(Foglio_Con_Database_Pesi_Misure).Range("Database")
+VBA-PCode:Amazon_preparazione_spedizioni:87::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , CallEvaluation    , TrovaPrimoValoreColonnaA(singolaCella)
+VBA-PCode:Amazon_preparazione_spedizioni:115::TrovaPrimoValoreColonnaA , PartialEvaluation , Cella_su_cui_lavorare[Excel.Range].End(xlUp)
+VBA-PCode:Amazon_preparazione_spedizioni:118::TrovaPrimoValoreColonnaA , PartialEvaluation , Cells(PrimaRigaQuantità, 1)
+VBA-PCode:Amazon_preparazione_spedizioni:90::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , PartialEvaluation , Replace(valoreCercato, "FBA_", "")
+VBA-PCode:Amazon_preparazione_spedizioni:91::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , PartialEvaluation , Replace(valoreCercato, "_CBC", "")
+VBA-PCode:Amazon_preparazione_spedizioni:93::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , FullEvaluation    , colonnaRisultati -> 2
+VBA-PCode:Amazon_preparazione_spedizioni:95::Amazon_Riempimento_Celle_Dimensioni_Pacco_Template_Amazon_Imballaggio , PartialEvaluation , Application.WorksheetFunction.VLookup(valoreCercato, IntervalloRicerca, 2, false)
+VBA-PCode:Apri_Documenti:72::Aggiorna_Casella_discesa_Vai_A_Visual_Basic , HostAction        , ActiveSheet.Shapes("Casella_discesa_Vai_A").Select
+VBA-PCode:Apri_Documenti:119::Aggiorna_Query     , HostAction        , Selection.QueryTable.Refresh(BackgroundQuery: false)
+VBA-PCode:Apri_Documenti:8::Apri_Bolla           , CallEvaluation    , Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro()
+VBA-PCode:Apri_Documenti:10::Apri_Bolla          , HostAction        , Workbooks.Add(Template: "BollaFr", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:12::Apri_Bolla          , HostAction        , Workbooks.Add(Template: "Bolla", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:57::Apri_Bolla_con_Valore , CallEvaluation    , Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro()
+VBA-PCode:Apri_Documenti:59::Apri_Bolla_con_Valore , HostAction        , Workbooks.Add(Template: "Bolla_con_ValoreFr", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:61::Apri_Bolla_con_Valore , HostAction        , Workbooks.Add(Template: "Bolla_con_Valore", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:98::Apri_CC             , HostAction        , Workbooks.Add(Template: "Conferma_Ordine")
+VBA-PCode:Apri_Documenti:99::Apri_CC             , HostAction        , Application.Run(Range("Auto_Open"))
+VBA-PCode:Apri_Documenti:106::Apri_CC_con_Scheda , HostAction        , Workbooks.Add(Template: "Conferma_Ordine_Con_Scheda")
+VBA-PCode:Apri_Documenti:107::Apri_CC_con_Scheda , HostAction        , Application.Run(Range("Auto_apri"))
+VBA-PCode:Apri_Documenti:86::Apri_Costo_Cabina_Soffio , HostAction        , Workbooks.Add(Template: "Costo Cabina Soffio")
+VBA-PCode:Apri_Documenti:87::Apri_Costo_Cabina_Soffio , HostAction        , Application.Run(Range("Auto_Open"))
+VBA-PCode:Apri_Documenti:82::Apri_Costo_Cornici  , HostAction        , Workbooks.Add(Template: "Costo Cornici")
+VBA-PCode:Apri_Documenti:83::Apri_Costo_Cornici  , HostAction        , Application.Run(Range("Auto_Open"))
+VBA-PCode:Apri_Documenti:90::Apri_Costo_Librerie , HostAction        , Workbooks.Add(Template: "Costo Librerie Vertical")
+VBA-PCode:Apri_Documenti:91::Apri_Costo_Librerie , HostAction        , Application.Run(Range("Auto_Open"))
+VBA-PCode:Apri_Documenti:102::Apri_Costo_Parapetto_Elementi_Verticali , HostAction        , Workbooks.Add(Template: "Costo Parapetto Elementi Verticali")
+VBA-PCode:Apri_Documenti:103::Apri_Costo_Parapetto_Elementi_Verticali , HostAction        , Application.Run(Range("Auto_apri"))
+VBA-PCode:Apri_Documenti:78::Apri_Costo_Pareti   , HostAction        , Workbooks.Add(Template: "Pareti")
+VBA-PCode:Apri_Documenti:79::Apri_Costo_Pareti   , HostAction        , Application.Run(Range("Auto_Open"))
+VBA-PCode:Apri_Documenti:94::Apri_Costo_Tavoli   , HostAction        , Workbooks.Add(Template: "Costo Tavoli")
+VBA-PCode:Apri_Documenti:95::Apri_Costo_Tavoli   , HostAction        , Application.Run(Range("Auto_Open"))
+VBA-PCode:Apri_Documenti:42::Apri_Fatt_Accompagnatoria , CallEvaluation    , Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro()
+VBA-PCode:Apri_Documenti:44::Apri_Fatt_Accompagnatoria , HostAction        , Workbooks.Add(Template: "Fatt_AccFR", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:46::Apri_Fatt_Accompagnatoria , HostAction        , Workbooks.Add(Template: "Fatt_Acc", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:23::Apri_Fattura        , CallEvaluation    , Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro()
+VBA-PCode:Apri_Documenti:25::Apri_Fattura        , HostAction        , Workbooks.Add(Template: "FatturaFr", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:27::Apri_Fattura        , HostAction        , Workbooks.Add(Template: "Fattura", Which: xlAutoOpen).RunAutoMacros(<omitted>)
+VBA-PCode:Apri_Documenti:31::Apri_Fattura_Elettronica , HostAction        , Workbooks.Add(Template: "Fattura_Elettronica")
+VBA-PCode:Apri_Documenti:32::Apri_Fattura_Elettronica , CallEvaluation    , Attiva_AutoOpen()
+VBA-PCode:Apri_Documenti:69::Attiva_AutoOpen     , HostAction        , Application.Run("wztemplt.xla!AutoOpenFromTemplate")
+VBA-PCode:Apri_Documenti:110::Apri_Gestione_Altezze_piano_Rising , HostAction        , Workbooks.Add(Template: "Gestione Altezze piano Rising")
+VBA-PCode:Apri_Documenti:113::Apri_Gestione_Altezze_piano_YEN , HostAction        , Workbooks.Add(Template: "Gestione Altezze piano YEN")
+VBA-PCode:Apri_Documenti:116::Apri_Tariffe_Trasporti , HostAction        , Workbooks.Add(Template: "Tariffe_Trasporti")
+VBA-PCode:Apri_Documenti:65::Salva_Bolla_Fattura , HostAction        , Application.Run("wztemplt.xla!Commit")
+VBA-PCode:Apri_Documenti:66::Salva_Bolla_Fattura , HostAction        , ActiveWorkbook.Save
+VBA-PCode:Bolle_Fatture:103::Compilazione_Bolla_Amazon_Default , HostAction        , MsgBox("\u{e8} stato modificato il numero di righe standard nella fattura, la macro verr\u{e0} quindi interrotta, procedere manualmente")
+VBA-PCode:Bolle_Fatture:147::Compilazione_Bolla_Amazon_Default , PartialEvaluation , "FR 77502009004".Select
+VBA-PCode:Bolle_Fatture:148::Compilazione_Bolla_Amazon_Default , HostAction        , Application.Run(Range("Personal.xls!Inserisci_Contrassegno"))
+VBA-PCode:Bolle_Fatture:149::Compilazione_Bolla_Amazon_Default , PartialEvaluation , "FR 92484893359".Select
+VBA-PCode:Bolle_Fatture:84::Compilazione_Bolla_Default , HostAction        , MsgBox("\u{e8} stato modificato il numero di righe standard nella fattura, la macro verr\u{e0} quindi interrotta, procedere manualmente")
+VBA-PCode:Bolle_Fatture:66::Compilazione_Fattura_Default , HostAction        , MsgBox("\u{e8} stato modificato il numero di righe standard nella fattura, la macro verr\u{e0} quindi interrotta, procedere manualmente")
+VBA-PCode:Bolle_Fatture:464::Controllo_check_Box_MarcaDaBollo , PartialEvaluation , Range("Note_sull_IVA")
+VBA-PCode:Bolle_Fatture:479::Controllo_check_Box_MarcaDaBollo , HostAction        , MsgBox("La Natura della fattura non \u{e8} compatibile con la Marca da Bollo")
+VBA-PCode:Bolle_Fatture:485::Controllo_check_Box_MarcaDaBollo , HostAction        , Range("Flag_MarcaDaBollo").Select
+VBA-PCode:Bolle_Fatture:154::Copia_Data_Forzata_nella_cella_Data_nelle_Fatture_Bolle , HostAction        , Range("Data_Forzata").Copy
+VBA-PCode:Bolle_Fatture:155::Copia_Data_Forzata_nella_cella_Data_nelle_Fatture_Bolle , HostAction        , Range("Data", Paste: xlPasteValues, Operation: xlNone, SkipBlanks: false, Transpose: false).PasteSpecial(<omitted>, <omitted>, <omitted>, <omitted>)
+VBA-PCode:Bolle_Fatture:159::Copia_Data_Forzata_nella_cella_Data_nelle_Fatture_Bolle , HostAction        , MsgBox("il valore immesso non \u{e8} una Data valida")
+VBA-PCode:Bolle_Fatture:282::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Fatt")
+VBA-PCode:Bolle_Fatture:289::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , PartialEvaluation , Range("Numero_Riga_Inizio_Elenco")
+VBA-PCode:Bolle_Fatture:291::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , PartialEvaluation , Range("Numero_Riga_Fine_Elenco")
+VBA-PCode:Bolle_Fatture:296::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Bolle_Fatture:298::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , FullEvaluation    , rangedescrizioni[Excel.Range] -> Selection.Offset(0, (Colonna_Descrizione - Selection.Column)).Rows
+VBA-PCode:Bolle_Fatture:317::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , FullEvaluation    , Colonna_Ricopio_Valori -> 131
+VBA-PCode:Bolle_Fatture:317::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , HostAction        , Cells(cella.Row, Colonna_Ricopio_Valori).ClearContents
+VBA-PCode:Bolle_Fatture:320::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , PartialEvaluation , Rows(cella.Row).AutoFit
+VBA-PCode:Bolle_Fatture:326::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Bolle_Fatture:328::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , PartialEvaluation , WorksheetFunction.Sum(Range((((("A" & Numero_Riga_Inizio_Prodotti) & ":") & "A") & Numero_Riga_Fine_Prodotti)).Height)
+VBA-PCode:Bolle_Fatture:328::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , PartialEvaluation , Range((((("A" & Numero_Riga_Inizio_Prodotti) & ":") & "A") & Numero_Riga_Fine_Prodotti))
+VBA-PCode:Bolle_Fatture:333::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , PartialEvaluation , Round((Num_Righe_da_Eliminare + 0.5), 0)
+VBA-PCode:Bolle_Fatture:336::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , HostAction        , MsgBox(((("Se possibile eliminare " & Num_Righe_da_Eliminare) & " righe dal documento")))
+VBA-PCode:Bolle_Fatture:338::Formatta_Sformatta_celle_descrizione_con_doppia_Altezza_ed_A_Capo , HostAction        , MsgBox(((("Se possibile aggiungere " & (-Num_Righe_da_Eliminare)) & " righe al documento")))
+VBA-PCode:Bolle_Fatture:49::Inserisce_Scritta_Trasp_Porto_Ass , HostAction        , Range(("J" & Selection.Row)).Select
+VBA-PCode:Bolle_Fatture:52::Inserisce_Scritta_Trasp_Porto_Ass , HostAction        , Selection.Copy
+VBA-PCode:Bolle_Fatture:53::Inserisce_Scritta_Trasp_Porto_Ass , HostAction        , Selection.PasteSpecial(Paste: xlPasteValues, Operation: xlNone, SkipBlanks: false, Transpose: false)
+VBA-PCode:Bolle_Fatture:54::Inserisce_Scritta_Trasp_Porto_Ass , HostAction        , Range(("L" & Selection.Row)).Select
+VBA-PCode:Bolle_Fatture:22::Modalità_Stampa_bolle_Bozza , HostAction        , ActiveSheet.Shapes.Range(array("Rett_Up", "Rett_Up2", "Rett_Up3", "Rett_Middle1", "Rett_Down")).Select
+VBA-PCode:Bolle_Fatture:27::Modalità_Stampa_bolle_Bozza , HostAction        , ShapeRange.Fill.Solid
+VBA-PCode:Bolle_Fatture:31::Modalità_Stampa_bolle_Bozza , PartialEvaluation , Selection.ShapeRange.ZOrder(msoBringToFront)
+VBA-PCode:Bolle_Fatture:40::Modalità_Stampa_bolle_Bozza , PartialEvaluation , "10156347N".Select
+VBA-PCode:Bolle_Fatture:1::Modalità_Stampa_bolle_normale , HostAction        , ActiveSheet.Shapes.Range(array("Rett_Up", "Rett_Up2", "Rett_Up3", "Rett_Middle1", "Rett_Down")).Select
+VBA-PCode:Bolle_Fatture:8::Modalità_Stampa_bolle_normale , PartialEvaluation , Selection.ShapeRange.ZOrder(msoSendToBack)
+VBA-PCode:Bolle_Fatture:17::Modalità_Stampa_bolle_normale , PartialEvaluation , "10156347N".Select
+VBA-PCode:Comandi_per_fogli_e_nomi_hidden:41::DelRefErrors , PartialEvaluation , n.Delete
+VBA-PCode:Comandi_per_fogli_e_nomi_hidden:46::DelRefErrors , HostAction        , MsgBox((x & " #REF errors deleted"))
+VBA-PCode:Comandi_per_fogli_e_nomi_hidden:8::ListNames , HostAction        , Columns("A:G").Clear
+VBA-PCode:Comandi_VB_utili:19::Salva_in_formato_testo_con_separatore_a_scelta , FullEvaluation    , ws[Excel.Worksheet] -> ActiveSheet
+VBA-PCode:Comandi_VB_utili:23::Salva_in_formato_testo_con_separatore_a_scelta , PartialEvaluation , ws[Excel.Worksheet].Cells.Find(What: "*", SearchOrder: xlByRows, SearchDirection: xlPrevious)
+VBA-PCode:Comandi_VB_utili:24::Salva_in_formato_testo_con_separatore_a_scelta , PartialEvaluation , ws[Excel.Worksheet].Cells.Find(What: "*", SearchOrder: xlByColumns, SearchDirection: xlPrevious)
+VBA-PCode:Comandi_VB_utili:26::Salva_in_formato_testo_con_separatore_a_scelta , FullEvaluation    , obj -> CreateObject("ADODB.Stream")
+VBA-PCode:Comandi_VB_utili:30::Salva_in_formato_testo_con_separatore_a_scelta , HostAction        , obj[ADODB.Stream].Open
+VBA-PCode:Comandi_VB_utili:33::Salva_in_formato_testo_con_separatore_a_scelta , FullEvaluation    , i -> 1
+VBA-PCode:Comandi_VB_utili:34::Salva_in_formato_testo_con_separatore_a_scelta , FullEvaluation    , j -> 1
+VBA-PCode:Comandi_VB_utili:37::Salva_in_formato_testo_con_separatore_a_scelta , HostAction        , obj[ADODB.Stream].WriteText(Join(v, sSepar), 1)
+VBA-PCode:Comandi_VB_utili:39::Salva_in_formato_testo_con_separatore_a_scelta , HostAction        , obj[ADODB.Stream].SaveToFile(sFile, 2)
+VBA-PCode:Copia_Incolla:8::Copia_le_celle_in_macro , FullEvaluation    , wsAttuale[Excel.Worksheet] -> ActiveSheet
+VBA-PCode:Copia_Incolla:11::Copia_le_celle_in_macro , FullEvaluation    , ZonaDaCopiare_su_Attuale[Excel.Range] -> Selection
+VBA-PCode:Copia_Incolla:12::Copia_le_celle_in_macro , HostAction        , ZonaDaCopiare_su_Attuale[Excel.Range].Copy
+VBA-PCode:Copia_Incolla:15::Copia_le_celle_in_macro , FullEvaluation    , wsRiservato[Excel.Worksheet] -> Workbooks("Macro.xls").Sheets("Riservato")
+VBA-PCode:Copia_Incolla:16::Copia_le_celle_in_macro , HostAction        , wsRiservato[Excel.Worksheet].Activate
+VBA-PCode:Copia_Incolla:17::Copia_le_celle_in_macro , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Copia_Incolla:18::Copia_le_celle_in_macro , HostAction        , ActiveSheet.Paste
+VBA-PCode:Copia_Incolla:20::Copia_le_celle_in_macro , HostAction        , wsAttuale[Excel.Worksheet].Activate
+VBA-PCode:Copia_Incolla:31::Incolla_le_celle_da_macro , FullEvaluation    , wsAttuale[Excel.Worksheet] -> ActiveSheet
+VBA-PCode:Copia_Incolla:34::Incolla_le_celle_da_macro , FullEvaluation    , wsRiservato[Excel.Worksheet] -> Workbooks("Macro.xls").Sheets("Riservato")
+VBA-PCode:Copia_Incolla:35::Incolla_le_celle_da_macro , HostAction        , wsRiservato[Excel.Worksheet].Activate
+VBA-PCode:Copia_Incolla:38::Incolla_le_celle_da_macro , FullEvaluation    , ZonaDaCopiare_su_Riservato[Excel.Range] -> Selection
+VBA-PCode:Copia_Incolla:49::Incolla_le_celle_da_macro , HostAction        , wsAttuale[Excel.Worksheet].Activate
+VBA-PCode:Copia_Incolla:50::Incolla_le_celle_da_macro , CallEvaluation    , IncollaDaMacroRiservato_Su_DDT()
+VBA-PCode:Copia_Incolla:86::IncollaDaMacroRiservato_Su_DDT , HostAction        , MsgBox("Seleziona un\'area di celle prima di eseguire questa macro.", vbExclamation)
+VBA-PCode:Copia_Incolla:90::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , wsAttuale[Excel.Worksheet] -> ActiveSheet
+VBA-PCode:Copia_Incolla:92::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , CellaSelezionata_su_attuale[Excel.Range] -> ActiveCell
+VBA-PCode:Copia_Incolla:97::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , wsRiservato[Excel.Worksheet] -> Workbooks("Macro.xls").Sheets("Riservato")
+VBA-PCode:Copia_Incolla:98::IncollaDaMacroRiservato_Su_DDT , HostAction        , wsRiservato[Excel.Worksheet].Activate
+VBA-PCode:Copia_Incolla:99::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , rngSelezione[Excel.Range] -> Selection
+VBA-PCode:Copia_Incolla:102::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_Cod_T")
+VBA-PCode:Copia_Incolla:104::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , RangeDaCopiare_Codici[Excel.Range] -> Intersect(wsRiservato.Columns(Colonna_Codici_Riservato), rngSelezione)
+VBA-PCode:Copia_Incolla:107::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_Note_T")
+VBA-PCode:Copia_Incolla:109::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , RangeDaCopiare_Note[Excel.Range] -> Intersect(wsRiservato.Columns(Colonna_Note_Riservato), rngSelezione)
+VBA-PCode:Copia_Incolla:112::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_C_T")
+VBA-PCode:Copia_Incolla:114::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , RangeDaCopiare_Cognomi[Excel.Range] -> Intersect(wsRiservato.Columns(Colonna_Cognomi_Riservato), rngSelezione)
+VBA-PCode:Copia_Incolla:117::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_CC_T")
+VBA-PCode:Copia_Incolla:119::IncollaDaMacroRiservato_Su_DDT , FullEvaluation    , RangeDaCopiare_CCProdotto[Excel.Range] -> Intersect(wsRiservato.Columns(Colonna_CCProdotto_Riservato), rngSelezione)
+VBA-PCode:Copia_Incolla:124::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , rngSelezione[Excel.Range].Range((Colonna_CCProdotto_Riservato & 1))
+VBA-PCode:Copia_Incolla:130::IncollaDaMacroRiservato_Su_DDT , HostAction        , wsAttuale[Excel.Worksheet].Activate
+VBA-PCode:Copia_Incolla:133::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_Cod_T_Fatt")
+VBA-PCode:Copia_Incolla:135::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_Rif_T_Fatt_Boll")
+VBA-PCode:Copia_Incolla:137::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_CC_T_Fatt_Boll")
+VBA-PCode:Copia_Incolla:139::IncollaDaMacroRiservato_Su_DDT , PartialEvaluation , Range("[Macro.xls]Macro1!Col_Q_Ord_T_Fatt_Boll")
+VBA-PCode:Copia_Incolla:142::IncollaDaMacroRiservato_Su_DDT , HostAction        , RangeDaCopiare_Codici[Excel.Range].Copy
+VBA-PCode:Copia_Incolla:143::IncollaDaMacroRiservato_Su_DDT , HostAction        , Cells(RigaSelezionata_su_attuale, Colonna_Codici_DDT, Paste: xlPasteValues).PasteSpecial(<omitted>)
+VBA-PCode:Copia_Incolla:146::IncollaDaMacroRiservato_Su_DDT , HostAction        , RangeDaCopiare_Note[Excel.Range].Copy
+VBA-PCode:Copia_Incolla:148::IncollaDaMacroRiservato_Su_DDT , HostAction        , RangeDaCopiare_Cognomi[Excel.Range].Copy
+VBA-PCode:Copia_Incolla:150::IncollaDaMacroRiservato_Su_DDT , HostAction        , Cells(RigaSelezionata_su_attuale, Colonna_Riferimenti_DDT, Paste: xlPasteValues).PasteSpecial(<omitted>)
+VBA-PCode:Copia_Incolla:152::IncollaDaMacroRiservato_Su_DDT , HostAction        , RangeDaCopiare_CCProdotto[Excel.Range].Copy
+VBA-PCode:Copia_Incolla:153::IncollaDaMacroRiservato_Su_DDT , HostAction        , Cells(RigaSelezionata_su_attuale, Colonna_CCProdotto_DDT, Paste: xlPasteValues).PasteSpecial(<omitted>)
+VBA-PCode:Copia_Incolla:161::IncollaDaMacroRiservato_Su_DDT , HostAction        , CellaSelezionata_su_attuale[Excel.Range].Select
+VBA-PCode:Copia_Incolla:55::Incolla_le_celle_da_macro , HostAction        , ZonaDaCopiare_su_Riservato[Excel.Range].Copy
+VBA-PCode:Copia_Incolla:57::Incolla_le_celle_da_macro , HostAction        , wsAttuale[Excel.Worksheet].Activate
+VBA-PCode:Copia_Incolla:60::Incolla_le_celle_da_macro , HostAction        , Selection.Range("A1", Paste: xlPasteFormulas).PasteSpecial(<omitted>)
+VBA-PCode:Creazione_Recap:2::Crea_Recap_e_Vai_al_Gdrive_Girard , CallEvaluation    , Copia_Valori_nel_Template_Recap()
+VBA-PCode:Creazione_Recap:13::Copia_Valori_nel_Template_Recap , HostAction        , Selection.Copy
+VBA-PCode:Creazione_Recap:14::Copia_Valori_nel_Template_Recap , HostAction        , Workbooks.Add(Template: "Recap")
+VBA-PCode:Creazione_Recap:15::Copia_Valori_nel_Template_Recap , PartialEvaluation , "871575594".Select
+VBA-PCode:Creazione_Recap:16::Copia_Valori_nel_Template_Recap , HostAction        , Selection.PasteSpecial(Paste: xlPasteValues, Operation: xlNone, SkipBlanks: false, Transpose: false)
+VBA-PCode:Creazione_Recap:18::Copia_Valori_nel_Template_Recap , HostAction        , Selection.Copy
+VBA-PCode:Creazione_Recap:3::Crea_Recap_e_Vai_al_Gdrive_Girard , PartialEvaluation , Range("Url_Recap_Girard")
+VBA-PCode:Creazione_Recap:4::Crea_Recap_e_Vai_al_Gdrive_Girard , CallEvaluation    , ApriBrowserENaviga((Url))
+VBA-PCode:Creazione_Recap:25::ApriBrowserENaviga , HostAction        , Shell((("explorer.exe \"" & Link_da_Raggiungere) & "\""), vbNormalFocus)
+VBA-PCode:Creazione_Recap:29::ApriBrowserENaviga , HostAction        , MsgBox("Si \u{e8} verificato un errore durante l\'apertura del browser. Assicurati che Internet Explorer sia installato e riprova.", vbExclamation)
+VBA-PCode:Creazione_Recap:8::Crea_Recap_e_Vai_al_Gdrive_Nageire , CallEvaluation    , Copia_Valori_nel_Template_Recap()
+VBA-PCode:Creazione_Recap:13::Copia_Valori_nel_Template_Recap , HostAction        , Selection.Copy
+VBA-PCode:Creazione_Recap:14::Copia_Valori_nel_Template_Recap , HostAction        , Workbooks.Add(Template: "Recap")
+VBA-PCode:Creazione_Recap:15::Copia_Valori_nel_Template_Recap , PartialEvaluation , "871575594".Select
+VBA-PCode:Creazione_Recap:16::Copia_Valori_nel_Template_Recap , HostAction        , Selection.PasteSpecial(Paste: xlPasteValues, Operation: xlNone, SkipBlanks: false, Transpose: false)
+VBA-PCode:Creazione_Recap:18::Copia_Valori_nel_Template_Recap , HostAction        , Selection.Copy
+VBA-PCode:Creazione_Recap:9::Crea_Recap_e_Vai_al_Gdrive_Nageire , PartialEvaluation , Range("Url_Recap_Nageire")
+VBA-PCode:Creazione_Recap:10::Crea_Recap_e_Vai_al_Gdrive_Nageire , CallEvaluation    , ApriBrowserENaviga((Url))
+VBA-PCode:Creazione_Recap:25::ApriBrowserENaviga , HostAction        , Shell((("explorer.exe \"" & Link_da_Raggiungere) & "\""), vbNormalFocus)
+VBA-PCode:Creazione_Recap:29::ApriBrowserENaviga , HostAction        , MsgBox("Si \u{e8} verificato un errore durante l\'apertura del browser. Assicurati che Internet Explorer sia installato e riprova.", vbExclamation)
+VBA-PCode:Form_Pareti_Scorrevoli:10::Box_Altezza_BeforeUpdate , HostAction        , MsgBox("Altezza: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Pareti_Scorrevoli:12::Box_Altezza_BeforeUpdate , StringValue       , Box_Altezza -> ""
+VBA-PCode:Form_Pareti_Scorrevoli:12::Box_Altezza_BeforeUpdate , PartialEvaluation , Box_Altezza.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:20::Box_Desinenza_Change , FullEvaluation    , i -> 1
+VBA-PCode:Form_Pareti_Scorrevoli:21::Box_Desinenza_Change , PartialEvaluation , Mid(Box_Desinenza, 1, 1)
+VBA-PCode:Form_Pareti_Scorrevoli:23::Box_Desinenza_Change , HostAction        , MsgBox("Desinenza: Non usare alcuna punteggiatura nel testo")
+VBA-PCode:Form_Pareti_Scorrevoli:24::Box_Desinenza_Change , PartialEvaluation , Mid(Box_Desinenza, 1, ((len Box_Desinenza) - 1))
+VBA-PCode:Form_Pareti_Scorrevoli:31::Box_Larghezza_BeforeUpdate , HostAction        , MsgBox("Larghezza: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Pareti_Scorrevoli:33::Box_Larghezza_BeforeUpdate , StringValue       , Box_Larghezza -> ""
+VBA-PCode:Form_Pareti_Scorrevoli:33::Box_Larghezza_BeforeUpdate , PartialEvaluation , Box_Larghezza.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:38::Box_N_Ante_BeforeUpdate , HostAction        , MsgBox("n\u{b0} Ante: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Pareti_Scorrevoli:40::Box_N_Ante_BeforeUpdate , StringValue       , Box_N_Ante -> ""
+VBA-PCode:Form_Pareti_Scorrevoli:40::Box_N_Ante_BeforeUpdate , PartialEvaluation , Box_N_Ante.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:107::CommandButton_Annulla_Click , HostAction        , Unload(Me)
+VBA-PCode:Form_Pareti_Scorrevoli:244::CommandButton_OK_Click , HostAction        , MsgBox("La Desinenza \u{e8} obbligatoria")
+VBA-PCode:Form_Pareti_Scorrevoli:245::CommandButton_OK_Click , PartialEvaluation , Me.Box_Desinenza.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:248::CommandButton_OK_Click , HostAction        , MsgBox("il numero ante \u{e8} obbligatorio")
+VBA-PCode:Form_Pareti_Scorrevoli:249::CommandButton_OK_Click , PartialEvaluation , Me.Box_N_Ante.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:252::CommandButton_OK_Click , HostAction        , MsgBox("l\'altezza \u{e8} obbligatoria")
+VBA-PCode:Form_Pareti_Scorrevoli:253::CommandButton_OK_Click , PartialEvaluation , Me.Box_Altezza.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:256::CommandButton_OK_Click , HostAction        , MsgBox("la larghezza \u{e8} obbligatoria")
+VBA-PCode:Form_Pareti_Scorrevoli:257::CommandButton_OK_Click , PartialEvaluation , Me.Box_Larghezza.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:262::CommandButton_OK_Click , PartialEvaluation , UCase(Box_Desinenza)
+VBA-PCode:Form_Pareti_Scorrevoli:387::CommandButton_OK_Click , HostAction        , Range(("B" & (Selection.Row + 1))).Select
+VBA-PCode:Form_Pareti_Scorrevoli:407::CommandButton_OK_Click , HostAction        , Range(("B" & (Selection.Row + 1))).Select
+VBA-PCode:Form_Pareti_Scorrevoli:445::CommandButton_OK_Click , HostAction        , Unload(Me)
+VBA-PCode:Form_Pareti_Scorrevoli:48::TextBox1_BeforeUpdate , FullEvaluation    , i -> 1
+VBA-PCode:Form_Pareti_Scorrevoli:49::TextBox1_BeforeUpdate , PartialEvaluation , Mid(TextBox1, 1, 1)
+VBA-PCode:Form_Pareti_Scorrevoli:51::TextBox1_BeforeUpdate , HostAction        , MsgBox("Desinenza: Non usare alcuna punteggiatura nel testo")
+VBA-PCode:Form_Pareti_Scorrevoli:178::TextBox_Fianco_H_BeforeUpdate , HostAction        , MsgBox("Altezza Fianco : Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Pareti_Scorrevoli:180::TextBox_Fianco_H_BeforeUpdate , StringValue       , TextBox_Fianco_H -> ""
+VBA-PCode:Form_Pareti_Scorrevoli:180::TextBox_Fianco_H_BeforeUpdate , PartialEvaluation , TextBox_Fianco_H.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:185::TextBox_Fianco_Prof_BeforeUpdate , HostAction        , MsgBox("Profondit\u{e0} Fianco : Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Pareti_Scorrevoli:187::TextBox_Fianco_Prof_BeforeUpdate , StringValue       , TextBox_Fianco_Prof -> ""
+VBA-PCode:Form_Pareti_Scorrevoli:187::TextBox_Fianco_Prof_BeforeUpdate , PartialEvaluation , TextBox_Fianco_Prof.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:193::TextBox_Top_Largh_BeforeUpdate , HostAction        , MsgBox("Larghezza Top : Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Pareti_Scorrevoli:195::TextBox_Top_Largh_BeforeUpdate , StringValue       , TextBox_Top_Largh -> ""
+VBA-PCode:Form_Pareti_Scorrevoli:195::TextBox_Top_Largh_BeforeUpdate , PartialEvaluation , TextBox_Top_Largh.SetFocus
+VBA-PCode:Form_Pareti_Scorrevoli:200::TextBox_Top_Prof_BeforeUpdate , HostAction        , MsgBox("Profondit\u{e0} Top : Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Pareti_Scorrevoli:202::TextBox_Top_Prof_BeforeUpdate , StringValue       , TextBox_Top_Prof -> ""
+VBA-PCode:Form_Pareti_Scorrevoli:202::TextBox_Top_Prof_BeforeUpdate , PartialEvaluation , TextBox_Top_Prof.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:65::Box_Altezza_Parapetto_BeforeUpdate , HostAction        , MsgBox("Altezza Parapetto: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:67::Box_Altezza_Parapetto_BeforeUpdate , StringValue       , Box_Altezza_Parapetto -> ""
+VBA-PCode:Form_Rising_Yen_CSA:67::Box_Altezza_Parapetto_BeforeUpdate , PartialEvaluation , Box_Altezza_Parapetto.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:16::Box_H_Abbassato_BeforeUpdate , HostAction        , MsgBox("H Abbassato: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:18::Box_H_Abbassato_BeforeUpdate , StringValue       , Box_H_Abbassato -> ""
+VBA-PCode:Form_Rising_Yen_CSA:18::Box_H_Abbassato_BeforeUpdate , PartialEvaluation , Box_H_Abbassato.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:23::Box_H_Alzato_BeforeUpdate , HostAction        , MsgBox("H Alzato: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:25::Box_H_Alzato_BeforeUpdate , StringValue       , Box_H_Alzato -> ""
+VBA-PCode:Form_Rising_Yen_CSA:25::Box_H_Alzato_BeforeUpdate , PartialEvaluation , Box_H_Alzato.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:37::Box_H_Piano_Tatami_BeforeUpdate , HostAction        , MsgBox("H Piano Tatami: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:39::Box_H_Piano_Tatami_BeforeUpdate , StringValue       , Box_H_Piano_Tatami -> ""
+VBA-PCode:Form_Rising_Yen_CSA:39::Box_H_Piano_Tatami_BeforeUpdate , PartialEvaluation , Box_H_Piano_Tatami.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:44::Box_H_Soffitto_BeforeUpdate , HostAction        , MsgBox("H Soffitto: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:46::Box_H_Soffitto_BeforeUpdate , StringValue       , Box_H_Soffitto -> ""
+VBA-PCode:Form_Rising_Yen_CSA:46::Box_H_Soffitto_BeforeUpdate , PartialEvaluation , Box_H_Soffitto.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:30::Box_H_Sotto_BeforeUpdate , HostAction        , MsgBox("H Sotto: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:32::Box_H_Sotto_BeforeUpdate , StringValue       , Box_H_Sotto -> ""
+VBA-PCode:Form_Rising_Yen_CSA:32::Box_H_Sotto_BeforeUpdate , PartialEvaluation , Box_H_Sotto.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:2::Box_Larghezza_BeforeUpdate , HostAction        , MsgBox("Larghezza: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:4::Box_Larghezza_BeforeUpdate , PartialEvaluation , Box_Larghezza.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:9::Box_Lunghezza_BeforeUpdate , HostAction        , MsgBox("Lunghezza: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:11::Box_Lunghezza_BeforeUpdate , StringValue       , Box_Lunghezza -> ""
+VBA-PCode:Form_Rising_Yen_CSA:11::Box_Lunghezza_BeforeUpdate , PartialEvaluation , Box_Lunghezza.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:58::Box_n_Lati_Parapetto_BeforeUpdate , HostAction        , MsgBox("n\u{b0} Lati con Parapetto: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:60::Box_n_Lati_Parapetto_BeforeUpdate , StringValue       , Box_n_Lati_Parapetto -> ""
+VBA-PCode:Form_Rising_Yen_CSA:60::Box_n_Lati_Parapetto_BeforeUpdate , PartialEvaluation , Box_n_Lati_Parapetto.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:51::Box_n_Muri_Appoggio_BeforeUpdate , HostAction        , MsgBox("n\u{b0} muri Appoggio: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:53::Box_n_Muri_Appoggio_BeforeUpdate , StringValue       , Box_n_Muri_Appoggio -> ""
+VBA-PCode:Form_Rising_Yen_CSA:53::Box_n_Muri_Appoggio_BeforeUpdate , PartialEvaluation , Box_n_Muri_Appoggio.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:72::Box_n_Orizzontali_BeforeUpdate , HostAction        , MsgBox("N\u{b0} Elementi orizzontali: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:Form_Rising_Yen_CSA:74::Box_n_Orizzontali_BeforeUpdate , StringValue       , Box_n_Orizzontali -> ""
+VBA-PCode:Form_Rising_Yen_CSA:74::Box_n_Orizzontali_BeforeUpdate , PartialEvaluation , Box_n_Orizzontali.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:146::CommandButton_Annulla_Click , HostAction        , Unload(Me)
+VBA-PCode:Form_Rising_Yen_CSA:153::CommandButton_OK_Click , HostAction        , MsgBox("La Larghezza \u{e8} obbligatoria")
+VBA-PCode:Form_Rising_Yen_CSA:154::CommandButton_OK_Click , PartialEvaluation , Me.Box_Larghezza.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:157::CommandButton_OK_Click , HostAction        , MsgBox("La Lunghezza \u{e8} obbligatoria")
+VBA-PCode:Form_Rising_Yen_CSA:158::CommandButton_OK_Click , PartialEvaluation , Me.Box_Lunghezza.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:161::CommandButton_OK_Click , HostAction        , MsgBox("H sotto quando tutto abbassato \u{e8} obbligatoria")
+VBA-PCode:Form_Rising_Yen_CSA:162::CommandButton_OK_Click , PartialEvaluation , Me.Box_H_Abbassato.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:165::CommandButton_OK_Click , HostAction        , MsgBox("H sotto quando tutto alzato \u{e8} obbligatoria")
+VBA-PCode:Form_Rising_Yen_CSA:166::CommandButton_OK_Click , PartialEvaluation , Me.Box_H_Alzato.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:169::CommandButton_OK_Click , HostAction        , MsgBox("H sotto \u{e8} obbligatoria")
+VBA-PCode:Form_Rising_Yen_CSA:170::CommandButton_OK_Click , PartialEvaluation , Me.Box_H_Sotto.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:173::CommandButton_OK_Click , HostAction        , MsgBox("H Piano Tatami \u{e8} obbligatoria")
+VBA-PCode:Form_Rising_Yen_CSA:174::CommandButton_OK_Click , PartialEvaluation , Me.Box_H_Piano_Tatami.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:177::CommandButton_OK_Click , HostAction        , MsgBox("H soffitto \u{e8} obbligatoria")
+VBA-PCode:Form_Rising_Yen_CSA:178::CommandButton_OK_Click , PartialEvaluation , Me.Box_H_Soffitto.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:181::CommandButton_OK_Click , HostAction        , MsgBox("Avendo specificato il n\u{b0} di orizzontali allora \u{e8} obbligatoria l\'altezza parapetto")
+VBA-PCode:Form_Rising_Yen_CSA:182::CommandButton_OK_Click , PartialEvaluation , Me.Box_Altezza_Parapetto.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:185::CommandButton_OK_Click , HostAction        , MsgBox("Avendo specificato l\'altezza parapetto allora il n\u{b0} di orizzontali \u{e8} obbligatorio")
+VBA-PCode:Form_Rising_Yen_CSA:186::CommandButton_OK_Click , PartialEvaluation , Me.Box_n_Orizzontali.SetFocus
+VBA-PCode:Form_Rising_Yen_CSA:229::CommandButton_OK_Click , HostAction        , Range(("B" & (Selection.Row + 1))).Select
+VBA-PCode:Form_Rising_Yen_CSA:233::CommandButton_OK_Click , HostAction        , Range(("B" & (Selection.Row + 1))).Select
+VBA-PCode:Form_Rising_Yen_CSA:237::CommandButton_OK_Click , HostAction        , Range(("B" & (Selection.Row + 1))).Select
+VBA-PCode:Form_Rising_Yen_CSA:241::CommandButton_OK_Click , HostAction        , Range(("B" & (Selection.Row + 1))).Select
+VBA-PCode:Form_Rising_Yen_CSA:245::CommandButton_OK_Click , HostAction        , Range(("B" & (Selection.Row + 1))).Select
+VBA-PCode:Form_Rising_Yen_CSA:246::CommandButton_OK_Click , HostAction        , Unload(Me)
+VBA-PCode:formPreventivi_Premio:3::CommandButton_Annulla_Click , HostAction        , Unload(Me)
+VBA-PCode:formPreventivi_Premio:4::CommandButton_Annulla_Click , HostAction        , Application.Run(Range("Macro.xls!Proteggi_foglio"))
+VBA-PCode:formPreventivi_Premio:9::CommandButton_OK_Click , HostAction        , MsgBox("La data del preventivo \u{e8} assente o scritta in maniera errata")
+VBA-PCode:formPreventivi_Premio:10::CommandButton_OK_Click , PartialEvaluation , Text_DataPrimoContatto.SetFocus
+VBA-PCode:formPreventivi_Premio:12::CommandButton_OK_Click , HostAction        , MsgBox("Manca il nome del venditore")
+VBA-PCode:formPreventivi_Premio:13::CommandButton_OK_Click , PartialEvaluation , ComboBox_Venditore_Preventivo.SetFocus
+VBA-PCode:formPreventivi_Premio:15::CommandButton_OK_Click , HostAction        , MsgBox("Manca la Filiale")
+VBA-PCode:formPreventivi_Premio:16::CommandButton_OK_Click , PartialEvaluation , ComboBox_Filiale.SetFocus
+VBA-PCode:formPreventivi_Premio:18::CommandButton_OK_Click , HostAction        , MsgBox("Manca la Descrizione del preventivo")
+VBA-PCode:formPreventivi_Premio:19::CommandButton_OK_Click , PartialEvaluation , Text_Descrizione_Sommaria.SetFocus
+VBA-PCode:formPreventivi_Premio:21::CommandButton_OK_Click , HostAction        , MsgBox("Manca il Cognome")
+VBA-PCode:formPreventivi_Premio:22::CommandButton_OK_Click , PartialEvaluation , Text_Cognome.SetFocus
+VBA-PCode:formPreventivi_Premio:24::CommandButton_OK_Click , HostAction        , MsgBox("Manca l\'importo del preventivo")
+VBA-PCode:formPreventivi_Premio:25::CommandButton_OK_Click , PartialEvaluation , Text_ImportoPrev.SetFocus
+VBA-PCode:formPreventivi_Premio:27::CommandButton_OK_Click , HostAction        , MsgBox("il numero di Conferma ordine \u{e8} compilato in modo errato")
+VBA-PCode:formPreventivi_Premio:28::CommandButton_OK_Click , PartialEvaluation , Text_Num_Ordine_03.SetFocus
+VBA-PCode:formPreventivi_Premio:35::CommandButton_OK_Click , HostAction        , Unload(Me)
+VBA-PCode:formPreventivi_Premio:40::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_foglio"))
+VBA-PCode:formPreventivi_Premio:41::CommandButton_OK_Click , CallEvaluation    , Fissa_i_Valori_nelle_celle_modificabili()
+VBA-PCode:formPreventivi_Premio:42::CommandButton_OK_Click , CallEvaluation    , Fissa_i_valori_nelle_celle_NON_modificabili()
+VBA-PCode:formPreventivi_Premio:44::CommandButton_OK_Click , CallEvaluation    , Inserisci_Formule_Sconti_e_Percentuali()
+VBA-PCode:formPreventivi_Premio:46::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Proteggi_foglio"))
+VBA-PCode:formPreventivi_Premio:51::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:formPreventivi_Premio:52::CommandButton_OK_Click , CallEvaluation    , Fissa_i_Valori_nelle_celle_modificabili()
+VBA-PCode:formPreventivi_Premio:54::CommandButton_OK_Click , CallEvaluation    , Inserisci_Formule_Sconti_e_Percentuali()
+VBA-PCode:formPreventivi_Premio:56::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:formPreventivi_Premio:58::CommandButton_OK_Click , HostAction        , Unload(Me)
+VBA-PCode:formPreventivi_Premio:103::Text_Cellulare1_BeforeUpdate , HostAction        , MsgBox("numero di cellulare: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:formPreventivi_Premio:106::Text_Cellulare1_BeforeUpdate , HostAction        , MsgBox("Non mettere numeri di telefono fissi")
+VBA-PCode:formPreventivi_Premio:113::Text_Cellulare2_BeforeUpdate , HostAction        , MsgBox("2\u{b0} numero di cellulare: Immettere solo valori numerici senza spazi, virgole o altri caratteri")
+VBA-PCode:formPreventivi_Premio:116::Text_Cellulare2_BeforeUpdate , HostAction        , MsgBox("Non mettere numeri di telefono fissi")
+VBA-PCode:formPreventivi_Premio:73::Text_Data_Ordine_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
+VBA-PCode:formPreventivi_Premio:76::Text_Data_Ordine_BeforeUpdate , HostAction        , MsgBox("La data dell\'ordine non pu\u{f2} essere successiva alla data attuale")
+VBA-PCode:formPreventivi_Premio:64::Text_DataPrimoContatto_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
+VBA-PCode:formPreventivi_Premio:67::Text_DataPrimoContatto_BeforeUpdate , HostAction        , MsgBox("La data del preventivo non pu\u{f2} essere antecedente pi\u{f9} di un giorno dalla data attuale")
+VBA-PCode:formPreventivi_Premio:96::Text_Importo_Ordine_PrezzoApplicato_BeforeUpdate , HostAction        , MsgBox("Importo Ordine prezzo Applicato: Immettere solo valori numerici")
+VBA-PCode:formPreventivi_Premio:89::Text_Importo_Ordine_PrezzoPieno_BeforeUpdate , HostAction        , MsgBox("Importo Ordine prezzo Pieno: Immettere solo valori numerici")
+VBA-PCode:formPreventivi_Premio:82::Text_ImportoPrev_BeforeUpdate , HostAction        , MsgBox("Importo Preventivo: Immettere solo valori numerici")
+VBA-PCode:formPreventivi_Premio:123::Text_Num_Ordine_03_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori numerici")
+VBA-PCode:formPreventivi_Premio:126::Text_Num_Ordine_03_BeforeUpdate , HostAction        , MsgBox("Questo Campo deve avere almento 6 cifre")
+VBA-PCode:formPreventivi_Premio:132::Text_Num_Ordine_04_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori numerici")
+VBA-PCode:formPreventivi_Premio:135::Text_Num_Ordine_04_BeforeUpdate , HostAction        , MsgBox("Questo Campo deve avere almento 4 cifre")
+VBA-PCode:frmImmissione:3::CommandButton_Annulla_Click , HostAction        , Unload(Me)
+VBA-PCode:frmImmissione:4::CommandButton_Annulla_Click , HostAction        , Application.Run(Range("Macro.xls!Proteggi_foglio"))
+VBA-PCode:frmImmissione:9::CommandButton_OK_Click , HostAction        , MsgBox("La data del primo contatto \u{e8} assente o scritta in maniera errata")
+VBA-PCode:frmImmissione:11::CommandButton_OK_Click , HostAction        , MsgBox("Manca la data dell\'ultimo contatto")
+VBA-PCode:frmImmissione:13::CommandButton_OK_Click , HostAction        , MsgBox("La data dell\'ultimo contatto \u{e8} scritta in maniera errata")
+VBA-PCode:frmImmissione:15::CommandButton_OK_Click , HostAction        , MsgBox("La data da Richiamare \u{e8} assente o scritta in maniera errata")
+VBA-PCode:frmImmissione:17::CommandButton_OK_Click , HostAction        , MsgBox("La data dell\'ordine non \u{e8} scritta in maniera corretta")
+VBA-PCode:frmImmissione:19::CommandButton_OK_Click , HostAction        , MsgBox("La data in cui abbiamo chiamato e non risponde non \u{e8} scritta in maniera corretta")
+VBA-PCode:frmImmissione:26::CommandButton_OK_Click , HostAction        , Unload(Me)
+VBA-PCode:frmImmissione:31::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_foglio"))
+VBA-PCode:frmImmissione:32::CommandButton_OK_Click , CallEvaluation    , Fissa_i_Valori_nelle_celle_modificabili()
+VBA-PCode:frmImmissione:170::Fissa_i_Valori_nelle_celle_modificabili , FullEvaluation    , i -> 9
+VBA-PCode:frmImmissione:33::CommandButton_OK_Click , CallEvaluation    , Fissa_i_valori_nelle_celle_NON_modificabili()
+VBA-PCode:frmImmissione:34::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Proteggi_foglio"))
+VBA-PCode:frmImmissione:39::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:frmImmissione:40::CommandButton_OK_Click , CallEvaluation    , Fissa_i_Valori_nelle_celle_modificabili()
+VBA-PCode:frmImmissione:170::Fissa_i_Valori_nelle_celle_modificabili , FullEvaluation    , i -> 9
+VBA-PCode:frmImmissione:41::CommandButton_OK_Click , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:frmImmissione:43::CommandButton_OK_Click , HostAction        , Unload(Me)
+VBA-PCode:frmImmissione:68::Text_chiamato_non_risp_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
+VBA-PCode:frmImmissione:63::Text_Data_Ordine_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
+VBA-PCode:frmImmissione:53::Text_DataPrimoContatto_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
+VBA-PCode:frmImmissione:58::Text_DataRichiamare_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa oppure \"\"NR\"\" se non c\'\u{e8} bisogno di richiamare")
+VBA-PCode:frmImmissione:48::Text_DataUltimoContatto_BeforeUpdate , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
+VBA-PCode:Funzioni:118::Cerca_Vert_anche_Fogli_Chiusi , HostAction        , ExecuteExcel4Macro(Argomento)
+VBA-PCode:Funzioni:34::PrelevaMaxValore          , HostAction        , MsgBox((Argomento))
+VBA-PCode:Funzioni:35::PrelevaMaxValore          , HostAction        , ExecuteExcel4Macro(Argomento)
+VBA-PCode:Macro_per_Scatolatrice:153::Macro3     , HostAction        , Selection.AutoFilter(Field: 24, Criteria1: "S")
+VBA-PCode:Macro_per_Scatolatrice:154::Macro3     , HostAction        , Selection.AutoFilter(Field: 25, Criteria1: "=")
+VBA-PCode:Macro_per_Scatolatrice:155::Macro3     , HostAction        , Range("X2").Select
+VBA-PCode:Macro_per_Scatolatrice:156::Macro3     , PartialEvaluation , ActiveCell.Offset(0, (-21)).Range("A1").Select
+VBA-PCode:Macro_per_Scatolatrice:157::Macro3     , HostAction        , Selection.Copy
+VBA-PCode:Macro_per_Scatolatrice:158::Macro3     , PartialEvaluation , ActiveCell.Offset(0, 19).Range("A1").Select
+VBA-PCode:Macro_per_Scatolatrice:159::Macro3     , HostAction        , Selection.PasteSpecial(Paste: xlPasteValues, Operation: xlNone, SkipBlanks: false, Transpose: false)
+VBA-PCode:Macro_per_Scatolatrice:160::Macro3     , PartialEvaluation , ActiveCell.Offset(0, (-1)).Range("A1").Select
+VBA-PCode:Macro_per_Scatolatrice:163::Macro3     , PartialEvaluation , ActiveCell.Offset(0, 2).Range("A1").Select
+VBA-PCode:Macro_per_Scatolatrice:165::Macro3     , PartialEvaluation , ActiveCell.Offset(0, 2).Range("A1").Select
+VBA-PCode:Macro_per_Scatolatrice:167::Macro3     , HostAction        , Selection.Copy
+VBA-PCode:Macro_per_Scatolatrice:168::Macro3     , HostAction        , Selection.PasteSpecial(Paste: xlPasteValues, Operation: xlNone, SkipBlanks: false, Transpose: false)
+VBA-PCode:Macro_per_Scatolatrice:169::Macro3     , PartialEvaluation , ActiveCell.Offset(2, (-1)).Range("A1").Select
+VBA-PCode:Macro_per_Scatolatrice:170::Macro3     , HostAction        , Range("X2").Select
+VBA-PCode:Macro_per_Scatolatrice:171::Macro3     , PartialEvaluation , Selection.CurrentRegion.Select
+VBA-PCode:Macro_per_Scatolatrice:173::Macro3     , HostAction        , Selection.Copy
+VBA-PCode:Macro_per_Scatolatrice:174::Macro3     , HostAction        , Workbooks.Add
+VBA-PCode:Macro_per_Scatolatrice:175::Macro3     , HostAction        , ActiveSheet.Paste
+VBA-PCode:Macro_per_Scatolatrice:176::Macro3     , HostAction        , Columns("A:A").Select
+VBA-PCode:Macro_per_Scatolatrice:178::Macro3     , HostAction        , Selection.Delete(Shift: xlToLeft)
+VBA-PCode:Macro_per_Scatolatrice:179::Macro3     , HostAction        , Columns("U:W").Select
+VBA-PCode:Macro_per_Scatolatrice:180::Macro3     , HostAction        , Selection.Delete(Shift: xlToLeft)
+VBA-PCode:Macro_per_Scatolatrice:181::Macro3     , HostAction        , Rows("1:1").Select
+VBA-PCode:Macro_per_Scatolatrice:182::Macro3     , HostAction        , Selection.Delete(Shift: xlUp)
+VBA-PCode:Macro_per_Scatolatrice:183::Macro3     , HostAction        , Range("B4").Select
+VBA-PCode:Macro_per_Scatolatrice:184::Macro3     , HostAction        , ActiveWorkbook.SaveAs(Filename: "C:\\Users\\Cinius\\Desktop\\lottoel6.txt", FileFormat: xlCSV, CreateBackup: false)
+VBA-PCode:Macro_per_Scatolatrice:185::Macro3     , HostAction        , ActiveWindow.Close
+VBA-PCode:Macro_per_Scatolatrice:186::Macro3     , HostAction        , ActiveSheet.ShowAllData
+VBA-PCode:Macro_per_Scatolatrice:187::Macro3     , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Macro_per_Scatolatrice:4::Scatolatrice_Macro_Principale , CallEvaluation    , Scatolatrice_Controllo_file_Armadi_Non_Sia_sola_lettura()
+VBA-PCode:Macro_per_Scatolatrice:146::Scatolatrice_Controllo_file_Armadi_Non_Sia_sola_lettura , HostAction        , MsgBox("Attenzione il file \u{e8} in sola lettura. La procedur\u{e0} verr\u{e0} terminata")
+VBA-PCode:Macro_per_Scatolatrice:5::Scatolatrice_Macro_Principale , CallEvaluation    , Scatolatrice_Controllo_accesso_Directory_dove_salvare_file_lotti()
+VBA-PCode:Macro_per_Scatolatrice:140::Scatolatrice_Controllo_accesso_Directory_dove_salvare_file_lotti , StringValue       , Percorso -> "\\\\master\\root_master\\Document\\scatolatrice\\"
+VBA-PCode:Macro_per_Scatolatrice:140::Scatolatrice_Controllo_accesso_Directory_dove_salvare_file_lotti , HostAction        , MsgBox("non si ha accesso alla directory \\\\master\\root_master\\Document\\scatolatrice\\ sulla scatolatrice. La procedur\u{e0} verr\u{e0} terminata")
+VBA-PCode:Macro_per_Scatolatrice:6::Scatolatrice_Macro_Principale , CallEvaluation    , Scatolatrice_Macro_che_sistema_i_valori_nelle_celle_da_Esportare()
+VBA-PCode:Macro_per_Scatolatrice:97::Scatolatrice_Macro_che_sistema_i_valori_nelle_celle_da_Esportare , PartialEvaluation , ActiveCell.SpecialCells(xlLastCell).Select
+VBA-PCode:Macro_per_Scatolatrice:98::Scatolatrice_Macro_che_sistema_i_valori_nelle_celle_da_Esportare , PartialEvaluation , Range(("X2:X" & Selection.Row))
+VBA-PCode:Macro_per_Scatolatrice:104::Scatolatrice_Macro_che_sistema_i_valori_nelle_celle_da_Esportare , HostAction        , MsgBox("manca il codice della scatola. La procedur\u{e0} verr\u{e0} terminata")
+VBA-PCode:Macro_per_Scatolatrice:105::Scatolatrice_Macro_che_sistema_i_valori_nelle_celle_da_Esportare , PartialEvaluation , RigadiPartenza.Range("D1").Select
+VBA-PCode:Macro_per_Scatolatrice:7::Scatolatrice_Macro_Principale , CallEvaluation    , Scatolatrice_Macro_che_crea_file_txt()
+VBA-PCode:Macro_per_Scatolatrice:28::Scatolatrice_Macro_che_crea_file_txt , PartialEvaluation , ActiveCell.SpecialCells(xlLastCell).Select
+VBA-PCode:Macro_per_Scatolatrice:33::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Sheets("Ordini_Imballaggio").Copy
+VBA-PCode:Macro_per_Scatolatrice:34::Scatolatrice_Macro_che_crea_file_txt , PartialEvaluation , Range(("X2:X" & Selection.Row))
+VBA-PCode:Macro_per_Scatolatrice:43::Scatolatrice_Macro_che_crea_file_txt , PartialEvaluation , RigadiPartenza.Delete(Shift: xlUp)
+VBA-PCode:Macro_per_Scatolatrice:58::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Columns("X:IU", Shift: xlToLeft).Delete(<omitted>)
+VBA-PCode:Macro_per_Scatolatrice:59::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Columns("A:C", Shift: xlToLeft).Delete(<omitted>)
+VBA-PCode:Macro_per_Scatolatrice:60::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Rows("1:1", Shift: xlUp).Delete(<omitted>)
+VBA-PCode:Macro_per_Scatolatrice:61::Scatolatrice_Macro_che_crea_file_txt , CallEvaluation    , Salva_in_formato_testo_con_separatore_a_scelta(";", "lotti.txt", "\\\\master\\root_master\\Document\\scatolatrice\\")
+VBA-PCode:Macro_per_Scatolatrice:63::Scatolatrice_Macro_che_crea_file_txt , HostAction        , ActiveWindow.Close(SaveChanges: false)
+VBA-PCode:Macro_per_Scatolatrice:64::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Windows("Armadi.xls").Activate
+VBA-PCode:Macro_per_Scatolatrice:65::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Sheets("Ordini_Imballaggio").Select
+VBA-PCode:Macro_per_Scatolatrice:68::Scatolatrice_Macro_che_crea_file_txt , PartialEvaluation , ActiveCell.SpecialCells(xlLastCell).Select
+VBA-PCode:Macro_per_Scatolatrice:69::Scatolatrice_Macro_che_crea_file_txt , PartialEvaluation , Range(("X2:X" & Selection.Row))
+VBA-PCode:Macro_per_Scatolatrice:78::Scatolatrice_Macro_che_crea_file_txt , HostAction        , ActiveWorkbook.Save
+VBA-PCode:Macro_per_Scatolatrice:79::Scatolatrice_Macro_che_crea_file_txt , PartialEvaluation , "871575594".Select
+VBA-PCode:Macro_per_Scatolatrice:83::Scatolatrice_Macro_che_crea_file_txt , HostAction        , ActiveWindow.Close(SaveChanges: false)
+VBA-PCode:Macro_per_Scatolatrice:84::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Windows("Armadi.xls").Activate
+VBA-PCode:Macro_per_Scatolatrice:85::Scatolatrice_Macro_che_crea_file_txt , HostAction        , Sheets("Ordini_Imballaggio").Select
+VBA-PCode:Macro_per_Scatolatrice:8::Scatolatrice_Macro_Principale , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Macro_su_CC:891::Controlla_Scritta_Soppalco_senza_Letto , FullEvaluation    , rng[Excel.Range] -> Range("Area_Descrizioni")
+VBA-PCode:Macro_su_CC:894::Controlla_Scritta_Soppalco_senza_Letto , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"\"Area_Descrizioni\"\", quindi non sar\u{e0} fatta la verifica se la scritta \"\"soppalco\"\" \u{e8} preceduta dalla scritta \"\"Letto\"\" ")
+VBA-PCode:Macro_su_CC:916::Controlla_Scritta_Soppalco_senza_Letto , PartialEvaluation , UCase(cella.Value)
+VBA-PCode:Macro_su_CC:917::Controlla_Scritta_Soppalco_senza_Letto , FullEvaluation    , i -> 1
+VBA-PCode:Macro_su_CC:922::Controlla_Scritta_Soppalco_senza_Letto , HostAction        , MsgBox("Trovato \'SOPPALCO\' senza \'LETTO\' nella cella selezionata")
+VBA-PCode:Macro_su_CC:923::Controlla_Scritta_Soppalco_senza_Letto , PartialEvaluation , cella.Select
+VBA-PCode:Macro_su_CC:88::Inserisce_Scritta_Costo_Consegna_da_Concordare , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:89::Inserisce_Scritta_Costo_Consegna_da_Concordare , HostAction        , InputBox((((("Immettere tempi di produzione in mesi" & vbCrLf) & "(esempio: 2/3)") & vbCrLf) & "Se i tempi di produzione sono inferiori al mese immettere qualsiasi valore e poi correggere la frase risultante"), "", "3")
+VBA-PCode:Macro_su_CC:91::Inserisce_Scritta_Costo_Consegna_da_Concordare , HostAction        , MsgBox("valore non corretto, ripetere il comando!!")
+VBA-PCode:Macro_su_CC:122::Inserisce_Scritta_Costo_Consegna_da_Concordare , HostAction        , MsgBox("La cella delle Note contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:131::Inserisce_Scritta_Costo_Montaggio_Con_Personale_Esterno , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:132::Inserisce_Scritta_Costo_Montaggio_Con_Personale_Esterno , HostAction        , InputBox((((("Immettere tempi di produzione in mesi" & vbCrLf) & "(esempio: 2/3)") & vbCrLf) & "Se i tempi di produzione sono inferiori al mese immettere qualsiasi valore e poi correggere la frase risultante"), "", "3")
+VBA-PCode:Macro_su_CC:134::Inserisce_Scritta_Costo_Montaggio_Con_Personale_Esterno , HostAction        , MsgBox("valore non corretto, ripetere il comando!!")
+VBA-PCode:Macro_su_CC:165::Inserisce_Scritta_Costo_Montaggio_Con_Personale_Esterno , HostAction        , MsgBox("La cella delle Note contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:221::Inserisce_Scritta_Curvatura_Ante , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Conf_T")
+VBA-PCode:Macro_su_CC:222::Inserisce_Scritta_Curvatura_Ante , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:224::Inserisce_Scritta_Curvatura_Ante , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:229::Inserisce_Scritta_Curvatura_Ante , HostAction        , MsgBox("Per inserire questa dicitura sono necessarie 3 righe consecutive vuote")
+VBA-PCode:Macro_su_CC:232::Inserisce_Scritta_Curvatura_Ante , HostAction        , MsgBox("Per inserire questa dicitura sono necessarie 3 righe consecutive vuote")
+VBA-PCode:Macro_su_CC:68::Inserisce_Scritta_Legno_Grezzo , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:70::Inserisce_Scritta_Legno_Grezzo , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:80::Inserisce_Scritta_Legno_Grezzo , HostAction        , MsgBox("La cella contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:259::Inserisce_Scritta_Parapetto , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Conf_T")
+VBA-PCode:Macro_su_CC:260::Inserisce_Scritta_Parapetto , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:262::Inserisce_Scritta_Parapetto , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:267::Inserisce_Scritta_Parapetto , FullEvaluation    , Num_righe_necessarie -> 2
+VBA-PCode:Macro_su_CC:267::Inserisce_Scritta_Parapetto , HostAction        , MsgBox(((("Per inserire questa dicitura sono necessarie " & 2) & " righe consecutive vuote")))
+VBA-PCode:Macro_su_CC:272::Inserisce_Scritta_Parapetto , FullEvaluation    , i -> 0
+VBA-PCode:Macro_su_CC:274::Inserisce_Scritta_Parapetto , HostAction        , MsgBox(((("Per inserire questa dicitura sono necessarie " & 2) & " righe consecutive vuote")))
+VBA-PCode:Macro_su_CC:299::Inserisce_Scritta_Parapetto_Scale , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Conf_T")
+VBA-PCode:Macro_su_CC:300::Inserisce_Scritta_Parapetto_Scale , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:302::Inserisce_Scritta_Parapetto_Scale , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:307::Inserisce_Scritta_Parapetto_Scale , FullEvaluation    , Num_righe_necessarie -> 2
+VBA-PCode:Macro_su_CC:307::Inserisce_Scritta_Parapetto_Scale , HostAction        , MsgBox(((("Per inserire questa dicitura sono necessarie " & 2) & " righe consecutive vuote")))
+VBA-PCode:Macro_su_CC:310::Inserisce_Scritta_Parapetto_Scale , FullEvaluation    , i -> 0
+VBA-PCode:Macro_su_CC:312::Inserisce_Scritta_Parapetto_Scale , HostAction        , MsgBox(((("Per inserire questa dicitura sono necessarie " & 2) & " righe consecutive vuote")))
+VBA-PCode:Macro_su_CC:47::Inserisce_Scritta_Rateizzazione , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:49::Inserisce_Scritta_Rateizzazione , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:53::Inserisce_Scritta_Rateizzazione , HostAction        , MsgBox("La rateizzazione \u{e8} permessa solo in Italia")
+VBA-PCode:Macro_su_CC:56::Inserisce_Scritta_Rateizzazione , HostAction        , MsgBox("La rateizzazione \u{e8} permessa solo in Italia")
+VBA-PCode:Macro_su_CC:61::Inserisce_Scritta_Rateizzazione , HostAction        , MsgBox("La cella contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:171::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:174::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Replace(Range("Cognome").Value, " ", "")
+VBA-PCode:Macro_su_CC:174::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Range("Cognome")
+VBA-PCode:Macro_su_CC:175::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Replace(Cognome, ".", "-")
+VBA-PCode:Macro_su_CC:176::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Replace(Cognome, ",", "-")
+VBA-PCode:Macro_su_CC:177::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Replace(Range("Nome").Value, " ", "")
+VBA-PCode:Macro_su_CC:177::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Range("Nome")
+VBA-PCode:Macro_su_CC:178::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Replace(Nome, ".", "-")
+VBA-PCode:Macro_su_CC:179::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Replace(Nome, ",", "-")
+VBA-PCode:Macro_su_CC:181::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Left(Cognome, 5)
+VBA-PCode:Macro_su_CC:183::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , PartialEvaluation , Left(Nome, 2)
+VBA-PCode:Macro_su_CC:187::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:189::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , HostAction        , Range(("B" & Selection.Row)).Select
+VBA-PCode:Macro_su_CC:191::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , HostAction        , Range(("l" & Selection.Row)).Select
+VBA-PCode:Macro_su_CC:193::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , HostAction        , Range(("c" & Selection.Row)).Select
+VBA-PCode:Macro_su_CC:195::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , HostAction        , InputBox("Immettere l\'importo di valutazione dell\'usato", "", "")
+VBA-PCode:Macro_su_CC:197::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , HostAction        , MsgBox("valore non corretto, ripetere il comando!!")
+VBA-PCode:Macro_su_CC:210::Inserisce_Scritta_Reso_Mobili_Cinius_Usati_con_Valutazione , HostAction        , MsgBox("La cella contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:7::Inserisce_Scritta_Sconto , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:9::Inserisce_Scritta_Sconto , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:20::Inserisce_Scritta_Sconto , HostAction        , MsgBox("La cella contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:27::Inserisce_Scritta_Spedizione_a_Montatore , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:29::Inserisce_Scritta_Spedizione_a_Montatore , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:40::Inserisce_Scritta_Spedizione_a_Montatore , HostAction        , MsgBox("La cella contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:337::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Conf_T")
+VBA-PCode:Macro_su_CC:338::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:340::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:345::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto , FullEvaluation    , Num_righe_necessarie -> 3
+VBA-PCode:Macro_su_CC:345::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto , HostAction        , MsgBox(((("Per inserire questa dicitura sono necessarie " & 3) & " righe consecutive vuote")))
+VBA-PCode:Macro_su_CC:348::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto , FullEvaluation    , i -> 0
+VBA-PCode:Macro_su_CC:350::Inserisce_Scritta_Spiegazione_Prezzo_Parapetto , HostAction        , MsgBox(((("Per inserire questa dicitura sono necessarie " & 3) & " righe consecutive vuote")))
+VBA-PCode:Macro_su_CC:376::Inserisce_Subtotale   , PartialEvaluation , Range("Lingua")
+VBA-PCode:Macro_su_CC:378::Inserisce_Subtotale   , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC:390::Inserisce_Subtotale   , HostAction        , MsgBox("La cella contiene gi\u{e0} un testo, cancellarlo prima di procedere")
+VBA-PCode:Macro_su_CC:448::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , MsgBox("Attenzione! questa Conferma Ordine \u{e8} gi\u{e0} stata assegnata.  Spostare le righe potrebbe poi rendere meno efficiente il sistema di scarico automatico delle DDT")
+VBA-PCode:Macro_su_CC:460::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_Codici")
+VBA-PCode:Macro_su_CC:463::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_Codici")
+VBA-PCode:Macro_su_CC:463::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_Codici")
+VBA-PCode:Macro_su_CC:471::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_Codici", After: "Elenco_Partite_IVA_corrette", LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByRows, SearchDirection: xlPrevious).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>)
+VBA-PCode:Macro_su_CC:471::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_Codici", After: "Elenco_Partite_IVA_corrette", LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByRows, SearchDirection: xlPrevious)
+VBA-PCode:Macro_su_CC:477::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_N_Pezzi", After: "Elenco_Partite_IVA_corrette", LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByRows, SearchDirection: xlPrevious).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>)
+VBA-PCode:Macro_su_CC:477::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_N_Pezzi", After: "Elenco_Partite_IVA_corrette", LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByRows, SearchDirection: xlPrevious)
+VBA-PCode:Macro_su_CC:483::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_Descrizioni", After: "Elenco_Partite_IVA_corrette", LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByRows, SearchDirection: xlPrevious).Find(<omitted>, <omitted>, <omitted>, <omitted>, <omitted>, <omitted>)
+VBA-PCode:Macro_su_CC:483::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Range("Area_Descrizioni", After: "Elenco_Partite_IVA_corrette", LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByRows, SearchDirection: xlPrevious)
+VBA-PCode:Macro_su_CC:490::Inserisci_Elimina_Righe_Conferma_Ordine , PartialEvaluation , Application.Max(UltimaRigaConValoreArea_Codici, UltimaRigaConValoreArea_N_Pezzi, UltimaRigaConValoreArea_Descrizioni)
+VBA-PCode:Macro_su_CC:494::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , MsgBox("Seleziona un intervallo di celle contiguo.", vbExclamation)
+VBA-PCode:Macro_su_CC:500::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , MsgBox("La selezione deve essere all\'interno dell\'area dei codici.", vbExclamation)
+VBA-PCode:Macro_su_CC:510::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , MsgBox("Non ci sono righe sufficienti libere per spostare quelle attuali.", vbExclamation)
+VBA-PCode:Macro_su_CC:514::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Macro_su_CC:516::Inserisci_Elimina_Righe_Conferma_Ordine , CallEvaluation    , Slitta_Riga(Riga_del_Ciclo, (Riga_del_Ciclo + NumRigheDaSlittare))
+VBA-PCode:Macro_su_CC:547::Slitta_Riga           , HostAction        , Range((colonna & Riga_Da)).ClearContents
+VBA-PCode:Macro_su_CC:554::Slitta_Riga           , PartialEvaluation , Left(colonna_unita, (InStr(colonna_unita, ":") - 1))
+VBA-PCode:Macro_su_CC:519::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , Application.Run(Range("Personal.xls!Proteggi"))
+VBA-PCode:Macro_su_CC:525::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Macro_su_CC:527::Inserisci_Elimina_Righe_Conferma_Ordine , CallEvaluation    , Slitta_Riga(Riga_del_Ciclo, (Riga_del_Ciclo - NumRigheDaSlittare))
+VBA-PCode:Macro_su_CC:547::Slitta_Riga           , HostAction        , Range((colonna & Riga_Da)).ClearContents
+VBA-PCode:Macro_su_CC:554::Slitta_Riga           , PartialEvaluation , Left(colonna_unita, (InStr(colonna_unita, ":") - 1))
+VBA-PCode:Macro_su_CC:530::Inserisci_Elimina_Righe_Conferma_Ordine , HostAction        , Application.Run(Range("Personal.xls!Proteggi"))
+VBA-PCode:Macro_su_CC:421::Modalità_Stampa_CC_normale , HostAction        , ActiveSheet.Shapes.Range(array("Rett_Up", "Rett_Up2", "Venditore", "Venditore_Nome")).Select
+VBA-PCode:Macro_su_CC:428::Modalità_Stampa_CC_normale , PartialEvaluation , Selection.ShapeRange.ZOrder(msoSendToBack)
+VBA-PCode:Macro_su_CC:440::Modalità_Stampa_CC_normale , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Macro_su_CC:396::Modalità_Stampa_Preventivo , HostAction        , ActiveSheet.Shapes.Range(array("Rett_Up", "Rett_Up2", "Venditore", "Venditore_Nome")).Select
+VBA-PCode:Macro_su_CC:401::Modalità_Stampa_Preventivo , HostAction        , ShapeRange.Fill.Solid
+VBA-PCode:Macro_su_CC:405::Modalità_Stampa_Preventivo , PartialEvaluation , Selection.ShapeRange.ZOrder(msoBringToFront)
+VBA-PCode:Macro_su_CC:417::Modalità_Stampa_Preventivo , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:Macro_su_CC:950::Pulsante_Preventivo_Clic , FullEvaluation    , i -> 1
+VBA-PCode:Macro_su_CC:952::Pulsante_Preventivo_Clic , HostAction        , MsgBox("Manca la Data Consegna ideale")
+VBA-PCode:Macro_su_CC:954::Pulsante_Preventivo_Clic , HostAction        , Range(CampiDaControllare(i, 1)).Select
+VBA-PCode:Macro_su_CC:962::Pulsante_Preventivo_Clic , HostAction        , MsgBox("Passando da preventivo a ordine \u{e8} necessario inserire una nuova data d\'ordine")
+VBA-PCode:Macro_su_CC:963::Pulsante_Preventivo_Clic , HostAction        , Range("Data_ordine").Select
+VBA-PCode:Macro_su_CC:579::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("[Macro.xls]Macro1!Col_Cod_Conf")
+VBA-PCode:Macro_su_CC:580::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Conf")
+VBA-PCode:Macro_su_CC:581::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("[Macro.xls]Macro1!Col_P_Consigl_Conf")
+VBA-PCode:Macro_su_CC:582::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("[Macro.xls]Macro1!Col_P_Pieno_Conf_Autom")
+VBA-PCode:Macro_su_CC:583::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("[Macro.xls]Macro1!Col_P_Pieno_Conf")
+VBA-PCode:Macro_su_CC:586::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("Area_Codici")
+VBA-PCode:Macro_su_CC:589::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("Area_Codici")
+VBA-PCode:Macro_su_CC:589::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , PartialEvaluation , Range("Area_Codici")
+VBA-PCode:Macro_su_CC:597::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , HostAction        , MsgBox("La selezione deve essere all\'interno dell\'area dei codici.", vbExclamation)
+VBA-PCode:Macro_su_CC:603::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Macro_su_CC:614::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , HostAction        , Cells(currentRow, Col_P_Cons).ClearContents
+VBA-PCode:Macro_su_CC:620::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , HostAction        , Cells(currentRow, Col_P_Pieno).ClearContents
+VBA-PCode:Macro_su_CC:621::Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Macro_su_CC:637::Trova_se_manca_Nota_Parapetto , FullEvaluation    , rng[Excel.Range] -> Range("Area_Descrizioni")
+VBA-PCode:Macro_su_CC:640::Trova_se_manca_Nota_Parapetto , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"\"Area_Descrizioni\"\", quindi non sar\u{e0} fatta la verifica sulla dicitura dei Parapetti")
+VBA-PCode:Macro_su_CC:689::Trova_se_manca_Nota_Parapetto , FullEvaluation    , areaDescrizione[Excel.Range] -> Range("Area_Descrizioni")
+VBA-PCode:Macro_su_CC:711::Trova_se_manca_Nota_Parapetto , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(parola, LookAt: xlPart, LookIn: xlValues, MatchCase: false)
+VBA-PCode:Macro_su_CC:732::Trova_se_manca_Nota_Parapetto , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(parola, LookIn: xlValues, LookAt: xlPart, MatchCase: false)
+VBA-PCode:Macro_su_CC:736::Trova_se_manca_Nota_Parapetto , FullEvaluation    , primaCellaTrovata[Excel.Range] -> cellaTrovata
+VBA-PCode:Macro_su_CC:759::Trova_se_manca_Nota_Parapetto , PartialEvaluation , areaDescrizione[Excel.Range].FindNext(After: cellaTrovata)
+VBA-PCode:Macro_su_CC:777::Trova_se_manca_Nota_Parapetto , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(Nota, LookIn: xlValues, LookAt: xlPart, MatchCase: false)
+VBA-PCode:Macro_su_CC:795::Trova_se_manca_Nota_Parapetto , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(Nota, LookIn: xlValues, LookAt: xlPart, MatchCase: false)
+VBA-PCode:Macro_su_CC:981::Trova_se_manca_Nota_Prezzo_Parapetto , FullEvaluation    , rng[Excel.Range] -> Range("Area_Descrizioni")
+VBA-PCode:Macro_su_CC:984::Trova_se_manca_Nota_Prezzo_Parapetto , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"\"Area_Descrizioni\"\", quindi non sar\u{e0} fatta la verifica sulla frase per i Parapetti prezzati")
+VBA-PCode:Macro_su_CC:1007::Trova_se_manca_Nota_Prezzo_Parapetto , FullEvaluation    , areaDescrizione[Excel.Range] -> Range("Area_Descrizioni")
+VBA-PCode:Macro_su_CC:1018::Trova_se_manca_Nota_Prezzo_Parapetto , PartialEvaluation , Range("[Macro.xls]Macro1!Col_P_Tot_Prod_Conf")
+VBA-PCode:Macro_su_CC:1060::Trova_se_manca_Nota_Prezzo_Parapetto , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(Nota, LookIn: xlValues, LookAt: xlPart, MatchCase: false)
+VBA-PCode:Macro_su_CC_compilaz_ord:27::Attiva_form_Compilazione_Letti_Soppalco , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Conf_T")
+VBA-PCode:Macro_su_CC_compilaz_ord:30::Attiva_form_Compilazione_Letti_Soppalco , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC_compilaz_ord:35::Attiva_form_Compilazione_Letti_Soppalco , HostAction        , MsgBox("Per inserire questa dicitura sono necessarie 5 righe consecutive vuote")
+VBA-PCode:Macro_su_CC_compilaz_ord:38::Attiva_form_Compilazione_Letti_Soppalco , HostAction        , MsgBox("Per inserire questa dicitura sono necessarie 5 righe consecutive vuote")
+VBA-PCode:Macro_su_CC_compilaz_ord:42::Attiva_form_Compilazione_Letti_Soppalco , PartialEvaluation , Form_Rising_Yen_CSA.Show
+VBA-PCode:Macro_su_CC_compilaz_ord:4::Attiva_form_Compilazione_ordine_Pareti , PartialEvaluation , Range("[Macro.xls]Macro1!Col_M_Conf_T")
+VBA-PCode:Macro_su_CC_compilaz_ord:7::Attiva_form_Compilazione_ordine_Pareti , HostAction        , MsgBox("Non si pu\u{f2} scrivere in questa riga")
+VBA-PCode:Macro_su_CC_compilaz_ord:12::Attiva_form_Compilazione_ordine_Pareti , HostAction        , MsgBox("Per inserire questa dicitura sono necessarie 9 righe consecutive vuote")
+VBA-PCode:Macro_su_CC_compilaz_ord:15::Attiva_form_Compilazione_ordine_Pareti , HostAction        , MsgBox("Per inserire questa dicitura sono necessarie 9 righe consecutive vuote")
+VBA-PCode:Macro_su_CC_compilaz_ord:19::Attiva_form_Compilazione_ordine_Pareti , PartialEvaluation , Form_Pareti_Scorrevoli.Show
+VBA-PCode:Modulo_Vari:2::aggiungi_colonne        , HostAction        , Columns("P:P").Select
+VBA-PCode:Modulo_Vari:3::aggiungi_colonne        , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:4::aggiungi_colonne        , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:5::aggiungi_colonne        , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:6::aggiungi_colonne        , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:7::aggiungi_colonne        , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:8::aggiungi_colonne        , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:9::aggiungi_colonne        , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:10::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:11::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:12::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:13::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:14::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:15::aggiungi_colonne       , HostAction        , Columns("AD:AD").Select
+VBA-PCode:Modulo_Vari:16::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:17::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:18::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:19::aggiungi_colonne       , HostAction        , ActiveWindow.SmallScroll(ToRight: 4)
+VBA-PCode:Modulo_Vari:20::aggiungi_colonne       , HostAction        , ActiveWindow.LargeScroll(ToRight: 1)
+VBA-PCode:Modulo_Vari:21::aggiungi_colonne       , HostAction        , Columns("AQ:AQ").Select
+VBA-PCode:Modulo_Vari:22::aggiungi_colonne       , HostAction        , Selection.Delete(Shift: xlToLeft)
+VBA-PCode:Modulo_Vari:23::aggiungi_colonne       , HostAction        , Selection.Delete(Shift: xlToLeft)
+VBA-PCode:Modulo_Vari:24::aggiungi_colonne       , HostAction        , Columns("AW:AW").Select
+VBA-PCode:Modulo_Vari:25::aggiungi_colonne       , HostAction        , Selection.Cut
+VBA-PCode:Modulo_Vari:26::aggiungi_colonne       , HostAction        , ActiveWindow.LargeScroll(ToRight: -1)
+VBA-PCode:Modulo_Vari:27::aggiungi_colonne       , HostAction        , Columns("AD:AD").Select
+VBA-PCode:Modulo_Vari:28::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:29::aggiungi_colonne       , HostAction        , ActiveWindow.LargeScroll(ToRight: 2)
+VBA-PCode:Modulo_Vari:30::aggiungi_colonne       , HostAction        , Columns("Ax:Ax").Select
+VBA-PCode:Modulo_Vari:31::aggiungi_colonne       , HostAction        , Selection.Insert(Shift: xlToRight)
+VBA-PCode:Modulo_Vari:550::Attendi_xxx_secondi   , HostAction        , DoEvents()
+VBA-PCode:Modulo_Vari:134::Attiva_Form           , PartialEvaluation , frmImmissione.Show
+VBA-PCode:Modulo_Vari:137::Attiva_Form           , HostAction        , MsgBox("Per avviare il modulo di immissione dati posizionarsi prima sopra il record che si vuole aggiornare")
+VBA-PCode:Modulo_Vari:144::Attiva_Form_Preventivi_Premio , PartialEvaluation , formPreventivi_Premio.Show
+VBA-PCode:Modulo_Vari:147::Attiva_Form_Preventivi_Premio , HostAction        , MsgBox("Per avviare il modulo di immissione dati posizionarsi prima sopra il record che si vuole aggiornare")
+VBA-PCode:Modulo_Vari:338::Cerca_Codice_nel_File_Produzioni , FullEvaluation    , Foglio_di_Partenza[Excel.Worksheet] -> ActiveSheet
+VBA-PCode:Modulo_Vari:346::Cerca_Codice_nel_File_Produzioni , HostAction        , InputBox("Codice del prodotto da cercare", <omitted>, Codice_proposto)
+VBA-PCode:Modulo_Vari:351::Cerca_Codice_nel_File_Produzioni , HostAction        , Application.Run("Personal.xls!Apri_Armadi")
+VBA-PCode:Modulo_Vari:355::Cerca_Codice_nel_File_Produzioni , HostAction        , ws[Excel.Worksheet].Select
+VBA-PCode:Modulo_Vari:356::Cerca_Codice_nel_File_Produzioni , FullEvaluation    , c[Excel.Range] -> ws.Range("a:a", LookIn: xlValues, LookAt: xlWhole, MatchCase: false).Find(<omitted>, <omitted>, <omitted>, Codice_da_Cercare)
+VBA-PCode:Modulo_Vari:358::Cerca_Codice_nel_File_Produzioni , HostAction        , c[Excel.Range].Select
+VBA-PCode:Modulo_Vari:364::Cerca_Codice_nel_File_Produzioni , HostAction        , MsgBox("Valore non trovato")
+VBA-PCode:Modulo_Vari:365::Cerca_Codice_nel_File_Produzioni , HostAction        , Foglio_di_Partenza[Excel.Worksheet].Activate
+VBA-PCode:Modulo_Vari:430::CercaFileEColora      , PartialEvaluation , Range("[Personal.xls]Macro1!Numero_Posizioni_Ordini")
+VBA-PCode:Modulo_Vari:435::CercaFileEColora      , FullEvaluation    , i -> 1
+VBA-PCode:Modulo_Vari:441::CercaFileEColora      , PartialEvaluation , Cells(Rows.Count, "AB").End(xlUp)
+VBA-PCode:Modulo_Vari:441::CercaFileEColora      , PartialEvaluation , Cells(Rows.Count, "AB")
+VBA-PCode:Modulo_Vari:445::CercaFileEColora      , PartialEvaluation , Range(("AB1:AB" & ultimaRiga))
+VBA-PCode:Modulo_Vari:457::CercaFileEColora      , PartialEvaluation , Replace(contenutoCella, ".", "_")
+VBA-PCode:Modulo_Vari:459::CercaFileEColora      , PartialEvaluation , Left(NomeFile, (posizioneSpazio - 1))
+VBA-PCode:Modulo_Vari:464::CercaFileEColora      , PartialEvaluation , directories(1)
+VBA-PCode:Modulo_Vari:471::CercaFileEColora      , CallEvaluation    , Colora_di_Rosso(Cells(cella.Row, "BP"))
+VBA-PCode:Modulo_Vari:96::Colora_di_Rosso        , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:100::Colora_di_Rosso       , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:473::CercaFileEColora      , CallEvaluation    , Scolora_La_Cella(Cells(cella.Row, "BP"))
+VBA-PCode:Modulo_Vari:107::Scolora_La_Cella      , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:111::Scolora_La_Cella      , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:60::Colora_scolora_di_Azzurro , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:68::Colora_scolora_di_Azzurro , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:43::Colora_scolora_di_Giallo , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:51::Colora_scolora_di_Giallo , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:79::Colora_scolora_di_Rosa , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:87::Colora_scolora_di_Rosa , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:293::Condivisione_Disattiva , HostAction        , ActiveWorkbook.ExclusiveAccess
+VBA-PCode:Modulo_Vari:120::Copia_Formato_da_sopra_a_sotto , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:122::Copia_Formato_da_sopra_a_sotto , PartialEvaluation , ActiveCell.Offset((-1), 0).Range("A1").Select
+VBA-PCode:Modulo_Vari:123::Copia_Formato_da_sopra_a_sotto , HostAction        , Selection.Copy
+VBA-PCode:Modulo_Vari:124::Copia_Formato_da_sopra_a_sotto , PartialEvaluation , ActiveCell.Offset(1, 0).Range("A1").Select
+VBA-PCode:Modulo_Vari:125::Copia_Formato_da_sopra_a_sotto , HostAction        , Selection.PasteSpecial(Paste: xlFormats, Operation: xlNone, SkipBlanks: false, Transpose: false)
+VBA-PCode:Modulo_Vari:128::Copia_Formato_da_sopra_a_sotto , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:379::Esporta_Mod_Cinzia    , HostAction        , Application.FileDialog(msoFileDialogSaveAs)
+VBA-PCode:Modulo_Vari:382::Esporta_Mod_Cinzia    , HostAction        , Sheets("Mod_Cinzia").Select
+VBA-PCode:Modulo_Vari:383::Esporta_Mod_Cinzia    , HostAction        , Sheets("Mod_Cinzia").Copy
+VBA-PCode:Modulo_Vari:385::Esporta_Mod_Cinzia    , EnvEmulation      , Environ("USERPROFILE") -> "C:\\Users\\Public"
+VBA-PCode:Modulo_Vari:391::Esporta_Mod_Cinzia    , PartialEvaluation , dlgSave.Show()
+VBA-PCode:Modulo_Vari:394::Esporta_Mod_Cinzia    , PartialEvaluation , SelectedItems(1)
+VBA-PCode:Modulo_Vari:398::Esporta_Mod_Cinzia    , HostAction        , ActiveWorkbook.SaveAs(Filename: sPath, FileFormat: xlNormal)
+VBA-PCode:Modulo_Vari:399::Esporta_Mod_Cinzia    , HostAction        , ActiveWorkbook.Close(SaveChanges: false)
+VBA-PCode:Modulo_Vari:402::Esporta_Mod_Cinzia    , HostAction        , MsgBox("Ora che il modello \u{e8} stato salvato su un file nel Desktop vuoi cancellare il contenuto del foglio Mod_Cinzia (Suggerito: SI)", vbYesNo, "Domanda")
+VBA-PCode:Modulo_Vari:404::Esporta_Mod_Cinzia    , PartialEvaluation , ActiveCell.SpecialCells(xlLastCell).Select
+VBA-PCode:Modulo_Vari:405::Esporta_Mod_Cinzia    , HostAction        , Range(Selection, Cells(2, 1)).Select
+VBA-PCode:Modulo_Vari:406::Esporta_Mod_Cinzia    , HostAction        , Selection.ClearContents
+VBA-PCode:Modulo_Vari:408::Esporta_Mod_Cinzia    , PartialEvaluation , "871575594".Select
+VBA-PCode:Modulo_Vari:483::Incolla_Solo_Valori   , HostAction        , Selection.PasteSpecial(Paste: xlPasteValues)
+VBA-PCode:Modulo_Vari:560::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , FullEvaluation    , wsOrigine[Excel.Worksheet] -> ActiveSheet
+VBA-PCode:Modulo_Vari:562::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , FullEvaluation    , wsFiltro[Excel.Worksheet] -> Sheets("Foglio_Filtro")
+VBA-PCode:Modulo_Vari:569::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:577::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , wsOrigine[Excel.Worksheet].Columns("A:AZ", CopyToRange: wsFiltro.Range("Estrai", CriteriaRange: wsFiltro.Range("Criteri", Action: xlFilterCopy)), Unique: false).AdvancedFilter(<omitted>, <omitted>, <omitted>, <omitted>)
+VBA-PCode:Modulo_Vari:584::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , wsFiltro[Excel.Worksheet].Range("A1").CurrentRegion.Copy
+VBA-PCode:Modulo_Vari:586::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , wsOrigine[Excel.Worksheet].Activate
+VBA-PCode:Modulo_Vari:587::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , wsOrigine[Excel.Worksheet].Pictures.Paste(Link: true).Select
+VBA-PCode:Modulo_Vari:593::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , wsOrigine[Excel.Worksheet].Shapes(wsOrigine.Shapes.Count).Fill.Solid
+VBA-PCode:Modulo_Vari:601::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:609::Inserisce_Filtro_Avanzato_Prodotti_come_Immagine , HostAction        , MsgBox("Errore creazione filtro")
+VBA-PCode:Modulo_Vari:492::Inserisce_Pivot_Fatture , CallEvaluation    , Cerca_Vert_anche_Fogli_Chiusi(Selection.Value, "M:\\Document\\Excel\\Fatture\\", "Database_Fatt_Bolle.xls", "Fatt_Bolle", "Col_DESTINATARIO1", 1, "False")
+VBA-PCode:Modulo_Vari:494::Inserisce_Pivot_Fatture , HostAction        , MsgBox("Nome cliente non trovato nel Database Fatture Bolle")
+VBA-PCode:Modulo_Vari:495::Inserisce_Pivot_Fatture , PartialEvaluation , Sheets("Pivot_Fatture").PivotTables("Tabella_pivot1").RefreshTable
+VBA-PCode:Modulo_Vari:501::Inserisce_Pivot_Fatture , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:511::Inserisce_Pivot_Fatture , HostAction        , ActiveWorkbook.Sheets("Pivot_Fatture").Range("Tebella_Pivot_Fatture").Copy
+VBA-PCode:Modulo_Vari:512::Inserisce_Pivot_Fatture , PartialEvaluation , ActiveSheet.Pictures.Paste(Link: true).Select
+VBA-PCode:Modulo_Vari:517::Inserisce_Pivot_Fatture , HostAction        , ActiveSheet.Shapes(ActiveSheet.Shapes.Count).Fill.Solid
+VBA-PCode:Modulo_Vari:524::Inserisce_Pivot_Fatture , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:531::Inserisce_Pivot_Fatture , PartialEvaluation , Sheets("Pivot_Fatture").PivotTables("Tabella_pivot1").RefreshTable
+VBA-PCode:Modulo_Vari:154::Nuovo_Preventivo      , HostAction        , Cells((WorksheetFunction.CountA(Range("Col_n_prev")) + 1), Range("Col_n_prev").Column).Select
+VBA-PCode:Modulo_Vari:156::Nuovo_Preventivo      , HostAction        , Application.Run(Range("Personal.xls!Inserisci_N_Preventivo"))
+VBA-PCode:Modulo_Vari:158::Nuovo_Preventivo      , HostAction        , MsgBox(Range("[Personal.xls]Macro1!Num_preventivo").Value)
+VBA-PCode:Modulo_Vari:159::Nuovo_Preventivo      , PartialEvaluation , frmImmissione.Show
+VBA-PCode:Modulo_Vari:164::Nuovo_Preventivo_per_premio , HostAction        , Cells((WorksheetFunction.CountA(Range("Col_n_prev")) + 1), Range("Col_n_prev").Column).Select
+VBA-PCode:Modulo_Vari:165::Nuovo_Preventivo_per_premio , HostAction        , Application.Run(Range("Personal.xls!Inserisci_N_Preventivo"))
+VBA-PCode:Modulo_Vari:168::Nuovo_Preventivo_per_premio , PartialEvaluation , formPreventivi_Premio.Show
+VBA-PCode:Modulo_Vari:182::Ridimensiona_altezza_Riga , HostAction        , Application.Run(Range("Macro.xls!Sproteggi_Foglio"))
+VBA-PCode:Modulo_Vari:189::Ridimensiona_altezza_Riga , StringValue       , Message -> "Immettere l\'altezza della riga"
+VBA-PCode:Modulo_Vari:189::Ridimensiona_altezza_Riga , HostAction        , InputBox("Immettere l\'altezza della riga", <omitted>, myheight)
+VBA-PCode:Modulo_Vari:193::Ridimensiona_altezza_Riga , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
+VBA-PCode:Modulo_Vari:541::Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro , HostAction        , MsgBox("ATTENZIONE Excel non riconosce il PC attuale pertanto la precedura attuale viene interrotta e verr\u{e0} rilanciata la procedura di inizializzazione. Dopo aver immesso la propria password si pu\u{f2} procedere")
+VBA-PCode:Modulo_Vari:542::Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro , HostAction        , Application.Run(Range("Personal.xls!Auto_Apri"))
+VBA-PCode:Modulo_Vari:543::Rilancia_il_comando_Auto_Apri_su_Personal_e_Macro , HostAction        , Application.Run(Range("Macro.xls!Auto_Apri"))
+VBA-PCode:Modulo_Vari:307::Salva_formato_testo_con_separatore_a_scelta , FullEvaluation    , ws[Excel.Worksheet] -> ActiveSheet
+VBA-PCode:Modulo_Vari:311::Salva_formato_testo_con_separatore_a_scelta , PartialEvaluation , ws[Excel.Worksheet].Cells.Find(What: "*", SearchOrder: xlByRows, SearchDirection: xlPrevious)
+VBA-PCode:Modulo_Vari:312::Salva_formato_testo_con_separatore_a_scelta , PartialEvaluation , ws[Excel.Worksheet].Cells.Find(What: "*", SearchOrder: xlByColumns, SearchDirection: xlPrevious)
+VBA-PCode:Modulo_Vari:314::Salva_formato_testo_con_separatore_a_scelta , FullEvaluation    , obj -> CreateObject("ADODB.Stream")
+VBA-PCode:Modulo_Vari:318::Salva_formato_testo_con_separatore_a_scelta , HostAction        , obj[ADODB.Stream].Open
+VBA-PCode:Modulo_Vari:321::Salva_formato_testo_con_separatore_a_scelta , FullEvaluation    , i -> 1
+VBA-PCode:Modulo_Vari:322::Salva_formato_testo_con_separatore_a_scelta , FullEvaluation    , j -> 1
+VBA-PCode:Modulo_Vari:325::Salva_formato_testo_con_separatore_a_scelta , HostAction        , obj[ADODB.Stream].WriteText(Join(v, sSepar), 1)
+VBA-PCode:Modulo_Vari:327::Salva_formato_testo_con_separatore_a_scelta , HostAction        , obj[ADODB.Stream].SaveToFile(sFile, 2)
+VBA-PCode:Modulo_Vari:250::Salva_ordini_Imballaggio_come_lotti_in_formato_txt , HostAction        , ActiveSheet.Copy
+VBA-PCode:Modulo_Vari:251::Salva_ordini_Imballaggio_come_lotti_in_formato_txt , HostAction        , ActiveWorkbook.SaveAs(Filename: "\\\\MASTER\\Root_Master\\Document\\Excel\\CARTELLE\\lotti.txt", FileFormat: xlUnicodeText, CreateBackup: false)
+VBA-PCode:Modulo_Vari:252::Salva_ordini_Imballaggio_come_lotti_in_formato_txt , HostAction        , ActiveWindow.Close(SaveChanges: false)
+VBA-PCode:Modulo_Vari:260::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso , PartialEvaluation , Range("[Macro.xls]Macro1!Utente")
+VBA-PCode:Modulo_Vari:262::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso , FullEvaluation    , AreaUtenti[Excel.Range] -> Range("[Macro.xls]Macro1!Area_Utenti_Privilegiati")
+VBA-PCode:Modulo_Vari:265::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso , HostAction        , MsgBox("Utente Non autorizzato a questo comando")
+VBA-PCode:Modulo_Vari:269::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso , HostAction        , MsgBox(((((((("Questa macro serve a spostare tutte le CC selezionate dai vari Assegnati nella cartella Ordini_in_Corso dentro Master\\Document\\Excel\\" & vbCrLf) & "In tal modo le CC rimaste nella cartella Ordini sono quelle vecchie che si possono rimuovere.") & vbCrLf) & "A lavoro finito rimettere tutte le CC in corso nella cartella ordini.") & vbCrLf) & "(La macro prende i primi 16 caratteri della cella contenente il nome della CC quindi si possono selezionare anche le ZNOTE di Acconti e Saldi")))
+VBA-PCode:Modulo_Vari:280::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso , FullEvaluation    , Area_Elenco[Excel.Range] -> Selection
+VBA-PCode:Modulo_Vari:282::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso , PartialEvaluation , Left(Replace(MiaCella.Value, ".", "_"), 16)
+VBA-PCode:Modulo_Vari:282::Sposta_Files_Conferme_Ordine_In_Corso_nella_Cartella_Ordini_in_Corso , PartialEvaluation , Replace(MiaCella.Value, ".", "_")
+VBA-PCode:Modulo_Vari:204::Trova_New_Macro       , HostAction        , InputBox("Trova")
+VBA-PCode:Modulo_Vari:207::Trova_New_Macro       , HostAction        , InputBox("Trova", <omitted>, ActiveCell.Value)
+VBA-PCode:Modulo_Vari:210::Trova_New_Macro       , FullEvaluation    , Dove[Excel.Range] -> ActiveSheet.Cells.Find(What: CosaCercare, After: ActiveCell, LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false)
+VBA-PCode:Modulo_Vari:212::Trova_New_Macro       , HostAction        , Dove[Excel.Range].Select
+VBA-PCode:Modulo_Vari:214::Trova_New_Macro       , UnresolvedValue   , CosaCercare <- InputBox("Trova", <omitted>, ActiveCell.Value); using symbolic name
+VBA-PCode:Modulo_Vari:214::Trova_New_Macro       , HostAction        , MsgBox((("Impossibile trovare: " & CosaCercare)))
+VBA-PCode:Modulo_Vari:224::Trova_UP_New_Macro    , HostAction        , InputBox("Trova")
+VBA-PCode:Modulo_Vari:227::Trova_UP_New_Macro    , HostAction        , InputBox("Trova", <omitted>, ActiveCell.Value)
+VBA-PCode:Modulo_Vari:230::Trova_UP_New_Macro    , FullEvaluation    , Dove[Excel.Range] -> ActiveSheet.Cells.Find(What: CosaCercare, After: ActiveCell, LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByColumns, SearchDirection: xlPrevious, MatchCase: false)
+VBA-PCode:Modulo_Vari:232::Trova_UP_New_Macro    , HostAction        , Dove[Excel.Range].Select
+VBA-PCode:Modulo_Vari:234::Trova_UP_New_Macro    , UnresolvedValue   , CosaCercare <- InputBox("Trova", <omitted>, ActiveCell.Value); using symbolic name
+VBA-PCode:Modulo_Vari:234::Trova_UP_New_Macro    , HostAction        , MsgBox((("Impossibile trovare: " & CosaCercare)))
+VBA-PCode:Nas:28::Macro_Eli                      , HostAction        , Windows("Roberta.xls").Activate
+VBA-PCode:Nas:30::Macro_Eli                      , HostAction        , Sheets("Inventario").Select
+VBA-PCode:Nas:31::Macro_Eli                      , HostAction        , ActiveWindow.SelectedSheets.Delete
+VBA-PCode:Nas:6::Macro_nas                       , HostAction        , Windows("Roberta.xls").Activate
+VBA-PCode:Nas:17::Macro_sco                      , HostAction        , Windows("Roberta.xls").Activate
+VBA-PCode:PI_e_CF:27::Command1_Click             , CallEvaluation    , ControllaPartitaIVA_VisualBasic(Text1.Text)
+VBA-PCode:PI_e_CF:6::ControllaPartitaIVA_VisualBasic , FullEvaluation    , i -> 1
+VBA-PCode:PI_e_CF:7::ControllaPartitaIVA_VisualBasic , PartialEvaluation , Asc(Mid(sPI, 1, 1))
+VBA-PCode:PI_e_CF:7::ControllaPartitaIVA_VisualBasic , PartialEvaluation , Mid(sPI, 1, 1)
+VBA-PCode:PI_e_CF:7::ControllaPartitaIVA_VisualBasic , PartialEvaluation , Asc(0)
+VBA-PCode:PI_e_CF:10::ControllaPartitaIVA_VisualBasic , FullEvaluation    , i -> 2
+VBA-PCode:PI_e_CF:11::ControllaPartitaIVA_VisualBasic , PartialEvaluation , Asc(Mid(sPI, 2, 1))
+VBA-PCode:PI_e_CF:11::ControllaPartitaIVA_VisualBasic , PartialEvaluation , Mid(sPI, 2, 1)
+VBA-PCode:PI_e_CF:11::ControllaPartitaIVA_VisualBasic , PartialEvaluation , Asc(0)
+VBA-PCode:PI_e_CF:29::Command1_Click             , HostAction        , MsgBox("Partita IVA corretta.", vbInformation, Me.Caption)
+VBA-PCode:PI_e_CF:31::Command1_Click             , HostAction        , MsgBox("Partita IVA non valida.", vbInformation, Me.Caption)
+VBA-PCode:PNC_e_Agg_formule:69::Appende_PNC_a_PNCT , CallEvaluation    , Copia_da_PNC()
+VBA-PCode:PNC_e_Agg_formule:13::Copia_da_PNC     , PartialEvaluation , Range("B3")
+VBA-PCode:PNC_e_Agg_formule:14::Copia_da_PNC     , PartialEvaluation , Range("F3")
+VBA-PCode:PNC_e_Agg_formule:16::Copia_da_PNC     , PartialEvaluation , "Elenco_Partite_IVA_corrette".Select
+VBA-PCode:PNC_e_Agg_formule:17::Copia_da_PNC     , FullEvaluation    , myArea[Excel.Range] -> Selection.CurrentRegion
+VBA-PCode:PNC_e_Agg_formule:18::Copia_da_PNC     , FullEvaluation    , myZonadaCopiare[Excel.Range] -> myArea.Offset(2, 0).Resize(<omitted>, 10)
+VBA-PCode:PNC_e_Agg_formule:19::Copia_da_PNC     , HostAction        , myZonadaCopiare[Excel.Range].Copy
+VBA-PCode:PNC_e_Agg_formule:70::Appende_PNC_a_PNCT , CallEvaluation    , Attiva_PNC_T()
+VBA-PCode:PNC_e_Agg_formule:27::Attiva_PNC_T     , PartialEvaluation , Application.WorksheetFunction.Replace(myNomeFoglioPnc, 8, 1, "T.")
+VBA-PCode:PNC_e_Agg_formule:28::Attiva_PNC_T     , HostAction        , Windows(myNomeFoglioPncT).Activate
+VBA-PCode:PNC_e_Agg_formule:71::Appende_PNC_a_PNCT , CallEvaluation    , Trova_dove_Incollare()
+VBA-PCode:PNC_e_Agg_formule:33::Trova_dove_Incollare , HostAction        , Application.Range("A1").Select
+VBA-PCode:PNC_e_Agg_formule:35::Trova_dove_Incollare , HostAction        , Cells.Find(What: myData_Terza_Riga, After: ActiveCell, LookIn: xlFormulas, LookAt: xlPart, SearchOrder: xlByColumns, SearchDirection: xlNext, MatchCase: false).Activate
+VBA-PCode:PNC_e_Agg_formule:37::Trova_dove_Incollare , HostAction        , MsgBox("Data non trovata")
+VBA-PCode:PNC_e_Agg_formule:42::Trova_dove_Incollare , HostAction        , MsgBox("corrispondenza NON trovata")
+VBA-PCode:PNC_e_Agg_formule:47::Trova_dove_Incollare , HostAction        , MsgBox("corrispondenza NON trovata")
+VBA-PCode:PNC_e_Agg_formule:51::Trova_dove_Incollare , HostAction        , ActiveCell.PasteSpecial
+VBA-PCode:PNC_e_Agg_formule:53::Trova_dove_Incollare , HostAction        , MsgBox("OK")
+VBA-PCode:PNC_e_Agg_formule:75::Appende_PNC_a_PNCT , CallEvaluation    , Aggiungi_le_Formule()
+VBA-PCode:PNC_e_Agg_formule:58::Aggiungi_le_Formule , PartialEvaluation , Selection.Columns(Selection.Columns.Count).Offset(<omitted>, 1).Select
+VBA-PCode:PNC_e_Agg_formule:65::Chiudi_PNC_Iniziale , HostAction        , Windows(myNomeFoglioPnc, SaveChanges: false).Close(<omitted>)
+VBA-PCode:Test:24::CommandBarButton_Click        , HostAction        , MsgBox("cliccato")
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!Z1
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!Z1
+DOC:document                                     , RuntimeWarning    , XLM warning: limit: stopping repeated cell path at 'Macro1'!O24
+XLM:Z3                                           , FullEvaluation    , SET.VALUE(Z61,"Windows User")
+XLM:Z7                                           , FullEvaluation    , IF(LEFT(Sede,7)<>"Bologna") -> [true]
+XLM:Z9                                           , FullEvaluation    , 	IF(ISERROR(INDEX(FILES("C:\DOCUMENT\Excel\Fatture\Database_Fatt_Bolle.xls"),1,1))=FALSE) -> [true]
+XLM:Z10                                          , FullEvaluation    , 		SET.VALUE(Z67,"C:\DOCUMENT\Excel\Fatture\Database_Fatt_Bolle.xls")
+XLM:Z11                                          , FullEvaluation    , 		SET.VALUE(Z70,"C:\DOCUMENT\Excel\Fatture\[Database_Fatt_Bolle.xls]Fatt_Bolle")
+XLM:Z12                                          , FullEvaluation    , 		SET.VALUE(Z82,"C:\DOCUMENT\Excel\Fatture\")
+XLM:Z13                                          , FullEvaluation    , 		ELSE.IF(ISERROR(INDEX(FILES("M:\DOCUMENT\Excel\Fatture\Database_Fatt_Bolle.xls"),1,1))=FALSE)
+XLM:Z25                                          , FullEvaluation    , 	SET.VALUE(Z79,"Excel 8.0")
+XLM:Z28                                          , FullEvaluation    , 	SET.VALUE(Z88,"C:\Document\Excel\ordini\")
+XLM:Z29                                          , FullEvaluation    , 	SET.VALUE(Z91,"M:\Document\Excel\ordini\")
+XLM:Z30                                          , FullEvaluation    , 	SET.VALUE(Z94,"C:\Document\Excel\ordini\ordini_inviati\")
+XLM:Z31                                          , FullEvaluation    , 	SET.VALUE(Z97,"M:\Document\Excel\ordini\ordini_inviati\")
+XLM:Z32                                          , FullEvaluation    , 	SET.VALUE(Z100,"M:\Document\Excel\ordini\ordini_inviati\")
+XLM:Z33                                          , FullEvaluation    , 	SET.VALUE(Z103,"C:\Document\Dropbox\Cinius\Excel_NON_Toccare\File_Comuni\")
+XLM:Z34                                          , FullEvaluation    , 	SET.VALUE(M23,false)
+XLM:Z35                                          , PartialEvaluation , 	ON.KEY("{F3}","Macro_Trova")
+XLM:Z36                                          , PartialEvaluation , 	ON.KEY("+{F3}","Macro_Trova_in_SU")
+XLM:Z37                                          , PartialEvaluation , 	ON.KEY("^+q","Sproteggi")
+XLM:Z38                                          , PartialEvaluation , 	ON.KEY("^+g","Colora_scolora_di_Giallo")
+XLM:Z39                                          , PartialEvaluation , 	ON.KEY("^+b","Colora_scolora_di_Azzurro")
+XLM:Z40                                          , PartialEvaluation , 	ON.KEY("^+r","Colora_scolora_di_Rosa")
+XLM:Z41                                          , PartialEvaluation , 	ON.KEY("^+n","Ridimensiona_altezza_Riga")
+XLM:Z42                                          , PartialEvaluation , 	ON.KEY("^+v","Incolla_Solo_Valori")
+XLM:Z45                                          , FullEvaluation    , 	FORMULA(30,Z106)
+XLM:Z46                                          , FullEvaluation    , 	IF(Timer_Autosalva<>0) -> [true]
+XLM:Z47                                          , FullEvaluation    , 		SET.VALUE(Z112,45000.020833333336)
+XLM:Z48                                          , FullEvaluation    , 		ERROR(FALSE)
+XLM:Z50                                          , FullEvaluation    , 		ON.TIME(45000.020833333336,'Macro1'!V34)
+XLM:V35                                          , FullEvaluation    , 		Salva_Tutto()
+XLM:O3                                           , FullEvaluation    , 		SET.NAME(niente_aperto,1c7e069b92805296b607b1a1fb8f3312266e03c700870f304e1d3fde40ca561f)
+XLM:O4                                           , FullEvaluation    , 		IF(ISERROR(Niente_Aperto)=TRUE,RETURN())
+XLM:O6                                           , PartialEvaluation , 		OPTIONS.CALCULATION(1,,,,,false)
+XLM:O7                                           , HostAction        , 		MESSAGE(true,"Sto salvando tutto in automatico")
+XLM:O8                                           , FullEvaluation    , 		ERROR(TRUE,Ferma_Macro_e_avvisa)
+XLM:O21                                          , FullEvaluation    , 		IF(AND(GET.DOCUMENT(5)=FALSE,ISERROR(GET.DOCUMENT(2))=FALSE),SAVE())
+XLM:O22                                          , PartialEvaluation , 		SET.NAME(cartella_iniziale,)
+XLM:O23                                          , PartialEvaluation , 		ACTIVATE.NEXT()
+XLM:O24                                          , PartialEvaluation , 		WHILE(GET.DOCUMENT(1)<>Cartella_Iniziale)
+XLM:O29                                          , FullEvaluation    , 		ERROR(TRUE)
+XLM:O30                                          , HostAction        , 		MESSAGE(false)
+XLM:O31                                          , FullEvaluation    , 		RETURN()
+XLM:V36                                          , FullEvaluation    , 		ERROR(FALSE)
+XLM:V38                                          , FullEvaluation    , 		ON.TIME(45000.020833333336,'Macro1'!V34)
+XLM:V35                                          , FullEvaluation    , 		Salva_Tutto()
+XLM:O3                                           , FullEvaluation    , 		SET.NAME(niente_aperto,1c7e069b92805296b607b1a1fb8f3312266e03c700870f304e1d3fde40ca561f)
+XLM:O4                                           , FullEvaluation    , 		IF(ISERROR(Niente_Aperto)=TRUE,RETURN())
+XLM:O6                                           , PartialEvaluation , 		OPTIONS.CALCULATION(1,,,,,false)
+XLM:O7                                           , HostAction        , 		MESSAGE(true,"Sto salvando tutto in automatico")
+XLM:O8                                           , FullEvaluation    , 		ERROR(TRUE,Ferma_Macro_e_avvisa)
+XLM:O21                                          , FullEvaluation    , 		IF(AND(GET.DOCUMENT(5)=FALSE,ISERROR(GET.DOCUMENT(2))=FALSE),SAVE())
+XLM:O22                                          , PartialEvaluation , 		SET.NAME(cartella_iniziale,)
+XLM:O23                                          , PartialEvaluation , 		ACTIVATE.NEXT()
+XLM:A28                                          , PartialEvaluation , SET.NAME(posizione_attuale,)
+XLM:A29                                          , PartialEvaluation , ECHO(false)
+XLM:A30                                          , FullEvaluation    , SET.NAME(niente_aperto,1c7e069b92805296b607b1a1fb8f3312266e03c700870f304e1d3fde40ca561f)
+XLM:A31                                          , FullEvaluation    , IF(ISERROR(Niente_Aperto),NEW())
+XLM:A33                                          , PartialEvaluation , SET.NAME(posizione_attuale,)
+XLM:A34                                          , PartialEvaluation , WORKBOOK.ACTIVATE("[Personal.xls]Macro1",false)
+XLM:A36                                          , FullEvaluation    , IF(GET.WINDOW(7)=TRUE) -> [false]
+XLM:A41                                          , PartialEvaluation , WORKBOOK.ACTIVATE(=,false)
+XLM:A42                                          , FullEvaluation    , IF(ISERROR(Niente_Aperto),FILE.CLOSE(FALSE))
+XLM:A43                                          , End               , HALT()

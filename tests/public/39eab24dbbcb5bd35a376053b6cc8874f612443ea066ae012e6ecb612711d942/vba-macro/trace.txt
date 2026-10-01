@@ -1,0 +1,32 @@
+VBA:word/vbaProject.bin/ThisDocument.cls:52::AutoOpen , FullEvaluation    , AutoOpen()
+VBA:word/vbaProject.bin/ThisDocument.cls:40::DecryptEPI , FullEvaluation    , DecryptEPI()
+VBA:word/vbaProject.bin/ThisDocument.cls:43::DecryptEPI , FullEvaluation    , sLen = 2
+VBA:word/vbaProject.bin/ThisDocument.cls:45::DecryptEPI , FullEvaluation    , Debug.Print 143
+VBA:word/vbaProject.bin/ThisDocument.cls:9::Oct2Dec , FullEvaluation    , Oct2Dec()
+VBA:word/vbaProject.bin/ThisDocument.cls:12::Oct2Dec , FullEvaluation    , sLen = 3
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 3
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 3
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 4
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 35
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 1
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 99
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 0
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 99
+VBA:word/vbaProject.bin/ThisDocument.cls:26::Oct2Dec , FullEvaluation    , Oct2Dec = 99
+VBA:word/vbaProject.bin/ThisDocument.cls:46::DecryptEPI , FullEvaluation    , sBuffer = "c"
+VBA:word/vbaProject.bin/ThisDocument.cls:45::DecryptEPI , FullEvaluation    , Debug.Print 136
+VBA:word/vbaProject.bin/ThisDocument.cls:9::Oct2Dec , FullEvaluation    , Oct2Dec()
+VBA:word/vbaProject.bin/ThisDocument.cls:12::Oct2Dec , FullEvaluation    , sLen = 3
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 6
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 6
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 3
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 30
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 1
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 94
+VBA:word/vbaProject.bin/ThisDocument.cls:19::Oct2Dec , FullEvaluation    , iNumb = 0
+VBA:word/vbaProject.bin/ThisDocument.cls:23::Oct2Dec , FullEvaluation    , sBuffer = 94
+VBA:word/vbaProject.bin/ThisDocument.cls:26::Oct2Dec , FullEvaluation    , Oct2Dec = 94
+VBA:word/vbaProject.bin/ThisDocument.cls:46::DecryptEPI , FullEvaluation    , sBuffer = "c^"
+VBA:word/vbaProject.bin/ThisDocument.cls:48::DecryptEPI , FullEvaluation    , DecryptEPI = "c^"
+VBA:word/vbaProject.bin/ThisDocument.cls:55::AutoOpen , FullEvaluation    , Debug.Print "c^"
+VBA:word/vbaProject.bin/ThisDocument.cls:55::AutoOpen , StringValue       , Debug.Print -> "c^"

@@ -1,0 +1,150 @@
+file:
+  name: 88f2bec8ef5f96917c1b5f5f8bf90a6f231725ff8f78763eacb94148aeb1912b
+  sha256: 88f2bec8ef5f96917c1b5f5f8bf90a6f231725ff8f78763eacb94148aeb1912b
+  size: 19968
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1252
+    author: Windows User
+    last_saved_by: Windows User
+    application: Microsoft Office Word
+    created: 31.08.2015 22:13:00 UTC
+    modified: 31.08.2015 22:13:00 UTC
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2016-0015
+    location: cfb
+    evidence:
+    - "CFB byte stream; StdOleLink/StdObjLink storage /ObjectPool/_1502546380 contains /ObjectPool/_1502546380/\x01Ole"
+    - DeviceMoniker CLSID is followed by persisted byte length 1 at stream offset 0x24
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 17
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 9
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: 6cc27db68ffc324963d54f10538f4d31318e628f54a9c69570bfdd870d0eba76
+    - path: /1Table
+      type: stream
+      size: 6876
+      sha256: a15ee91c6df18d4fb9c19674a2e8874ea01fc5ecfc1fe6d399d6ad2fca540bad
+      embedded_documents:
+      - offset: 1842
+        sha256: d79cb381057295ce60ad6320d095d115e1b64d8a4776263ce4f525327fbcb86c
+        size: 3134
+        file:
+          sha256: d79cb381057295ce60ad6320d095d115e1b64d8a4776263ce4f525327fbcb86c
+          size: 3134
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: 95e9db2278364c40d924d624dc9865105d277c22ddee7b3f459b069338b8c56a
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: f70fe384c672865fff4bb8ab60d73098bc751e8f2aa915b8aff2e2085648b428
+    - path: /ObjectPool
+      type: storage
+    - path: /ObjectPool/_1502546380
+      type: storage
+    - path: "/ObjectPool/_1502546380/\x01Ole"
+      type: stream
+      size: 84
+      sha256: 8338d523179d19eadace76a37cac2a9e3a25c4d20a427df666dc99319cca2eb0
+    - path: "/ObjectPool/_1502546380/\x03ObjInfo"
+      type: stream
+      size: 6
+      sha256: 7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976
+    - path: "/ObjectPool/_1502546380/\x01Ole10Native"
+      type: stream
+      size: 302
+      sha256: f3df1dbab0b6a262b4f9c3f0a79d93dddfee9db5ddc2e252d6e684231b932e71
+    - path: /WordDocument
+      type: stream
+      size: 4096
+      sha256: 2baed18346b1d42c871ef21ebf5ad074d017fedb53ff09e6c36e9d2689a60788
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 428
+      sha256: 9ad9fbcfa6a49ea54e6b6031733b125ddafbf4003a735216e64682e542302469
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 280
+      sha256: 91d02cac19e3d9069b88741fc25b1fa195061367020d9b14eb849267df818dc3
+    package:
+      stream: "/ObjectPool/_1502546380/\x01Ole10Native"
+      native_data_size: 298
+      filename: foo.txt
+      source_path: C:\Users\user\Documents\foo.txt
+      temp_path: C:\Users\user\AppData\Local\Temp\foo.txt
+      sha256: 015c50632207f69408c05d20e36facfad9bde74c727f933023f54cd6e8b87372
+      size: 35
+    ole_objects:
+    - storage: /ObjectPool/_1502546380
+      clsid: 00000300-0000-0000-C000-000000000046
+      clsid_info:
+        name: StdOleLink
+        references:
+        - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+        notes:
+        - embedded OLE object
+      native_streams:
+      - stream: "/ObjectPool/_1502546380/\x01Ole10Native"
+        size: 302
+        sha256: f3df1dbab0b6a262b4f9c3f0a79d93dddfee9db5ddc2e252d6e684231b932e71
+        package:
+          stream: "/ObjectPool/_1502546380/\x01Ole10Native"
+          native_data_size: 298
+          filename: foo.txt
+          source_path: C:\Users\user\Documents\foo.txt
+          temp_path: C:\Users\user\AppData\Local\Temp\foo.txt
+          sha256: 015c50632207f69408c05d20e36facfad9bde74c727f933023f54cd6e8b87372
+          size: 35

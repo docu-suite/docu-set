@@ -1,0 +1,34 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!D8
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!D8
+XLM:D8                                           , FullEvaluation    , SET.NAME(stringtobuild,)
+XLM:D9                                           , FullEvaluation    , SET.NAME(invokechar,A11)
+XLM:D10                                          , FullEvaluation    , SET.NAME(curcell,C9)
+XLM:D11                                          , FullEvaluation    , WHILE(curCell<>"END") -> [true]
+XLM:D12                                          , FullEvaluation    , 	SET.NAME(var,C9)
+XLM:D13                                          , FullEvaluation    , 	SET.NAME(stringtobuild,A)
+XLM:D14                                          , FullEvaluation    , 	SET.NAME(curcell,C10)
+XLM:D15                                          , FullEvaluation    , NEXT
+XLM:D11                                          , FullEvaluation    , WHILE(curCell<>"END") -> [true]
+XLM:D12                                          , FullEvaluation    , 	SET.NAME(var,C10)
+XLM:D13                                          , FullEvaluation    , 	SET.NAME(stringtobuild,AB)
+XLM:D14                                          , FullEvaluation    , 	SET.NAME(curcell,C11)
+XLM:D15                                          , FullEvaluation    , NEXT
+XLM:D11                                          , FullEvaluation    , WHILE(curCell<>"END") -> [true]
+XLM:D12                                          , FullEvaluation    , 	SET.NAME(var,C11)
+XLM:D13                                          , FullEvaluation    , 	SET.NAME(stringtobuild,ABC)
+XLM:D14                                          , FullEvaluation    , 	SET.NAME(curcell,C12)
+XLM:D15                                          , FullEvaluation    , NEXT
+XLM:D11                                          , FullEvaluation    , WHILE(curCell<>"END") -> [true]
+XLM:D12                                          , FullEvaluation    , 	SET.NAME(var,C12)
+XLM:D13                                          , FullEvaluation    , 	SET.NAME(stringtobuild,ABCD)
+XLM:D14                                          , FullEvaluation    , 	SET.NAME(curcell,C13)
+XLM:D15                                          , FullEvaluation    , NEXT
+XLM:D11                                          , FullEvaluation    , WHILE(curCell<>"END") -> [true]
+XLM:D12                                          , FullEvaluation    , 	SET.NAME(var,C13)
+XLM:D13                                          , FullEvaluation    , 	SET.NAME(stringtobuild,ABCDE)
+XLM:D14                                          , FullEvaluation    , 	SET.NAME(curcell,C14)
+XLM:D15                                          , FullEvaluation    , NEXT
+XLM:D11                                          , FullEvaluation    , WHILE(curCell<>"END") -> [false]
+XLM:D16                                          , HostAction        , ALERT(ABCDE,2)
+XLM:D17                                          , FullEvaluation    , ABCDE

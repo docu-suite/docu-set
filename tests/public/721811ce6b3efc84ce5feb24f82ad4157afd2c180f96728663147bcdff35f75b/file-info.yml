@@ -1,0 +1,56 @@
+file:
+  name: 721811ce6b3efc84ce5feb24f82ad4157afd2c180f96728663147bcdff35f75b
+  sha256: 721811ce6b3efc84ce5feb24f82ad4157afd2c180f96728663147bcdff35f75b
+  size: 1861
+  container: ooxml_zip
+  format: docx
+  office_family: word
+  features:
+    exploit_indicators: true
+    external_relationships: true
+  inherited_features:
+    exploit_indicators: true
+    external_relationships: true
+  exploits:
+  - cve: CVE-2025-62552
+    location: word/settings.xml
+    evidence:
+    - Word MailMerge settings use native MSDASQL/MS Access OLEDB connection with an ODBC procedure call
+    - 'external mailMergeSource relationship rId1 targets remote ODC: https://attacker.example/exploit.odc'
+    - 'attachedTemplate relationship rId2 targets: file:///C:/Users/User/AppData/Roaming/Microsoft/Templates/evil.csv'
+    - 'query: {CALL Q1}'
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: word/document.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: b19ab18d29b334d7684fa4b3e2be21071e1dea54706854f1431e56a1e4a316c4
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: dfe8ca92b00d3513ff30194bc94c45c589f059886a3fb8055a6c069d39abd478
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/_rels/settings.xml.rels
+    sha256: 434eb46b80681f3c2f00490917e3a1e23432c6cb4f04c0b9445d03132e9ce15a
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: word/document.xml
+    sha256: 2824c46cf99400458b20d3221de6fd4c2c5a4e0b4e0d324bcd49da75885c6c0e
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml
+    part_kind: main_document
+  - path: word/settings.xml
+    sha256: 2462a6bde93ac890f0eb96030bd5ea62d8e6c0882fa53138f0f3e6032ff7c94a
+    content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+    part_kind: settings
+    relationships:
+    - id: rId1
+      type: mailMergeSource
+      target: https://attacker.example/exploit.odc
+      target_mode: External
+    - id: rId2
+      type: attachedTemplate
+      role: settings
+      target: file:///C:/Users/User/AppData/Roaming/Microsoft/Templates/evil.csv
+      target_mode: External

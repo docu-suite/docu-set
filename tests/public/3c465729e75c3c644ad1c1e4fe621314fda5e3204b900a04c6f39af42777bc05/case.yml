@@ -1,0 +1,8 @@
+sha256: "3c465729e75c3c644ad1c1e4fe621314fda5e3204b900a04c6f39af42777bc05"
+format: "ppt"
+references:
+  - "https://github.com/zurmokeeper/officecrypto-tool/blob/a9c18b89c58b95439d40a531fae6fcc0d5c77e4f/tests/office/ppt.test.js"
+  - "https://github.com/zurmokeeper/test_files/blob/6c0f52251f2a29da6e01df455835f0640547556b/decrypt/rc4_pass.ppt"
+passwords:
+  3c465729e75c3c644ad1c1e4fe621314fda5e3204b900a04c6f39af42777bc05: "123456"
+description: "Public WPS-authored binary PowerPoint fixture; covers encrypted UserEditAtom detection when CurrentUserAtom headerToken is not encrypted."

@@ -1,0 +1,6 @@
+sha256: "4a07fc55279b8bdb3566cb8e289d07785fdd5694bde1956caa01a6cb93aff6ed"
+format: "lnk"
+references:
+  - "https://github.com/rubenformation/CVE-2025-50154"
+  - "https://raw.githubusercontent.com/rubenformation/CVE-2025-50154/main/poc.ps1"
+description: "Generated CVE-2025-50154/CVE-2025-59214 Windows Shell Link sample based on the public Cymulate PoC, with a remote SMB binary TargetPath and local SHELL32.dll IconLocation."

@@ -1,0 +1,95 @@
+file:
+  name: 7bb36c2599084f63327d7045927389881970e25e8005e862f7da4e037dcaf965
+  sha256: 7bb36c2599084f63327d7045927389881970e25e8005e862f7da4e037dcaf965
+  size: 1517
+  container: ooxml_zip
+  format: pptx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2016-0041
+    location: embedded OLE objects
+    evidence:
+    - embedded OLE object ppt/embeddings/oleObject1.bin uses vulnerable Oracle OLE DB Provider/MapsUpdateTask/NPS/BDA Windows component CLSID E8CC4CBF-FDFF-11D0-B865-00A0C9081C1D
+    - embedded Package payload ppt/embeddings/oleObject2.bin carries side-loaded DLL name oci.dll
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 0eea8a4b9f348382ae5d45d098c9f94f08f0998cdb6a2c363f4fa384095d31cf
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 8b42f92c6731d3af946843a1ee6f37ec2615985a268233ad763740cdc0c83344
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: 7847d35de7a9efd2df8a42f670abea7593ee0b827f19ce117078757cef27ee80
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: 7847d35de7a9efd2df8a42f670abea7593ee0b827f19ce117078757cef27ee80
+      size: 1536
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: E8CC4CBF-FDFF-11D0-B865-00A0C9081C1D
+        root_clsid_info:
+          name: OCI.DLL loader
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L4937
+          notes:
+          - loads OCI.DLL
+        stream_count: 0
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: 49f21238d9de3e09930ca779529d031066a5921a335448dbd80ab45256c5280a
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: 49f21238d9de3e09930ca779529d031066a5921a335448dbd80ab45256c5280a
+      size: 6144
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 4170
+          sha256: 3fa894a8c4c87c095c6ed7692314aaffc867a819f057f6d12e077e6d38da4e53
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 4166
+          filename: oci.dll
+          source_path: C:\Users\Public\oci.dll
+          temp_path: C:\Users\Public\oci.dll
+          sha256: ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7
+          size: 4096
+  - path: ppt/presentation.xml
+    sha256: d18738a0f3f044d2f10f75266646da9fc9490ccdbefe7a5fc69234db3139563c
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+    part_kind: main_document

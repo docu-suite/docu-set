@@ -1,0 +1,132 @@
+file:
+  name: 180f5a0f9210698b54dcafb9a230b12e3eaf199889e5377a2acb7124c2d48d69
+  sha256: 180f5a0f9210698b54dcafb9a230b12e3eaf199889e5377a2acb7124c2d48d69
+  size: 283670
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 2
+    objdata_groups: 3
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 00002B42h
+      sha256: 42342a47bfa5f50bec485a077e7f1f1815d5e9259bfea7e534ff79ea269ea4ba
+      size: 125992
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: PACKage
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        warnings:
+        - Package object data is a nested CFB; Ole10Native package metadata is parsed from CFB streams
+        data_size: 125952
+        data_sha256: a8274c44fcb82734b6f7cea2ed71f27c96f738f29f73b0f4187c01cc5908dd45
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 2
+        first_directory_sector: 242
+        root_clsid: 0003000C-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 3
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01CompObj"
+          type: stream
+          size: 76
+          sha256: 5d87252181db8f58b289a2898019c2cb92619d8f89ddff5021742a8bc009c8b9
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 95b696148e88b97cc95d8bec1177cba7c0e599817a6f328b40ed673ed2754b98
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 122407
+          sha256: 9a11f62e475f409494e6d1c1446a3e6839e16acc448c908e5277c38333d97eaf
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 122403
+          filename: c6gt.b
+          source_path: c6gt.b
+          temp_path: c6gt.b
+          sha256: 33747bde8aba8bef1a448d9e2196a0031981f70e4927ae0d8e5e7bd5a4de081e
+          size: 122368
+      file:
+        sha256: a8274c44fcb82734b6f7cea2ed71f27c96f738f29f73b0f4187c01cc5908dd45
+        size: 125952
+        container: cfb
+        format: unknown
+        office_family: unknown
+        cfb:
+          sector_size: 512
+          fat_sector_count: 2
+          first_directory_sector: 242
+          root_clsid: 0003000C-0000-0000-C000-000000000046
+          root_clsid_info:
+            name: OLE Package Object
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+            notes:
+            - may contain and run an embedded file
+          stream_count: 3
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01CompObj"
+            type: stream
+            size: 76
+            sha256: 5d87252181db8f58b289a2898019c2cb92619d8f89ddff5021742a8bc009c8b9
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 95b696148e88b97cc95d8bec1177cba7c0e599817a6f328b40ed673ed2754b98
+          - path: "/\x01Ole10Native"
+            type: stream
+            size: 122407
+            sha256: 9a11f62e475f409494e6d1c1446a3e6839e16acc448c908e5277c38333d97eaf
+          package:
+            stream: "/\x01Ole10Native"
+            native_data_size: 122403
+            filename: c6gt.b
+            source_path: c6gt.b
+            temp_path: c6gt.b
+            sha256: 33747bde8aba8bef1a448d9e2196a0031981f70e4927ae0d8e5e7bd5a4de081e
+            size: 122368
+    - id: 1
+      index: 000408A3h
+      sha256: 8306c966abd5906315a987d26628f813eedea9428abfcdbcbfddfc65f6a19313
+      size: 8892
+      malformed_ole:
+        ole_version: 503885489
+        format_id: 2
+        class_name_hint: Equation.2
+        data_size: 8485
+        data_sha256: df97860f154bef76fb77f8ed9cc7fd5264ff13e691eee236a21dab7620f49183
+        warnings:
+        - unexpected OLEVersion 0x1e08aeb1
+        - class name contains embedded binary data
+    - id: 2
+      index: 00040889h
+      sha256: 1e09f1478726b9efc30c959552c44ab5a9a0754cfb5cab569a94a0256c85442b
+      size: 4

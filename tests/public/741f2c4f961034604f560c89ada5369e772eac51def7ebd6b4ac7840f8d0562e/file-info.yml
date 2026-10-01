@@ -1,0 +1,29 @@
+file:
+  name: 741f2c4f961034604f560c89ada5369e772eac51def7ebd6b4ac7840f8d0562e
+  sha256: 741f2c4f961034604f560c89ada5369e772eac51def7ebd6b4ac7840f8d0562e
+  size: 27718
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  rtf:
+    object_groups: 1
+    objdata_groups: 1
+    has_obfuscated_objdata: true
+    objects:
+    - id: 0
+      index: 00004586h
+      sha256: 2e5e22ac02695c3753846ae8844278fd9c1f2b4c0f0d9df3dbc383dd5d9ce656
+      size: 1691
+      malformed_ole:
+        ole_version: 2567438676
+        format_id: 1930442393
+        class_name_hint: equAtIon.3
+        warnings:
+        - unexpected OLEVersion 0x99080154
+        - unexpected FormatID 0x73103699
+        - recovered nibble-shifted malformed RTF objdata byte stream
+        - recovered length-prefixed class name at nibble-shifted offset 0x00000018

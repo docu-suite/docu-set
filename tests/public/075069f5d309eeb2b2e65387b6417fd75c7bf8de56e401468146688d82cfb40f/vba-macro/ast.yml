@@ -1,0 +1,188 @@
+case: 075069f5d309eeb2b2e65387b6417fd75c7bf8de56e401468146688d82cfb40f
+modules:
+- path: scripts/word/vbaProject.bin/NewMacros.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"NewMacros"'
+    - type: procedure
+      procedure:
+        line: 2
+        end_line: 8
+        name: a
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body: []
+    diagnostics: []
+  expressions: []
+- path: scripts/word/vbaProject.bin/ThisDocument.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisDocument"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"1Normal.ThisDocument"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'True'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/word/vbaProject.bin/UserFormTEST1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"UserFormTEST1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{6CAEBC20-86AE-4E71-A812-637257AB66FA}{132E3DFC-465C-4AE7-A290-A8F0BC8F030B}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'False'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'False'
+    - type: procedure
+      procedure:
+        line: 10
+        end_line: 12
+        name: Frame1_Click
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body: []
+    - type: procedure
+      procedure:
+        line: 14
+        end_line: 16
+        name: ListBox1_Click
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body: []
+    - type: procedure
+      procedure:
+        line: 18
+        end_line: 20
+        name: TabStrip1_Change
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body: []
+    - type: procedure
+      procedure:
+        line: 22
+        end_line: 24
+        name: TextBox2_Change
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body: []
+    diagnostics: []
+  expressions: []
+- path: scripts/word/vbaProject.bin/UserFormTest2.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"UserFormTest2"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{47A6EE23-2886-46EA-9454-DAFEC4CDB333}{4C37527B-A53F-46AD-9041-856BD6D74A39}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'False'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'False'
+    - type: procedure
+      procedure:
+        line: 10
+        end_line: 12
+        name: UserForm_Click
+        kind: sub
+        visibility: private
+        is_static: false
+        parameters: []
+        return_type: null
+        body: []
+    diagnostics: []
+  expressions: []

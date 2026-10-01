@@ -1,0 +1,57 @@
+PCODE:project                                    , Decode          , project=1 source=word/vbaProject.bin
+PCODE:ThisDocument                              , Decode          , compiled_size=5790, body_size=1070, lines=48, instructions=114
+PCODE:ThisDocument:Oct2Dec:0                    , Decompiled      , Function Oct2Dec
+PCODE:ThisDocument:Oct2Dec:1                    , Declaration     , I As Integer
+PCODE:ThisDocument:Oct2Dec:2                    , Declaration     , sLen As String
+PCODE:ThisDocument:Oct2Dec:2                    , Declaration     , sBuffer As Integer
+PCODE:ThisDocument:Oct2Dec:2                    , Declaration     , iNumb As Integer
+PCODE:ThisDocument:Oct2Dec:3                    , Decompiled      , sLen = (len Number)
+PCODE:ThisDocument:Oct2Dec:4                    , Decompiled      , comment "Debug.Print \"***********\""
+PCODE:ThisDocument:Oct2Dec:5                    , Decompiled      , comment "Debug.Print Number"
+PCODE:ThisDocument:Oct2Dec:6                    , Decompiled      , comment "Debug.Print sBuffer"
+PCODE:ThisDocument:Oct2Dec:7                    , Decompiled      , For I = 0 To sLen
+PCODE:ThisDocument:Oct2Dec:8                    , Decompiled      , comment "Debug.Print \"-----------\""
+PCODE:ThisDocument:Oct2Dec:9                    , Decompiled      , comment "Debug.Print Mid(StrReverse(Number), I + 1, 1)"
+PCODE:ThisDocument:Oct2Dec:10                   , Decompiled      , iNumb = Val(Mid(StrReverse(Number), (I + 1), 1))
+PCODE:ThisDocument:Oct2Dec:11                   , Decompiled      , comment "Debug.Print iNumb"
+PCODE:ThisDocument:Oct2Dec:12                   , Decompiled      , comment "Debug.Print ((8 ^ I) * iNumb)"
+PCODE:ThisDocument:Oct2Dec:13                   , Decompiled      , comment "Debug.Print sBuffer"
+PCODE:ThisDocument:Oct2Dec:14                   , Decompiled      , sBuffer = (sBuffer + ((((8 ^ I)) * iNumb)))
+PCODE:ThisDocument:Oct2Dec:15                   , Decompiled      , comment "Debug.Print sBuffer"
+PCODE:ThisDocument:Oct2Dec:16                   , Decompiled      , Next
+PCODE:ThisDocument:Oct2Dec:17                   , Decompiled      , Oct2Dec = sBuffer
+PCODE:ThisDocument:Oct2Dec:18                   , Decompiled      , comment "Debug.Print sBuffer"
+PCODE:ThisDocument:Oct2Dec:19                   , Decompiled      , End Function
+PCODE:ThisDocument:f1:21                        , Decompiled      , Function f1
+PCODE:ThisDocument:f1:22                        , Decompiled      , Debug.Print var1
+PCODE:ThisDocument:f1:23                        , Decompiled      , End Function
+PCODE:ThisDocument:f2:25                        , Decompiled      , Function f2
+PCODE:ThisDocument:f2:26                        , Declaration     , var1 As Integer
+PCODE:ThisDocument:f2:27                        , Decompiled      , var1 = 100
+PCODE:ThisDocument:f2:28                        , Decompiled      , f1()
+PCODE:ThisDocument:f2:29                        , Decompiled      , End Function
+PCODE:ThisDocument:DecryptEPI:31                , Decompiled      , Function DecryptEPI
+PCODE:ThisDocument:DecryptEPI:32                , Declaration     , I As Integer
+PCODE:ThisDocument:DecryptEPI:33                , Declaration     , sLen As Integer
+PCODE:ThisDocument:DecryptEPI:33                , Declaration     , sBuffer As String
+PCODE:ThisDocument:DecryptEPI:34                , Decompiled      , sLen = (len sString)
+PCODE:ThisDocument:DecryptEPI:35                , Decompiled      , For I = 1 To sLen
+PCODE:ThisDocument:DecryptEPI:36                , Decompiled      , Debug.Print Asc(Mid(sString, I, 1))
+PCODE:ThisDocument:DecryptEPI:37                , Decompiled      , sBuffer = (sBuffer & Chr(Oct2Dec(Asc(Mid(sString, I, 1)))))
+PCODE:ThisDocument:DecryptEPI:38                , Decompiled      , Next
+PCODE:ThisDocument:DecryptEPI:39                , Decompiled      , DecryptEPI = sBuffer
+PCODE:ThisDocument:DecryptEPI:40                , Decompiled      , End Function
+PCODE:ThisDocument:AutoOpen:43                  , Decompiled      , Sub AutoOpen
+PCODE:ThisDocument:AutoOpen:45                  , Decompiled      , comment " LOOK HERE!!!"
+PCODE:ThisDocument:AutoOpen:46                  , Decompiled      , Debug.Print (DecryptEPI("\u{8f}\u{2c6}"))
+PCODE:ThisDocument:AutoOpen:47                  , Decompiled      , End Sub
+PCODE:ThisDocument:Oct2Dec:7                     , FullEvaluation    , I -> 0
+PCODE:ThisDocument:Oct2Dec:10                    , PartialEvaluation , Val(Mid(StrReverse(Number), 1, 1))
+PCODE:ThisDocument:Oct2Dec:10                    , PartialEvaluation , Mid(StrReverse(Number), 1, 1)
+PCODE:ThisDocument:Oct2Dec:10                    , PartialEvaluation , StrReverse(Number)
+PCODE:ThisDocument:f2:28                         , CallEvaluation    , f1()
+PCODE:ThisDocument:DecryptEPI:35                 , FullEvaluation    , I -> 1
+PCODE:ThisDocument:DecryptEPI:37                 , PartialEvaluation , Chr(Oct2Dec(Asc(Mid(sString, 1, 1))))
+PCODE:ThisDocument:DecryptEPI:37                 , CallEvaluation    , Oct2Dec(Asc(Mid(sString, 1, 1)))
+PCODE:ThisDocument:DecryptEPI:37                 , PartialEvaluation , Asc(Mid(sString, 1, 1))
+PCODE:ThisDocument:DecryptEPI:37                 , PartialEvaluation , Mid(sString, 1, 1)

@@ -1,0 +1,111 @@
+file:
+  name: 66e43c19ef0aa59c35b37dbd001bc3729392d7d203aa3f333b4a8250022a7b48
+  sha256: 66e43c19ef0aa59c35b37dbd001bc3729392d7d203aa3f333b4a8250022a7b48
+  size: 2366
+  container: ooxml_zip
+  format: pptx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2014-4114
+    location: ppt/embeddings
+    evidence:
+    - PowerPoint embedded Package link ppt/embeddings/oleObject2.bin targets remote INF \\10.0.0.34\public\slide1.inf
+    - sibling Package link ppt/embeddings/oleObject1.bin targets same-share GIF payload \\10.0.0.34\public\slide1.gif
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 388f6f00a056f262da016c683ab56f7009f29a0d7e08ec569014093c0fc4c410
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: f4789914205d0dd2a8f41e506816a50f6469708e32dd920b4378b1ec9ab41edc
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/_rels/presentation.xml.rels
+    sha256: 5e3f89deb2465db3c7efef05b04658a5f88593f26a78b8ed531263c10fe42639
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: 7ca4618bf503a0131c623127211da4d6d81579f1c792c0646df8bb5020b90405
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: 7ca4618bf503a0131c623127211da4d6d81579f1c792c0646df8bb5020b90405
+      size: 59
+      container: ole_object
+      format: ole_object
+      office_family: unknown
+      ole:
+        ole_version: 1281
+        format_id: 1
+        format: linked
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        topic_name: \\10.0.0.34\public\slide1.gif
+        data_size: 0
+        data_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: d9790ae15c93f27216bf9eb30052506addb2aec0e9d9653ff93e2d82edb92b0a
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: d9790ae15c93f27216bf9eb30052506addb2aec0e9d9653ff93e2d82edb92b0a
+      size: 59
+      container: ole_object
+      format: ole_object
+      office_family: unknown
+      ole:
+        ole_version: 1281
+        format_id: 1
+        format: linked
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        topic_name: \\10.0.0.34\public\slide1.inf
+        data_size: 0
+        data_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: ppt/presentation.xml
+    sha256: 160078bf3e6e034f255344f501fd487b2fa77212b0c6c2ffc4f6680312102907
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: slide
+      target: ppt/slides/slide1.xml
+  - path: ppt/slides/_rels/slide1.xml.rels
+    sha256: 47fa9b3f2d06df343792518085b0fcbe9014578a628617e2285487d6907b408e
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slides/slide1.xml
+    sha256: 0cc168e1bd1a6ade7bb37ed04d5b6ea8798568b7bebdedb48b000d3bbebee433
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slide+xml
+    part_kind: slide
+    relationships:
+    - id: rId2
+      type: oleObject
+      target: ppt/embeddings/oleObject1.bin
+    - id: rId3
+      type: oleObject
+      target: ppt/embeddings/oleObject2.bin

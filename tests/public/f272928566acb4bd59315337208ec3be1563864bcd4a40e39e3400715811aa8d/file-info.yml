@@ -1,0 +1,104 @@
+file:
+  name: f272928566acb4bd59315337208ec3be1563864bcd4a40e39e3400715811aa8d
+  sha256: f272928566acb4bd59315337208ec3be1563864bcd4a40e39e3400715811aa8d
+  size: 23029
+  container: ooxml_zip
+  format: xlsm
+  office_family: excel
+  metadata:
+    application: Microsoft Excel
+    created: 2008-03-07T01:08:08Z
+    modified: 2019-01-05T08:01:08Z
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: a8f4148815da5706d90c95ed08aece26e18916016d384d2a7bfa074dfbe1732b
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: b380e5966da0aa983e2e7388c8e52a27df93af77b4fc59d70534d74cfba5083f
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 328b74fa68637777f2ddfc2cf77d90944b7e054910fae9659ee5a76c9b7d403d
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: a513b83ac421dc053a69799563abbc4b0eedf6cf2ebde2eea6eab4b06f0e23d8
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/_rels/drawing1.xml.rels
+    sha256: 15a140b2ab9e3d49a7b49f824413744cc4959bc34c427cf50f7d6016697293c0
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/drawing1.xml
+    sha256: f3faa7a07ffffe69d4a9be9ee157f7bb31d975bcfc374450f25425669787c2c0
+    content_type: application/vnd.openxmlformats-officedocument.drawing+xml
+    part_kind: drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: xl/media/image1.png
+  - path: xl/macrosheets/_rels/sheet1.xml.rels
+    sha256: ee9fa12d10c5ee0ae23c711aad3be36f1d99d87934a588aac4ecaf1028bdef16
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/macrosheets/sheet1.xml
+    sha256: 3b6f7a20ab16d4a3dcfc7b580cc866e274233248665789146a9148c49af8f8c2
+    content_type: application/vnd.ms-excel.macrosheet+xml
+    part_kind: macro_sheet
+    relationships:
+    - id: rId1
+      type: drawing
+      target: xl/drawings/drawing1.xml
+  - path: xl/media/image1.png
+    sha256: 90f4f0718da8357d6fc92dc3e10765d0291507b77670b744ab7066d4be66d9b3
+    content_type: image/png
+    part_kind: image
+  - path: xl/sharedStrings.xml
+    sha256: 039a9255f4452508d2be3160c5accdf54c800362ea631259525f4b1f2f05be9b
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+    part_kind: shared_strings
+  - path: xl/styles.xml
+    sha256: e57f101b848e7e401e435269edc48ff1e9bf3c174cc2f9d768fe7470b45f2e9d
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: 86ec2470fa58614325ef1b0480fcbf0eeb4f27a208e5c762df49166a71947988
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/workbook.xml
+    sha256: 22b9253e18c93129133c8342aedf1f72584b2c2de2d560779a6dcee096172386
+    content_type: application/vnd.ms-excel.sheet.macroEnabled.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: xlMacrosheet
+      role: macro_sheet
+      target: xl/macrosheets/sheet1.xml
+    - id: rId2
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId3
+      type: styles
+      target: xl/styles.xml
+    - id: rId4
+      type: sharedStrings
+      target: xl/sharedStrings.xml

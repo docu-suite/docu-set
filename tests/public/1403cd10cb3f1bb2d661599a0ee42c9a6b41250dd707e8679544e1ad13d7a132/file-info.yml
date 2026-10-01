@@ -1,0 +1,89 @@
+file:
+  name: 1403cd10cb3f1bb2d661599a0ee42c9a6b41250dd707e8679544e1ad13d7a132
+  sha256: 1403cd10cb3f1bb2d661599a0ee42c9a6b41250dd707e8679544e1ad13d7a132
+  size: 1535
+  container: ooxml_zip
+  format: pptx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2016-0100
+    location: embedded OLE objects
+    evidence:
+    - embedded OLE object ppt/embeddings/oleObject1.bin uses vulnerable Windows Mail Find People CLSID 32714800-2E5F-11D0-8B85-00AA0044F941
+    - embedded Package payload ppt/embeddings/oleObject2.bin carries side-loaded DLL name wab32res.dll
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 0eea8a4b9f348382ae5d45d098c9f94f08f0998cdb6a2c363f4fa384095d31cf
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 8b42f92c6731d3af946843a1ee6f37ec2615985a268233ad763740cdc0c83344
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: 4460f7dd112c681a4850ac27a564c7ba798a6bf72e4aeb9efb7404cfaf8bdb69
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: 4460f7dd112c681a4850ac27a564c7ba798a6bf72e4aeb9efb7404cfaf8bdb69
+      size: 1536
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 32714800-2E5F-11D0-8B85-00AA0044F941
+        stream_count: 0
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: 4f043801658af86c56f59400213f40adff493e906c0cfc66c377f187afc25f4c
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: 4f043801658af86c56f59400213f40adff493e906c0cfc66c377f187afc25f4c
+      size: 6144
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 4191
+          sha256: 8ae7d721fcf2b99b5852aa102b5601e646d1e722e81d825e2d9673eb104e9128
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 4187
+          filename: wab32res.dll
+          source_path: C:\\Users\\Public\\wab32res.dll
+          temp_path: C:\\Users\\Public\\wab32res.dll
+          sha256: 8eb228f903843fb8700913e07803f3870c8a7a56b25ad6fceb24eb65c4c4ca77
+          size: 4096
+  - path: ppt/presentation.xml
+    sha256: d18738a0f3f044d2f10f75266646da9fc9490ccdbefe7a5fc69234db3139563c
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+    part_kind: main_document

@@ -1,0 +1,61 @@
+file:
+  name: 7d31ed37ce8db81b510b57493041de05240856717568512ea0d2de9ebf0ef818
+  sha256: 7d31ed37ce8db81b510b57493041de05240856717568512ea0d2de9ebf0ef818
+  size: 53248
+  container: cfb
+  format: doc
+  office_family: word
+  encryption:
+    encrypted: true
+    scheme: Word XOR obfuscation
+    password_provided: true
+  metadata:
+    codepage: 1252
+    title: Test File For Cracking
+    subject: JohnTheRipper
+    author: RichRumble
+    company: GreasyGranny Inc.
+    manager: YourMom
+    application: Microsoft Office Word
+    created: 19.03.2012 19:44:00 UTC
+    modified: 19.03.2012 19:44:00 UTC
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 99
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 6
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7
+    - path: /1Table
+      type: stream
+      size: 19826
+      sha256: f36b9e9be0eac0d30c8f115d8c17eb3b72afb832c033af21c21cc8610bc5acea
+    - path: "/\x01CompObj"
+      type: stream
+      size: 113
+      sha256: 829234de090289036f7562eb821e9776c689f407da61eb9039892634732ebf08
+    - path: /WordDocument
+      type: stream
+      size: 17454
+      sha256: ea497ea61c2e066f2557df2d7e692f2a437ebd31abdec03329e64fd05b16b7f9
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: ccabde375248768a3d64e0d332753d8cda91cf5fbf06395075b19fc11624719d
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 71253ec216de7145ce888373cc2c34dc46612cd89d0cdfbf8aaaa829d03b8d03

@@ -1,0 +1,931 @@
+file:
+  name: 2418961e9de668a5976e8fa0a74ee4c062240924178af19a4210e2cd21e55c15
+  sha256: 2418961e9de668a5976e8fa0a74ee4c062240924178af19a4210e2cd21e55c15
+  size: 146944
+  container: cfb
+  format: outlook_msg
+  office_family: outlook
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 3
+    first_directory_sector: 1
+    root_clsid: 00020D0B-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Outlook 97-2003 Item
+      references:
+      - https://learn.microsoft.com/en-us/answers/questions/1922694/distinguish-compound-file-binary-format
+      - https://learn.microsoft.com/en-us/openspecs/exchange_server_protocols/ms-oxmsg/
+      - https://stackoverflow.com/questions/7957827/is-there-a-difference-between-the-outlook-msg-and-oft-file-formats
+      notes:
+      - MSG CFB root CLSID
+    stream_count: 82
+    storage_count: 4
+    entries:
+    - path: /
+      type: storage
+    - path: /__nameid_version1.0
+      type: storage
+    - path: /__nameid_version1.0/__substg1.0_00020102
+      type: stream
+      size: 64
+      sha256: 3ea2687f5c17c380ef521b9f37c15a86c4b54eaa838ac803455ff1d3e18f2a35
+    - path: /__nameid_version1.0/__substg1.0_00030102
+      type: stream
+      size: 64
+      sha256: e6873731ae7fd99073ad714781e76098bb839f8fc48ee495ef32a5fe7d965a45
+    - path: /__nameid_version1.0/__substg1.0_00040102
+      type: stream
+      size: 414
+      sha256: c0398fa12fb680f69fd407a8db67eb19e0279a1fb0b9d56ccdbec6d0082b4226
+    - path: /__nameid_version1.0/__substg1.0_10010102
+      type: stream
+      size: 8
+      sha256: be65fc577b956d90175a9cac4daa165f66e4124cdbb65f14f8cc609914898a3b
+    - path: /__nameid_version1.0/__substg1.0_10080102
+      type: stream
+      size: 8
+      sha256: fb548608e66d6e36f37aaee35658f999388e7a46ab89d48f93d679a8ae080f8f
+    - path: /__nameid_version1.0/__substg1.0_100E0102
+      type: stream
+      size: 8
+      sha256: ee68140c394a77143928f46b2f5d5b56fe4fcb29e6dd874cd0d2a25b97b73477
+    - path: /__nameid_version1.0/__substg1.0_10120102
+      type: stream
+      size: 8
+      sha256: d6ffef912643d23a549ebb08a3bcfe5206332494855d2c4db01a585a7921940f
+    - path: /__nameid_version1.0/__substg1.0_10170102
+      type: stream
+      size: 8
+      sha256: 5359e267156400899ed639156f5e851364254b84d40a9dd7f5dcf5ad8a499c05
+    - path: /__nameid_version1.0/__substg1.0_10180102
+      type: stream
+      size: 8
+      sha256: cc416248be7c8ff5fe48a302411929e96a7be9d9d26783f46e9a74a2bbbfc292
+    - path: /__nameid_version1.0/__substg1.0_10190102
+      type: stream
+      size: 8
+      sha256: b8b7e1d246f6ff9b8ffd8e86c175f92bc3323672e33b890d45c7153e5c01ae2f
+    - path: /__nameid_version1.0/__substg1.0_101C0102
+      type: stream
+      size: 8
+      sha256: 3c0427effb51e56c5eb39cf67d43a7b663585ed04cc5c5da1b47143b66b9dd87
+    - path: /__substg1.0_001A001F
+      type: stream
+      size: 16
+      sha256: d3456ca73d47e6bbca733086211a846864b713b3240a75d02f8b7605d84d27a3
+    - path: /__substg1.0_002C0102
+      type: stream
+      size: 56
+      sha256: 1c470eddf5c299b7abecc208cc3e62595924a64880c61e7ddc3dac3d5ee2e100
+    - path: /__substg1.0_0037001F
+      type: stream
+      size: 124
+      sha256: d9a91c593537bb813c7e4f8b7b80b0df22f5fdecbd6d55f75bf9944cdc74a28b
+    - path: /__substg1.0_003B0102
+      type: stream
+      size: 33
+      sha256: 42349c7537af9541d9cca13dfc4be6fc52bdc28ee21768231a4804035d2f1a51
+    - path: /__substg1.0_003D001F
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: /__substg1.0_003F0102
+      type: stream
+      size: 136
+      sha256: f993e70e2c3dbbd1a218c848fc657f97e71d1565c73f27c899f0de9c1aff8443
+    - path: /__substg1.0_0040001F
+      type: stream
+      size: 8
+      sha256: c27c0a61ec4d6843ccf1214227d8795da1499d44b42680e96460811447459ccc
+    - path: /__substg1.0_00410102
+      type: stream
+      size: 112
+      sha256: d320d970935423c17f7fb081e84c0e37c9ca6a161e9b6535815dd91ad269743b
+    - path: /__substg1.0_0042001F
+      type: stream
+      size: 20
+      sha256: 91e335e7235616157885dd4f0da060fbec90935665d131d8f1dcec772c0d6b1f
+    - path: /__substg1.0_00430102
+      type: stream
+      size: 136
+      sha256: f993e70e2c3dbbd1a218c848fc657f97e71d1565c73f27c899f0de9c1aff8443
+    - path: /__substg1.0_0044001F
+      type: stream
+      size: 8
+      sha256: c27c0a61ec4d6843ccf1214227d8795da1499d44b42680e96460811447459ccc
+    - path: /__substg1.0_004F0102
+      type: stream
+      size: 114
+      sha256: 9e39465cf035afd91892166fbeb015cb3b14a8dac7172f0d9a1e6a1753dc0a11
+    - path: /__substg1.0_0050001F
+      type: stream
+      size: 20
+      sha256: 91e335e7235616157885dd4f0da060fbec90935665d131d8f1dcec772c0d6b1f
+    - path: /__substg1.0_00510102
+      type: stream
+      size: 111
+      sha256: ddac0dcff56b867c15a8061fd698c5fb250dc1565b4e499cb46ecab9c8a67154
+    - path: /__substg1.0_00520102
+      type: stream
+      size: 111
+      sha256: ddac0dcff56b867c15a8061fd698c5fb250dc1565b4e499cb46ecab9c8a67154
+    - path: /__substg1.0_0064001F
+      type: stream
+      size: 8
+      sha256: c79bcd93abf3636643fbf079a7fb98f79745c7996f18dc13bf3347ca401dc010
+    - path: /__substg1.0_0065001F
+      type: stream
+      size: 54
+      sha256: 3484a101827b3579a5e03187c9c5d4a29569f0e74c6b5684c349578da9f6d7de
+    - path: /__substg1.0_0070001F
+      type: stream
+      size: 124
+      sha256: d9a91c593537bb813c7e4f8b7b80b0df22f5fdecbd6d55f75bf9944cdc74a28b
+    - path: /__substg1.0_00710102
+      type: stream
+      size: 77
+      sha256: 626f8f1c5a8011d1c76b3b0dbcd25b267741fc65b420bfe93a33ba5703b2f5c0
+    - path: /__substg1.0_0075001F
+      type: stream
+      size: 4
+      sha256: 8b8887f7dd931c94c98ac65a0ad87e9f7c381d7c81737483d4e89062b03bf867
+    - path: /__substg1.0_0076001F
+      type: stream
+      size: 214
+      sha256: 6cac179cbee50929adf6b3e767ca9a306f94adbd4a0f3c02c8cea20ddadd11ed
+    - path: /__substg1.0_0077001F
+      type: stream
+      size: 4
+      sha256: 8b8887f7dd931c94c98ac65a0ad87e9f7c381d7c81737483d4e89062b03bf867
+    - path: /__substg1.0_0078001F
+      type: stream
+      size: 214
+      sha256: 6cac179cbee50929adf6b3e767ca9a306f94adbd4a0f3c02c8cea20ddadd11ed
+    - path: /__substg1.0_007D001F
+      type: stream
+      size: 6512
+      sha256: 44030a85e414364f947ffa36eea071fadaee8baa240d3a5ef5f35275f914af3c
+    - path: /__substg1.0_0C190102
+      type: stream
+      size: 112
+      sha256: d320d970935423c17f7fb081e84c0e37c9ca6a161e9b6535815dd91ad269743b
+    - path: /__substg1.0_0C1A001F
+      type: stream
+      size: 20
+      sha256: 91e335e7235616157885dd4f0da060fbec90935665d131d8f1dcec772c0d6b1f
+    - path: /__substg1.0_0C1D0102
+      type: stream
+      size: 33
+      sha256: 42349c7537af9541d9cca13dfc4be6fc52bdc28ee21768231a4804035d2f1a51
+    - path: /__substg1.0_0C1E001F
+      type: stream
+      size: 8
+      sha256: c79bcd93abf3636643fbf079a7fb98f79745c7996f18dc13bf3347ca401dc010
+    - path: /__substg1.0_0C1F001F
+      type: stream
+      size: 54
+      sha256: 3484a101827b3579a5e03187c9c5d4a29569f0e74c6b5684c349578da9f6d7de
+    - path: /__substg1.0_0E02001F
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: /__substg1.0_0E03001F
+      type: stream
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - path: /__substg1.0_0E04001F
+      type: stream
+      size: 44
+      sha256: dc4ee111a8ef35cfbb3122abd54ce79bd2b0570901e84092ee9db815c3c77249
+    - path: /__substg1.0_0E1D001F
+      type: stream
+      size: 124
+      sha256: d9a91c593537bb813c7e4f8b7b80b0df22f5fdecbd6d55f75bf9944cdc74a28b
+    - path: /__substg1.0_1000001F
+      type: stream
+      size: 5192
+      sha256: 5d8f3ad05c2d02b4d1d74edb7d60d0d0449fe153eb74dad0e06a3a170c63a5c1
+    - path: /__substg1.0_10090102
+      type: stream
+      size: 5094
+      sha256: fc2b72a78d2642ef4042f2c6d76a89b9846fff49893af949ea640dc49db3699d
+    - path: /__substg1.0_1015001F
+      type: stream
+      size: 84
+      sha256: 909c6b63e0b1daa0c3dc41cb80654a3e2f46ac39167870aaa48b0b4d8a88f8a1
+    - path: /__substg1.0_1035001F
+      type: stream
+      size: 132
+      sha256: adf94f3c9a74680451a59206aa04f9d3c5d157b16f090000462bba8d4fd0aa87
+    - path: /__substg1.0_1039001F
+      type: stream
+      size: 1080
+      sha256: be5e8ba78e7f9586a4853fe95fa7c5e7beca19bc7ebac3f9205b0019230f53d6
+    - path: /__substg1.0_1042001F
+      type: stream
+      size: 132
+      sha256: 50fc0fb21a2656849e34a63b48e01dbc03014eaa02be5a5d7d36f670f2ff73b2
+    - path: /__substg1.0_300B0102
+      type: stream
+      size: 16
+      sha256: 24fc5d66042174619243dff0d4c1093921e74532596264655925e2edd0427a2d
+    - path: /__substg1.0_30140102
+      type: stream
+      size: 12
+      sha256: c3ecc8bb9641f7fd3858d5a0d052fca1431e6e96514812011eaca0f80d9d84e7
+    - path: /__substg1.0_3FFA001F
+      type: stream
+      size: 20
+      sha256: 91e335e7235616157885dd4f0da060fbec90935665d131d8f1dcec772c0d6b1f
+    - path: /__substg1.0_3FFB0102
+      type: stream
+      size: 112
+      sha256: d320d970935423c17f7fb081e84c0e37c9ca6a161e9b6535815dd91ad269743b
+    - path: /__substg1.0_5D01001F
+      type: stream
+      size: 54
+      sha256: 3484a101827b3579a5e03187c9c5d4a29569f0e74c6b5684c349578da9f6d7de
+    - path: /__substg1.0_5D02001F
+      type: stream
+      size: 54
+      sha256: 3484a101827b3579a5e03187c9c5d4a29569f0e74c6b5684c349578da9f6d7de
+    - path: /__substg1.0_65E20102
+      type: stream
+      size: 20
+      sha256: cade5232e06f4543d0d8dba6eb86e6cf34c9965d939c9bff7f8994009c1b9bc2
+    - path: /__substg1.0_65E30102
+      type: stream
+      size: 44
+      sha256: 75f0a573d2ae29022be31ba76f11a7011522f6fa5f2d45573272b47310d9b9a0
+    - path: /__substg1.0_8002001F
+      type: stream
+      size: 484
+      sha256: fa3993637e359d6f61e8d74393271d4b805432f5d80dc773a46fbe6771291b88
+    - path: /__substg1.0_8003001F
+      type: stream
+      size: 18
+      sha256: a892dc667512f183443e918a5fa608854ce6eaa940a69a8b8a23fe613f20ffa8
+    - path: /__substg1.0_8006001F
+      type: stream
+      size: 32
+      sha256: 29c238c8881b1c87751186c9392e0365f66048344a906fd8cb3490f74b8d0317
+    - path: /__substg1.0_8007001F
+      type: stream
+      size: 40
+      sha256: e8b18a6809357f8685875bfe9fa6398a42f621c76a8acf121e442bd075b8ea45
+    - path: /__properties_version1.0
+      type: stream
+      size: 1280
+      sha256: 5115da71c55d534af1ae02ff6b21756a51e93d7f7d4384f6a1d7f7df6f69c304
+    - path: /__recip_version1.0_#00000000
+      type: storage
+    - path: /__recip_version1.0_#00000000/__substg1.0_0FF60102
+      type: stream
+      size: 4
+      sha256: 5e1920cec2ee8e3ac6361b78c071a6c99bd8b5744816599bd7ae9b832f702486
+    - path: /__recip_version1.0_#00000000/__substg1.0_0FFF0102
+      type: stream
+      size: 122
+      sha256: afed387253acdfee0ae4cc41719d11427ea28e0ac6c5bcda6d2d62fa782ea6c0
+    - path: /__recip_version1.0_#00000000/__substg1.0_3001001F
+      type: stream
+      size: 42
+      sha256: df48eff2466342a9e987602549100bd0dcd570fb5a3042f49ca5982538ab773d
+    - path: /__recip_version1.0_#00000000/__substg1.0_3002001F
+      type: stream
+      size: 8
+      sha256: c79bcd93abf3636643fbf079a7fb98f79745c7996f18dc13bf3347ca401dc010
+    - path: /__recip_version1.0_#00000000/__substg1.0_3003001F
+      type: stream
+      size: 42
+      sha256: df48eff2466342a9e987602549100bd0dcd570fb5a3042f49ca5982538ab773d
+    - path: /__recip_version1.0_#00000000/__substg1.0_300B0102
+      type: stream
+      size: 27
+      sha256: d55f1b2a497eb7b8f1989798705e4fb279824e8ab5a88bf626f0677f0f469ed2
+    - path: /__recip_version1.0_#00000000/__substg1.0_39FE001F
+      type: stream
+      size: 42
+      sha256: df48eff2466342a9e987602549100bd0dcd570fb5a3042f49ca5982538ab773d
+    - path: /__recip_version1.0_#00000000/__substg1.0_3A20001F
+      type: stream
+      size: 42
+      sha256: df48eff2466342a9e987602549100bd0dcd570fb5a3042f49ca5982538ab773d
+    - path: /__recip_version1.0_#00000000/__substg1.0_5FF70102
+      type: stream
+      size: 122
+      sha256: afed387253acdfee0ae4cc41719d11427ea28e0ac6c5bcda6d2d62fa782ea6c0
+    - path: /__recip_version1.0_#00000000/__properties_version1.0
+      type: stream
+      size: 264
+      sha256: a774b14addd5a834efadc0956d28ff3a0b8b0594fc043fa3de820599f5f9dbe7
+    - path: /__attach_version1.0_#00000000
+      type: storage
+    - path: /__attach_version1.0_#00000000/__substg1.0_0FF90102
+      type: stream
+      size: 4
+      sha256: df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119
+    - path: /__attach_version1.0_#00000000/__substg1.0_3001001F
+      type: stream
+      size: 62
+      sha256: e90eae8ff57a4e6f730c11a60fc678e0da0de1a13deb831ac9990a1c4a2529f8
+    - path: /__attach_version1.0_#00000000/__substg1.0_37010102
+      type: stream
+      size: 104868
+      sha256: 43b737f262f4cff9fc863470f3c371ef08efffb19a4221ef5488fc78663cf104
+    - path: /__attach_version1.0_#00000000/__substg1.0_3703001F
+      type: stream
+      size: 8
+      sha256: c9f5c362916f10e24e36f8181381686eb4fbf5e340fc900c6ba0832890eb1493
+    - path: /__attach_version1.0_#00000000/__substg1.0_3704001F
+      type: stream
+      size: 24
+      sha256: 804d6a62a572467ffa5fc69285d4f14117999bad42b7ffafa0f8eee2e1b7fe65
+    - path: /__attach_version1.0_#00000000/__substg1.0_3707001F
+      type: stream
+      size: 62
+      sha256: e90eae8ff57a4e6f730c11a60fc678e0da0de1a13deb831ac9990a1c4a2529f8
+    - path: /__attach_version1.0_#00000000/__substg1.0_370E001F
+      type: stream
+      size: 36
+      sha256: d78b6a7202de9044ac70139a49d8eb8f2852462e0269d42a7dbf26c976bc66a3
+    - path: /__attach_version1.0_#00000000/__substg1.0_3712001F
+      type: stream
+      size: 84
+      sha256: af8ecfec2c1bdb6c6f75c5aeed1b1360b91b11e4cd6c3340eb64d57b3260bd54
+    - path: /__attach_version1.0_#00000000/__properties_version1.0
+      type: stream
+      size: 280
+      sha256: 8291bf56d92ccba19157783c9684dcd405e3cd756df95de55a29785cbfcd6171
+    outlook_message:
+      properties:
+      - stream: /__substg1.0_001A001F
+        property_id: '0x001A'
+        property_type: '0x001F'
+        name: PidTagMessageClass
+        value:
+          type: string
+          value: IPM.Note
+      - stream: /__substg1.0_002C0102
+        property_id: '0x002C'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 56
+            sha256: 1c470eddf5c299b7abecc208cc3e62595924a64880c61e7ddc3dac3d5ee2e100
+      - stream: /__substg1.0_0037001F
+        property_id: '0x0037'
+        property_type: '0x001F'
+        name: PidTagSubject
+        value:
+          type: string
+          value: '[Junk] Fw: Proforma dispatched ,Please do the needful 04/25/18'
+      - stream: /__substg1.0_003B0102
+        property_id: '0x003B'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 33
+            sha256: 42349c7537af9541d9cca13dfc4be6fc52bdc28ee21768231a4804035d2f1a51
+      - stream: /__substg1.0_003D001F
+        property_id: '0x003D'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: ''
+      - stream: /__substg1.0_003F0102
+        property_id: '0x003F'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 136
+            sha256: f993e70e2c3dbbd1a218c848fc657f97e71d1565c73f27c899f0de9c1aff8443
+      - stream: /__substg1.0_0040001F
+        property_id: '0x0040'
+        property_type: '0x001F'
+        name: PidTagReceivedByName
+        value:
+          type: string
+          value: Info
+      - stream: /__substg1.0_00410102
+        property_id: '0x0041'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 112
+            sha256: d320d970935423c17f7fb081e84c0e37c9ca6a161e9b6535815dd91ad269743b
+      - stream: /__substg1.0_0042001F
+        property_id: '0x0042'
+        property_type: '0x001F'
+        name: PidTagSentRepresentingName
+        value:
+          type: string
+          value: Finance UV
+      - stream: /__substg1.0_00430102
+        property_id: '0x0043'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 136
+            sha256: f993e70e2c3dbbd1a218c848fc657f97e71d1565c73f27c899f0de9c1aff8443
+      - stream: /__substg1.0_0044001F
+        property_id: '0x0044'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: Info
+      - stream: /__substg1.0_004F0102
+        property_id: '0x004F'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 114
+            sha256: 9e39465cf035afd91892166fbeb015cb3b14a8dac7172f0d9a1e6a1753dc0a11
+      - stream: /__substg1.0_0050001F
+        property_id: '0x0050'
+        property_type: '0x001F'
+        name: PidTagReplyRecipientNames
+        value:
+          type: string
+          value: Finance UV
+      - stream: /__substg1.0_00510102
+        property_id: '0x0051'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 111
+            sha256: ddac0dcff56b867c15a8061fd698c5fb250dc1565b4e499cb46ecab9c8a67154
+      - stream: /__substg1.0_00520102
+        property_id: '0x0052'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 111
+            sha256: ddac0dcff56b867c15a8061fd698c5fb250dc1565b4e499cb46ecab9c8a67154
+      - stream: /__substg1.0_0064001F
+        property_id: '0x0064'
+        property_type: '0x001F'
+        name: PidTagSentRepresentingAddressType
+        value:
+          type: string
+          value: SMTP
+      - stream: /__substg1.0_0065001F
+        property_id: '0x0065'
+        property_type: '0x001F'
+        name: PidTagSentRepresentingEmailAddress
+        value:
+          type: string
+          value: finance.uv@automotiveml.com
+      - stream: /__substg1.0_0070001F
+        property_id: '0x0070'
+        property_type: '0x001F'
+        name: PidTagConversationTopic
+        value:
+          type: string
+          value: '[Junk] Fw: Proforma dispatched ,Please do the needful 04/25/18'
+      - stream: /__substg1.0_00710102
+        property_id: '0x0071'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 77
+            sha256: 626f8f1c5a8011d1c76b3b0dbcd25b267741fc65b420bfe93a33ba5703b2f5c0
+      - stream: /__substg1.0_0075001F
+        property_id: '0x0075'
+        property_type: '0x001F'
+        name: PidTagReceivedByAddressType
+        value:
+          type: string
+          value: EX
+      - stream: /__substg1.0_0076001F
+        property_id: '0x0076'
+        property_type: '0x001F'
+        name: PidTagReceivedByEmailAddress
+        value:
+          type: string
+          value: /O=S04/OU=EXCHANGE ADMINISTRATIVE GROUP (FYDIBOHF23SPDLT)/CN=RECIPIENTS/CN=INFO@SAFEGUARD-TECHNOLOGY.COM0FE
+      - stream: /__substg1.0_0077001F
+        property_id: '0x0077'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: EX
+      - stream: /__substg1.0_0078001F
+        property_id: '0x0078'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: /O=S04/OU=EXCHANGE ADMINISTRATIVE GROUP (FYDIBOHF23SPDLT)/CN=RECIPIENTS/CN=INFO@SAFEGUARD-TECHNOLOGY.COM0FE
+      - stream: /__substg1.0_007D001F
+        property_id: '0x007D'
+        property_type: '0x001F'
+        name: PidTagTransportMessageHeaders
+        value:
+          type: string
+          value: "Received: from S04-MFBE11-17.S04.local (10.30.12.69) by S04-HUB001.s04.local\r\n (10.30.12.47) with Microsoft SMTP Server id 14.3.389.1; Tue, 24 Apr 2018\r\n 21:22:55 -0400\r\nReceived: from S04-MFFE11.S04.local (mx04-1.domainlocalhost.com\r\n [74.115.207.210])\tby S04-MFBE11-17.S04.local (Postfix) with ESMTP id\r\n A2F701025596\tfor <info@safeguard-technology.com>; Tue, 24 Apr 2018 21:22:54\r\n -0400 (EDT)\r\nReceived: from senderhost02.automotiveml.com (senderhost02.automotiveml.com\r\n [182.18.147.171])\tby mx04-1.domainlocalhost.com (Postfix) with ESMTPS id\r\n 88CA120000CC\tfor <info@safeguard-technology.com>; Tue, 24 Apr 2018 21:22:52\r\n -0400 (EDT)\r\nReceived: from localhost (localhost [127.0.0.1])\tby automotiveml.com (Postfix)\r\n with ESMTP id 9F7957D6A09B;\tWed, 25 Apr 2018 06:50:05 +0530 (IST)\r\nReceived: from automotiveml.com ([127.0.0.1])\tby localhost (automotiveml.com\r\n [127.0.0.1]) (amavisd-new, port 10032)\twith ESMTP id E8GeVSk-BE5r; Wed, 25\r\n Apr 2018 06:50:05 +0530 (IST)\r\nReceived: from automotiveml.com (localhost [127.0.0.1])\tby automotiveml.com\r\n (Postfix) with ESMTPS id EEA2F7D6A09E;\tWed, 25 Apr 2018 06:50:02 +0530 (IST)\r\nReceived: from automotiveml.com (automotiveml.com [182.18.147.171])\tby\r\n automotiveml.com (Postfix) with ESMTP id D13A47D6A050;\tWed, 25 Apr 2018\r\n 06:49:59 +0530 (IST)\r\nDate: Wed, 25 Apr 2018 06:49:59 +0530\r\nFrom: Finance UV <finance.uv@automotiveml.com>\r\nReply-To: Finance UV <andrasgchile@gmail.com>\r\nTo: <msalim_34@hotmail.com>\r\nMessage-ID: <972097233.9789031.1524619199538.JavaMail.zimbra@automotiveml.com>\r\nIn-Reply-To: <817324520.9788977.1524619149487.JavaMail.zimbra@automotiveml.com>\r\nReferences: <2042971262.9788257.1524618279982.JavaMail.zimbra@automotiveml.com> <1419860248.9788626.1524618750938.JavaMail.zimbra@automotiveml.com> <1090636595.9788717.1524618836199.JavaMail.zimbra@automotiveml.com> <820978579.9788761.1524618870544.JavaMail.zimbra@automotiveml.com> <2054611568.9788815.1524618929407.JavaMail.zimbra@automotiveml.com> <274112782.9788897.1524619053785.JavaMail.zimbra@automotiveml.com> <1694500031.9788940.1524619099543.JavaMail.zimbra@automotiveml.com> <817324520.9788977.1524619149487.JavaMail.zimbra@automotiveml.com>\r\nSubject: [Junk] Fw: Proforma dispatched ,Please do the needful 04/25/18\r\nMIME-Version: 1.0\r\nContent-Type: multipart/mixed;\r\n\tboundary=\"----=_Part_9789027_586525655.1524619199514\"\r\nX-Originating-IP: [197.210.44.184]\r\nX-Mailer: Zimbra 8.6.0_GA_1153 (ZimbraWebClient - FF52.9 (Win)/8.6.0_GA_1153)\r\nThread-Index: 1fgx24ZNvv4Xt+4biX8mOxok3jhrWcGygdm9DyTjwio6x1OOU1plK0SeccBmTAcFx7GPIDAfdN4xErWdmAup+Jt69yduYOpb+6+0Eh0=\r\nX-MF-Information: Contact support for more information\r\nX-MF-ID: A2F701025596.A65BD\r\nX-MF-MailCheck: Not scanned\r\nX-MF-IP-Protocol: IPv4\r\nX-MF-SpamCheck: spam, SpamAssassin (not cached, score=14.334, required 8,\r\n\tautolearn=disabled, CMCL_100 6.50, DCC_CHECK 1.10,\r\n\tDCC_REPUT_70_89 1.50, DEAR_SOMETHING 1.73,\r\n\tFREEMAIL_FORGED_REPLYTO 2.50, HTML_MESSAGE 0.50,\r\n\tKAM_NUMSUBJECT 0.50)\r\nX-MF-SpamScore: ssssssssssssss\r\nX-MF-From: finance.uv@automotiveml.com\r\nX-MC-DELIVER: JUNK\r\nReturn-Path: finance.uv@automotiveml.com\r\nX-MS-Exchange-Organization-AuthSource: S04-HUB001.s04.local\r\nX-MS-Exchange-Organization-AuthAs: Anonymous\r\nX-MS-Exchange-Organization-SCL: 9\r\n"
+      - stream: /__substg1.0_0C190102
+        property_id: '0x0C19'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 112
+            sha256: d320d970935423c17f7fb081e84c0e37c9ca6a161e9b6535815dd91ad269743b
+      - stream: /__substg1.0_0C1A001F
+        property_id: '0x0C1A'
+        property_type: '0x001F'
+        name: PidTagSenderName
+        value:
+          type: string
+          value: Finance UV
+      - stream: /__substg1.0_0C1D0102
+        property_id: '0x0C1D'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 33
+            sha256: 42349c7537af9541d9cca13dfc4be6fc52bdc28ee21768231a4804035d2f1a51
+      - stream: /__substg1.0_0C1E001F
+        property_id: '0x0C1E'
+        property_type: '0x001F'
+        name: PidTagSenderAddressType
+        value:
+          type: string
+          value: SMTP
+      - stream: /__substg1.0_0C1F001F
+        property_id: '0x0C1F'
+        property_type: '0x001F'
+        name: PidTagSenderEmailAddress
+        value:
+          type: string
+          value: finance.uv@automotiveml.com
+      - stream: /__substg1.0_0E02001F
+        property_id: '0x0E02'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: ''
+      - stream: /__substg1.0_0E03001F
+        property_id: '0x0E03'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: ''
+      - stream: /__substg1.0_0E04001F
+        property_id: '0x0E04'
+        property_type: '0x001F'
+        name: PidTagDisplayTo
+        value:
+          type: string
+          value: msalim_34@hotmail.com
+      - stream: /__substg1.0_0E1D001F
+        property_id: '0x0E1D'
+        property_type: '0x001F'
+        name: PidTagNormalizedSubject
+        value:
+          type: string
+          value: '[Junk] Fw: Proforma dispatched ,Please do the needful 04/25/18'
+      - stream: /__substg1.0_1000001F
+        property_id: '0x1000'
+        property_type: '0x001F'
+        name: PidTagBody
+        value:
+          type: string
+          value: "FYI\r\n\r\nPlease find attached our invoice INV1825/021 dated 25 April 2018 \r\nfor your further action. We shall courier the original invoice to \r\nyou today.\r\n\r\nAppreciate if you can acknowledge receipt our invoice by \r\nreturning this email.\r\n\r\n\r\n\r\nThank you\r\n\r\n\r\n\r\nBest Regards,\r\n\r\nAmserve's logo\r\n\r\nTantiana Tuman Itang\r\n\r\nContract Administrator\r\n\r\nAmserve Engineering Sdn Bhd\r\n\r\nPhone: +6085-663027, +6085-622027  Fax: 085-659027\r\n\r\nWebsite: www.amserve.com.my\r\n\r\nFrom: Wong Kion Ming [mailto:wongkm@amserve.com.my] \r\nSent: Wednesday, 25 April, 2018 \",\r\nTo: 'finance.uv@automotiveml.com\r\nCc: 'Siti Ruhiyah' <siti.ruhiyah@valser.com.my>; \r\nnazaruddin@valser.com.my; azrul@amserve.com.my; \r\nshahriman@valser.com.my; 'ariffazlan' <ariffazlan@valser.com.my>; \r\ntantiana@amserve.com.my; Christine Tiang \r\n<christinetiang@amserve.com.my>\r\nSubject: RE: PURCHASE ORDER FOR SERVICING P1000632-1\r\n\r\n\r\n\r\nHi Anis,\r\n\r\n\r\n\r\nThank you for the PO. Please find attached acknowledge PO as pre \r\nrequested. Thank you.\r\n\r\n\r\n\r\nBest Regards,\r\n\r\nDescription: Amserve's logo\r\n\r\nWong Kion Ming\r\n\r\nProduct Manager\r\n\r\nProject Department\r\n\r\nAmserve Engineering Sdn Bhd                        |)Phone        \r\n   : +6085-663027, +6085-622027\r\n\r\nLot 2242, Block 2, Pujut 5½                                | \r\n6Facsimile     : +6085-659027\r\n\r\nMiri Concession Land District\r\n\r\n98000 Miri Sarawak Malaysia\r\n\r\nwww.amserve.com.my\r\n\r\n\r\n\r\nFrom: Anis [mailto:anis@valser.com.my] \r\nSent: Wednesday, April 25, 2018 \",\r\nTo: wongkm@amserve.com.my\r\nCc: 'Siti Ruhiyah' <siti.ruhiyah@valser.com.my>; \r\nnazaruddin@valser.com.my; azrul@amserve.com.my; \r\nshahriman@valser.com.my; 'ariffazlan' <ariffazlan@valser.com.my>\r\nSubject: PURCHASE ORDER FOR SERVICING P1000632-1\r\n\r\n\r\n\r\nDear sir / Madam,\r\n\r\n Please find attached our official PO for your info and further \r\naction.\r\n\r\n Kindly acknowledge this PO by chop & sign and compulsorily to \r\nrevert within  3 working days after receiving our PO. If Valser \r\ndo not receive any disputes, disagreements or queries concerning \r\nof the PO within 3 working days, the order are deemed effective \r\nfrom the date stated on the PO.\r\n\r\n\r\n\r\nThanks & Best Regards,\r\n\r\nANIS ADLIN BT. ABD AZIZ (MS)\r\n\r\nBUYER\r\n\r\ncid:image001.png@01CF3D1D.5FEDA730\r\n\r\nValser Engineering & Services Sdn. Bhd.\r\n\r\nEmail: anis@valser.com.my\r\n\r\nMobile: +6013.356.2549\r\n\r\nPhone: +606.797.8000\r\n\r\nFax: +606.797.1128\r\n\r\nWeb: http://www.valser.com.my <http://www.valser.com.my/>\r\n\r\nAddress: Lot 3,Jalan Nilam 3,Nilai Utama,Nilai 3,71800 Nilai, \r\nNegeri Sembilan,Malaysia\r\n\r\n\r\n\r\n\r\n\r\nImage removed by sender.\r\n\r\nVirus-free. www.avast.com\r\n\r\n\r\n"
+      - stream: /__substg1.0_10090102
+        property_id: '0x1009'
+        property_type: '0x0102'
+        name: PidTagRtfCompressed
+        value:
+          type: binary
+          value:
+            size: 5094
+            sha256: fc2b72a78d2642ef4042f2c6d76a89b9846fff49893af949ea640dc49db3699d
+      - stream: /__substg1.0_1015001F
+        property_id: '0x1015'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: C482A8B690633941A547C34C54543517@s04.local
+      - stream: /__substg1.0_1035001F
+        property_id: '0x1035'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: <972097233.9789031.1524619199538.JavaMail.zimbra@automotiveml.com>
+      - stream: /__substg1.0_1039001F
+        property_id: '0x1039'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: <2042971262.9788257.1524618279982.JavaMail.zimbra@automotiveml.com> <1419860248.9788626.1524618750938.JavaMail.zimbra@automotiveml.com> <1090636595.9788717.1524618836199.JavaMail.zimbra@automotiveml.com> <820978579.9788761.1524618870544.JavaMail.zimbra@automotiveml.com> <2054611568.9788815.1524618929407.JavaMail.zimbra@automotiveml.com> <274112782.9788897.1524619053785.JavaMail.zimbra@automotiveml.com> <1694500031.9788940.1524619099543.JavaMail.zimbra@automotiveml.com> <817324520.9788977.1524619149487.JavaMail.zimbra@automotiveml.com>
+      - stream: /__substg1.0_1042001F
+        property_id: '0x1042'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: <817324520.9788977.1524619149487.JavaMail.zimbra@automotiveml.com>
+      - stream: /__substg1.0_300B0102
+        property_id: '0x300B'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 16
+            sha256: 24fc5d66042174619243dff0d4c1093921e74532596264655925e2edd0427a2d
+      - stream: /__substg1.0_30140102
+        property_id: '0x3014'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 12
+            sha256: c3ecc8bb9641f7fd3858d5a0d052fca1431e6e96514812011eaca0f80d9d84e7
+      - stream: /__substg1.0_3FFA001F
+        property_id: '0x3FFA'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: Finance UV
+      - stream: /__substg1.0_3FFB0102
+        property_id: '0x3FFB'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 112
+            sha256: d320d970935423c17f7fb081e84c0e37c9ca6a161e9b6535815dd91ad269743b
+      - stream: /__substg1.0_5D01001F
+        property_id: '0x5D01'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: finance.uv@automotiveml.com
+      - stream: /__substg1.0_5D02001F
+        property_id: '0x5D02'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: finance.uv@automotiveml.com
+      - stream: /__substg1.0_65E20102
+        property_id: '0x65E2'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 20
+            sha256: cade5232e06f4543d0d8dba6eb86e6cf34c9965d939c9bff7f8994009c1b9bc2
+      - stream: /__substg1.0_65E30102
+        property_id: '0x65E3'
+        property_type: '0x0102'
+        value:
+          type: binary
+          value:
+            size: 44
+            sha256: 75f0a573d2ae29022be31ba76f11a7011522f6fa5f2d45573272b47310d9b9a0
+      - stream: /__substg1.0_8002001F
+        property_id: '0x8002'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: BT=1;II=D5F831DB864DBEFE17B7EE1B897F263B1A24DE386B59C1B281D9BD0F24E3C22A3AC7538E535A652B449E71C0664C0705C7B18F20301F74DE3112B59D980BA9F89B7AF7276E60EA5BFBAFB4121D;SBMID=378;SBCID=102;FIXUP=482.5391;Version=Version 14.3 (Build 389.0), Stage=H4
+      - stream: /__substg1.0_8003001F
+        property_id: '0x8003'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: Anonymous
+      - stream: /__substg1.0_8006001F
+        property_id: '0x8006'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: '[197.210.44.184]'
+      - stream: /__substg1.0_8007001F
+        property_id: '0x8007'
+        property_type: '0x001F'
+        value:
+          type: string
+          value: S04-HUB001.s04.local
+      recipients:
+      - storage: /__recip_version1.0_#00000000
+        properties:
+        - stream: /__recip_version1.0_#00000000/__substg1.0_0FF60102
+          property_id: '0x0FF6'
+          property_type: '0x0102'
+          value:
+            type: binary
+            value:
+              size: 4
+              sha256: 5e1920cec2ee8e3ac6361b78c071a6c99bd8b5744816599bd7ae9b832f702486
+        - stream: /__recip_version1.0_#00000000/__substg1.0_0FFF0102
+          property_id: '0x0FFF'
+          property_type: '0x0102'
+          value:
+            type: binary
+            value:
+              size: 122
+              sha256: afed387253acdfee0ae4cc41719d11427ea28e0ac6c5bcda6d2d62fa782ea6c0
+        - stream: /__recip_version1.0_#00000000/__substg1.0_3001001F
+          property_id: '0x3001'
+          property_type: '0x001F'
+          name: PidTagDisplayName
+          value:
+            type: string
+            value: msalim_34@hotmail.com
+        - stream: /__recip_version1.0_#00000000/__substg1.0_3002001F
+          property_id: '0x3002'
+          property_type: '0x001F'
+          value:
+            type: string
+            value: SMTP
+        - stream: /__recip_version1.0_#00000000/__substg1.0_3003001F
+          property_id: '0x3003'
+          property_type: '0x001F'
+          value:
+            type: string
+            value: msalim_34@hotmail.com
+        - stream: /__recip_version1.0_#00000000/__substg1.0_300B0102
+          property_id: '0x300B'
+          property_type: '0x0102'
+          value:
+            type: binary
+            value:
+              size: 27
+              sha256: d55f1b2a497eb7b8f1989798705e4fb279824e8ab5a88bf626f0677f0f469ed2
+        - stream: /__recip_version1.0_#00000000/__substg1.0_39FE001F
+          property_id: '0x39FE'
+          property_type: '0x001F'
+          value:
+            type: string
+            value: msalim_34@hotmail.com
+        - stream: /__recip_version1.0_#00000000/__substg1.0_3A20001F
+          property_id: '0x3A20'
+          property_type: '0x001F'
+          value:
+            type: string
+            value: msalim_34@hotmail.com
+        - stream: /__recip_version1.0_#00000000/__substg1.0_5FF70102
+          property_id: '0x5FF7'
+          property_type: '0x0102'
+          value:
+            type: binary
+            value:
+              size: 122
+              sha256: afed387253acdfee0ae4cc41719d11427ea28e0ac6c5bcda6d2d62fa782ea6c0
+      attachments:
+      - storage: /__attach_version1.0_#00000000
+        filename: Profor~1.doc
+        long_filename: Proforma invoice INV1825021.doc
+        mime_tag: application/msword
+        extension: .doc
+        properties:
+        - stream: /__attach_version1.0_#00000000/__substg1.0_0FF90102
+          property_id: '0x0FF9'
+          property_type: '0x0102'
+          value:
+            type: binary
+            value:
+              size: 4
+              sha256: df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119
+        - stream: /__attach_version1.0_#00000000/__substg1.0_3001001F
+          property_id: '0x3001'
+          property_type: '0x001F'
+          name: PidTagDisplayName
+          value:
+            type: string
+            value: Proforma invoice INV1825021.doc
+        - stream: /__attach_version1.0_#00000000/__substg1.0_37010102
+          property_id: '0x3701'
+          property_type: '0x0102'
+          name: PidTagAttachDataBinary
+          value:
+            type: binary
+            value:
+              size: 104868
+              sha256: 43b737f262f4cff9fc863470f3c371ef08efffb19a4221ef5488fc78663cf104
+        - stream: /__attach_version1.0_#00000000/__substg1.0_3703001F
+          property_id: '0x3703'
+          property_type: '0x001F'
+          name: PidTagAttachExtension
+          value:
+            type: string
+            value: .doc
+        - stream: /__attach_version1.0_#00000000/__substg1.0_3704001F
+          property_id: '0x3704'
+          property_type: '0x001F'
+          name: PidTagAttachFilename
+          value:
+            type: string
+            value: Profor~1.doc
+        - stream: /__attach_version1.0_#00000000/__substg1.0_3707001F
+          property_id: '0x3707'
+          property_type: '0x001F'
+          name: PidTagAttachLongFilename
+          value:
+            type: string
+            value: Proforma invoice INV1825021.doc
+        - stream: /__attach_version1.0_#00000000/__substg1.0_370E001F
+          property_id: '0x370E'
+          property_type: '0x001F'
+          name: PidTagAttachMimeTag
+          value:
+            type: string
+            value: application/msword
+        - stream: /__attach_version1.0_#00000000/__substg1.0_3712001F
+          property_id: '0x3712'
+          property_type: '0x001F'
+          name: PidTagAttachContentId
+          value:
+            type: string
+            value: 418F4844A2DA1744A45AFD80BD3DA333@s04.local
+        data:
+          stream: /__attach_version1.0_#00000000/__substg1.0_37010102
+          sha256: 43b737f262f4cff9fc863470f3c371ef08efffb19a4221ef5488fc78663cf104
+          size: 104868
+          file:
+            name: Proforma invoice INV1825021.doc
+            sha256: 43b737f262f4cff9fc863470f3c371ef08efffb19a4221ef5488fc78663cf104
+            size: 104868
+            container: rtf
+            format: rtf
+            office_family: word
+            features:
+              embedded_objects: true
+            inherited_features:
+              embedded_objects: true
+            rtf:
+              object_groups: 1
+              objdata_groups: 1
+              has_obfuscated_objdata: true
+              objects:
+              - id: 0
+                index: 0000003Bh
+                sha256: 7013fb4d3f5145845fd8611b27993a4df53efd67fed91d24fbbe84f3a9ba6891
+                size: 4648
+                ole:
+                  ole_version: 1081470213
+                  format_id: 2
+                  format: embedded
+                  class_name: vBIHVnW
+                  warnings:
+                  - unexpected OLEVersion 0x4075ed05
+                  data_size: 4608
+                  data_sha256: f5fa9c834e58efb66d6a5f9a5e09170f93e0a8c50a4f26b31e04c9bba687c473
+                cfb_offset: 0
+                cfb:
+                  sector_size: 512
+                  fat_sector_count: 1
+                  first_directory_sector: 1
+                  root_clsid: 0002CE02-0000-0000-C000-000000000046
+                  root_clsid_info:
+                    name: Microsoft Equation 3.0
+                    references:
+                    - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+                  stream_count: 1
+                  storage_count: 1
+                  entries:
+                  - path: /
+                    type: storage
+                  - path: "/\x01Ole10Native"
+                    type: stream
+                    size: 2551
+                    sha256: df2f9d64f4eb3ad607f3d96226a5339d7d55db3a141aee04bc23704317eab092
+                file:
+                  sha256: f5fa9c834e58efb66d6a5f9a5e09170f93e0a8c50a4f26b31e04c9bba687c473
+                  size: 4608
+                  container: cfb
+                  format: unknown
+                  office_family: unknown
+                  cfb:
+                    sector_size: 512
+                    fat_sector_count: 1
+                    first_directory_sector: 1
+                    root_clsid: 0002CE02-0000-0000-C000-000000000046
+                    root_clsid_info:
+                      name: Microsoft Equation 3.0
+                      references:
+                      - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+                    stream_count: 1
+                    storage_count: 1
+                    entries:
+                    - path: /
+                      type: storage
+                    - path: "/\x01Ole10Native"
+                      type: stream
+                      size: 2551
+                      sha256: df2f9d64f4eb3ad607f3d96226a5339d7d55db3a141aee04bc23704317eab092

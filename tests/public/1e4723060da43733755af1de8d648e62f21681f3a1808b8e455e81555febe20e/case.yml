@@ -1,0 +1,5 @@
+sha256: "1e4723060da43733755af1de8d648e62f21681f3a1808b8e455e81555febe20e"
+format: "unknown"
+references:
+  - "https://github.com/nccgroup/CVE-2017-8759"
+description: "Public CVE-2017-8759 WSDL payload disguised as an image, with multiple SOAP address definitions and a secondary CRLF C# Process.Start injection."

@@ -1,0 +1,151 @@
+file:
+  name: 4dd072326c89842129884f2c08c7f36d2b0bb11cda79987db5c9cbd927869d32
+  sha256: 4dd072326c89842129884f2c08c7f36d2b0bb11cda79987db5c9cbd927869d32
+  size: 12117
+  container: ooxml_zip
+  format: xlsx
+  office_family: excel
+  metadata:
+    author: Asus
+    last_saved_by: Asus
+    application: Microsoft Excel
+    created: 2026-07-12T23:57:39Z
+    modified: 2026-07-12T23:58:59Z
+  features:
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: xl/workbook.xml
+  - id: rId2
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId3
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: fdb4f6ff4a4d6e61145451b1e974c58ad0b2093fd9dd448121afdfa4fcd3bdd6
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: 21c1363f15e33ff8f536da8e5fdd0a08b5281637f17daa7926d9ae35628b0728
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 9e57b000ff7ab3c3f7f070b09463b1cd754ee0dc37d66279bdf6baf796ec5b67
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: xl/_rels/workbook.xml.rels
+    sha256: 24612fb23445b0b316a33b6bfc513e887916020d875f6b64b7a48f56a21e5fb2
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/drawings/vmlDrawing1.vml
+    sha256: f78336889db49231569651e8e03638fee3d5f1595153a4374ef83ff45d414452
+    content_type: application/vnd.openxmlformats-officedocument.vmlDrawing
+    part_kind: vml_drawing
+  - path: xl/embeddings/oleObject1.bin
+    sha256: e7caf9dc39566ff8409886b994eb27ffaef276bdb92db32c442ac37cabf634b7
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: e7caf9dc39566ff8409886b994eb27ffaef276bdb92db32c442ac37cabf634b7
+      size: 4096
+      container: cfb
+      format: unknown
+      office_family: unknown
+      features:
+        exploit_indicators: true
+      inherited_features:
+        exploit_indicators: true
+      exploits:
+      - cve: CVE-2018-0798
+        location: cfb/EqUaTiON natiVE
+        evidence:
+        - CFB byte stream; recovered CFB stream /EqUaTiON natiVE; MTEF version 3 at payload offset 0x1c
+        - MATRIX record at payload offset 0x23
+        - NumberOfRows=0xec copies 60 bytes into an 8-byte row-partition buffer
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 0002CE02-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: Microsoft Equation 3.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L64
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: /EqUaTiON natiVE
+          type: stream
+          size: 1783
+          sha256: d0e51f37fd955e3f2173fa5223c24e8019e6de6c06ef67124a4a16290d36b5a4
+  - path: xl/sharedStrings.xml
+    sha256: 6d37feee790a92ca2aaff1c9c4908eefc3d04ba0ee03db4e0fd3b9433eb88b0c
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml
+    part_kind: shared_strings
+  - path: xl/styles.xml
+    sha256: f17b36a1202dc536e3b91ea12c62f6a0de2d0f1fa1986b37fa7c481a53861be0
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml
+    part_kind: styles
+  - path: xl/theme/theme1.xml
+    sha256: 156137ac2d7fae74e0286df47c4d1c75e65d5ef1455ff74c4d46176aef06fe56
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: xl/workbook.xml
+    sha256: d10413a9c892c04955ac6e1012a75966cf5a2c632a4ab8ecd6c68d31424780c7
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml
+    part_kind: workbook
+    relationships:
+    - id: rId1
+      type: worksheet
+      target: xl/worksheets/sheet1.xml
+    - id: rId2
+      type: worksheet
+      target: xl/worksheets/sheet2.xml
+    - id: rId3
+      type: worksheet
+      target: xl/worksheets/sheet3.xml
+    - id: rId4
+      type: theme
+      target: xl/theme/theme1.xml
+    - id: rId5
+      type: styles
+      target: xl/styles.xml
+    - id: rId6
+      type: sharedStrings
+      target: xl/sharedStrings.xml
+  - path: xl/worksheets/_rels/sheet1.xml.rels
+    sha256: a13f34480ab0c4934cac73a8cab77bd73066ebad2546ba7dc945456c3dcd5754
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: xl/worksheets/sheet1.xml
+    sha256: f33a17fe999311f6f7ae8fb8a0fef8c1a70f7484c432101d40a716b73e283699
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+    relationships:
+    - id: rId1
+      type: oleObject
+      target: xl/embeddings/oleObject1.bin
+    - id: rId2
+      type: vmlDrawing
+      target: xl/drawings/vmlDrawing1.vml
+  - path: xl/worksheets/sheet2.xml
+    sha256: ad7fb391a2c913467e23c42feb13811e83d11db7f93622ef9d70c3be52e5b3bf
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet
+  - path: xl/worksheets/sheet3.xml
+    sha256: ad7fb391a2c913467e23c42feb13811e83d11db7f93622ef9d70c3be52e5b3bf
+    content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml
+    part_kind: worksheet

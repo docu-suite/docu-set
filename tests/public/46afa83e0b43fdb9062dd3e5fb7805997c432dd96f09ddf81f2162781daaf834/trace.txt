@@ -1,0 +1,23 @@
+DOC:document                                     , Load              , opened Word macro-enabled document (.docm); container: OPC/OOXML ZIP package
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: AutoOpen
+VBA:NewMacros.bas:41::AutoOpen                   , PartialEvaluation , TimeValue("00:00:01")
+VBA:NewMacros.bas:41::AutoOpen                   , EnvEmulation      , CreateObject("Excel.Application")
+VBA:NewMacros.bas:41::AutoOpen                   , PartialEvaluation , Object(Excel.Application).Wait(Now + TimeValue("00:00:01"))
+VBA:NewMacros.bas:42::AutoOpen                   , PartialEvaluation , Object(Application).ScreenRefresh()
+VBA:NewMacros.bas:45::AutoOpen                   , PartialEvaluation , FOR bounds unresolved
+VBA:NewMacros.bas:80::AutoOpen                   , PartialEvaluation , Split(total, "---")
+VBA:NewMacros.bas:81::AutoOpen                   , PartialEvaluation , kkk(0)
+VBA:NewMacros.bas:81::AutoOpen                   , EnvEmulation      , Environ("") -> ""
+VBA:NewMacros.bas:5::FndInN                      , PartialEvaluation , Dir("\\HelpDocumented.docm")
+VBA:NewMacros.bas:6::FndInN                      , PartialEvaluation , IF Len(stD) > 0 -> Len(stD) > 0
+VBA:NewMacros.bas:84::AutoOpen                   , FullEvaluation    , On Error GoTo { target: "handler" }
+VBA:NewMacros.bas:85::AutoOpen                   , PartialEvaluation , Object(Documents).OpenNoRepairDialog("HelpDocumented.docm", "", false)
+VBA:NewMacros.bas:86::AutoOpen                   , PartialEvaluation , Object(Documents).Item("HelpDocumented.docm")
+VBA:NewMacros.bas:86::AutoOpen                   , PartialEvaluation , Object(Documents).Item("HelpDocumented.docm").Activate()
+VBA:NewMacros.bas:87::AutoOpen                   , HostAction        , Object(Application).Run("CommentAddReportSummary")
+VBA:NewMacros.bas:88::AutoOpen                   , PartialEvaluation , Object(Documents).Item("46afa83e0b43fdb9062dd3e5fb7805997c432dd96f09ddf81f2162781daaf834")
+VBA:NewMacros.bas:88::AutoOpen                   , PartialEvaluation , Object(Documents).Item("46afa83e0b43fdb9062dd3e5fb7805997c432dd96f09ddf81f2162781daaf834").Activate()
+VBA:NewMacros.bas:89::AutoOpen                   , FullEvaluation    , handler:
+VBA:NewMacros.bas:90::AutoOpen                   , PartialEvaluation , Resume { target: None, next: true }
+VBA:NewMacros.bas:91::AutoOpen                   , PartialEvaluation , Selection.WholeStory()
+VBA:NewMacros.bas:93::AutoOpen                   , PartialEvaluation , Selection.Collapse()

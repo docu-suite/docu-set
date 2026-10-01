@@ -1,0 +1,37 @@
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:2::PasswordBreaker , FullEvaluation    , PasswordBreaker()
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:9::PasswordBreaker , FullEvaluation    , On Error ResumeNext
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}A\u{0}\u{0}A\u{0}\u{0}A\u{0}\u{0}")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}A\u{0}\u{0}A\u{0}\u{0}B\u{0}\u{0}")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}A\u{0}\u{0}B\u{0}\u{0}AB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}A\u{0}\u{0}B\u{0}\u{0}BB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}B\u{0}\u{0}ABBAB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}B\u{0}\u{0}ABBBB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}B\u{0}\u{0}BBBAB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("A\u{0}\u{0}B\u{0}\u{0}BBBBB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}ABBABBAB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}ABBABBBB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}ABBBBBAB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}ABBBBBBB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}BBBABBAB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}BBBABBBB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}BBBBBBAB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:16::PasswordBreaker , PartialEvaluation , ActiveSheet.Unprotect("B\u{0}\u{0}BBBBBBBB~")
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas:19::PasswordBreaker , PartialEvaluation , IF ActiveSheet.ProtectContents = False -> ActiveSheet.ProtectContents = False
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module2.bas:2::test , FullEvaluation    , test()
+VBA:1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module2.bas:5::test , FullEvaluation    , Set ws = Empty
+warning: entry point unknown; emitting full project preview for entrypoints: 1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module1.bas::PasswordBreaker, 1ede5eae7653b1d89d874fb80cd623810924cf5389ee3069daac1c6cde2f63f6/Module2.bas::test

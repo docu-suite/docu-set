@@ -1,0 +1,5 @@
+sha256: "93c9101761852761c74f547c8b95efb1ca54322b9213fec6e4122be4373998d6"
+format: "xls"
+references:
+  - "https://gitlab.com/exploit-database/exploitdb-bin-sploits/-/raw/main/bin-sploits/14966.zip"
+description: "Public MOAUB/Exploit-DB 14966 Excel 97-2003 workbook for CVE-2010-1246, carrying a malformed BIFF RealTimeData topic string with cch 256, double-byte storage, and MOAUB shellcode bytes in the first topic substring."

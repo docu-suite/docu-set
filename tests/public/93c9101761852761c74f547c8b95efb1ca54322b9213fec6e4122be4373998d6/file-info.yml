@@ -1,0 +1,50 @@
+file:
+  name: 93c9101761852761c74f547c8b95efb1ca54322b9213fec6e4122be4373998d6
+  sha256: 93c9101761852761c74f547c8b95efb1ca54322b9213fec6e4122be4373998d6
+  size: 23552
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    application: Microsoft Excel
+    created: 16.09.2006 00:00:00 UTC
+    modified: 27.06.2010 14:58:53 UTC
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2010-1246
+    location: cfb/Workbook
+    evidence:
+    - BIFF RealTimeData record 0x0813 at offset 0x000f82 has malformed RTD topic string
+    - XLUnicodeStringSegmentedRTD uses cch 256, double-byte storage, and a 252-character first topic substring containing MOAUB shellcode bytes
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 44
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 13575
+      sha256: 915e0a1dd584f8c52ecf0722a37bf6642918bd73ae3f3121593a289ca34b2107
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 2eff7d06dfec29c998f5542b66fed3ce144d66d75835dfcbbd7aa03593bb8b95
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: e769148be948d3eaca1e0be95df951f47d007b131fb9e26cd2c8b2c99bf96e02

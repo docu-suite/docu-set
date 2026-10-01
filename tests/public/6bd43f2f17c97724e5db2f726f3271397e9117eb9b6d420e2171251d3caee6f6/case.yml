@@ -1,0 +1,5 @@
+sha256: "6bd43f2f17c97724e5db2f726f3271397e9117eb9b6d420e2171251d3caee6f6"
+format: "xlsx"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/63"
+description: "Comparison-operator issue fixture retained as a non-XLM/control sample; the collected XLSX exposes no macro sheets or defined-name entry point."

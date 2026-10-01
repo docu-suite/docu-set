@@ -1,0 +1,491 @@
+case: f8d6c92a61d18199bbde86824f808a2d0b4e81564e9b23714a1468400967f1d7
+modules:
+- path: scripts/xl/vbaProject.bin/Module1.bas
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Module1"'
+    - type: procedure
+      procedure:
+        line: 2
+        end_line: 17
+        name: 自動分頁
+        kind: sub
+        visibility: default
+        is_static: false
+        parameters: []
+        return_type: null
+        body:
+        - line: 3
+          kind:
+            type: assignment
+            target:
+              source: 行數
+              kind:
+                type: identifier
+                name: 行數
+            value:
+              source: '40'
+              kind:
+                type: literal
+                literal: number
+                value: '40'
+            set: false
+            explicit_let: false
+        - line: 4
+          kind:
+            type: assignment
+            target:
+              source: 次數
+              kind:
+                type: identifier
+                name: 次數
+            value:
+              source: '1'
+              kind:
+                type: literal
+                literal: number
+                value: '1'
+            set: false
+            explicit_let: false
+        - line: 6
+          kind:
+            type: call
+            callee:
+              source: Cells.Select
+              kind:
+                type: member
+                target:
+                  source: Cells
+                  kind:
+                    type: identifier
+                    name: Cells
+                member: Select
+            args: []
+            explicit_call: false
+        - line: 7
+          kind:
+            type: call
+            callee:
+              source: Range("A229").Activate
+              kind:
+                type: member
+                target:
+                  source: Range("A229")
+                  kind:
+                    type: call
+                    callee:
+                      source: Range
+                      kind:
+                        type: identifier
+                        name: Range
+                    args:
+                    - name: null
+                      value:
+                        source: '"A229"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: A229
+                member: Activate
+            args: []
+            explicit_call: false
+        - line: 8
+          kind:
+            type: call
+            callee:
+              source: ActiveSheet.ResetAllPageBreaks
+              kind:
+                type: member
+                target:
+                  source: ActiveSheet
+                  kind:
+                    type: identifier
+                    name: ActiveSheet
+                member: ResetAllPageBreaks
+            args: []
+            explicit_call: false
+        - line: 10
+          kind:
+            type: call
+            callee:
+              source: Rows("9:9").Select
+              kind:
+                type: member
+                target:
+                  source: Rows("9:9")
+                  kind:
+                    type: call
+                    callee:
+                      source: Rows
+                      kind:
+                        type: identifier
+                        name: Rows
+                    args:
+                    - name: null
+                      value:
+                        source: '"9:9"'
+                        kind:
+                          type: literal
+                          literal: string
+                          value: 9:9
+                member: Select
+            args: []
+            explicit_call: false
+        - line: 12
+          kind:
+            type: for_block
+            control:
+              type: counter
+              variable: 次數
+              start:
+                source: '1'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '1'
+              end:
+                source: '6'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '6'
+              step: null
+            body:
+            - line: 13
+              kind:
+                type: call
+                callee:
+                  source: Selection.Offset(行數, 0).Select
+                  kind:
+                    type: member
+                    target:
+                      source: Selection.Offset(行數, 0)
+                      kind:
+                        type: call
+                        callee:
+                          source: Selection.Offset
+                          kind:
+                            type: member
+                            target:
+                              source: Selection
+                              kind:
+                                type: identifier
+                                name: Selection
+                            member: Offset
+                        args:
+                        - name: null
+                          value:
+                            source: 行數
+                            kind:
+                              type: identifier
+                              name: 行數
+                        - name: null
+                          value:
+                            source: '0'
+                            kind:
+                              type: literal
+                              literal: number
+                              value: '0'
+                    member: Select
+                args: []
+                explicit_call: false
+            - line: 14
+              kind:
+                type: call
+                callee:
+                  source: ActiveWindow.SelectedSheets.HPageBreaks.Add
+                  kind:
+                    type: member
+                    target:
+                      source: ActiveWindow.SelectedSheets.HPageBreaks
+                      kind:
+                        type: member
+                        target:
+                          source: ActiveWindow.SelectedSheets
+                          kind:
+                            type: member
+                            target:
+                              source: ActiveWindow
+                              kind:
+                                type: identifier
+                                name: ActiveWindow
+                            member: SelectedSheets
+                        member: HPageBreaks
+                    member: Add
+                args:
+                - source: Before:=ActiveCell
+                  kind:
+                    type: named_argument
+                    name: Before
+                    value:
+                      source: ActiveCell
+                      kind:
+                        type: identifier
+                        name: ActiveCell
+                explicit_call: false
+    diagnostics: []
+  expressions:
+  - line: 3
+    context: assignment.target
+    expression:
+      source: 行數
+      kind:
+        type: identifier
+        name: 行數
+  - line: 3
+    context: assignment.value
+    expression:
+      source: '40'
+      kind:
+        type: literal
+        literal: number
+        value: '40'
+  - line: 4
+    context: assignment.target
+    expression:
+      source: 次數
+      kind:
+        type: identifier
+        name: 次數
+  - line: 4
+    context: assignment.value
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 6
+    context: call.callee
+    expression:
+      source: Cells.Select
+      kind:
+        type: member
+        target:
+          source: Cells
+          kind:
+            type: identifier
+            name: Cells
+        member: Select
+  - line: 7
+    context: call.callee
+    expression:
+      source: Range("A229").Activate
+      kind:
+        type: member
+        target:
+          source: Range("A229")
+          kind:
+            type: call
+            callee:
+              source: Range
+              kind:
+                type: identifier
+                name: Range
+            args:
+            - name: null
+              value:
+                source: '"A229"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: A229
+        member: Activate
+  - line: 8
+    context: call.callee
+    expression:
+      source: ActiveSheet.ResetAllPageBreaks
+      kind:
+        type: member
+        target:
+          source: ActiveSheet
+          kind:
+            type: identifier
+            name: ActiveSheet
+        member: ResetAllPageBreaks
+  - line: 10
+    context: call.callee
+    expression:
+      source: Rows("9:9").Select
+      kind:
+        type: member
+        target:
+          source: Rows("9:9")
+          kind:
+            type: call
+            callee:
+              source: Rows
+              kind:
+                type: identifier
+                name: Rows
+            args:
+            - name: null
+              value:
+                source: '"9:9"'
+                kind:
+                  type: literal
+                  literal: string
+                  value: 9:9
+        member: Select
+  - line: 12
+    context: for.start
+    expression:
+      source: '1'
+      kind:
+        type: literal
+        literal: number
+        value: '1'
+  - line: 12
+    context: for.end
+    expression:
+      source: '6'
+      kind:
+        type: literal
+        literal: number
+        value: '6'
+  - line: 13
+    context: call.callee
+    expression:
+      source: Selection.Offset(行數, 0).Select
+      kind:
+        type: member
+        target:
+          source: Selection.Offset(行數, 0)
+          kind:
+            type: call
+            callee:
+              source: Selection.Offset
+              kind:
+                type: member
+                target:
+                  source: Selection
+                  kind:
+                    type: identifier
+                    name: Selection
+                member: Offset
+            args:
+            - name: null
+              value:
+                source: 行數
+                kind:
+                  type: identifier
+                  name: 行數
+            - name: null
+              value:
+                source: '0'
+                kind:
+                  type: literal
+                  literal: number
+                  value: '0'
+        member: Select
+  - line: 14
+    context: call.callee
+    expression:
+      source: ActiveWindow.SelectedSheets.HPageBreaks.Add
+      kind:
+        type: member
+        target:
+          source: ActiveWindow.SelectedSheets.HPageBreaks
+          kind:
+            type: member
+            target:
+              source: ActiveWindow.SelectedSheets
+              kind:
+                type: member
+                target:
+                  source: ActiveWindow
+                  kind:
+                    type: identifier
+                    name: ActiveWindow
+                member: SelectedSheets
+            member: HPageBreaks
+        member: Add
+  - line: 14
+    context: call.arg
+    expression:
+      source: Before:=ActiveCell
+      kind:
+        type: named_argument
+        name: Before
+        value:
+          source: ActiveCell
+          kind:
+            type: identifier
+            name: ActiveCell
+- path: scripts/xl/vbaProject.bin/Sheet1.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"Sheet1"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020820-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []
+- path: scripts/xl/vbaProject.bin/ThisWorkbook.cls
+  ast:
+    items:
+    - type: attribute
+      line: 1
+      name: VB_Name
+      value: '"ThisWorkbook"'
+    - type: attribute
+      line: 2
+      name: VB_Base
+      value: '"0{00020819-0000-0000-C000-000000000046}"'
+    - type: attribute
+      line: 3
+      name: VB_GlobalNameSpace
+      value: 'False'
+    - type: attribute
+      line: 4
+      name: VB_Creatable
+      value: 'False'
+    - type: attribute
+      line: 5
+      name: VB_PredeclaredId
+      value: 'True'
+    - type: attribute
+      line: 6
+      name: VB_Exposed
+      value: 'True'
+    - type: attribute
+      line: 7
+      name: VB_TemplateDerived
+      value: 'False'
+    - type: attribute
+      line: 8
+      name: VB_Customizable
+      value: 'True'
+    diagnostics: []
+  expressions: []

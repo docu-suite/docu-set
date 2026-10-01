@@ -1,0 +1,484 @@
+file:
+  name: 70b8d220469c8071029795d32ea91829f683e3fbbaa8b978a31a0974daee8aaf
+  sha256: 70b8d220469c8071029795d32ea91829f683e3fbbaa8b978a31a0974daee8aaf
+  size: 108917
+  container: ooxml_zip
+  format: ppsx
+  office_family: power_point
+  metadata:
+    title: Генпрокуратура установила связи народных депутатов Украины с ополченцами.
+    last_saved_by: Windows User
+    application: Microsoft Office PowerPoint
+    created: 2014-08-06T07:56:10Z
+    modified: 2014-08-07T17:15:59Z
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2014-4114
+    location: ppt/embeddings
+    evidence:
+    - PowerPoint embedded Package link ppt/embeddings/oleObject2.bin targets remote INF \\94.185.85.122\public\slides.inf
+    - sibling Package link ppt/embeddings/oleObject1.bin targets same-share GIF payload \\94.185.85.122\public\slide1.gif
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  - id: rId2
+    type: thumbnail
+    target: docProps/thumbnail.jpeg
+  - id: rId3
+    type: core-properties
+    target: docProps/core.xml
+  - id: rId4
+    type: extended-properties
+    target: docProps/app.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 2d43a020994216232e8944a9a6714f5772cef76d8784fe921e7ed871b6f75d63
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: de11af9d3b354316b50c10ceff7203f24686fe9cbd4202a5e4655398a4c5004f
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: docProps/app.xml
+    sha256: e62a2e746e2795d9610756227b002bcfae3ab79c9dd723a88f1c1edc4c74f19c
+    content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+    part_kind: extended_properties
+  - path: docProps/core.xml
+    sha256: 8c89340ad483be5b3dbfd90478765a54fab822d8c53c4a4b4d881181d4ad30ae
+    content_type: application/vnd.openxmlformats-package.core-properties+xml
+    part_kind: core_properties
+  - path: docProps/thumbnail.jpeg
+    sha256: 87b4bccce3b6d3574c4f1c1d813421dc7d982f5ff2c3da836d2956c88b8ceac0
+    content_type: image/jpeg
+    part_kind: image
+  - path: ppt/_rels/presentation.xml.rels
+    sha256: d624169a5440998f362b4bf358bd70e4d57240bd280252c72ada03eb891ff3eb
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/drawings/_rels/vmlDrawing1.vml.rels
+    sha256: f824b315fcfb0f1dd27919e9ac273d727d763f1a944a4b971f397aaa5c8029a9
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/drawings/vmlDrawing1.vml
+    sha256: d061773e354a16ea59686e748f0597d1e51cc9d1401770e53de5040d761192fe
+    content_type: application/vnd.openxmlformats-officedocument.vmlDrawing
+    part_kind: vml_drawing
+    relationships:
+    - id: rId1
+      type: image
+      target: ppt/media/image1.wmf
+    - id: rId2
+      type: image
+      target: ppt/media/image2.wmf
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: 71b4bd5f19d55f1c5d8b989cadf2c4eeafc014841bdd08480df2a8d818f9c857
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: 71b4bd5f19d55f1c5d8b989cadf2c4eeafc014841bdd08480df2a8d818f9c857
+      size: 2560
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00022602-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00022602-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01OLE10Native"
+          type: stream
+          size: 55
+          sha256: b4015e17d566c172615d746ea5b5963c2f7017e600ae60d804a8b97d6b1b7d6d
+        package:
+          stream: "/\x01OLE10Native"
+          native_data_size: 51
+          filename: EmbeddedStg1.txt
+          source_path: \\94.185.85.122\public\slide1.gif
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+          size: 0
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: d0a821b9f65bb8fcdd1e00e80402cefbdeba391c5ca010240bedeb62175c8059
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: d0a821b9f65bb8fcdd1e00e80402cefbdeba391c5ca010240bedeb62175c8059
+      size: 2560
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 00022602-0000-0000-C000-000000000046
+        root_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00022602-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01OLE10Native"
+          type: stream
+          size: 55
+          sha256: 6e2b033df799903b9bb64c134aa3d9f82b2de71e0f19d758c005b5f07e5e5406
+        package:
+          stream: "/\x01OLE10Native"
+          native_data_size: 51
+          filename: EmbeddedStg2.txt
+          source_path: \\94.185.85.122\public\slides.inf
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+          size: 0
+  - path: ppt/media/image1.wmf
+    sha256: 1ca8f753752e5234a4fddfd9cb1c8da4020c31b0a0c9da0d722298936eb7847f
+    content_type: image/x-wmf
+    part_kind: image
+  - path: ppt/media/image2.wmf
+    sha256: b7fbadb8b28550361b77bbe14907ab3181809320608f23ff137511fc124a288f
+    content_type: image/x-wmf
+    part_kind: image
+  - path: ppt/media/image3.gif
+    sha256: 0cfcbf83835906b91a528e6080117792d96f86b660263fda1537cd911f78bd70
+    content_type: image/gif
+    part_kind: image
+  - path: ppt/presProps.xml
+    sha256: 4446069208ff4cd22879cccdfb0a2a302cb7e572e2c48d00b64066d25f026df1
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.presProps+xml
+    part_kind: settings
+  - path: ppt/presentation.xml
+    sha256: 6328d2ce3845c357430a0cab31c7e0b51d414929ce39a3d9fb31357e9efd056e
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml
+    part_kind: main_document
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+    - id: rId2
+      type: slide
+      target: ppt/slides/slide1.xml
+    - id: rId3
+      type: slide
+      target: ppt/slides/slide2.xml
+    - id: rId4
+      type: slide
+      target: ppt/slides/slide3.xml
+    - id: rId5
+      type: slide
+      target: ppt/slides/slide4.xml
+    - id: rId6
+      type: presProps
+      role: settings
+      target: ppt/presProps.xml
+    - id: rId7
+      type: viewProps
+      role: settings
+      target: ppt/viewProps.xml
+    - id: rId8
+      type: theme
+      target: ppt/theme/theme1.xml
+    - id: rId9
+      type: tableStyles
+      role: settings
+      target: ppt/tableStyles.xml
+  - path: ppt/slideLayouts/_rels/slideLayout1.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout10.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout11.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout2.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout3.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout4.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout5.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout6.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout7.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout8.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/_rels/slideLayout9.xml.rels
+    sha256: 8246d333bf3764cd35563e3df1828c26bbc28890815a2987caf3e592791ba60d
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideLayouts/slideLayout1.xml
+    sha256: fdb5a787b8f5f1efe9f115169fb21b5943da298a3863984fd2ddacbfb483bc7a
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout10.xml
+    sha256: 364054d7f4b124c29110f045a76002eb2f92bbd3a3e6819147e719016afccfc7
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout11.xml
+    sha256: 6943c2818adf15e97606996e144cc4aae490ade83bcd08d29e09402010b3bc3c
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout2.xml
+    sha256: 8cc4e348e385f3dff091f08225d7b07d7cb92c85f1184663efdcd60ec765d75a
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout3.xml
+    sha256: fb48aa2257262d8f813e9ac00b03ca9fea3463246cda88711fabba2089bb3410
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout4.xml
+    sha256: 3ab0250d51872e040e1dbb8076b335d86a0c5b119917d0a94c72b3e98b59b952
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout5.xml
+    sha256: 6d6325cf24bb60289fccebfea842ef8ef93ae701f3f5fa14496e9d0f23e9ce76
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout6.xml
+    sha256: 03ff377281b4be6c7752b50b58b4647b1165bafbceac30adb3760615b2f9d245
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout7.xml
+    sha256: 083b5cfbda9cd7473bb0384843bb511d2809a3a0d9d1c34922a153235d1c2228
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout8.xml
+    sha256: 1b20f5fb58c9033117c3258ab81616bb2e735503db2ba1951da7d8995eb952c2
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideLayouts/slideLayout9.xml
+    sha256: 8441819ac104577353a07dbf774a22798e42159980bec7b94e7646493296cb2e
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml
+    part_kind: slide_layout
+    relationships:
+    - id: rId1
+      type: slideMaster
+      target: ppt/slideMasters/slideMaster1.xml
+  - path: ppt/slideMasters/_rels/slideMaster1.xml.rels
+    sha256: e9e503158ddaff4d9afa825a3d1048ffa1c1275291d9ab818812ff8e061ea8fd
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slideMasters/slideMaster1.xml
+    sha256: 1e57138c0bf34d8cc3d77c5ec177fec429ae556610fa58121f11f545d3dc8309
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml
+    part_kind: slide_master
+    relationships:
+    - id: rId1
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout1.xml
+    - id: rId10
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout10.xml
+    - id: rId11
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout11.xml
+    - id: rId12
+      type: theme
+      target: ppt/theme/theme1.xml
+    - id: rId2
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout2.xml
+    - id: rId3
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout3.xml
+    - id: rId4
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout4.xml
+    - id: rId5
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout5.xml
+    - id: rId6
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout6.xml
+    - id: rId7
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout7.xml
+    - id: rId8
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout8.xml
+    - id: rId9
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout9.xml
+  - path: ppt/slides/_rels/slide1.xml.rels
+    sha256: 80c4e8d814d61aa68a45f3d5fd1d7325202bb8734853ab771731df1e4761a2f1
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slides/_rels/slide2.xml.rels
+    sha256: cd3bc3632b1cb814f608107d4ac1caa5a4debfe3ffd38c317e5e95951a7790d7
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slides/_rels/slide3.xml.rels
+    sha256: 07057274f5d7d0eedfc6c5fd4b36b778c2f8c52aa26edeebfeefabc95c6699a8
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slides/_rels/slide4.xml.rels
+    sha256: 8627e11fc9481542774367db733f01bffd1711c308291580fba1f4a6bbecabce
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/slides/slide1.xml
+    sha256: 9e7851c8bbae04c77fa87e2e1da1ccf6cd46546ed6edb800d17315971ec67527
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slide+xml
+    part_kind: slide
+    relationships:
+    - id: rId1
+      type: vmlDrawing
+      target: ppt/drawings/vmlDrawing1.vml
+    - id: rId2
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout1.xml
+    - id: rId3
+      type: image
+      target: ppt/media/image3.gif
+    - id: rId4
+      type: oleObject
+      target: ppt/embeddings/oleObject1.bin
+    - id: rId5
+      type: oleObject
+      target: ppt/embeddings/oleObject2.bin
+  - path: ppt/slides/slide2.xml
+    sha256: faa170dca31e066aaaf28ef3801449b2bf1548f0c18de5b4d38cd0e054edaec6
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slide+xml
+    part_kind: slide
+    relationships:
+    - id: rId1
+      type: themeOverride
+      target: ppt/theme/themeOverride1.xml
+    - id: rId2
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout1.xml
+    - id: rId3
+      type: image
+      target: ppt/media/image3.gif
+  - path: ppt/slides/slide3.xml
+    sha256: ec984186f9adda66ca87f3e2f699596dbea381ae05ab093ee64f8d5298450312
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slide+xml
+    part_kind: slide
+    relationships:
+    - id: rId1
+      type: themeOverride
+      target: ppt/theme/themeOverride2.xml
+    - id: rId2
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout1.xml
+    - id: rId3
+      type: image
+      target: ppt/media/image3.gif
+  - path: ppt/slides/slide4.xml
+    sha256: 8b8ba4cc5585650392755ecaab5ba8cdd53bbf633f9b90f0c26d6ce7cc0455e3
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.slide+xml
+    part_kind: slide
+    relationships:
+    - id: rId1
+      type: themeOverride
+      target: ppt/theme/themeOverride3.xml
+    - id: rId2
+      type: slideLayout
+      target: ppt/slideLayouts/slideLayout1.xml
+    - id: rId3
+      type: image
+      target: ppt/media/image3.gif
+  - path: ppt/tableStyles.xml
+    sha256: 0e7ac03251337ecbaf6c8ca13619db1caeda5c90c4e3210d45d6c3f5df4de103
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml
+    part_kind: settings
+  - path: ppt/theme/theme1.xml
+    sha256: 617f40cb77f46abc81c064fefab640f84620ebc9e26c4e94ab2c4f8d41952862
+    content_type: application/vnd.openxmlformats-officedocument.theme+xml
+    part_kind: theme
+  - path: ppt/theme/themeOverride1.xml
+    sha256: bb62fea40c5c6392a4b8ba2697e196402325414b3b23cf3079a675dfdabcecd2
+    content_type: application/vnd.openxmlformats-officedocument.themeOverride+xml
+    part_kind: theme
+  - path: ppt/theme/themeOverride2.xml
+    sha256: bb62fea40c5c6392a4b8ba2697e196402325414b3b23cf3079a675dfdabcecd2
+    content_type: application/vnd.openxmlformats-officedocument.themeOverride+xml
+    part_kind: theme
+  - path: ppt/theme/themeOverride3.xml
+    sha256: bb62fea40c5c6392a4b8ba2697e196402325414b3b23cf3079a675dfdabcecd2
+    content_type: application/vnd.openxmlformats-officedocument.themeOverride+xml
+    part_kind: theme
+  - path: ppt/viewProps.xml
+    sha256: cfdaf94d42db776730fa6797482f04e457fee9ff10cea3b14cd94bbf0f69c8b0
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.viewProps+xml
+    part_kind: settings

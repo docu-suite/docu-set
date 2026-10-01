@@ -1,0 +1,61 @@
+file:
+  name: 3c465729e75c3c644ad1c1e4fe621314fda5e3204b900a04c6f39af42777bc05
+  sha256: 3c465729e75c3c644ad1c1e4fe621314fda5e3204b900a04c6f39af42777bc05
+  size: 477696
+  container: cfb
+  format: ppt
+  office_family: power_point
+  encryption:
+    encrypted: true
+    scheme: PowerPoint 97-2003 RC4 CryptoAPI
+    password_provided: true
+  metadata:
+    codepage: 1200
+    title: 空白演示
+    last_saved_by: '13675'
+    application: WPS 演示
+    created: 19.06.2019 02:08:00 UTC
+    modified: 07.08.2024 13:43:07 UTC
+  powerpoint_decryption:
+    password: '123456'
+    decrypted_persist_objects: 4
+    current_user_stream_sha256: 438f5e670b206098455fc018deb0ec8572e1f7400bc43583b17b2e7776a04770
+    current_user_stream_size: 47
+    document_stream_sha256: 1c5f8108d4f22cfd44bc22745bd8b3a8f13439fe6cc02b4538fd62b43ca6aa0b
+    document_stream_size: 46320
+    pictures_stream_sha256: c3f919ccc695d47daf64466307b600b3994bebf8c5b8bc95cdf53211342f7425
+    pictures_stream_size: 423827
+  cfb:
+    sector_size: 512
+    fat_sector_count: 8
+    first_directory_sector: 1
+    root_clsid: 64818D10-4F9B-11CF-86EA-00AA00B929E8
+    root_clsid_info:
+      name: Microsoft PowerPoint.Show.8
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_64818D10-4F9B-11CF-86EA-00AA00B929E8.html
+    stream_count: 5
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Pictures
+      type: stream
+      size: 423827
+      sha256: c699fdf11f71da42d15a120fe3f1e9a1f1637b087964864a3ddbf8a1cd78eaad
+    - path: /Current User
+      type: stream
+      size: 47
+      sha256: 438f5e670b206098455fc018deb0ec8572e1f7400bc43583b17b2e7776a04770
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 264
+      sha256: eec314a2da63e5c7c7af86e354aa4eec2b944371942152c89223237ad267894e
+    - path: /PowerPoint Document
+      type: stream
+      size: 46320
+      sha256: f77d159a0ef31a15df0992a01e77f85f8af609fb5b794e7eff05809bda16600d
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 532
+      sha256: 9a97f4b47e6f85d8af71267e0104a001d3debe67732ced283e66d19142811cf7

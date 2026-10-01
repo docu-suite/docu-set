@@ -1,0 +1,8 @@
+sha256: "a53be0bd2a838ffe172181f3953a2bc8a1b7c447fb56d885391921a7c3eac1f9"
+format: "xls"
+references:
+  - "https://x.com/DissectMalware/status/1269535826813366273"
+  - "https://malware.pizza/2020/05/12/evading-av-with-excel-macros-and-biff8-xls/"
+  - "https://malware.pizza/2020/06/19/further-evasion-in-the-forgotten-corners-of-ms-xls/"
+  - "https://github.com/michaelweber/Macrome"
+description: "Numeric-sheet cell reference passed to EXEC, resolving a CONCATENATE-built msiexec command payload."

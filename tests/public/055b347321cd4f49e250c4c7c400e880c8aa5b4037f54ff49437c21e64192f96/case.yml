@@ -1,0 +1,5 @@
+sha256: "055b347321cd4f49e250c4c7c400e880c8aa5b4037f54ff49437c21e64192f96"
+format: "docm"
+references:
+  - "https://github.com/decalage2/oletools/issues/494"
+description: "Malformed OOXML ZIP document whose entries stream successfully but fail checksum validation; VBA extraction should recover the project bytes."

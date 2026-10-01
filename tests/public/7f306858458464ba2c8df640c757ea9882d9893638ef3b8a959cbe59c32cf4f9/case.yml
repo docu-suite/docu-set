@@ -1,0 +1,6 @@
+sha256: "7f306858458464ba2c8df640c757ea9882d9893638ef3b8a959cbe59c32cf4f9"
+format: "xps"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/other/presentation.xps"
+  - "tests/test-data/other/presentation.xps"
+description: "XPS OPC package; verifies OPC detection separates XPS from unsupported Office OOXML."

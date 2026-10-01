@@ -1,0 +1,267 @@
+file:
+  name: 9e5fbd79d8febe7a162cd5200041772db60dc83244605b1ff37ef8d14334f512
+  sha256: 9e5fbd79d8febe7a162cd5200041772db60dc83244605b1ff37ef8d14334f512
+  size: 367631
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2015-2424
+    location: rtf
+    evidence:
+    - RTF objdata[1] embeds Control.TaskSymbol.1 CFB with root CLSID 44F9A03B-A3EC-4F3B-9364-08E0007F21DF
+    - Control.TaskSymbol.1 CFB contains /\x03OCXDATA stream of 28 bytes
+    - sibling RTF objdata[0] embeds Forms.Image.1 CFB with root CLSID 4C599241-6926-101B-9992-00000B65C6F9 and /contents stream of 7238 bytes
+  rtf:
+    object_groups: 3
+    objdata_groups: 3
+    objects:
+    - id: 0
+      index: 00002425h
+      sha256: f2f3ba3f734e69a67634ba032d1a2e62fe4a063967324ff8373fcf44fc765cc5
+      size: 25981
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Forms.Image.1
+        data_size: 18432
+        data_sha256: 3ac675b7c2daf4c44301a6001db8401585bee6aa274d8c00f3179a90375c2177
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 4C599241-6926-101B-9992-00000B65C6F9
+        stream_count: 6
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/\x01CompObj"
+          type: stream
+          size: 112
+          sha256: f67de15f674c7312a4c828aaa4e008f9dbc992dd62c42f6004b9260d59da1b9c
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 95d21a983e1c7a0b1bc45eeb220e3689309947592dbc0928d9b020d7706c9295
+        - path: "/\x03OCXNAME"
+          type: stream
+          size: 16
+          sha256: 93c6d075687ce35e3a30a06b8a5ffa9f2f9bb7c8f88a0a1f7ac2c2b375c95245
+        - path: /contents
+          type: stream
+          size: 7238
+          sha256: 6ab3adcfbf2cf34c5cd98a165b93d494afcd7330096734bf9e981d63ca17f01e
+        - path: "/\x02OlePres000"
+          type: stream
+          size: 7506
+          sha256: 455716013deff74e73639138f3c726655de1b0be4f723d82a88c12fc7aa67f91
+      file:
+        sha256: 3ac675b7c2daf4c44301a6001db8401585bee6aa274d8c00f3179a90375c2177
+        size: 18432
+        container: cfb
+        format: unknown
+        office_family: unknown
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 4C599241-6926-101B-9992-00000B65C6F9
+          stream_count: 6
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/\x01CompObj"
+            type: stream
+            size: 112
+            sha256: f67de15f674c7312a4c828aaa4e008f9dbc992dd62c42f6004b9260d59da1b9c
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 95d21a983e1c7a0b1bc45eeb220e3689309947592dbc0928d9b020d7706c9295
+          - path: "/\x03OCXNAME"
+            type: stream
+            size: 16
+            sha256: 93c6d075687ce35e3a30a06b8a5ffa9f2f9bb7c8f88a0a1f7ac2c2b375c95245
+          - path: /contents
+            type: stream
+            size: 7238
+            sha256: 6ab3adcfbf2cf34c5cd98a165b93d494afcd7330096734bf9e981d63ca17f01e
+          - path: "/\x02OlePres000"
+            type: stream
+            size: 7506
+            sha256: 455716013deff74e73639138f3c726655de1b0be4f723d82a88c12fc7aa67f91
+    - id: 1
+      index: 00015B00h
+      sha256: ee428d712d2610e0de1fe2d111d8f6bd1e2418a575031b1b9c160391f3ee8014
+      size: 4316
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Control.TaskSymbol.1
+        data_size: 3584
+        data_sha256: 07cb964e6c0a535a08e16746f7f59da4907bdb5e5162a5dac4cf7a70e1bbe874
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 44F9A03B-A3EC-4F3B-9364-08E0007F21DF
+        root_clsid_info:
+          name: Control.TaskSymbol
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_44F9A03B-A3EC-4F3B-9364-08E0007F21DF.html
+        stream_count: 4
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x03PRINT"
+          type: stream
+          size: 342
+          sha256: 64b5a07ad71150ce86cac325bbf3ced49ce4368f6f9484828be799ecb75fbea0
+        - path: "/\x01CompObj"
+          type: stream
+          size: 115
+          sha256: 0278dc0fb8695beb799f1922fa41a479f030ff9709410e3ed97e33689a68cfdd
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 23301be55486e7914e0aff306cd426c781e00213f7f465a57f9c4b83c191e8e9
+        - path: "/\x03OCXDATA"
+          type: stream
+          size: 28
+          sha256: 3bd09271bb3fa5ae5d5515bd9f339d0b25f765b3a3f23a851f78d93ae6ad53e6
+      file:
+        sha256: 07cb964e6c0a535a08e16746f7f59da4907bdb5e5162a5dac4cf7a70e1bbe874
+        size: 3584
+        container: cfb
+        format: unknown
+        office_family: unknown
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 44F9A03B-A3EC-4F3B-9364-08E0007F21DF
+          root_clsid_info:
+            name: Control.TaskSymbol
+            references:
+            - https://strontic.github.io/xcyclopedia/library/clsid_44F9A03B-A3EC-4F3B-9364-08E0007F21DF.html
+          stream_count: 4
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x03PRINT"
+            type: stream
+            size: 342
+            sha256: 64b5a07ad71150ce86cac325bbf3ced49ce4368f6f9484828be799ecb75fbea0
+          - path: "/\x01CompObj"
+            type: stream
+            size: 115
+            sha256: 0278dc0fb8695beb799f1922fa41a479f030ff9709410e3ed97e33689a68cfdd
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 23301be55486e7914e0aff306cd426c781e00213f7f465a57f9c4b83c191e8e9
+          - path: "/\x03OCXDATA"
+            type: stream
+            size: 28
+            sha256: 3bd09271bb3fa5ae5d5515bd9f339d0b25f765b3a3f23a851f78d93ae6ad53e6
+    - id: 2
+      index: 00018753h
+      sha256: 8ee0f25708deb2edc9e93e3326921c58562c83b3f200fc6067056c58d9ceda6c
+      size: 4601
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Forms.Image.1
+        data_size: 3072
+        data_sha256: aa08f56da1f260a4dea429123ad92259143df0e7e251f819d40de50e68c5e31d
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 4C599241-6926-101B-9992-00000B65C6F9
+        stream_count: 4
+        storage_count: 1
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 7 entries, but file has only 5 sectors)'
+        - skipped 2 malformed CFB directory entries
+        entries:
+        - path: /Root Entry
+          type: root_storage
+        - path: "/\x01Ole"
+          type: stream
+          size: 20
+          sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+        - path: "/\x01CompObj"
+          type: stream
+          size: 112
+          sha256: f67de15f674c7312a4c828aaa4e008f9dbc992dd62c42f6004b9260d59da1b9c
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 6
+          sha256: 95d21a983e1c7a0b1bc45eeb220e3689309947592dbc0928d9b020d7706c9295
+        - path: /contents
+          type: stream
+          size: 194
+          sha256: 2d22d3f7a698cd4b6e5e73c1302ef214f9387f4970b33e6ed4b6640b9c10fe70
+      file:
+        sha256: aa08f56da1f260a4dea429123ad92259143df0e7e251f819d40de50e68c5e31d
+        size: 3072
+        container: cfb
+        format: unknown
+        office_family: unknown
+        warnings:
+        - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 7 entries, but file has only 5 sectors)'
+        - skipped 2 malformed CFB directory entries
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 4C599241-6926-101B-9992-00000B65C6F9
+          stream_count: 4
+          storage_count: 1
+          warnings:
+          - 'CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 7 entries, but file has only 5 sectors)'
+          - skipped 2 malformed CFB directory entries
+          entries:
+          - path: /Root Entry
+            type: root_storage
+          - path: "/\x01Ole"
+            type: stream
+            size: 20
+            sha256: c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3
+          - path: "/\x01CompObj"
+            type: stream
+            size: 112
+            sha256: f67de15f674c7312a4c828aaa4e008f9dbc992dd62c42f6004b9260d59da1b9c
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 6
+            sha256: 95d21a983e1c7a0b1bc45eeb220e3689309947592dbc0928d9b020d7706c9295
+          - path: /contents
+            type: stream
+            size: 194
+            sha256: 2d22d3f7a698cd4b6e5e73c1302ef214f9387f4970b33e6ed4b6640b9c10fe70

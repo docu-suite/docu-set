@@ -1,0 +1,5 @@
+sha256: "0ff427596f6dd368c22a36acbe5add4f97ffe792f9c6a9ef2ab44dd4a25979ce"
+format: "xlsb"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/91"
+description: "XLSB control-flow/output-format fixture used to keep parsed cell references readable while preserving sheet-qualified jumps."

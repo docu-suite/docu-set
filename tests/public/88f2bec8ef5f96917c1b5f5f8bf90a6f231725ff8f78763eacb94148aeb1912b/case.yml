@@ -1,0 +1,6 @@
+sha256: "88f2bec8ef5f96917c1b5f5f8bf90a6f231725ff8f78763eacb94148aeb1912b"
+format: "doc"
+references:
+  - "https://www.exploit-db.com/exploits/39232"
+  - "https://gitlab.com/exploit-database/exploitdb-bin-sploits/-/raw/main/bin-sploits/39232.zip"
+description: "Public CVE-2016-0015 Word PoC containing a StdOleLink ObjectPool storage whose Ole stream persists a DeviceMoniker CLSID followed by the byte length 1 underflow trigger."

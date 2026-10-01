@@ -1,0 +1,5 @@
+sha256: "14c58e3894258c54e12d52d0fba0aafa258222ce9223a1fdc8a946fd169d8a12"
+format: "xlsx"
+references:
+  - "https://inquest.net/blog/adobe-flash-mediaplayer-drm-use-after-free-vulnerability/"
+description: "Excel carrier attributed to the CVE-2018-4878 campaign. Embedded Flash contains an encrypted next-stage loader; the DRM use-after-free trigger is not visible without the missing remote key, so no exact CVE is asserted."

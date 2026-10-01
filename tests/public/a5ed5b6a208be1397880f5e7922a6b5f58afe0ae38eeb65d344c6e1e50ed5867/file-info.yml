@@ -1,0 +1,118 @@
+file:
+  name: a5ed5b6a208be1397880f5e7922a6b5f58afe0ae38eeb65d344c6e1e50ed5867
+  sha256: a5ed5b6a208be1397880f5e7922a6b5f58afe0ae38eeb65d344c6e1e50ed5867
+  size: 62464
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    last_saved_by: Marcelo
+    created: 19.03.2020 13:43:53 UTC
+    modified: 23.03.2020 10:25:01 UTC
+  features:
+    xlm_macros: true
+  inherited_features:
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 120
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 3
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /Workbook
+      type: stream
+      size: 52422
+      sha256: eb1e33707dfb9771728f4f27e9621360d6ee6a4bac03292cb10eb6fe25d909e4
+      embedded_documents:
+      - offset: 14429
+        sha256: 02334f2794a8d2abf1a2cb05cba4440d8e61126ee369ecc218267529dcc79eb2
+        size: 3143
+        file:
+          sha256: 02334f2794a8d2abf1a2cb05cba4440d8e61126ee369ecc218267529dcc79eb2
+          size: 3143
+          container: ooxml_zip
+          format: office_theme
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: officeDocument
+            target: theme/theme/themeManager.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 6c98d4f2b62b4db730884f9bd6d27e5360693eaad02d9cdbaa0e71c4c747450b
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: d2d8276ca63e307268dbf1bef2fbf45ba4c65c27494555a7742761c22984f1af
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/_rels/themeManager.xml.rels
+            sha256: 2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: theme/theme/theme1.xml
+            sha256: fed2dc75e3d518cca1c2e78c110c5241f17029694b0d5456ff5b05d74c9eed03
+            content_type: application/vnd.openxmlformats-officedocument.theme+xml
+            part_kind: theme
+          - path: theme/theme/themeManager.xml
+            sha256: 09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed
+            content_type: application/vnd.openxmlformats-officedocument.themeManager+xml
+            part_kind: theme
+            relationships:
+            - id: rId1
+              type: theme
+              target: theme/theme/theme1.xml
+      - offset: 27282
+        sha256: ce656a8c652dec8f9e572945626ec2a6839b0da448ff16d8e55efd004c61b6fd
+        size: 1928
+        file:
+          sha256: ce656a8c652dec8f9e572945626ec2a6839b0da448ff16d8e55efd004c61b6fd
+          size: 1928
+          container: ooxml_zip
+          format: office_drawing_restore
+          office_family: unknown
+          relationships:
+          - id: rId1
+            type: shapeXml
+            role: drawing_restore
+            target: drs/shapexml.xml
+          - id: rId2
+            type: downRev
+            role: drawing_restore
+            target: drs/downrev.xml
+          struct:
+          - path: '[Content_Types].xml'
+            sha256: 2a4c4209aab6fc1d0d77d38b489f9a00a026d3f345bd14beb5c40ff200483944
+            content_type: application/vnd.openxmlformats-package.content-types+xml
+            part_kind: content_types
+          - path: _rels/.rels
+            sha256: 3217dc7b97806d134ae826e45d975d3fe6676380f9ecdb8a1f9ca9b9bb933fe5
+            content_type: application/vnd.openxmlformats-package.relationships+xml
+            part_kind: relationships
+          - path: drs/downrev.xml
+            sha256: b4d366af382d958d888464ec84705bd3af4ec80dfe47392194f47449e056628b
+            content_type: application/vnd.ms-office.DrsDownRev+xml
+            part_kind: drawing
+          - path: drs/shapexml.xml
+            sha256: ddd416f8381fe77c68a70cf1128b1b0ecaa2a9053490c6f42a1d5bfa7f76e52f
+            content_type: application/vnd.ms-office.DrsShape+xml
+            part_kind: drawing
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: a0cfb4140240c1a41c15f063151f53f87b5de1cd15a81e9f4faf6467234a92e4
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 0ca423d9dfde951358df39a03b82f75fc71cdf50b44f1da3be2e9387554ed50b

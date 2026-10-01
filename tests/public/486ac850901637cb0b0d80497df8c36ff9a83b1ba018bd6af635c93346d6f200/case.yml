@@ -1,0 +1,7 @@
+sha256: "486ac850901637cb0b0d80497df8c36ff9a83b1ba018bd6af635c93346d6f200"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/issues/638"
+  - "https://github.com/decalage2/oletools/files/5483134/doc_8650.zip :: doc_8650.xls"
+max_emulation_steps: 60000
+description: "XLM file-writing decoder with a long FSIZE/FWRITE loop that reconstructs VBS download and ShellExecute/rundll32 payloads."

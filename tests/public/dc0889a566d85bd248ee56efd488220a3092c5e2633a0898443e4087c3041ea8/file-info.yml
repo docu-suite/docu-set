@@ -1,0 +1,127 @@
+file:
+  name: dc0889a566d85bd248ee56efd488220a3092c5e2633a0898443e4087c3041ea8
+  sha256: dc0889a566d85bd248ee56efd488220a3092c5e2633a0898443e4087c3041ea8
+  size: 62895
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2017-8570
+    location: rtf/objdata[1]
+    evidence:
+    - "OLE2Link embedded CFB; Composite Moniker GUID in CFB stream /\x01OlE at offset 0x18"
+    - File Moniker GUID at offset 0x2c; New Moniker GUID at offset 0x85
+    - 'scriptlet target path: AppData\Local\Temp\Abctfhghghghghg.sct'
+  rtf:
+    object_groups: 2
+    objdata_groups: 2
+    objects:
+    - id: 0
+      index: 00002978h
+      sha256: affc9ad27507821b646d986c49b6f2eabb5e2677a86143183f14315e67932908
+      size: 7385
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: Package
+        class_clsid: 0003000C-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: OLE Package Object
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_0003000C-0000-0000-C000-000000000046.html
+          notes:
+          - may contain and run an embedded file
+        data_size: 2990
+        data_sha256: 92290c96a0197f256966185186826a3e0e892b7679c83cf9e51c61f4bfe89d9f
+    - id: 1
+      index: 00006567h
+      sha256: 042cb2d3466f7a90510d7c1264004aa7e30377436da143485b5616672f6db7bc
+      size: 8924
+      ole:
+        ole_version: 1281
+        format_id: 2
+        format: embedded
+        class_name: OLE2Link
+        class_clsid: 00000300-0000-0000-C000-000000000046
+        class_clsid_info:
+          name: StdOleLink
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_00000300-0000-0000-C000-000000000046.html
+          notes:
+          - embedded OLE object
+        data_size: 4608
+        data_sha256: 0e2d75343253b12a232ef652e2585248f87638a8df57f418bc38bdbb1f8ec7e8
+      cfb_offset: 0
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: 88D969EC-8B8B-4C3D-859E-AF6CD158BE0F
+        root_clsid_info:
+          name: Msxml2.SAXXMLReader.5.0
+          references:
+          - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L2999
+        stream_count: 4
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01OlE"
+          type: stream
+          size: 1391
+          sha256: 4641268b746bafe6151c427cdcbc37896bd24d413f0132cb908ce5b6231e64ee
+        - path: "/\x01CompObj"
+          type: stream
+          size: 74
+          sha256: 7fb88eb3cb1d00de3f16d80fe177dc2f6e20c9831b117f7bc6f02b8246cbbe01
+        - path: "/\x03ObjInfo"
+          type: stream
+          size: 10
+          sha256: 0daa2a9fd10959fbb2cfa2241319f55d55a6a20af99f10c32ac96a747b9a36dc
+        - path: "/\x03LinkInfo"
+          type: stream
+          size: 318
+          sha256: a067423b41ad693d298d8b3a02a072ed11a56814216d940d20de9a27ef502cbc
+      file:
+        sha256: 0e2d75343253b12a232ef652e2585248f87638a8df57f418bc38bdbb1f8ec7e8
+        size: 4608
+        container: cfb
+        format: unknown
+        office_family: unknown
+        cfb:
+          sector_size: 512
+          fat_sector_count: 1
+          first_directory_sector: 1
+          root_clsid: 88D969EC-8B8B-4C3D-859E-AF6CD158BE0F
+          root_clsid_info:
+            name: Msxml2.SAXXMLReader.5.0
+            references:
+            - https://gist.github.com/olafhartong/980e9cd51925ff06a5a3fdfb24fb96c2/16253a7ac2f7ae1ecf338790236297d6b28efa9f#file-windows-clsid-csv-L2999
+          stream_count: 4
+          storage_count: 1
+          entries:
+          - path: /
+            type: storage
+          - path: "/\x01OlE"
+            type: stream
+            size: 1391
+            sha256: 4641268b746bafe6151c427cdcbc37896bd24d413f0132cb908ce5b6231e64ee
+          - path: "/\x01CompObj"
+            type: stream
+            size: 74
+            sha256: 7fb88eb3cb1d00de3f16d80fe177dc2f6e20c9831b117f7bc6f02b8246cbbe01
+          - path: "/\x03ObjInfo"
+            type: stream
+            size: 10
+            sha256: 0daa2a9fd10959fbb2cfa2241319f55d55a6a20af99f10c32ac96a747b9a36dc
+          - path: "/\x03LinkInfo"
+            type: stream
+            size: 318
+            sha256: a067423b41ad693d298d8b3a02a072ed11a56814216d940d20de9a27ef502cbc

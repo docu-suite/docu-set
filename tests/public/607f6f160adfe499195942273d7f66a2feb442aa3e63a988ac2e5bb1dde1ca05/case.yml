@@ -1,0 +1,7 @@
+sha256: "607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/autostart-encrypt-standardpassword.xls"
+passwords:
+  607f6f160adfe499195942273d7f66a2feb442aa3e63a988ac2e5bb1dde1ca05: "VelvetSweatshop"
+description: "Encrypted legacy Excel workbook using the transparent Excel password; covers RC4 FilePass decryption and VBA autostart extraction."

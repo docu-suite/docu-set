@@ -1,0 +1,5 @@
+sha256: "9fc2d13256939c1289bdfa6f048f4ee888ae04214eb685eaccea605418043207"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/46"
+description: "TypeError regression: string/int concatenation during deobfuscation."

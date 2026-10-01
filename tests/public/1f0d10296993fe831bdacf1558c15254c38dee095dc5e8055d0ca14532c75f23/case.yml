@@ -1,0 +1,5 @@
+sha256: "1f0d10296993fe831bdacf1558c15254c38dee095dc5e8055d0ca14532c75f23"
+format: "xls"
+references:
+  - "https://github.com/DissectMalware/XLMMacroDeobfuscator/issues/32"
+description: "Issue #32 generated-string XLM sample: long FORMULA.FILL chain reaches CALL-like and URLDownloadToFileA-like fragments, but late CHAR(...) operands remain unresolved without fuller Excel runtime emulation."

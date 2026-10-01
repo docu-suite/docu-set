@@ -1,0 +1,32 @@
+VBA:word/vbaProject.bin/NewMacros.bas:33::AutoOpen , FullEvaluation    , AutoOpen()
+VBA:word/vbaProject.bin/NewMacros.bas:37::AutoOpen , FullEvaluation    , Application.ScreenUpdating = true
+VBA:word/vbaProject.bin/NewMacros.bas:41::AutoOpen , PartialEvaluation , TimeValue("00:00:01")
+VBA:word/vbaProject.bin/NewMacros.bas:41::AutoOpen , EnvEmulation      , CreateObject("Excel.Application")
+VBA:word/vbaProject.bin/NewMacros.bas:41::AutoOpen , PartialEvaluation , Object(Excel.Application).Wait(Now + TimeValue("00:00:01"))
+VBA:word/vbaProject.bin/NewMacros.bas:42::AutoOpen , PartialEvaluation , Object(Application).ScreenRefresh()
+VBA:word/vbaProject.bin/NewMacros.bas:44::AutoOpen , FullEvaluation    , kkn = "Book1.xlsm"
+VBA:word/vbaProject.bin/NewMacros.bas:45::AutoOpen , PartialEvaluation , FOR bounds unresolved
+VBA:word/vbaProject.bin/NewMacros.bas:80::AutoOpen , PartialEvaluation , Split(total, "---")
+VBA:word/vbaProject.bin/NewMacros.bas:80::AutoOpen , PartialEvaluation , kkk = Split(total, "---")
+VBA:word/vbaProject.bin/NewMacros.bas:81::AutoOpen , PartialEvaluation , kkk(0)
+VBA:word/vbaProject.bin/NewMacros.bas:81::AutoOpen , EnvEmulation      , Environ("") -> ""
+VBA:word/vbaProject.bin/NewMacros.bas:81::AutoOpen , FullEvaluation    , usr1 = ""
+VBA:word/vbaProject.bin/NewMacros.bas:82::AutoOpen , FullEvaluation    , total = "HelpDocumented.docm"
+VBA:word/vbaProject.bin/NewMacros.bas:2::FndInN  , FullEvaluation    , FndInN()
+VBA:word/vbaProject.bin/NewMacros.bas:4::FndInN  , FullEvaluation    , stDir = "\\"
+VBA:word/vbaProject.bin/NewMacros.bas:5::FndInN  , PartialEvaluation , Dir("\\HelpDocumented.docm")
+VBA:word/vbaProject.bin/NewMacros.bas:5::FndInN  , PartialEvaluation , stD = Dir("\\HelpDocumented.docm")
+VBA:word/vbaProject.bin/NewMacros.bas:6::FndInN  , PartialEvaluation , IF Len(stD) > 0 -> Len(stD) > 0
+VBA:word/vbaProject.bin/NewMacros.bas:83::AutoOpen , FullEvaluation    , usr2 = Empty
+VBA:word/vbaProject.bin/NewMacros.bas:84::AutoOpen , FullEvaluation    , On Error GoTo { target: "handler" }
+VBA:word/vbaProject.bin/NewMacros.bas:85::AutoOpen , PartialEvaluation , Object(Documents).OpenNoRepairDialog("HelpDocumented.docm", "", false)
+VBA:word/vbaProject.bin/NewMacros.bas:86::AutoOpen , PartialEvaluation , Object(Documents).Item("HelpDocumented.docm")
+VBA:word/vbaProject.bin/NewMacros.bas:86::AutoOpen , PartialEvaluation , Object(Documents).Item("HelpDocumented.docm").Activate()
+VBA:word/vbaProject.bin/NewMacros.bas:87::AutoOpen , HostAction        , Object(Application).Run("CommentAddReportSummary")
+VBA:word/vbaProject.bin/NewMacros.bas:88::AutoOpen , PartialEvaluation , Object(Documents).Item("Book1.xlsm")
+VBA:word/vbaProject.bin/NewMacros.bas:88::AutoOpen , PartialEvaluation , Object(Documents).Item("Book1.xlsm").Activate()
+VBA:word/vbaProject.bin/NewMacros.bas:89::AutoOpen , FullEvaluation    , handler:
+VBA:word/vbaProject.bin/NewMacros.bas:90::AutoOpen , PartialEvaluation , Resume { target: None, next: true }
+VBA:word/vbaProject.bin/NewMacros.bas:91::AutoOpen , PartialEvaluation , Selection.WholeStory()
+VBA:word/vbaProject.bin/NewMacros.bas:92::AutoOpen , FullEvaluation    , Selection.Font.Hidden = false
+VBA:word/vbaProject.bin/NewMacros.bas:93::AutoOpen , PartialEvaluation , Selection.Collapse()

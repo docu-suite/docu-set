@@ -1,0 +1,147 @@
+file:
+  name: bbcc01aa21de93addddfa7aaad07951fc7b1464a1d1575bde1b17393eee30b1f
+  sha256: bbcc01aa21de93addddfa7aaad07951fc7b1464a1d1575bde1b17393eee30b1f
+  size: 19456
+  container: ooxml_encrypted_package
+  format: ooxml_encrypted
+  office_family: unknown
+  encryption:
+    encrypted: true
+    scheme: OOXML encrypted package
+    password_provided: true
+  decrypted_package:
+    password: encrypted
+    file:
+      name: bbcc01aa21de93addddfa7aaad07951fc7b1464a1d1575bde1b17393eee30b1f.docm
+      sha256: f936edc55352b03e3e506d3d939e9c41d6687bb9040324503a4adb139987b2e3
+      size: 12910
+      container: ooxml_zip
+      format: docm
+      office_family: word
+      metadata:
+        author: user
+        last_saved_by: user
+        application: Microsoft Office Word
+        created: 2018-10-17T12:25:00Z
+        modified: 2018-10-17T12:25:00Z
+      relationships:
+      - id: rId1
+        type: officeDocument
+        target: word/document.xml
+      - id: rId2
+        type: core-properties
+        target: docProps/core.xml
+      - id: rId3
+        type: extended-properties
+        target: docProps/app.xml
+      struct:
+      - path: '[Content_Types].xml'
+        sha256: f0a73e5a7c8162bdb6ad8e69c1e9b4b5280c93c49d3c10774cd02c4e663a527d
+        content_type: application/vnd.openxmlformats-package.content-types+xml
+        part_kind: content_types
+      - path: _rels/.rels
+        sha256: e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: docProps/app.xml
+        sha256: 935a8082d5d9d18e4ddc3521fc31124fabff849d5d5a8a80e8b33b247073118c
+        content_type: application/vnd.openxmlformats-officedocument.extended-properties+xml
+        part_kind: extended_properties
+      - path: docProps/core.xml
+        sha256: 0b71c72b5a67270d588548231927d51d4ddb07924ebf3cef0b3155bb7ee2c871
+        content_type: application/vnd.openxmlformats-package.core-properties+xml
+        part_kind: core_properties
+      - path: word/_rels/document.xml.rels
+        sha256: 31f4f4ee74f68d76f77375e997b1974e20ac41c8cd527fcbc9551a548a330939
+        content_type: application/vnd.openxmlformats-package.relationships+xml
+        part_kind: relationships
+      - path: word/document.xml
+        sha256: 60b3471eb264659627f14ee8e962c5394ac22c4db3918faf59487bf3d61fe108
+        content_type: application/vnd.ms-word.document.macroEnabled.main+xml
+        part_kind: main_document
+        relationships:
+        - id: rId1
+          type: styles
+          target: word/styles.xml
+        - id: rId2
+          type: stylesWithEffects
+          role: styles
+          target: word/stylesWithEffects.xml
+        - id: rId3
+          type: settings
+          target: word/settings.xml
+        - id: rId4
+          type: webSettings
+          role: settings
+          target: word/webSettings.xml
+        - id: rId5
+          type: fontTable
+          target: word/fontTable.xml
+        - id: rId6
+          type: theme
+          target: word/theme/theme1.xml
+      - path: word/fontTable.xml
+        sha256: 0be8cf52900a2f889ab28e31432fa2a3fc561e285c890b93f240ad55bdc33da9
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml
+        part_kind: font_table
+      - path: word/settings.xml
+        sha256: 507eb5d05467ec3e4275fb291a5ab4a17a73c03c0f8a6cb37ac352213e2e520d
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml
+        part_kind: settings
+      - path: word/styles.xml
+        sha256: e4a66c3464ebed5ab083675baee4ec392980f81059db4cd5b2f06987ebfc8ec0
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml
+        part_kind: styles
+      - path: word/stylesWithEffects.xml
+        sha256: 76d557027eb396d91aea4ebcf363fd41204a970e56b649333c261c159caa4868
+        content_type: application/vnd.ms-word.stylesWithEffects+xml
+        part_kind: styles
+      - path: word/theme/theme1.xml
+        sha256: dedc6247c40e9e00940fefe930686eb5898ed46b5928bfa36417cbf0270975ff
+        content_type: application/vnd.openxmlformats-officedocument.theme+xml
+        part_kind: theme
+      - path: word/webSettings.xml
+        sha256: 2de8631b2a69ae54c962af917bb57a9ae06949e606da5088f256b866df8cdaba
+        content_type: application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml
+        part_kind: settings
+  cfb:
+    sector_size: 512
+    fat_sector_count: 3
+    first_directory_sector: 1
+    stream_count: 6
+    storage_count: 5
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x06DataSpaces"
+      type: storage
+    - path: "/\x06DataSpaces/Version"
+      type: stream
+      size: 76
+      sha256: e81d2d7f4d8b4aa96a9d1ac9aad489caa06f24c3de2b66471479daf34672ce3a
+    - path: "/\x06DataSpaces/DataSpaceMap"
+      type: stream
+      size: 112
+      sha256: b520d7662070c97304b0bbff09af9f61baaa6872976663ed1a886abc7c29cb15
+    - path: "/\x06DataSpaces/DataSpaceInfo"
+      type: storage
+    - path: "/\x06DataSpaces/DataSpaceInfo/StrongEncryptionDataSpace"
+      type: stream
+      size: 64
+      sha256: 167181108f6fd083cd67d569e9906a592ca923bc2d4c571ed1242caf92ed48f8
+    - path: "/\x06DataSpaces/TransformInfo"
+      type: storage
+    - path: "/\x06DataSpaces/TransformInfo/StrongEncryptionTransform"
+      type: storage
+    - path: "/\x06DataSpaces/TransformInfo/StrongEncryptionTransform/\x06Primary"
+      type: stream
+      size: 200
+      sha256: 990349482cd707ba3093d6fff5bb72167a38f0831e58789a92c25cdeb01f7f93
+    - path: /EncryptionInfo
+      type: stream
+      size: 1057
+      sha256: 10145aa2e372935ace23bba06281502a9b5cb9c7f9c236fbce7834b9d45e3b4c
+    - path: /EncryptedPackage
+      type: stream
+      size: 12920
+      sha256: e3e3fff4bbeb07cd47c4f4ce2346dcb72f5610082b29ac12c96ad69be2cab422

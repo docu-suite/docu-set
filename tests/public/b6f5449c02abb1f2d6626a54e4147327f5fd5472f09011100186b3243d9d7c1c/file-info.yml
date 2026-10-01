@@ -1,0 +1,95 @@
+file:
+  name: b6f5449c02abb1f2d6626a54e4147327f5fd5472f09011100186b3243d9d7c1c
+  sha256: b6f5449c02abb1f2d6626a54e4147327f5fd5472f09011100186b3243d9d7c1c
+  size: 1524
+  container: ooxml_zip
+  format: pptx
+  office_family: power_point
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2015-6132
+    location: embedded OLE objects
+    evidence:
+    - embedded OLE object ppt/embeddings/oleObject1.bin uses vulnerable COM+ Services QC Queue Administration CLSID ECABAFC9-7F19-11D2-978E-0000F8757E2A
+    - embedded Package payload ppt/embeddings/oleObject2.bin carries side-loaded DLL name mqrt.dll
+  relationships:
+  - id: rId1
+    type: officeDocument
+    target: ppt/presentation.xml
+  struct:
+  - path: '[Content_Types].xml'
+    sha256: 0eea8a4b9f348382ae5d45d098c9f94f08f0998cdb6a2c363f4fa384095d31cf
+    content_type: application/vnd.openxmlformats-package.content-types+xml
+    part_kind: content_types
+  - path: _rels/.rels
+    sha256: 8b42f92c6731d3af946843a1ee6f37ec2615985a268233ad763740cdc0c83344
+    content_type: application/vnd.openxmlformats-package.relationships+xml
+    part_kind: relationships
+  - path: ppt/embeddings/oleObject1.bin
+    sha256: 89795c32319d5f7a3c0c58d5ddf8e3051296aef548f67603c1dca65b20d7fb8d
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject1.bin
+      sha256: 89795c32319d5f7a3c0c58d5ddf8e3051296aef548f67603c1dca65b20d7fb8d
+      size: 1536
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        root_clsid: ECABAFC9-7F19-11D2-978E-0000F8757E2A
+        root_clsid_info:
+          name: MQRT.DLL loader
+          references:
+          - https://strontic.github.io/xcyclopedia/library/clsid_ecabafc9-7f19-11d2-978e-0000f8757e2a.html
+          notes:
+          - loads MQRT.DLL
+        stream_count: 0
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+  - path: ppt/embeddings/oleObject2.bin
+    sha256: 4b42c909a4b08e79ee013cfd1072cc0ebbb1f9a4023f748c3dbad2f3d4df0e2e
+    content_type: application/vnd.openxmlformats-officedocument.oleObject
+    part_kind: ole_object
+    file:
+      name: oleObject2.bin
+      sha256: 4b42c909a4b08e79ee013cfd1072cc0ebbb1f9a4023f748c3dbad2f3d4df0e2e
+      size: 6144
+      container: cfb
+      format: unknown
+      office_family: unknown
+      cfb:
+        sector_size: 512
+        fat_sector_count: 1
+        first_directory_sector: 1
+        stream_count: 1
+        storage_count: 1
+        entries:
+        - path: /
+          type: storage
+        - path: "/\x01Ole10Native"
+          type: stream
+          size: 4179
+          sha256: 3b546aee5069c5874579a49d4474b38baaee289e380f9a6251b3ec3c2c37fd51
+        package:
+          stream: "/\x01Ole10Native"
+          native_data_size: 4175
+          filename: mqrt.dll
+          source_path: C:\\Users\\Public\\mqrt.dll
+          temp_path: C:\\Users\\Public\\mqrt.dll
+          sha256: 8eb228f903843fb8700913e07803f3870c8a7a56b25ad6fceb24eb65c4c4ca77
+          size: 4096
+  - path: ppt/presentation.xml
+    sha256: d18738a0f3f044d2f10f75266646da9fc9490ccdbefe7a5fc69234db3139563c
+    content_type: application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+    part_kind: main_document

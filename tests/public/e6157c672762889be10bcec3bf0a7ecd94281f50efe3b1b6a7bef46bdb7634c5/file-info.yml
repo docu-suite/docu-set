@@ -1,0 +1,87 @@
+file:
+  name: e6157c672762889be10bcec3bf0a7ecd94281f50efe3b1b6a7bef46bdb7634c5
+  sha256: e6157c672762889be10bcec3bf0a7ecd94281f50efe3b1b6a7bef46bdb7634c5
+  size: 16129
+  container: cfb
+  format: doc
+  office_family: word
+  metadata:
+    codepage: 1252
+    author: MS
+    last_saved_by: MS
+    company: MS CORP
+    application: Microsoft Word 10.0
+    created: 05.10.2014 22:08:00 UTC
+    modified: 05.10.2014 22:08:00 UTC
+  features:
+    exploit_indicators: true
+    embedded_objects: true
+  inherited_features:
+    exploit_indicators: true
+    embedded_objects: true
+  exploits:
+  - cve: CVE-2015-0097
+    location: cfb
+    evidence:
+    - Office CFB document is followed by appended HTML at file offset 0x3e00
+    - appended VBScript creates ADODB.Recordset, opens remote data, and saves an HTA into Startup
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 18
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 10
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: /Data
+      type: stream
+      size: 4096
+      sha256: 363ab11d433c739cfcffbc08c999d23b914d68a03e82454ff8ddce3e024ba486
+    - path: /1Table
+      type: stream
+      size: 1704
+      sha256: 5b7d368912df648f1c2973ebcb384f36ff6bcf7a7624ce36d85c8a3a964b4488
+    - path: "/\x01CompObj"
+      type: stream
+      size: 110
+      sha256: 5acbe30f55cc24c28e65f2a2fd6f2ab48e6d1b1e8fc00031a3a992a28675782d
+    - path: /ObjectPool
+      type: storage
+    - path: /ObjectPool/_1474041243
+      type: storage
+    - path: "/ObjectPool/_1474041243/\x01CompObj"
+      type: stream
+      size: 137
+      sha256: 09df19d967f9c9c54daa6311d44fece18e9f2af3ac868232b8eee440d0f54df0
+    - path: "/ObjectPool/_1474041243/\x03ObjInfo"
+      type: stream
+      size: 6
+      sha256: c1b72a56d259f2f89c107656633a7c0b1b8c6c27a4c1632ae6d10c2a5996b03f
+    - path: "/ObjectPool/_1474041243/\x03OCXDATA"
+      type: stream
+      size: 146
+      sha256: 304d3b2dd6fe1837415c1099d4ceef31baa8030920df77bd5355b22726fa2d61
+    - path: "/ObjectPool/_1474041243/\x03OCXNAME"
+      type: stream
+      size: 32
+      sha256: 623f22b7f11ef49059a7f8d77cf2e72cbf363b998df16c4890ca2027d5fc9890
+    - path: /WordDocument
+      type: stream
+      size: 4146
+      sha256: 9244155ed9b55afad66b9fed53365e0e3a1d8d814e6636455ccf998ae3bf1244
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 400
+      sha256: ef27b5057aed8a1c24d87544d46432350ca7a0a3a39b6bfc2a0c1971e3e918b8
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 288
+      sha256: 8368783e3d810b32336780f4822fb1197bcdc2be62682fef362baa60a3322a7f

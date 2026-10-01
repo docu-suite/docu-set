@@ -1,0 +1,20 @@
+file:
+  name: e703c276ee905f64cce2f0989b38cd1259cea497cde36321223dee9014d89efe
+  sha256: e703c276ee905f64cce2f0989b38cd1259cea497cde36321223dee9014d89efe
+  size: 414827
+  container: rtf
+  format: rtf
+  office_family: word
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2023-21716
+    location: rtf
+    evidence:
+    - RTF font table at offset 0x0a contains 32761 font controls
+    - maximum font id is 32760
+  rtf:
+    object_groups: 0
+    objdata_groups: 0

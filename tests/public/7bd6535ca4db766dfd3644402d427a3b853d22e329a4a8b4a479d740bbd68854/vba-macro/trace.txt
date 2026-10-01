@@ -1,0 +1,6 @@
+VBA:7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/Sheet1.cls:11::Worksheet_Change , FullEvaluation    , Worksheet_Change()
+VBA:7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/Sheet1.cls:12::Worksheet_Change , PartialEvaluation , Range(...)
+VBA:7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/Sheet1.cls:12::Worksheet_Change , UnresolvedValue   , host-data: Range(...) has no configured workbook value; using symbolic Range(...)
+VBA:7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/Sheet1.cls:12::Worksheet_Change , PartialEvaluation , Intersect(Target, Range(...))
+VBA:7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/Sheet1.cls:12::Worksheet_Change , PartialEvaluation , IF Not Intersect(Target, Range("rngDisplayName")) Is Nothing -> Not Intersect(Target, Range("rngDisplayName")) Is Nothing
+warning: entry point unknown; running possible event entrypoint: 7bd6535ca4db766dfd3644402d427a3b853d22e329a4a8b4a479d740bbd68854/Sheet1.cls::Worksheet_Change as preview

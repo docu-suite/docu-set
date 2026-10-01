@@ -1,0 +1,1079 @@
+PCODE:project                                    , Decode          , project=1 source=xl/vbaProject.bin
+PCODE:Makra                                     , Decode          , compiled_size=50806, body_size=21174, lines=1210, instructions=2752
+PCODE:Makra:2                                   , Decompiled      , comment " **********************************************"
+PCODE:Makra:3                                   , Decompiled      , comment " *     MS-Excel\u{2122} Template Control Code        *"
+PCODE:Makra:4                                   , Decompiled      , comment " *  Copyright \u{a9} 1994-6 Village Software, Inc. *"
+PCODE:Makra:5                                   , Decompiled      , comment " *           All Rights Reserved              *"
+PCODE:Makra:6                                   , Decompiled      , comment " *      LICENSED FOR END-USER USE ONLY.       *"
+PCODE:Makra:7                                   , Decompiled      , comment " * CODE MAY NOT BE INCLUDED IN COMMERCIAL     *"
+PCODE:Makra:8                                   , Decompiled      , comment " *    THIRD PARTY APPLICATIONS WITHOUT THE    *"
+PCODE:Makra:9                                   , Decompiled      , comment " *        EXPRESSED WRITTEN CONSENT OF        *"
+PCODE:Makra:10                                  , Decompiled      , comment " *           VILLAGE SOFTWARE, INC.           *"
+PCODE:Makra:11                                  , Decompiled      , comment " *                                            *"
+PCODE:Makra:12                                  , Decompiled      , comment " *                Version 8.0                 *"
+PCODE:Makra:13                                  , Decompiled      , comment " **********************************************"
+PCODE:Makra:15                                  , Decompiled      , comment " These routines control the behavior of the toolbars,"
+PCODE:Makra:16                                  , Decompiled      , comment " buttons, and other user-interface elements of the"
+PCODE:Makra:17                                  , Decompiled      , comment " MS-Excel 97 templates"
+PCODE:Makra:20                                  , Decompiled      , comment " ****************************************************"
+PCODE:Makra:21                                  , Decompiled      , comment " * Global options, types, declarations, & constants *"
+PCODE:Makra:22                                  , Decompiled      , comment " ****************************************************"
+PCODE:Makra:26                                  , Declaration     , LetterFont As String
+PCODE:Makra:27                                  , Declaration     , LetterStyle As String
+PCODE:Makra:28                                  , Declaration     , LetterColor As Integer
+PCODE:Makra:29                                  , Declaration     , LetterSize As Integer
+PCODE:Makra:31                                  , Declaration     , UnqNumber As Variant
+PCODE:Makra:32                                  , Declaration     , Cloak_Next As Boolean
+PCODE:Makra:33                                  , Declaration     , MacXL As Boolean
+PCODE:Makra:34                                  , Declaration     , GenNumber As Long
+PCODE:Makra:35                                  , Declaration     , BookName As String
+PCODE:Makra:36                                  , Declaration     , FullBookName As String
+PCODE:Makra:38                                  , Declaration     , SheetBar = "Objedn\u{e1}vka"
+PCODE:Makra:39                                  , Declaration     , NumberingFilename = "Objedn\u{e1}vka"
+PCODE:Makra:40                                  , Declaration     , Vital = "\u{da}prava objedn\u{e1}vky"
+PCODE:Makra:41                                  , Declaration     , Content1 = "Objedn\u{e1}vka"
+PCODE:Makra:43                                  , Declaration     , Lock_String = "Zamknout / Ulo\u{17e}it list"
+PCODE:Makra:44                                  , Declaration     , Lock_Text = "Nyn\u{ed} m\u{16f}\u{17e}ete \u{fa}daje na tomto listu pro \u{fa}pravy zamknout a p\u{159}\u{ed}padn\u{11b} zm\u{11b}n\u{11b}nou verzi \u{161}ablony ulo\u{17e}it."
+PCODE:Makra:45                                  , Declaration     , Unlock_String = "Odemknout tento list"
+PCODE:Makra:46                                  , Declaration     , Unlock_Text = (("Odemknete-li tento list, m\u{16f}\u{17e}ete na n\u{11b}m prov\u{e9}st libovoln\u{e9} \u{fa}pravy. Po proveden\u{ed} pot\u{159}ebn\u{fd}ch zm\u{11b}n stiskn\u{11b}te tla\u{10d}\u{ed}tko \"" & Lock_String) & "\" a zamkn\u{11b}te jej. Ochr\u{e1}n\u{ed}te jej tak p\u{159}ed necht\u{11b}n\u{fd}mi zm\u{11b}nani.")
+PCODE:Makra:47                                  , Declaration     , Save_Alrt = "Upraven\u{e1} \u{161}ablona byla ulo\u{17e}ena do slo\u{17e}ky "
+PCODE:Makra:48                                  , Declaration     , Save_Alrt2 = ". Tuto \u{161}ablonu m\u{16f}\u{17e}ete pou\u{17e}\u{ed}t tak, \u{17e}e nejprve zvol\u{ed}te p\u{159}\u{ed}kaz Zav\u{159}\u{ed}t z nab\u{ed}dky Soubor a potom p\u{159}\u{ed}kaz Nov\u{fd}."
+PCODE:Makra:49                                  , Declaration     , Save_Filter = "\u{160}ablony,*.xlt"
+PCODE:Makra:50                                  , Declaration     , Save_Title = "Ulo\u{17e}it \u{161}ablonu"
+PCODE:Makra:53                                  , Declaration     , Logo_Error = "Logo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout."
+PCODE:Makra:54                                  , Declaration     , LetterFont_Error = "P\u{ed}smo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout."
+PCODE:Makra:55                                  , Declaration     , Univ_Error = "Neo\u{10d}ek\u{e1}van\u{e1} chyba \u{10d}\u{ed}slo "
+PCODE:Makra:57                                  , Declaration     , ATW_NotThere = "Tuto funkci lze pou\u{17e}\u{ed}t pouze pokud je nainstalov\u{e1}n Pr\u{16f}vodce \u{161}ablonou. Pokyny pro instalaci z\u{ed}sk\u{e1}te klepnut\u{ed}m na tla\u{10d}\u{ed}tko N\u{e1}pov\u{11b}da."
+PCODE:Makra:58                                  , Declaration     , ATW_SheetName = "TemplateInformation"
+PCODE:Makra:61                                  , Declaration     , SQ_DB_Loc = "V zadan\u{e9}m adres\u{e1}\u{159}i nen\u{ed} \u{17e}\u{e1}dn\u{e1} spole\u{10d}n\u{e1} datab\u{e1}ze. Zm\u{11b}\u{148}te pros\u{ed}m nastaven\u{ed} um\u{ed}st\u{11b}n\u{ed} datab\u{e1}ze na listu \u{da}prava objedn\u{e1}vky."
+PCODE:Makra:62                                  , Declaration     , SQ_DB_Struc = "Struktura datab\u{e1}ze nen\u{ed} slu\u{10d}iteln\u{e1} s p\u{159}edlohou. Obnovte pros\u{ed}m p\u{16f}vodn\u{ed} strukturu."
+PCODE:Makra:63                                  , Declaration     , SQ_DB_CatTitle = "Katalog zbo\u{17e}\u{ed} a slu\u{17e}eb"
+PCODE:Makra:64                                  , Declaration     , SQ_DB_CatItem = "N\u{e1}zev slu\u{17e}by/zbo\u{17e}\u{ed}"
+PCODE:Makra:65                                  , Declaration     , SQ_DB_EmpTitle = "Zam\u{11b}stnanci"
+PCODE:Makra:66                                  , Declaration     , SQ_DB_EmpItem = "Jm\u{e9}no"
+PCODE:Makra:68                                  , Declaration     , NUM_Hdr = "P\u{159}i\u{159}a\u{10f}it \u{10d}\u{ed}slo"
+PCODE:Makra:69                                  , Declaration     , NUM_Warn1 = "\u{17d}\u{e1}d\u{e1}te o p\u{159}i\u{159}azen\u{ed} jedine\u{10d}n\u{e9}ho \u{10d}\u{ed}sla tomuto formul\u{e1}\u{159}i.  P\u{159}ejete si pokra\u{10d}ovat?"
+PCODE:Makra:70                                  , Declaration     , NUM_Warn2 = "Tomuto formul\u{e1}\u{159}i je ji\u{17e} p\u{159}i\u{159}azeno \u{10d}\u{ed}slo.  Zm\u{11b}na m\u{16f}\u{17e}e zp\u{16f}sobit probl\u{e9}my.  P\u{159}ejete si opavdu p\u{159}i\u{159}adit nov\u{e9} \u{10d}\u{ed}slo?"
+PCODE:Makra:71                                  , Declaration     , NUM_NotThere = "Dopln\u{11b}k pro \u{10d}\u{ed}slov\u{e1}n\u{ed} mus\u{ed} b\u{fd}t otev\u{159}en, aby \u{10d}\u{ed}slov\u{e1}n\u{ed} a funkce panelu n\u{e1}stroj\u{16f} byla optim\u{e1}ln\u{ed}. Um\u{ed}st\u{11b}te pros\u{ed}m tento dopln\u{11b}k do slo\u{17e}ky Library."
+PCODE:Makra:72                                  , Declaration     , Num_Prob = "B\u{11b}hem pokusu o p\u{159}i\u{159}azen\u{ed} \u{10d}\u{ed}sla se objevila chyba. Ujist\u{11b}te se, \u{17e}e cesta zadan\u{e1} na listu \u{da}pravy objedn\u{e1}vky je platn\u{e1}, nebo zadejte \u{10d}\u{ed}slo ru\u{10d}n\u{11b}."
+PCODE:Makra:73                                  , Declaration     , VIL_Dlg = "Spole\u{10d}nost Village Software nab\u{ed}z\u{ed} r\u{16f}zn\u{e9} \u{159}e\u{161}en\u{e9} \u{fa}lohy pro oblast obchodu a financ\u{ed} ur\u{10d}en\u{e9} pro aplikaci Excel - jak pro obchodn\u{ed} tak i dom\u{e1}c\u{ed} pou\u{17e}it\u{ed}. Katalog z\u{ed}sk\u{e1}te zdarma na tel. \u{10d}\u{ed}sle 617-695-9332 nebo p\u{ed}semn\u{11b} na adrese Village Software, 186 Lincoln Street, Boston MA 02111, USA."
+PCODE:Makra:74                                  , Declaration     , VIL_Dlg2 = "Zp\u{11b}t do se\u{161}itu, se kter\u{fd}m jste pracovali, m\u{16f}\u{17e}ete p\u{159}epnout pomoc\u{ed} p\u{159}\u{ed}kazu Okno v nab\u{ed}dce."
+PCODE:Makra:75                                  , Declaration     , EmpDlg = "V\u{fd}b\u{11b}r zam\u{11b}stnance"
+PCODE:Makra:76                                  , Declaration     , LockDlg = "Z\u{e1}mek"
+PCODE:Makra:77                                  , Declaration     , CredDlg = "Z\u{e1}sluhy"
+PCODE:Makra:79                                  , Declaration     , ZoomButton = 1
+PCODE:Makra:80                                  , Declaration     , TipButton = 2
+PCODE:Makra:81                                  , Declaration     , DocButton = 3
+PCODE:Makra:82                                  , Declaration     , HelpButton = 4
+PCODE:Makra:83                                  , Declaration     , SampleButton = 5
+PCODE:Makra:84                                  , Declaration     , NumbersButton = 6
+PCODE:Makra:85                                  , Declaration     , ATWButton = 7
+PCODE:Makra:86                                  , Declaration     , CredButton = 8
+PCODE:Makra:88                                  , Declaration     , Zoom1 = 80
+PCODE:Makra:89                                  , Declaration     , Zoom2 = 95
+PCODE:Makra:90                                  , Declaration     , Zoom3 = 105
+PCODE:Makra:92                                  , Declaration     , DatabasePathCell = "B3"
+PCODE:Makra:93                                  , Declaration     , LocalizationCell = "LOC"
+PCODE:Makra:94                                  , Declaration     , SampleStateCell = "SS"
+PCODE:Makra:95                                  , Declaration     , ToolbarStateCell = "NS"
+PCODE:Makra:96                                  , Declaration     , CommonDBPathCell = "CDB"
+PCODE:Makra:97                                  , Declaration     , ContentSheetCell = "CS"
+PCODE:Makra:99                                  , Declaration     , File_ATW = "WZTEMPLT"
+PCODE:Makra:100                                 , Declaration     , File_Number = "TMPLTNUM"
+PCODE:Makra:101                                 , Declaration     , File_Help = "XLTMPL8.HLP"
+PCODE:Makra:102                                 , Declaration     , File_Help_Mac = "MS Excel Solutions Help"
+PCODE:Makra:103                                 , Declaration     , File_Help_Main = "XLMAIN8.HLP"
+PCODE:Makra:104                                 , Declaration     , File_Help_Main_Mac = "MS Excel Help"
+PCODE:Makra:105                                 , Declaration     , File_DB = "COMMON"
+PCODE:Makra:107                                 , Declaration     , Cloak = true
+PCODE:Makra:108                                 , Declaration     , Default_Font = "Arial CE"
+PCODE:Makra:110                                 , Declaration     , cRange = "Range"
+PCODE:Makra:111                                 , Declaration     , cWorksheet = "Worksheet"
+PCODE:Makra:112                                 , Declaration     , cNothing = "Nothing"
+PCODE:Makra:113                                 , Declaration     , cEmpty = "Empty"
+PCODE:Makra:115                                 , Decompiled      , comment "For the intl.Fixup macro:"
+PCODE:Makra:116                                 , Declaration     , TRIGGER_NAME = "__IntlFixup"
+PCODE:Makra:117                                 , Declaration     , TABLE_NAME = "__IntlFixupTable"
+PCODE:Makra:120                                 , Decompiled      , comment " ***********************************"
+PCODE:Makra:121                                 , Decompiled      , comment " * Automatic execution procedures  *"
+PCODE:Makra:122                                 , Decompiled      , comment " ***********************************"
+PCODE:Makra:Auto_Open:125                       , Decompiled      , Sub Auto_Open
+PCODE:Makra:Auto_Open:126                       , Decompiled      , comment "Initializes the worksheet properties"
+PCODE:Makra:Auto_Open:128                       , Decompiled      , Application.ScreenUpdating = false
+PCODE:Makra:Auto_Open:129                       , Decompiled      , comment "    IntlFixup"
+PCODE:Makra:Auto_Open:131                       , Decompiled      , MacXL = ((UCase(Left(Application.OperatingSystem, 3)) = "MAC"))
+PCODE:Makra:Auto_Open:133                       , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:Auto_Open:134                       , Decompiled      , If ((int Left(Application.Version, 1)) > 5) Then
+PCODE:Makra:Auto_Open:135                       , Decompiled      , Toolbars(SheetBar).ToolbarButtons(ZoomButton).OnAction = "PageZoom"
+PCODE:Makra:Auto_Open:136                       , Decompiled      , Toolbars(SheetBar).ToolbarButtons(TipButton).OnAction = "CellTipDisplay"
+PCODE:Makra:Auto_Open:137                       , Decompiled      , Toolbars(SheetBar).ToolbarButtons(HelpButton).OnAction = "Help"
+PCODE:Makra:Auto_Open:138                       , Decompiled      , Toolbars(SheetBar).ToolbarButtons(SampleButton).OnAction = "ToggleSample"
+PCODE:Makra:Auto_Open:139                       , Decompiled      , Else
+PCODE:Makra:Auto_Open:140                       , Decompiled      , Toolbars(SheetBar).Delete
+PCODE:Makra:Auto_Open:141                       , Decompiled      , Exit Sub
+PCODE:Makra:Auto_Open:142                       , Decompiled      , End If
+PCODE:Makra:Auto_Open:143                       , Decompiled      , End If
+PCODE:Makra:Auto_Open:145                       , Decompiled      , If (not CheckAddIns((File_Number & ".XLA"), Ttl)) Then
+PCODE:Makra:Auto_Open:146                       , Decompiled      , MsgBox(NUM_NotThere, (vbOKOnly + vbCritical), SheetBar)
+PCODE:Makra:Auto_Open:147                       , Decompiled      , End If
+PCODE:Makra:Auto_Open:149                       , Decompiled      , ActiveWorkbook.OnSheetActivate = "CheckSheet"
+PCODE:Makra:Auto_Open:150                       , Decompiled      , ActiveWorkbook.OnSheetDeactivate = "CloakSheet"
+PCODE:Makra:Auto_Open:151                       , Decompiled      , ActiveWindow.OnWindow = "CheckWindow"
+PCODE:Makra:Auto_Open:153                       , Decompiled      , For Each ThisSheet In Sheets
+PCODE:Makra:Auto_Open:154                       , Decompiled      , If (TypeName(ThisSheet) = cWorksheet) Then
+PCODE:Makra:Auto_Open:155                       , Decompiled      , ThisSheet.OnEntry = "CheckEntry"
+PCODE:Makra:Auto_Open:156                       , Decompiled      , End If
+PCODE:Makra:Auto_Open:157                       , Decompiled      , Next
+PCODE:Makra:Auto_Open:159                       , Decompiled      , LetterFont = Default_Font
+PCODE:Makra:Auto_Open:160                       , Decompiled      , Application.DisplayNoteIndicator = true
+PCODE:Makra:Auto_Open:162                       , Decompiled      , FullBookName = ActiveWorkbook.Name
+PCODE:Makra:Auto_Open:163                       , Decompiled      , BookName = ParentWorkbook(FullBookName)
+PCODE:Makra:Auto_Open:165                       , Decompiled      , AutoScale()
+PCODE:Makra:Auto_Open:167                       , Decompiled      , Range(LocalizationCell) = Application.International(1)
+PCODE:Makra:Auto_Open:168                       , Decompiled      , Range(ContentSheetCell) = Sheets(Content1).Name
+PCODE:Makra:Auto_Open:169                       , Decompiled      , If CheckSheets(ATW_SheetName, ActiveWorkbook.Name) Then
+PCODE:Makra:Auto_Open:170                       , Decompiled      , If (Sheets(ATW_SheetName).Range(DatabasePathCell).Value = FlName(Sheets(ATW_SheetName).Range(DatabasePathCell).Value)) Then
+PCODE:Makra:Auto_Open:171                       , Decompiled      , Sheets(ATW_SheetName).Range(DatabasePathCell).Value = ((Application.LibraryPath & Application.PathSeparator) & FlName(Sheets(ATW_SheetName).Range(DatabasePathCell).Value))
+PCODE:Makra:Auto_Open:172                       , Decompiled      , End If
+PCODE:Makra:Auto_Open:173                       , Decompiled      , End If
+PCODE:Makra:Auto_Open:175                       , Decompiled      , Specific_AutoStart()
+PCODE:Makra:Auto_Open:177                       , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:Auto_Open:179                       , Decompiled      , End Sub
+PCODE:Makra:IntlFixup:182                       , Decompiled      , Sub IntlFixup
+PCODE:Makra:IntlFixup:183                       , Declaration     , wbTemplate
+PCODE:Makra:IntlFixup:184                       , Declaration     , wbDataTable
+PCODE:Makra:IntlFixup:185                       , Declaration     , v As Variant
+PCODE:Makra:IntlFixup:186                       , Declaration     , rTable As Range
+PCODE:Makra:IntlFixup:187                       , Declaration     , rCurCell As Range
+PCODE:Makra:IntlFixup:188                       , Declaration     , rDestCell As Range
+PCODE:Makra:IntlFixup:189                       , Declaration     , iLocaleOffset As Integer
+PCODE:Makra:IntlFixup:190                       , Declaration     , rSrcCell As Range
+PCODE:Makra:IntlFixup:192                       , Decompiled      , comment " if somebody absolutely had to have the table in a different workbook,"
+PCODE:Makra:IntlFixup:193                       , Decompiled      , comment " make it easy on them.  Just change these definitions to affect the rest"
+PCODE:Makra:IntlFixup:194                       , Decompiled      , comment " of the macro.  Could also pass info as parameters if required."
+PCODE:Makra:IntlFixup:195                       , Decompiled      , wbTemplate = ThisWorkbook
+PCODE:Makra:IntlFixup:196                       , Decompiled      , wbDataTable = ThisWorkbook
+PCODE:Makra:IntlFixup:198                       , Decompiled      , On Error Resume Next
+PCODE:Makra:IntlFixup:199                       , Decompiled      , v = nothing
+PCODE:Makra:IntlFixup:200                       , Decompiled      , v = wbTemplate.Names(TRIGGER_NAME)
+PCODE:Makra:IntlFixup:201                       , Decompiled      , If (not ((v is nothing))) Then
+PCODE:Makra:IntlFixup:201                       , Decompiled      , Exit Sub
+PCODE:Makra:IntlFixup:201                       , Decompiled      , End If
+PCODE:Makra:IntlFixup:203                       , Decompiled      , rTable = wbDataTable.Names(TABLE_NAME).RefersToRange
+PCODE:Makra:IntlFixup:204                       , Decompiled      , If (rTable is nothing) Then
+PCODE:Makra:IntlFixup:205                       , Decompiled      , MsgBox("Warning: Missing Localization Table")
+PCODE:Makra:IntlFixup:206                       , Decompiled      , Exit Sub
+PCODE:Makra:IntlFixup:207                       , Decompiled      , End If
+PCODE:Makra:IntlFixup:209                       , Decompiled      , comment " lookup the locale offset within the table.  After found, it is just a constant"
+PCODE:Makra:IntlFixup:210                       , Decompiled      , comment " offset into the table columns.  If not found, bail out silently"
+PCODE:Makra:IntlFixup:211                       , Decompiled      , v = Application.Match(<omitted>, rTable.Rows(1).Cells.Offset(0, 3, columnsize: (rTable.Columns.Count - 3)).Resize(Application.International(xlCountrySetting)), 0)
+PCODE:Makra:IntlFixup:212                       , Decompiled      , If (not IsError(v)) Then
+PCODE:Makra:IntlFixup:213                       , Decompiled      , iLocaleOffset = (CInt(v) - 1)
+PCODE:Makra:IntlFixup:215                       , Decompiled      , rCurCell = rTable.Cells(2, 1)
+PCODE:Makra:IntlFixup:216                       , Decompiled      , Do Until IsEmpty(rCurCell.Value)
+PCODE:Makra:IntlFixup:217                       , Decompiled      , rDestCell = wbTemplate.Sheets(rCurCell.Value).Range(rCurCell.Offset(0, 1).Value)
+PCODE:Makra:IntlFixup:218                       , Decompiled      , rSrcCell = rCurCell.Offset(0, (3 + iLocaleOffset))
+PCODE:Makra:IntlFixup:219                       , Decompiled      , If (not IsEmpty(rSrcCell)) Then
+PCODE:Makra:IntlFixup:220                       , Decompiled      , Select Case rCurCell.Offset(0, 2).Value
+PCODE:Makra:IntlFixup:221                       , Decompiled      , Case 1
+PCODE:Makra:IntlFixup:222                       , Decompiled      , comment " contents"
+PCODE:Makra:IntlFixup:223                       , Decompiled      , rDestCell.Value = rSrcCell.Value
+PCODE:Makra:IntlFixup:224                       , Decompiled      , Case 2
+PCODE:Makra:IntlFixup:225                       , Decompiled      , comment " number format"
+PCODE:Makra:IntlFixup:226                       , Decompiled      , rDestCell.NumberFormatLocal = rSrcCell.Value
+PCODE:Makra:IntlFixup:227                       , Decompiled      , Case 3
+PCODE:Makra:IntlFixup:228                       , Decompiled      , comment " formula"
+PCODE:Makra:IntlFixup:229                       , Decompiled      , rDestCell.Formula = ("=" & rSrcCell.Formula)
+PCODE:Makra:IntlFixup:230                       , Decompiled      , Case 4
+PCODE:Makra:IntlFixup:231                       , Decompiled      , comment " paper size (applies to entire worksheet)"
+PCODE:Makra:IntlFixup:232                       , Decompiled      , rDestCell.Parent.PageSetup.PaperSize = rSrcCell.Value
+PCODE:Makra:IntlFixup:233                       , Decompiled      , CaseElse
+PCODE:Makra:IntlFixup:234                       , Decompiled      , comment " do nothing - a bogus entry in the localization table"
+PCODE:Makra:IntlFixup:235                       , Decompiled      , MsgBox("Warning: invalid action code entry in localization table")
+PCODE:Makra:IntlFixup:236                       , Decompiled      , End Select
+PCODE:Makra:IntlFixup:237                       , Decompiled      , End If
+PCODE:Makra:IntlFixup:238                       , Decompiled      , rCurCell = rCurCell.Offset(1, 0)
+PCODE:Makra:IntlFixup:239                       , Decompiled      , Loop
+PCODE:Makra:IntlFixup:240                       , Decompiled      , End If
+PCODE:Makra:IntlFixup:242                       , Decompiled      , comment " add the trigger name so that this template never gets fixed up again."
+PCODE:Makra:IntlFixup:243                       , Decompiled      , wbTemplate.Names.Add(Name: TRIGGER_NAME, RefersTo: "=True", Visible: false)
+PCODE:Makra:IntlFixup:244                       , Decompiled      , End Sub
+PCODE:Makra:Auto_Close:247                      , Decompiled      , Sub Auto_Close
+PCODE:Makra:Auto_Close:248                      , Decompiled      , comment "Orderly closedown/pass-off of toolbars, etc."
+PCODE:Makra:Auto_Close:250                      , Decompiled      , Unhide_Workbook(ThisWorkbook.Name)
+PCODE:Makra:Auto_Close:252                      , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:Auto_Close:254                      , Decompiled      , If (BookName = "") Then
+PCODE:Makra:Auto_Close:255                      , Decompiled      , BookName = ParentWorkbook(ActiveWorkbook.Name)
+PCODE:Makra:Auto_Close:256                      , Decompiled      , End If
+PCODE:Makra:Auto_Close:258                      , Decompiled      , If IsNull(SiblingWorkbooks(BookName, 1)) Then
+PCODE:Makra:Auto_Close:259                      , Decompiled      , Toolbars(SheetBar).Delete
+PCODE:Makra:Auto_Close:260                      , Decompiled      , Application.OnWindow = ""
+PCODE:Makra:Auto_Close:261                      , Decompiled      , Else
+PCODE:Makra:Auto_Close:262                      , Decompiled      , TransName = SiblingWorkbooks(BookName, 1)
+PCODE:Makra:Auto_Close:263                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(ZoomButton).OnAction = (TransName & "!PageZoom")
+PCODE:Makra:Auto_Close:264                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(TipButton).OnAction = (TransName & "!CellTipDisplay")
+PCODE:Makra:Auto_Close:265                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(HelpButton).OnAction = (TransName & "!Help")
+PCODE:Makra:Auto_Close:266                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(SampleButton).OnAction = (TransName & "!ToggleSample")
+PCODE:Makra:Auto_Close:268                      , Decompiled      , If (NumbersButton <> 0) Then
+PCODE:Makra:Auto_Close:269                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(NumbersButton).OnAction = (TransName & "!AssignNumbers")
+PCODE:Makra:Auto_Close:270                      , Decompiled      , Else
+PCODE:Makra:Auto_Close:271                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(SplitButton).OnAction = (TransName & "!SplitWindow")
+PCODE:Makra:Auto_Close:272                      , Decompiled      , End If
+PCODE:Makra:Auto_Close:274                      , Decompiled      , If (ATWButton <> 0) Then
+PCODE:Makra:Auto_Close:275                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(ATWButton).OnAction = (TransName & "!DatabaseLink")
+PCODE:Makra:Auto_Close:276                      , Decompiled      , Else
+PCODE:Makra:Auto_Close:277                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(CalcButton).OnAction = (TransName & "!Calc")
+PCODE:Makra:Auto_Close:278                      , Decompiled      , End If
+PCODE:Makra:Auto_Close:280                      , Decompiled      , If (Windows(TransName).Visible = false) Then
+PCODE:Makra:Auto_Close:281                      , Decompiled      , Toolbars(SheetBar).Visible = false
+PCODE:Makra:Auto_Close:282                      , Decompiled      , End If
+PCODE:Makra:Auto_Close:284                      , Decompiled      , End If
+PCODE:Makra:Auto_Close:285                      , Decompiled      , End If
+PCODE:Makra:Auto_Close:287                      , Decompiled      , Specific_AutoStop()
+PCODE:Makra:Auto_Close:289                      , Decompiled      , End Sub
+PCODE:Makra:CheckSheet:292                      , Decompiled      , Sub CheckSheet
+PCODE:Makra:CheckSheet:293                      , Decompiled      , comment "Executed on worksheet changes"
+PCODE:Makra:CheckSheet:295                      , Decompiled      , If (BookName = "") Then
+PCODE:Makra:CheckSheet:296                      , Decompiled      , FullBookName = ActiveWorkbook.Name
+PCODE:Makra:CheckSheet:297                      , Decompiled      , BookName = ParentWorkbook(ActiveWorkbook.Name)
+PCODE:Makra:CheckSheet:298                      , Decompiled      , End If
+PCODE:Makra:CheckSheet:300                      , Decompiled      , Specific_CheckSheet()
+PCODE:Makra:CheckSheet:302                      , Decompiled      , comment "update status bars"
+PCODE:Makra:CheckSheet:303                      , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:CheckSheet:305                      , Decompiled      , Range(ToolbarStateCell) = Toolbars(SheetBar).Visible
+PCODE:Makra:CheckSheet:307                      , Decompiled      , If ((TypeName(ActiveSheet) = cWorksheet) and (ActiveWindow.Type = xlWorkbook)) Then
+PCODE:Makra:CheckSheet:309                      , Decompiled      , comment "update zoom status"
+PCODE:Makra:CheckSheet:310                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(ZoomButton).Pushed = ((ActiveWindow.Zoom < ZoomFactor))
+PCODE:Makra:CheckSheet:312                      , Decompiled      , comment "update split/freeze status"
+PCODE:Makra:CheckSheet:313                      , Decompiled      , If (SplitButton > 0) Then
+PCODE:Makra:CheckSheet:314                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(SplitButton).Pushed = ActiveWindow.FreezePanes
+PCODE:Makra:CheckSheet:315                      , Decompiled      , End If
+PCODE:Makra:CheckSheet:317                      , Decompiled      , comment "update sample status"
+PCODE:Makra:CheckSheet:318                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(SampleButton).Pushed = Range(SampleStateCell)
+PCODE:Makra:CheckSheet:320                      , Decompiled      , comment "update celltip display status"
+PCODE:Makra:CheckSheet:321                      , Decompiled      , Toolbars(SheetBar).ToolbarButtons(TipButton).Pushed = (not Application.DisplayNoteIndicator)
+PCODE:Makra:CheckSheet:323                      , Decompiled      , Else
+PCODE:Makra:CheckSheet:324                      , Decompiled      , For i = 1 To 6
+PCODE:Makra:CheckSheet:325                      , Decompiled      , With Toolbars(SheetBar).ToolbarButtons(i)
+PCODE:Makra:CheckSheet:326                      , Decompiled      , If Enabled Then
+PCODE:Makra:CheckSheet:326                      , Decompiled      , Pushed = false
+PCODE:Makra:CheckSheet:326                      , Decompiled      , End If
+PCODE:Makra:CheckSheet:327                      , Decompiled      , End With
+PCODE:Makra:CheckSheet:328                      , Decompiled      , Next
+PCODE:Makra:CheckSheet:329                      , Decompiled      , End If
+PCODE:Makra:CheckSheet:330                      , Decompiled      , End If
+PCODE:Makra:CheckSheet:332                      , Decompiled      , End Sub
+PCODE:Makra:CloakSheet:335                      , Decompiled      , Sub CloakSheet
+PCODE:Makra:CloakSheet:336                      , Decompiled      , comment "manages hiding of vital sheet and closing of toolbars"
+PCODE:Makra:CloakSheet:339                      , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:CloakSheet:340                      , Decompiled      , On Error Resume Next
+PCODE:Makra:CloakSheet:341                      , Decompiled      , Workbooks(FullBookName).Sheets(Vital).Range(ToolbarStateCell) = Toolbars(SheetBar).Visible
+PCODE:Makra:CloakSheet:342                      , Decompiled      , On Error GoTo 0
+PCODE:Makra:CloakSheet:343                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:345                      , Decompiled      , comment "hides vital sheet"
+PCODE:Makra:CloakSheet:346                      , Decompiled      , On Error Resume Next
+PCODE:Makra:CloakSheet:347                      , Decompiled      , If (ActiveWindow.Type <> xlInfo) Then
+PCODE:Makra:CloakSheet:348                      , Decompiled      , On Error GoTo 0
+PCODE:Makra:CloakSheet:349                      , Decompiled      , If (TypeName(ActiveSheet) <> cNothing) Then
+PCODE:Makra:CloakSheet:350                      , Decompiled      , WorkbookName = ActiveWorkbook.Name
+PCODE:Makra:CloakSheet:351                      , Decompiled      , If ((UCase(Right(WorkbookName, 4)) = ".XLS") or (UCase(Right(WorkbookName, 4)) = ".XLT")) Then
+PCODE:Makra:CloakSheet:351                      , Decompiled      , WorkbookName = Left(WorkbookName, ((len WorkbookName) - 4))
+PCODE:Makra:CloakSheet:351                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:352                      , Decompiled      , If (WorkbookName = FullBookName) Then
+PCODE:Makra:CloakSheet:353                      , Decompiled      , If (ActiveSheet.Name <> Vital) Then
+PCODE:Makra:CloakSheet:354                      , Decompiled      , If ((Cloak_Next = true) and (Cloak = true)) Then
+PCODE:Makra:CloakSheet:355                      , Decompiled      , Sheets(Vital).Visible = false
+PCODE:Makra:CloakSheet:356                      , Decompiled      , Cloak_Next = false
+PCODE:Makra:CloakSheet:357                      , Decompiled      , Specific_AutoStart()
+PCODE:Makra:CloakSheet:358                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:359                      , Decompiled      , Else
+PCODE:Makra:CloakSheet:360                      , Decompiled      , Cloak_Next = true
+PCODE:Makra:CloakSheet:361                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:362                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:363                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:364                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:365                      , Decompiled      , On Error GoTo 0
+PCODE:Makra:CloakSheet:367                      , Decompiled      , comment "closes old bar down"
+PCODE:Makra:CloakSheet:368                      , Decompiled      , If (TypeName(ActiveWorkbook) = cNothing) Then
+PCODE:Makra:CloakSheet:369                      , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:CloakSheet:370                      , Decompiled      , Toolbars(SheetBar).Visible = false
+PCODE:Makra:CloakSheet:371                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:372                      , Decompiled      , Else
+PCODE:Makra:CloakSheet:373                      , Decompiled      , If (BookName <> Left(ActiveWorkbook.Name, (len BookName))) Then
+PCODE:Makra:CloakSheet:374                      , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:CloakSheet:375                      , Decompiled      , Toolbars(SheetBar).Visible = false
+PCODE:Makra:CloakSheet:376                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:377                      , Decompiled      , Else
+PCODE:Makra:CloakSheet:378                      , Decompiled      , If (LCase(Left(Right(ActiveWorkbook.Name, 12), 8)) = "database") Then
+PCODE:Makra:CloakSheet:379                      , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:CloakSheet:380                      , Decompiled      , Toolbars(SheetBar).Visible = false
+PCODE:Makra:CloakSheet:381                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:382                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:383                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:384                      , Decompiled      , End If
+PCODE:Makra:CloakSheet:386                      , Decompiled      , End Sub
+PCODE:Makra:CheckWindow:390                     , Decompiled      , Sub CheckWindow
+PCODE:Makra:CheckWindow:392                     , Decompiled      , If CheckBars(SheetBar) Then
+PCODE:Makra:CheckWindow:393                     , Decompiled      , If (((LCase(BookName) = LCase(Left(ActiveWorkbook.Name, (len BookName)))) and (LCase(Right(Trim(ActiveWorkbook.Name), 8)) <> "database")) and (ActiveWindow.Type <> xlChartInPlace)) Then
+PCODE:Makra:CheckWindow:394                     , Decompiled      , Toolbars(SheetBar).Visible = Range(ToolbarStateCell)
+PCODE:Makra:CheckWindow:395                     , Decompiled      , CheckSheet()
+PCODE:Makra:CheckWindow:396                     , Decompiled      , Else
+PCODE:Makra:CheckWindow:397                     , Decompiled      , Toolbars(SheetBar).Visible = false
+PCODE:Makra:CheckWindow:398                     , Decompiled      , End If
+PCODE:Makra:CheckWindow:399                     , Decompiled      , End If
+PCODE:Makra:CheckWindow:400                     , Decompiled      , Application.StatusBar = false
+PCODE:Makra:CheckWindow:402                     , Decompiled      , End Sub
+PCODE:Makra:CheckEntry:405                      , Decompiled      , Sub CheckEntry
+PCODE:Makra:CheckEntry:406                      , Decompiled      , comment "Executed on any entry in any cell"
+PCODE:Makra:CheckEntry:408                      , Decompiled      , If (ActiveSheet.Name = Vital) Then
+PCODE:Makra:CheckEntry:409                      , Decompiled      , If (LetterSize = 0) Then
+PCODE:Makra:CheckEntry:410                      , Decompiled      , LetterSize = 10
+PCODE:Makra:CheckEntry:411                      , Decompiled      , End If
+PCODE:Makra:CheckEntry:412                      , Decompiled      , PreviewPane()
+PCODE:Makra:CheckEntry:413                      , Decompiled      , End If
+PCODE:Makra:CheckEntry:415                      , Decompiled      , End Sub
+PCODE:Makra:AutoScale:418                       , Decompiled      , Sub AutoScale
+PCODE:Makra:AutoScale:419                       , Decompiled      , comment "scales the default zoom factor to the user\'s monitor size"
+PCODE:Makra:AutoScale:421                       , Decompiled      , For Each ThisSheet In Sheets
+PCODE:Makra:AutoScale:422                       , Decompiled      , If (TypeName(ThisSheet) = cWorksheet) Then
+PCODE:Makra:AutoScale:423                       , Decompiled      , ThisSheet.Activate
+PCODE:Makra:AutoScale:424                       , Decompiled      , ActiveWindow.Zoom = ZoomFactor
+PCODE:Makra:AutoScale:425                       , Decompiled      , End If
+PCODE:Makra:AutoScale:426                       , Decompiled      , Next
+PCODE:Makra:AutoScale:428                       , Decompiled      , ActiveWindow.ScrollWorkbookTabs(Position: xlFirst)
+PCODE:Makra:AutoScale:429                       , Decompiled      , Sheets(Content1).Activate
+PCODE:Makra:AutoScale:431                       , Decompiled      , End Sub
+PCODE:Makra:435                                 , Decompiled      , comment " *******************************************"
+PCODE:Makra:436                                 , Decompiled      , comment " *  Button and Toggle/States support code  *"
+PCODE:Makra:437                                 , Decompiled      , comment " *******************************************"
+PCODE:Makra:PageZoom:440                        , Decompiled      , Sub PageZoom
+PCODE:Makra:PageZoom:441                        , Decompiled      , comment "Controls Zoom toolbar button"
+PCODE:Makra:PageZoom:443                        , Decompiled      , If ((TypeName(ActiveSheet) = cWorksheet) and (TypeName(Selection) = cRange)) Then
+PCODE:Makra:PageZoom:445                        , Decompiled      , On Error GoTo Err_1
+PCODE:Makra:PageZoom:447                        , Decompiled      , Toolbars(SheetBar).ToolbarButtons(ZoomButton).Pushed = (not Toolbars(SheetBar).ToolbarButtons(ZoomButton).Pushed)
+PCODE:Makra:PageZoom:449                        , Decompiled      , If (not Toolbars(SheetBar).ToolbarButtons(ZoomButton).Pushed) Then
+PCODE:Makra:PageZoom:450                        , Decompiled      , ActiveWindow.Zoom = ZoomFactor
+PCODE:Makra:PageZoom:451                        , Decompiled      , Else
+PCODE:Makra:PageZoom:452                        , Decompiled      , Application.ScreenUpdating = false
+PCODE:Makra:PageZoom:453                        , Decompiled      , ThisCell = ActiveCell
+PCODE:Makra:PageZoom:454                        , Decompiled      , Range("Print_Area").Select
+PCODE:Makra:PageZoom:455                        , Decompiled      , ActiveWindow.Zoom = true
+PCODE:Makra:PageZoom:456                        , Decompiled      , ThisCell.Select
+PCODE:Makra:PageZoom:457                        , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:PageZoom:458                        , Decompiled      , End If
+PCODE:Makra:PageZoom:460                        , Decompiled      , End If
+PCODE:Makra:PageZoom:461                        , Decompiled      , On Error GoTo 0
+PCODE:Makra:PageZoom:462                        , Decompiled      , Exit Sub
+PCODE:Makra:PageZoom:464                        , Decompiled      , Err_1:
+PCODE:Makra:PageZoom:466                        , Decompiled      , Toolbars(SheetBar).ToolbarButtons(ZoomButton).Pushed = false
+PCODE:Makra:PageZoom:467                        , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:PageZoom:468                        , Decompiled      , Err = 0
+PCODE:Makra:PageZoom:469                        , Decompiled      , On Error GoTo 0
+PCODE:Makra:PageZoom:471                        , Decompiled      , End Sub
+PCODE:Makra:ToggleSample:475                    , Decompiled      , Sub ToggleSample
+PCODE:Makra:ToggleSample:476                    , Decompiled      , comment "Controls Sample toobar button"
+PCODE:Makra:ToggleSample:478                    , Decompiled      , On Error GoTo Err_S
+PCODE:Makra:ToggleSample:479                    , Decompiled      , Selection.DataSeries
+PCODE:Makra:ToggleSample:481                    , Decompiled      , Application.ScreenUpdating = false
+PCODE:Makra:ToggleSample:482                    , Decompiled      , StartSheet = ActiveSheet
+PCODE:Makra:ToggleSample:484                    , Decompiled      , For Each rngName In ActiveWorkbook.Names
+PCODE:Makra:ToggleSample:485                    , Decompiled      , If (InStr(rngName.Name, "qzqzqz") = 1) Then
+PCODE:Makra:ToggleSample:486                    , Decompiled      , Range(rngName).MergeCells = false
+PCODE:Makra:ToggleSample:487                    , Decompiled      , End If
+PCODE:Makra:ToggleSample:488                    , Decompiled      , Next
+PCODE:Makra:ToggleSample:490                    , Decompiled      , For Each ThisSheet In Sheets
+PCODE:Makra:ToggleSample:491                    , Decompiled      , If (TypeName(ThisSheet) = cWorksheet) Then
+PCODE:Makra:ToggleSample:492                    , Decompiled      , ThisSheet.Activate
+PCODE:Makra:ToggleSample:493                    , Decompiled      , If (TypeName(Selection) <> cRange) Then
+PCODE:Makra:ToggleSample:493                    , Decompiled      , ThisSheet.Range("A1").Select
+PCODE:Makra:ToggleSample:493                    , Decompiled      , End If
+PCODE:Makra:ToggleSample:494                    , Decompiled      , PIndex = ThisSheet.Index
+PCODE:Makra:ToggleSample:495                    , Decompiled      , For Each ThisScen In ThisSheet.Scenarios
+PCODE:Makra:ToggleSample:496                    , Decompiled      , TName = ThisScen.Name
+PCODE:Makra:ToggleSample:497                    , Decompiled      , TIndex = ThisScen.Index
+PCODE:Makra:ToggleSample:498                    , Decompiled      , If (Left(TName, 6) = "sample") Then
+PCODE:Makra:ToggleSample:499                    , Decompiled      , SelCells = Sheets(PIndex).Scenarios(TName).ChangingCells
+PCODE:Makra:ToggleSample:500                    , Decompiled      , ScenNo = Right(TName, ((len TName) - 6))
+PCODE:Makra:ToggleSample:501                    , Decompiled      , ScenName = ("current" & Trim(ScenNo))
+PCODE:Makra:ToggleSample:502                    , Decompiled      , If (Range(SampleStateCell).Value = false) Then
+PCODE:Makra:ToggleSample:504                    , Decompiled      , If CheckScenarios(ScenName, PIndex) Then
+PCODE:Makra:ToggleSample:505                    , Decompiled      , ThisSheet.Scenarios(ScenName).Delete
+PCODE:Makra:ToggleSample:506                    , Decompiled      , End If
+PCODE:Makra:ToggleSample:508                    , Decompiled      , Sheets(PIndex).Scenarios.Add(ScenName, SelCells)
+PCODE:Makra:ToggleSample:509                    , Decompiled      , ThisScen.Show
+PCODE:Makra:ToggleSample:510                    , Decompiled      , Else
+PCODE:Makra:ToggleSample:511                    , Decompiled      , ThisSheet.Scenarios(ScenName).Show
+PCODE:Makra:ToggleSample:512                    , Decompiled      , End If
+PCODE:Makra:ToggleSample:513                    , Decompiled      , End If
+PCODE:Makra:ToggleSample:514                    , Decompiled      , Next
+PCODE:Makra:ToggleSample:515                    , Decompiled      , End If
+PCODE:Makra:ToggleSample:516                    , Decompiled      , Next
+PCODE:Makra:ToggleSample:518                    , Decompiled      , Toolbars(SheetBar).ToolbarButtons(SampleButton).Pushed = (not Toolbars(SheetBar).ToolbarButtons(SampleButton).Pushed)
+PCODE:Makra:ToggleSample:520                    , Decompiled      , Range(SampleStateCell).Value = (not Range(SampleStateCell).Value)
+PCODE:Makra:ToggleSample:522                    , Decompiled      , For Each rngName In ActiveWorkbook.Names
+PCODE:Makra:ToggleSample:523                    , Decompiled      , If (InStr(rngName.Name, "qzqzqz") = 1) Then
+PCODE:Makra:ToggleSample:524                    , Decompiled      , Range(rngName).MergeCells = true
+PCODE:Makra:ToggleSample:525                    , Decompiled      , End If
+PCODE:Makra:ToggleSample:526                    , Decompiled      , Next
+PCODE:Makra:ToggleSample:528                    , Decompiled      , StartSheet.Activate
+PCODE:Makra:ToggleSample:529                    , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:ToggleSample:531                    , Decompiled      , Err_S:
+PCODE:Makra:ToggleSample:532                    , Decompiled      , End Sub
+PCODE:Makra:AssignNumbers:535                   , Decompiled      , Sub AssignNumbers
+PCODE:Makra:AssignNumbers:536                   , Decompiled      , comment "Controls the Assign Numbers button on the toolbar"
+PCODE:Makra:AssignNumbers:538                   , Decompiled      , On Error GoTo Err_S
+PCODE:Makra:AssignNumbers:539                   , Decompiled      , If CheckAddIns((File_Number & ".XLA"), Ttl) Then
+PCODE:Makra:AssignNumbers:541                   , Decompiled      , If (ActiveWindow.Type = xlWorkbook) Then
+PCODE:Makra:AssignNumbers:542                   , Decompiled      , If (Range("NO") = "") Then
+PCODE:Makra:AssignNumbers:543                   , Decompiled      , If (MsgBox(NUM_Warn1, (vbOKCancel + vbInformation), SheetBar) = vbCancel) Then
+PCODE:Makra:AssignNumbers:543                   , Decompiled      , Exit Sub
+PCODE:Makra:AssignNumbers:543                   , Decompiled      , End If
+PCODE:Makra:AssignNumbers:544                   , Decompiled      , Else
+PCODE:Makra:AssignNumbers:545                   , Decompiled      , If (MsgBox(NUM_Warn2, (vbOKCancel + vbCritical), SheetBar) = vbCancel) Then
+PCODE:Makra:AssignNumbers:545                   , Decompiled      , Exit Sub
+PCODE:Makra:AssignNumbers:545                   , Decompiled      , End If
+PCODE:Makra:AssignNumbers:546                   , Decompiled      , End If
+PCODE:Makra:AssignNumbers:548                   , Decompiled      , UnqNumber = Application.Run((File_Number & ".XLA!GetNextTemplateNumber"), NumberingFilename, (not Range("SHR1").Value), Range("SHR2").Value, GenNumber)
+PCODE:Makra:AssignNumbers:549                   , Decompiled      , If (UnqNumber <> "False") Then
+PCODE:Makra:AssignNumbers:550                   , Decompiled      , Range("NO").Value = UnqNumber
+PCODE:Makra:AssignNumbers:551                   , Decompiled      , Else
+PCODE:Makra:AssignNumbers:552                   , Decompiled      , MsgBox(Num_Prob, (vbOKOnly + vbExclamation), SheetBar)
+PCODE:Makra:AssignNumbers:553                   , Decompiled      , End If
+PCODE:Makra:AssignNumbers:554                   , Decompiled      , End If
+PCODE:Makra:AssignNumbers:556                   , Decompiled      , Else
+PCODE:Makra:AssignNumbers:558                   , Decompiled      , MsgBox(NUM_NotThere, (vbOKOnly + vbCritical), SheetBar)
+PCODE:Makra:AssignNumbers:560                   , Decompiled      , End If
+PCODE:Makra:AssignNumbers:562                   , Decompiled      , Err_S:
+PCODE:Makra:AssignNumbers:563                   , Decompiled      , End Sub
+PCODE:Makra:CellTipDisplay:568                  , Decompiled      , Sub CellTipDisplay
+PCODE:Makra:CellTipDisplay:569                  , Decompiled      , comment "Controls the CellTip Display button on the toolbar"
+PCODE:Makra:CellTipDisplay:571                  , Decompiled      , If ((TypeName(ActiveSheet) = cWorksheet) and (ActiveWindow.Type = xlWorkbook)) Then
+PCODE:Makra:CellTipDisplay:573                  , Decompiled      , Toolbars(SheetBar).ToolbarButtons(TipButton).Pushed = (not Toolbars(SheetBar).ToolbarButtons(TipButton).Pushed)
+PCODE:Makra:CellTipDisplay:575                  , Decompiled      , If (not Toolbars(SheetBar).ToolbarButtons(TipButton).Pushed) Then
+PCODE:Makra:CellTipDisplay:576                  , Decompiled      , Application.DisplayNoteIndicator = true
+PCODE:Makra:CellTipDisplay:577                  , Decompiled      , Else
+PCODE:Makra:CellTipDisplay:578                  , Decompiled      , Application.DisplayNoteIndicator = false
+PCODE:Makra:CellTipDisplay:579                  , Decompiled      , End If
+PCODE:Makra:CellTipDisplay:581                  , Decompiled      , End If
+PCODE:Makra:CellTipDisplay:583                  , Decompiled      , End Sub
+PCODE:Makra:LockSheet:590                       , Decompiled      , Sub LockSheet
+PCODE:Makra:LockSheet:591                       , Decompiled      , comment "Controls the Lock Sheet button on the Vitals page"
+PCODE:Makra:LockSheet:593                       , Decompiled      , If (Sheets(Vital).DrawingObjects("Lock").Caption = Lock_String) Then
+PCODE:Makra:LockSheet:595                       , Decompiled      , If DialogSheets(LockDlg).Show Then
+PCODE:Makra:LockSheet:596                       , Decompiled      , Sheets(Vital, DrawingObjects: true, Contents: true).Protect(<omitted>, <omitted>)
+PCODE:Makra:LockSheet:597                       , Decompiled      , Sheets(Vital).DrawingObjects("Lock").Caption = Unlock_String
+PCODE:Makra:LockSheet:598                       , Decompiled      , Sheets(LockDlg).DialogFrame.Caption = Unlock_String
+PCODE:Makra:LockSheet:599                       , Decompiled      , Sheets(LockDlg).TextBoxes("PNL1_TXT1").Text = Unlock_Text
+PCODE:Makra:LockSheet:600                       , Decompiled      , Sheets(LockDlg).GroupBoxes("PNL2").Visible = false
+PCODE:Makra:LockSheet:601                       , Decompiled      , Sheets(LockDlg).OptionButtons("LCK_1").Visible = false
+PCODE:Makra:LockSheet:602                       , Decompiled      , Sheets(LockDlg).OptionButtons("LCK_2").Visible = false
+PCODE:Makra:LockSheet:603                       , Decompiled      , Sheets(LockDlg).TextBoxes("PNL1_TXT1").Height = 80
+PCODE:Makra:LockSheet:604                       , Decompiled      , If (Sheets(LockDlg).OptionButtons("LCK_2").Value = xlOn) Then
+PCODE:Makra:LockSheet:605                       , Decompiled      , ThisDir = CurDir()
+PCODE:Makra:LockSheet:606                       , Decompiled      , TempDir = Application.TemplatesPath
+PCODE:Makra:LockSheet:607                       , Decompiled      , ChDrive(Mid(TempDir, 1, 1))
+PCODE:Makra:LockSheet:608                       , Decompiled      , ChDir(TempDir)
+PCODE:Makra:LockSheet:609                       , Decompiled      , FileNm = Application.GetSaveAsFilename(FileFilter: Save_Filter, Title: Save_Title)
+PCODE:Makra:LockSheet:610                       , Decompiled      , If (FileNm <> false) Then
+PCODE:Makra:LockSheet:611                       , Decompiled      , OWFlg = Application.DisplayAlerts
+PCODE:Makra:LockSheet:612                       , Decompiled      , Application.DisplayAlerts = false
+PCODE:Makra:LockSheet:613                       , Decompiled      , ActiveWindow.ScrollWorkbookTabs(Position: xlFirst)
+PCODE:Makra:LockSheet:614                       , Decompiled      , Sheets(Content1).Activate
+PCODE:Makra:LockSheet:615                       , Decompiled      , Sheets(Vital).Visible = false
+PCODE:Makra:LockSheet:616                       , Decompiled      , With ActiveWorkbook
+PCODE:Makra:LockSheet:617                       , Decompiled      , SaveAs(Filename: FileNm, FileFormat: xlTemplate)
+PCODE:Makra:LockSheet:618                       , Decompiled      , FName = FullName
+PCODE:Makra:LockSheet:619                       , Decompiled      , PName = Path
+PCODE:Makra:LockSheet:620                       , Decompiled      , End With
+PCODE:Makra:LockSheet:621                       , Decompiled      , Application.DisplayAlerts = OWFlg
+PCODE:Makra:LockSheet:622                       , Decompiled      , MsgBox(((Save_Alrt & PName) & Save_Alrt2), (vbOKOnly + vbInformation), SheetBar)
+PCODE:Makra:LockSheet:623                       , Decompiled      , End If
+PCODE:Makra:LockSheet:624                       , Decompiled      , ChDrive(Mid(ThisDir, 1, 1))
+PCODE:Makra:LockSheet:625                       , Decompiled      , ChDir(ThisDir)
+PCODE:Makra:LockSheet:626                       , Decompiled      , End If
+PCODE:Makra:LockSheet:627                       , Decompiled      , End If
+PCODE:Makra:LockSheet:629                       , Decompiled      , Else
+PCODE:Makra:LockSheet:631                       , Decompiled      , If DialogSheets(LockDlg).Show Then
+PCODE:Makra:LockSheet:632                       , Decompiled      , Sheets(Vital).Unprotect
+PCODE:Makra:LockSheet:633                       , Decompiled      , Sheets(Vital).DrawingObjects("Lock").Caption = Lock_String
+PCODE:Makra:LockSheet:634                       , Decompiled      , Sheets(LockDlg).DialogFrame.Caption = Lock_String
+PCODE:Makra:LockSheet:635                       , Decompiled      , Sheets(LockDlg).TextBoxes("PNL1_TXT1").Text = Lock_Text
+PCODE:Makra:LockSheet:636                       , Decompiled      , Sheets(LockDlg).GroupBoxes("PNL2").Visible = true
+PCODE:Makra:LockSheet:637                       , Decompiled      , Sheets(LockDlg).OptionButtons("LCK_1").Visible = true
+PCODE:Makra:LockSheet:638                       , Decompiled      , Sheets(LockDlg).OptionButtons("LCK_2").Visible = true
+PCODE:Makra:LockSheet:639                       , Decompiled      , Sheets(LockDlg).TextBoxes("PNL1_TXT1").Height = 40
+PCODE:Makra:LockSheet:640                       , Decompiled      , End If
+PCODE:Makra:LockSheet:642                       , Decompiled      , End If
+PCODE:Makra:LockSheet:644                       , Decompiled      , End Sub
+PCODE:Makra:Customize:648                       , Decompiled      , Sub Customize
+PCODE:Makra:Customize:649                       , Decompiled      , comment "Controls Customize button on any Content Page"
+PCODE:Makra:Customize:651                       , Decompiled      , Cloak_Next = true
+PCODE:Makra:Customize:652                       , Decompiled      , Sheets(Vital).Visible = true
+PCODE:Makra:Customize:653                       , Decompiled      , Sheets(Vital).Select
+PCODE:Makra:Customize:654                       , Decompiled      , CheckSheet()
+PCODE:Makra:Customize:656                       , Decompiled      , End Sub
+PCODE:Makra:662                                 , Decompiled      , comment " *********************************************************"
+PCODE:Makra:663                                 , Decompiled      , comment " * Procedures which manage the logo and lettertype boxes *"
+PCODE:Makra:664                                 , Decompiled      , comment " *********************************************************"
+PCODE:Makra:InsertLogo:667                      , Decompiled      , Sub InsertLogo
+PCODE:Makra:InsertLogo:668                      , Decompiled      , comment "Lets the user insert a custom logo"
+PCODE:Makra:InsertLogo:670                      , Declaration     , LoopL As Integer
+PCODE:Makra:InsertLogo:671                      , Declaration     , LogpPic As Variant
+PCODE:Makra:InsertLogo:672                      , Declaration     , Err_Flg As Boolean
+PCODE:Makra:InsertLogo:674                      , Decompiled      , If (Sheets(Vital).DrawingObjects("Lock").Caption = Lock_String) Then
+PCODE:Makra:InsertLogo:676                      , Decompiled      , ShtMem = ActiveSheet.Index
+PCODE:Makra:InsertLogo:678                      , Decompiled      , Sheets(Vital).Activate
+PCODE:Makra:InsertLogo:679                      , Decompiled      , Mem = ActiveCell
+PCODE:Makra:InsertLogo:681                      , Decompiled      , With ActiveSheet.DrawingObjects("LG")
+PCODE:Makra:InsertLogo:682                      , Decompiled      , lgl = Left
+PCODE:Makra:InsertLogo:683                      , Decompiled      , lgt = Top
+PCODE:Makra:InsertLogo:684                      , Decompiled      , lgw = Width
+PCODE:Makra:InsertLogo:685                      , Decompiled      , lgh = Height
+PCODE:Makra:InsertLogo:686                      , Decompiled      , End With
+PCODE:Makra:InsertLogo:688                      , Decompiled      , On Error GoTo Err_1B
+PCODE:Makra:InsertLogo:690                      , Decompiled      , If Application.Dialogs(xlDialogInsertPicture).Show Then
+PCODE:Makra:InsertLogo:692                      , Decompiled      , Application.ScreenUpdating = false
+PCODE:Makra:InsertLogo:694                      , Decompiled      , ActiveSheet.DrawingObjects("LG").Delete
+PCODE:Makra:InsertLogo:696                      , Decompiled      , On Error GoTo Err_2
+PCODE:Makra:InsertLogo:698                      , Decompiled      , With Selection
+PCODE:Makra:InsertLogo:699                      , Decompiled      , Left = lgl
+PCODE:Makra:InsertLogo:700                      , Decompiled      , Top = lgt
+PCODE:Makra:InsertLogo:701                      , Decompiled      , Width = lgw
+PCODE:Makra:InsertLogo:702                      , Decompiled      , Height = lgh
+PCODE:Makra:InsertLogo:703                      , Decompiled      , Width = lgw
+PCODE:Makra:InsertLogo:704                      , Decompiled      , Name = "LG"
+PCODE:Makra:InsertLogo:705                      , Decompiled      , OnAction = "Nada"
+PCODE:Makra:InsertLogo:706                      , Decompiled      , Copy
+PCODE:Makra:InsertLogo:707                      , Decompiled      , End With
+PCODE:Makra:InsertLogo:709                      , Decompiled      , Mem.Select
+PCODE:Makra:InsertLogo:711                      , Decompiled      , For Each ThisSheet In Sheets
+PCODE:Makra:InsertLogo:712                      , Decompiled      , If (TypeName(ThisSheet) = cWorksheet) Then
+PCODE:Makra:InsertLogo:714                      , Decompiled      , ThisSheet.Activate
+PCODE:Makra:InsertLogo:715                      , Decompiled      , Mem = ActiveCell
+PCODE:Makra:InsertLogo:716                      , Decompiled      , ActiveSheet.DrawingObjects("LG").Select
+PCODE:Makra:InsertLogo:718                      , Decompiled      , If (not Err_Flg) Then
+PCODE:Makra:InsertLogo:720                      , Decompiled      , With ActiveSheet.DrawingObjects("LG")
+PCODE:Makra:InsertLogo:721                      , Decompiled      , lgl = Left
+PCODE:Makra:InsertLogo:722                      , Decompiled      , lgt = Top
+PCODE:Makra:InsertLogo:723                      , Decompiled      , lgw = Width
+PCODE:Makra:InsertLogo:724                      , Decompiled      , lgh = Height
+PCODE:Makra:InsertLogo:725                      , Decompiled      , Delete
+PCODE:Makra:InsertLogo:726                      , Decompiled      , End With
+PCODE:Makra:InsertLogo:728                      , Decompiled      , ActiveSheet.Paste
+PCODE:Makra:InsertLogo:730                      , Decompiled      , With Selection
+PCODE:Makra:InsertLogo:731                      , Decompiled      , Left = lgl
+PCODE:Makra:InsertLogo:732                      , Decompiled      , Top = lgt
+PCODE:Makra:InsertLogo:733                      , Decompiled      , Width = lgw
+PCODE:Makra:InsertLogo:734                      , Decompiled      , Height = lgh
+PCODE:Makra:InsertLogo:735                      , Decompiled      , Name = "LG"
+PCODE:Makra:InsertLogo:736                      , Decompiled      , OnAction = "Nada"
+PCODE:Makra:InsertLogo:737                      , Decompiled      , End With
+PCODE:Makra:InsertLogo:739                      , Decompiled      , Else
+PCODE:Makra:InsertLogo:740                      , Decompiled      , Err_Flg = false
+PCODE:Makra:InsertLogo:741                      , Decompiled      , End If
+PCODE:Makra:InsertLogo:743                      , Decompiled      , Mem.Select
+PCODE:Makra:InsertLogo:744                      , Decompiled      , End If
+PCODE:Makra:InsertLogo:745                      , Decompiled      , Next
+PCODE:Makra:InsertLogo:747                      , Decompiled      , Sheets(ShtMem).Activate
+PCODE:Makra:InsertLogo:748                      , Decompiled      , End If
+PCODE:Makra:InsertLogo:750                      , Decompiled      , Else
+PCODE:Makra:InsertLogo:752                      , Decompiled      , MsgBox(Logo_Error, vbCritical, SheetBar)
+PCODE:Makra:InsertLogo:754                      , Decompiled      , End If
+PCODE:Makra:InsertLogo:756                      , Decompiled      , On Error GoTo 0
+PCODE:Makra:InsertLogo:757                      , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:InsertLogo:758                      , Decompiled      , Exit Sub
+PCODE:Makra:InsertLogo:760                      , Decompiled      , Err_1B:
+PCODE:Makra:InsertLogo:762                      , Decompiled      , MsgBox(Error(Err), (vbCritical + vbOKOnly), SheetBar)
+PCODE:Makra:InsertLogo:763                      , Decompiled      , Err = 0
+PCODE:Makra:InsertLogo:764                      , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:InsertLogo:765                      , Decompiled      , On Error GoTo 0
+PCODE:Makra:InsertLogo:766                      , Decompiled      , Exit Sub
+PCODE:Makra:InsertLogo:768                      , Decompiled      , Err_2:
+PCODE:Makra:InsertLogo:770                      , Decompiled      , If ((Err <> 1004) and (Err <> 1006)) Then
+PCODE:Makra:InsertLogo:772                      , Decompiled      , Msg = (((Univ_Error & Str(Err)) & ": ") & Error(Err))
+PCODE:Makra:InsertLogo:773                      , Decompiled      , MsgBox(Msg, vbCritical, SheetBar)
+PCODE:Makra:InsertLogo:774                      , Decompiled      , Err = 0
+PCODE:Makra:InsertLogo:775                      , Decompiled      , Else
+PCODE:Makra:InsertLogo:776                      , Decompiled      , Err_Flg = true
+PCODE:Makra:InsertLogo:777                      , Decompiled      , Err = 0
+PCODE:Makra:InsertLogo:778                      , Decompiled      , Resume Next
+PCODE:Makra:InsertLogo:779                      , Decompiled      , End If
+PCODE:Makra:InsertLogo:781                      , Decompiled      , Sheets(ShtMem).Activate
+PCODE:Makra:InsertLogo:782                      , Decompiled      , On Error GoTo 0
+PCODE:Makra:InsertLogo:783                      , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:InsertLogo:785                      , Decompiled      , End Sub
+PCODE:Makra:PreviewPane:788                     , Decompiled      , Sub PreviewPane
+PCODE:Makra:PreviewPane:789                     , Decompiled      , comment "Adds text into the preview panels dynamically"
+PCODE:Makra:PreviewPane:791                     , Declaration     , Len1 As Integer
+PCODE:Makra:PreviewPane:792                     , Declaration     , String1 As String
+PCODE:Makra:PreviewPane:793                     , Declaration     , Thisbox As Variant
+PCODE:Makra:PreviewPane:794                     , Declaration     , LoopA As Integer
+PCODE:Makra:PreviewPane:796                     , Decompiled      , comment "Application.ScreenUpdating = False"
+PCODE:Makra:PreviewPane:798                     , Decompiled      , Len1 = Sheets(Vital).Range("vital1").Characters.Count
+PCODE:Makra:PreviewPane:800                     , Decompiled      , If (not IsEmpty(Range("vital8"))) Then
+PCODE:Makra:PreviewPane:801                     , Decompiled      , Tel = "tel. "
+PCODE:Makra:PreviewPane:802                     , Decompiled      , CommaTel = "  "
+PCODE:Makra:PreviewPane:803                     , Decompiled      , Else
+PCODE:Makra:PreviewPane:804                     , Decompiled      , Tel = ""
+PCODE:Makra:PreviewPane:805                     , Decompiled      , CommaTel = ""
+PCODE:Makra:PreviewPane:806                     , Decompiled      , End If
+PCODE:Makra:PreviewPane:808                     , Decompiled      , If (not IsEmpty(Range("vital9"))) Then
+PCODE:Makra:PreviewPane:809                     , Decompiled      , Fax = "fax "
+PCODE:Makra:PreviewPane:810                     , Decompiled      , Else
+PCODE:Makra:PreviewPane:811                     , Decompiled      , Fax = ""
+PCODE:Makra:PreviewPane:812                     , Decompiled      , End If
+PCODE:Makra:PreviewPane:813                     , Decompiled      , If (not IsEmpty(Range("vital5"))) Then
+PCODE:Makra:PreviewPane:813                     , Decompiled      , CommaPSC = "  "
+PCODE:Makra:PreviewPane:813                     , Decompiled      , Else
+PCODE:Makra:PreviewPane:813                     , Decompiled      , CommaPSC = ""
+PCODE:Makra:PreviewPane:813                     , Decompiled      , End If
+PCODE:Makra:PreviewPane:815                     , Decompiled      , String1 = ((((((((((((Sheets(Vital).Range("vital1").Value & Chr(10)) & Sheets(Vital).Range("vital2").Value) & Chr(10)) & Sheets(Vital).Range("vital5").Value) & CommaPSC) & Sheets(Vital).Range("vital4").Value) & Chr(10)) & Tel) & Sheets(Vital).Range("vital8").Value) & CommaTel) & Fax) & Sheets(Vital).Range("vital9").Value)
+PCODE:Makra:PreviewPane:816                     , Decompiled      , On Error GoTo Err_2B
+PCODE:Makra:PreviewPane:818                     , Decompiled      , For Each ThisSheet In Sheets
+PCODE:Makra:PreviewPane:819                     , Decompiled      , If (TypeName(ThisSheet) = cWorksheet) Then
+PCODE:Makra:PreviewPane:821                     , Decompiled      , ThisSheet.DrawingObjects("LT").Characters.Text = String1
+PCODE:Makra:PreviewPane:823                     , Decompiled      , If (Err_Flg = false) Then
+PCODE:Makra:PreviewPane:824                     , Decompiled      , With ThisSheet.DrawingObjects("LT").Characters.Font
+PCODE:Makra:PreviewPane:825                     , Decompiled      , Name = LetterFont
+PCODE:Makra:PreviewPane:826                     , Decompiled      , ColorIndex = LetterColor
+PCODE:Makra:PreviewPane:827                     , Decompiled      , Size = LetterSize
+PCODE:Makra:PreviewPane:828                     , Decompiled      , Strikethrough = false
+PCODE:Makra:PreviewPane:829                     , Decompiled      , Superscript = false
+PCODE:Makra:PreviewPane:830                     , Decompiled      , Subscript = false
+PCODE:Makra:PreviewPane:831                     , Decompiled      , OutlineFont = false
+PCODE:Makra:PreviewPane:832                     , Decompiled      , Shadow = false
+PCODE:Makra:PreviewPane:833                     , Decompiled      , Underline = xlNone
+PCODE:Makra:PreviewPane:834                     , Decompiled      , FontStyle = LetterStyle
+PCODE:Makra:PreviewPane:835                     , Decompiled      , End With
+PCODE:Makra:PreviewPane:837                     , Decompiled      , With ThisSheet.DrawingObjects("LT", Start: 1, Length: Len1).Characters(<omitted>, <omitted>).Font
+PCODE:Makra:PreviewPane:838                     , Decompiled      , Size = (LetterSize + 10)
+PCODE:Makra:PreviewPane:839                     , Decompiled      , FontStyle = LetterStyle
+PCODE:Makra:PreviewPane:840                     , Decompiled      , End With
+PCODE:Makra:PreviewPane:842                     , Decompiled      , Else
+PCODE:Makra:PreviewPane:843                     , Decompiled      , Err_Flg = false
+PCODE:Makra:PreviewPane:844                     , Decompiled      , End If
+PCODE:Makra:PreviewPane:845                     , Decompiled      , End If
+PCODE:Makra:PreviewPane:846                     , Decompiled      , Next
+PCODE:Makra:PreviewPane:848                     , Decompiled      , On Error GoTo 0
+PCODE:Makra:PreviewPane:849                     , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:PreviewPane:850                     , Decompiled      , Exit Sub
+PCODE:Makra:PreviewPane:852                     , Decompiled      , Err_2B:
+PCODE:Makra:PreviewPane:854                     , Decompiled      , If ((Err <> 1004) and (Err <> 1006)) Then
+PCODE:Makra:PreviewPane:856                     , Decompiled      , Msg = (((Univ_Error & Str(Err)) & ": ") & Error(Err))
+PCODE:Makra:PreviewPane:857                     , Decompiled      , MsgBox(Msg, vbCritical, SheetBar)
+PCODE:Makra:PreviewPane:858                     , Decompiled      , Err = 0
+PCODE:Makra:PreviewPane:859                     , Decompiled      , Else
+PCODE:Makra:PreviewPane:860                     , Decompiled      , Err_Flg = true
+PCODE:Makra:PreviewPane:861                     , Decompiled      , Err = 0
+PCODE:Makra:PreviewPane:862                     , Decompiled      , Resume Next
+PCODE:Makra:PreviewPane:863                     , Decompiled      , End If
+PCODE:Makra:PreviewPane:865                     , Decompiled      , On Error GoTo 0
+PCODE:Makra:PreviewPane:866                     , Decompiled      , comment "Application.ScreenUpdating = True"
+PCODE:Makra:PreviewPane:868                     , Decompiled      , End Sub
+PCODE:Makra:874                                 , Decompiled      , comment " ************************************"
+PCODE:Makra:875                                 , Decompiled      , comment " * Calls to customized dialog boxes *"
+PCODE:Makra:876                                 , Decompiled      , comment " ************************************"
+PCODE:Makra:DatabaseLink:879                    , Decompiled      , Sub DatabaseLink
+PCODE:Makra:DatabaseLink:880                    , Decompiled      , comment "Auto-Template Wizard/ Database link box"
+PCODE:Makra:DatabaseLink:881                    , Decompiled      , comment "requires template add-in file for auto-numbering routine"
+PCODE:Makra:DatabaseLink:883                    , Declaration     , GenNumber As Long
+PCODE:Makra:DatabaseLink:884                    , Decompiled      , On Error GoTo Err_S
+PCODE:Makra:DatabaseLink:886                    , Decompiled      , If CheckAddIns((File_ATW & ".XLA"), Ttl) Then
+PCODE:Makra:DatabaseLink:887                    , Decompiled      , CurrWorkbook = ActiveWorkbook
+PCODE:Makra:DatabaseLink:888                    , Decompiled      , AddIns(Ttl).Installed = true
+PCODE:Makra:DatabaseLink:889                    , Decompiled      , CurrWorkbook.Activate
+PCODE:Makra:DatabaseLink:890                    , Decompiled      , If DialogSheets("ATW").Show Then
+PCODE:Makra:DatabaseLink:891                    , Decompiled      , If (DialogSheets("ATW").OptionButtons("ATW_1").Value = xlOn) Then
+PCODE:Makra:DatabaseLink:892                    , Decompiled      , Application.Run((File_ATW & ".XLA!StartWizard"))
+PCODE:Makra:DatabaseLink:893                    , Decompiled      , Else
+PCODE:Makra:DatabaseLink:894                    , Decompiled      , Application.Run((File_ATW & ".XLA!Commit"))
+PCODE:Makra:DatabaseLink:895                    , Decompiled      , End If
+PCODE:Makra:DatabaseLink:896                    , Decompiled      , End If
+PCODE:Makra:DatabaseLink:897                    , Decompiled      , Else
+PCODE:Makra:DatabaseLink:898                    , Decompiled      , If MacXL Then
+PCODE:Makra:DatabaseLink:899                    , Decompiled      , File_Help_To_Call = File_Help_Main_Mac
+PCODE:Makra:DatabaseLink:900                    , Decompiled      , Else
+PCODE:Makra:DatabaseLink:901                    , Decompiled      , File_Help_To_Call = File_Help_Main
+PCODE:Makra:DatabaseLink:902                    , Decompiled      , End If
+PCODE:Makra:DatabaseLink:904                    , Decompiled      , MsgBox(ATW_NotThere, ((vbOKOnly + vbCritical) + vbMsgBoxHelpButton), SheetBar, ((Application.Path & Application.PathSeparator) & File_Help_To_Call), 5117208)
+PCODE:Makra:DatabaseLink:906                    , Decompiled      , End If
+PCODE:Makra:DatabaseLink:908                    , Decompiled      , Err_S:
+PCODE:Makra:DatabaseLink:909                    , Decompiled      , End Sub
+PCODE:Makra:VillageCredit:912                   , Decompiled      , Sub VillageCredit
+PCODE:Makra:VillageCredit:913                   , Decompiled      , comment "Village Software credits box"
+PCODE:Makra:VillageCredit:915                   , Decompiled      , MsgBox(VIL_Dlg)
+PCODE:Makra:VillageCredit:917                   , Decompiled      , End Sub
+PCODE:Makra:921                                 , Decompiled      , comment " ***********************************"
+PCODE:Makra:922                                 , Decompiled      , comment " * Calls to Built-in Excel dialogs *"
+PCODE:Makra:923                                 , Decompiled      , comment " ***********************************"
+PCODE:Makra:ChangeFont:926                      , Decompiled      , Sub ChangeFont
+PCODE:Makra:ChangeFont:927                      , Decompiled      , comment "Changes the font in the preview panels"
+PCODE:Makra:ChangeFont:929                      , Declaration     , Return_1 As Object
+PCODE:Makra:ChangeFont:931                      , Decompiled      , If (Sheets(Vital).DrawingObjects("Lock").Caption = Lock_String) Then
+PCODE:Makra:ChangeFont:933                      , Decompiled      , ShtMem = ActiveSheet.Index
+PCODE:Makra:ChangeFont:935                      , Decompiled      , Sheets(Vital).Activate
+PCODE:Makra:ChangeFont:936                      , Decompiled      , Return_1 = ActiveCell
+PCODE:Makra:ChangeFont:938                      , Decompiled      , Sheets(Vital).Range("LTR").Select
+PCODE:Makra:ChangeFont:940                      , Decompiled      , If Application.Dialogs(xlDialogActiveCellFont).Show Then
+PCODE:Makra:ChangeFont:941                      , Decompiled      , With Selection.Font
+PCODE:Makra:ChangeFont:942                      , Decompiled      , LetterFont = Name
+PCODE:Makra:ChangeFont:943                      , Decompiled      , LetterColor = ColorIndex
+PCODE:Makra:ChangeFont:944                      , Decompiled      , LetterSize = Size
+PCODE:Makra:ChangeFont:945                      , Decompiled      , LetterStyle = FontStyle
+PCODE:Makra:ChangeFont:946                      , Decompiled      , Underline = xlNone
+PCODE:Makra:ChangeFont:947                      , Decompiled      , PreviewPane()
+PCODE:Makra:ChangeFont:948                      , Decompiled      , End With
+PCODE:Makra:ChangeFont:949                      , Decompiled      , End If
+PCODE:Makra:ChangeFont:951                      , Decompiled      , Return_1.Select
+PCODE:Makra:ChangeFont:952                      , Decompiled      , Sheets(ShtMem).Activate
+PCODE:Makra:ChangeFont:953                      , Decompiled      , Else
+PCODE:Makra:ChangeFont:955                      , Decompiled      , MsgBox(LetterFont_Error, vbCritical, SheetBar)
+PCODE:Makra:ChangeFont:956                      , Decompiled      , End If
+PCODE:Makra:ChangeFont:958                      , Decompiled      , End Sub
+PCODE:Makra:963                                 , Decompiled      , comment " ***************************************"
+PCODE:Makra:964                                 , Decompiled      , comment " * Supporting procedures and functions *"
+PCODE:Makra:965                                 , Decompiled      , comment " ***************************************"
+PCODE:Makra:CheckScenarios:968                  , Decompiled      , Function CheckScenarios
+PCODE:Makra:CheckScenarios:969                  , Decompiled      , comment "Checks if a scenario is in a worksheet, returns T/F"
+PCODE:Makra:CheckScenarios:971                  , Decompiled      , CheckScenarios = false
+PCODE:Makra:CheckScenarios:972                  , Decompiled      , If (Scenariopage > 0) Then
+PCODE:Makra:CheckScenarios:973                  , Decompiled      , For Each ThisScenario In Sheets(Scenariopage).Scenarios
+PCODE:Makra:CheckScenarios:974                  , Decompiled      , If (ThisScenario.Name = ScenarioName) Then
+PCODE:Makra:CheckScenarios:975                  , Decompiled      , CheckScenarios = true
+PCODE:Makra:CheckScenarios:976                  , Decompiled      , End If
+PCODE:Makra:CheckScenarios:977                  , Decompiled      , Next
+PCODE:Makra:CheckScenarios:978                  , Decompiled      , End If
+PCODE:Makra:CheckScenarios:980                  , Decompiled      , End Function
+PCODE:Makra:ParentWorkbook:983                  , Decompiled      , Function ParentWorkbook
+PCODE:Makra:ParentWorkbook:984                  , Decompiled      , comment "Returns the template parent name of the input workbookname"
+PCODE:Makra:ParentWorkbook:986                  , Decompiled      , If ((UCase(Right(WorkbookName, 4)) = ".XLS") or (UCase(Right(WorkbookName, 4)) = ".XLT")) Then
+PCODE:Makra:ParentWorkbook:987                  , Decompiled      , WorkbookName = Left(WorkbookName, ((len WorkbookName) - 4))
+PCODE:Makra:ParentWorkbook:988                  , Decompiled      , End If
+PCODE:Makra:ParentWorkbook:990                  , Decompiled      , If IsNumeric(Right(WorkbookName, 1)) Then
+PCODE:Makra:ParentWorkbook:991                  , Decompiled      , ParentWorkbook = ParentWorkbook(Left(WorkbookName, ((len WorkbookName) - 1)))
+PCODE:Makra:ParentWorkbook:992                  , Decompiled      , Else
+PCODE:Makra:ParentWorkbook:993                  , Decompiled      , ParentWorkbook = WorkbookName
+PCODE:Makra:ParentWorkbook:994                  , Decompiled      , End If
+PCODE:Makra:ParentWorkbook:996                  , Decompiled      , End Function
+PCODE:Makra:SiblingWorkbooks:999                , Decompiled      , Function SiblingWorkbooks
+PCODE:Makra:SiblingWorkbooks:1000               , Decompiled      , comment "Checks if any other \"offspring\" workbooks are present, returns name or null"
+PCODE:Makra:SiblingWorkbooks:1001               , Decompiled      , comment "NumberHurdle is how many siblings need be concurrently open to return non-False"
+PCODE:Makra:SiblingWorkbooks:1003               , Decompiled      , i = 0
+PCODE:Makra:SiblingWorkbooks:1004               , Decompiled      , SiblingWorkbooks = null
+PCODE:Makra:SiblingWorkbooks:1005               , Decompiled      , For Each ThisBook In Workbooks
+PCODE:Makra:SiblingWorkbooks:1006               , Decompiled      , If (UCase(WorkbookName) = Left(UCase(ThisBook.Name), (len WorkbookName))) Then
+PCODE:Makra:SiblingWorkbooks:1007               , Decompiled      , i = (i + 1)
+PCODE:Makra:SiblingWorkbooks:1008               , Decompiled      , If (TypeName(ActiveSheet) <> cNothing) Then
+PCODE:Makra:SiblingWorkbooks:1009               , Decompiled      , If (ThisBook.Name <> ActiveWorkbook.Name) Then
+PCODE:Makra:SiblingWorkbooks:1010               , Decompiled      , temp = ThisBook.Name
+PCODE:Makra:SiblingWorkbooks:1011               , Decompiled      , End If
+PCODE:Makra:SiblingWorkbooks:1012               , Decompiled      , End If
+PCODE:Makra:SiblingWorkbooks:1013               , Decompiled      , End If
+PCODE:Makra:SiblingWorkbooks:1014               , Decompiled      , Next
+PCODE:Makra:SiblingWorkbooks:1016               , Decompiled      , If (i > NumberHurdle) Then
+PCODE:Makra:SiblingWorkbooks:1017               , Decompiled      , SiblingWorkbooks = temp
+PCODE:Makra:SiblingWorkbooks:1018               , Decompiled      , Else
+PCODE:Makra:SiblingWorkbooks:1019               , Decompiled      , SiblingWorkbooks = null
+PCODE:Makra:SiblingWorkbooks:1020               , Decompiled      , End If
+PCODE:Makra:SiblingWorkbooks:1022               , Decompiled      , End Function
+PCODE:Makra:CheckSheets:1025                    , Decompiled      , Function CheckSheets
+PCODE:Makra:CheckSheets:1026                    , Decompiled      , comment "Checks if a sheet is in a workbook, returns T/F"
+PCODE:Makra:CheckSheets:1028                    , Decompiled      , NumberofSheets = Workbooks(ThisBookName).Sheets.Count
+PCODE:Makra:CheckSheets:1029                    , Decompiled      , CheckSheets = false
+PCODE:Makra:CheckSheets:1030                    , Decompiled      , On Error Resume Next
+PCODE:Makra:CheckSheets:1031                    , Decompiled      , ThisSheet = Workbooks(ThisBookName).Sheets(SheetName)
+PCODE:Makra:CheckSheets:1032                    , Decompiled      , If (TypeName(ThisSheet) <> cEmpty) Then
+PCODE:Makra:CheckSheets:1033                    , Decompiled      , CheckSheets = true
+PCODE:Makra:CheckSheets:1034                    , Decompiled      , End If
+PCODE:Makra:CheckSheets:1036                    , Decompiled      , End Function
+PCODE:Makra:NameIndex:1039                      , Decompiled      , Function NameIndex
+PCODE:Makra:NameIndex:1040                      , Decompiled      , comment "Checks to see if a name is in a sheet, returns index"
+PCODE:Makra:NameIndex:1042                      , Declaration     , Count As Integer
+PCODE:Makra:NameIndex:1043                      , Declaration     , Loop1 As Integer
+PCODE:Makra:NameIndex:1045                      , Decompiled      , Count = ActiveWorkbook.Names.Count
+PCODE:Makra:NameIndex:1046                      , Decompiled      , NameIndex = false
+PCODE:Makra:NameIndex:1047                      , Decompiled      , For Loop1 = 1 To Count
+PCODE:Makra:NameIndex:1048                      , Decompiled      , If (ActiveWorkbook.Names(Index: Loop1).Name = RName) Then
+PCODE:Makra:NameIndex:1049                      , Decompiled      , NameIndex = Loop1
+PCODE:Makra:NameIndex:1050                      , Decompiled      , End If
+PCODE:Makra:NameIndex:1051                      , Decompiled      , Next
+PCODE:Makra:NameIndex:1053                      , Decompiled      , End Function
+PCODE:Makra:CheckBars:1056                      , Decompiled      , Function CheckBars
+PCODE:Makra:CheckBars:1057                      , Decompiled      , comment "Checks if a toolbar is in a worksheet, returns T/F"
+PCODE:Makra:CheckBars:1059                      , Decompiled      , CheckBars = false
+PCODE:Makra:CheckBars:1060                      , Decompiled      , On Error Resume Next
+PCODE:Makra:CheckBars:1061                      , Decompiled      , ThisToolbar = Toolbars(BarName)
+PCODE:Makra:CheckBars:1062                      , Decompiled      , If (TypeName(ThisToolbar) <> cEmpty) Then
+PCODE:Makra:CheckBars:1063                      , Decompiled      , CheckBars = true
+PCODE:Makra:CheckBars:1064                      , Decompiled      , End If
+PCODE:Makra:CheckBars:1066                      , Decompiled      , End Function
+PCODE:Makra:CheckAddIns:1069                    , Decompiled      , Function CheckAddIns
+PCODE:Makra:CheckAddIns:1070                    , Decompiled      , comment "Checks if an addin is available to Excel, returns T/F"
+PCODE:Makra:CheckAddIns:1072                    , Decompiled      , CheckAddIns = false
+PCODE:Makra:CheckAddIns:1073                    , Decompiled      , On Error GoTo NotLoadedTrap
+PCODE:Makra:CheckAddIns:1074                    , Decompiled      , AddInTitle = Workbooks(AddInName).Title
+PCODE:Makra:CheckAddIns:1075                    , Decompiled      , CheckAddIns = true
+PCODE:Makra:CheckAddIns:1076                    , Decompiled      , Exit Function
+PCODE:Makra:CheckAddIns:1078                    , Decompiled      , NotLoaded:
+PCODE:Makra:CheckAddIns:1079                    , Decompiled      , On Error GoTo CantLoadTrap
+PCODE:Makra:CheckAddIns:1080                    , Decompiled      , Workbooks.Open(((Application.LibraryPath & Application.PathSeparator) & AddInName))
+PCODE:Makra:CheckAddIns:1081                    , Decompiled      , AddInTitle = Workbooks(AddInName).Title
+PCODE:Makra:CheckAddIns:1082                    , Decompiled      , CheckAddIns = true
+PCODE:Makra:CheckAddIns:1083                    , Decompiled      , Exit Function
+PCODE:Makra:CheckAddIns:1085                    , Decompiled      , NotLoadedTrap:
+PCODE:Makra:CheckAddIns:1086                    , Decompiled      , Resume NotLoaded
+PCODE:Makra:CheckAddIns:1088                    , Decompiled      , CantLoadTrap:
+PCODE:Makra:CheckAddIns:1089                    , Decompiled      , CheckAddIns = false
+PCODE:Makra:CheckAddIns:1091                    , Decompiled      , End Function
+PCODE:Makra:Unhide_Workbook:1095                , Decompiled      , Sub Unhide_Workbook
+PCODE:Makra:Unhide_Workbook:1096                , Decompiled      , comment "Unhides a hidden workbook, called on closedown"
+PCODE:Makra:Unhide_Workbook:1098                , Decompiled      , For Each ThisWindow In Windows
+PCODE:Makra:Unhide_Workbook:1099                , Decompiled      , WWind = Trim(ThisWindow.Caption)
+PCODE:Makra:Unhide_Workbook:1100                , Decompiled      , If (not IsError(Application.Search(":", WWind))) Then
+PCODE:Makra:Unhide_Workbook:1101                , Decompiled      , WWind = Left(WWind, (Application.Find(":", WWind) - 1))
+PCODE:Makra:Unhide_Workbook:1102                , Decompiled      , End If
+PCODE:Makra:Unhide_Workbook:1103                , Decompiled      , If (WWind = WBook) Then
+PCODE:Makra:Unhide_Workbook:1104                , Decompiled      , If (ThisWindow.Visible = false) Then
+PCODE:Makra:Unhide_Workbook:1104                , Decompiled      , ThisWindow.Visible = true
+PCODE:Makra:Unhide_Workbook:1104                , Decompiled      , End If
+PCODE:Makra:Unhide_Workbook:1105                , Decompiled      , End If
+PCODE:Makra:Unhide_Workbook:1106                , Decompiled      , Next
+PCODE:Makra:Unhide_Workbook:1108                , Decompiled      , End Sub
+PCODE:Makra:ZoomFactor:1112                     , Decompiled      , Function ZoomFactor
+PCODE:Makra:ZoomFactor:1113                     , Decompiled      , comment "Returns the proper default zoom factor for the user\'s display"
+PCODE:Makra:ZoomFactor:1115                     , Decompiled      , Select Case ActiveWindow.Width
+PCODE:Makra:ZoomFactor:1116                     , Decompiled      , CaseTo 1, 600
+PCODE:Makra:ZoomFactor:1117                     , Decompiled      , ZoomFactor = Zoom1
+PCODE:Makra:ZoomFactor:1118                     , Decompiled      , CaseTo 601, 1050
+PCODE:Makra:ZoomFactor:1119                     , Decompiled      , ZoomFactor = Zoom2
+PCODE:Makra:ZoomFactor:1120                     , Decompiled      , CaseElse
+PCODE:Makra:ZoomFactor:1121                     , Decompiled      , ZoomFactor = Zoom3
+PCODE:Makra:ZoomFactor:1122                     , Decompiled      , End Select
+PCODE:Makra:ZoomFactor:1124                     , Decompiled      , End Function
+PCODE:Makra:FlName:1127                         , Decompiled      , Function FlName
+PCODE:Makra:FlName:1128                         , Decompiled      , comment "Returns the file name from a full path name"
+PCODE:Makra:FlName:1130                         , Decompiled      , If (InStr(PathName, Application.PathSeparator) > 0) Then
+PCODE:Makra:FlName:1131                         , Decompiled      , FlName = FlName(Right(PathName, ((len PathName) - InStr(PathName, Application.PathSeparator))))
+PCODE:Makra:FlName:1132                         , Decompiled      , Else
+PCODE:Makra:FlName:1133                         , Decompiled      , FlName = PathName
+PCODE:Makra:FlName:1134                         , Decompiled      , End If
+PCODE:Makra:FlName:1136                         , Decompiled      , End Function
+PCODE:Makra:Nada:1139                           , Decompiled      , Sub Nada
+PCODE:Makra:Nada:1140                           , Decompiled      , comment "This area intentionally left blank"
+PCODE:Makra:Nada:1141                           , Decompiled      , End Sub
+PCODE:Makra:Help:1144                           , Decompiled      , Sub Help
+PCODE:Makra:Help:1145                           , Decompiled      , comment "Call to help file"
+PCODE:Makra:Help:1146                           , Decompiled      , If MacXL Then
+PCODE:Makra:Help:1147                           , Decompiled      , File_Help_To_Call = File_Help_Mac
+PCODE:Makra:Help:1148                           , Decompiled      , Else
+PCODE:Makra:Help:1149                           , Decompiled      , File_Help_To_Call = File_Help
+PCODE:Makra:Help:1150                           , Decompiled      , End If
+PCODE:Makra:Help:1152                           , Decompiled      , Application.Help(((Application.Path & Application.PathSeparator) & File_Help_To_Call), 3)
+PCODE:Makra:Help:1155                           , Decompiled      , End Sub
+PCODE:Makra:1159                                , Decompiled      , comment " ***************************************************"
+PCODE:Makra:1160                                , Decompiled      , comment " * Procedures specific to this particular template *"
+PCODE:Makra:1161                                , Decompiled      , comment " ***************************************************"
+PCODE:Makra:Specific_CheckSheet:1164            , Decompiled      , Sub Specific_CheckSheet
+PCODE:Makra:Specific_CheckSheet:1165            , Decompiled      , comment "Template specific routines to be run in CheckSheet"
+PCODE:Makra:Specific_CheckSheet:1167            , Decompiled      , If ((ActiveSheet.Name = Range(ContentSheetCell)) and (Range("dflt1").Value = true)) Then
+PCODE:Makra:Specific_CheckSheet:1168            , Decompiled      , If (IsEmpty(Range("data7").Value) and IsEmpty(Range("data8").Value)) Then
+PCODE:Makra:Specific_CheckSheet:1169            , Decompiled      , If IsEmpty(Range("data7").Value) Then
+PCODE:Makra:Specific_CheckSheet:1169            , Decompiled      , Range("data7").Value = Range("vital1").Value
+PCODE:Makra:Specific_CheckSheet:1169            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1170            , Decompiled      , If IsEmpty(Range("data8").Value) Then
+PCODE:Makra:Specific_CheckSheet:1170            , Decompiled      , Range("data8").Value = Range("vital2").Value
+PCODE:Makra:Specific_CheckSheet:1170            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1171            , Decompiled      , If IsEmpty(Range("data9").Value) Then
+PCODE:Makra:Specific_CheckSheet:1171            , Decompiled      , Range("data9").Value = Range("vital5").Value
+PCODE:Makra:Specific_CheckSheet:1171            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1172            , Decompiled      , If IsEmpty(Range("data10").Value) Then
+PCODE:Makra:Specific_CheckSheet:1172            , Decompiled      , Range("data10").Value = Range("vital4").Value
+PCODE:Makra:Specific_CheckSheet:1172            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1173            , Decompiled      , If IsEmpty(Range("data12").Value) Then
+PCODE:Makra:Specific_CheckSheet:1173            , Decompiled      , Range("data12").Value = Range("vital8").Value
+PCODE:Makra:Specific_CheckSheet:1173            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1174            , Decompiled      , If IsEmpty(Range("data102").Value) Then
+PCODE:Makra:Specific_CheckSheet:1174            , Decompiled      , Range("data102").Value = Range("vital3").Value
+PCODE:Makra:Specific_CheckSheet:1174            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1175            , Decompiled      , If IsEmpty(Range("data103").Value) Then
+PCODE:Makra:Specific_CheckSheet:1175            , Decompiled      , Range("data103").Value = Range("vital6").Value
+PCODE:Makra:Specific_CheckSheet:1175            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1176            , Decompiled      , If IsEmpty(Range("data104").Value) Then
+PCODE:Makra:Specific_CheckSheet:1176            , Decompiled      , Range("data104").Value = Range("vital7").Value
+PCODE:Makra:Specific_CheckSheet:1176            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1177            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1178            , Decompiled      , End If
+PCODE:Makra:Specific_CheckSheet:1180            , Decompiled      , End Sub
+PCODE:Makra:Specific_AutoStart:1183             , Decompiled      , Sub Specific_AutoStart
+PCODE:Makra:Specific_AutoStart:1185             , Decompiled      , Range("data101").Value = Now
+PCODE:Makra:Specific_AutoStart:1187             , Decompiled      , End Sub
+PCODE:Makra:Specific_AutoStop:1190              , Decompiled      , Sub Specific_AutoStop
+PCODE:Makra:Specific_AutoStop:1192              , Decompiled      , End Sub
+PCODE:Makra:PO_Payments:1195                    , Decompiled      , Sub PO_Payments
+PCODE:Makra:PO_Payments:1196                    , Decompiled      , comment "Subroutine managing the buttons on pages which have a Payment area"
+PCODE:Makra:PO_Payments:1199                    , Decompiled      , If (Range("data84") = 4) Then
+PCODE:Makra:PO_Payments:1200                    , Decompiled      , ActiveSheet.DrawingObjects("CCL").Visible = true
+PCODE:Makra:PO_Payments:1201                    , Decompiled      , Range("CCT").FormulaR1C1 = "=INDEX(CC,data83)"
+PCODE:Makra:PO_Payments:1202                    , Decompiled      , Else
+PCODE:Makra:PO_Payments:1203                    , Decompiled      , ActiveSheet.DrawingObjects("CCL").Visible = false
+PCODE:Makra:PO_Payments:1204                    , Decompiled      , Range("CCT").FormulaR1C1 = ""
+PCODE:Makra:PO_Payments:1205                    , Decompiled      , End If
+PCODE:Makra:PO_Payments:1207                    , Decompiled      , End Sub
+PCODE:Makra:Auto_Open:131                        , PartialEvaluation , UCase(Left(Application.OperatingSystem, 3))
+PCODE:Makra:Auto_Open:131                        , PartialEvaluation , Left(Application.OperatingSystem, 3)
+PCODE:Makra:Auto_Open:140                        , StringValue       , SheetBar -> "Objedn\u{e1}vka"
+PCODE:Makra:Auto_Open:140                        , HostAction        , Toolbars("Objedn\u{e1}vka").Delete
+PCODE:Makra:Auto_Open:146                        , StringValue       , NUM_NotThere -> "Dopln\u{11b}k pro \u{10d}\u{ed}slov\u{e1}n\u{ed} mus\u{ed} b\u{fd}t otev\u{159}en, aby \u{10d}\u{ed}slov\u{e1}n\u{ed} a funkce panelu n\u{e1}stroj\u{16f} byla optim\u{e1}ln\u{ed}. Um\u{ed}st\u{11b}te pros\u{ed}m tento dopln\u{11b}k do slo\u{17e}ky Library."
+PCODE:Makra:Auto_Open:146                        , HostAction        , MsgBox("Dopln\u{11b}k pro \u{10d}\u{ed}slov\u{e1}n\u{ed} mus\u{ed} b\u{fd}t otev\u{159}en, aby \u{10d}\u{ed}slov\u{e1}n\u{ed} a funkce panelu n\u{e1}stroj\u{16f} byla optim\u{e1}ln\u{ed}. Um\u{ed}st\u{11b}te pros\u{ed}m tento dopln\u{11b}k do slo\u{17e}ky Library.", (vbOKOnly + vbCritical), "Objedn\u{e1}vka")
+PCODE:Makra:Auto_Open:163                        , StringValue       , FullBookName -> "63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7"
+PCODE:Makra:Auto_Open:163                        , CallEvaluation    , ParentWorkbook("63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7")
+PCODE:Makra:Auto_Open:165                        , CallEvaluation    , AutoScale()
+PCODE:Makra:Auto_Open:175                        , CallEvaluation    , Specific_AutoStart()
+PCODE:Makra:IntlFixup:195                        , FullEvaluation    , wbTemplate[Excel.Workbook] -> ThisWorkbook
+PCODE:Makra:IntlFixup:196                        , FullEvaluation    , wbDataTable[Excel.Workbook] -> ThisWorkbook
+PCODE:Makra:IntlFixup:200                        , StringValue       , TRIGGER_NAME -> "__IntlFixup"
+PCODE:Makra:IntlFixup:200                        , PartialEvaluation , wbTemplate[Excel.Workbook].Names("__IntlFixup")
+PCODE:Makra:IntlFixup:203                        , StringValue       , TABLE_NAME -> "__IntlFixupTable"
+PCODE:Makra:IntlFixup:203                        , PartialEvaluation , wbDataTable[Excel.Workbook].Names("__IntlFixupTable")
+PCODE:Makra:IntlFixup:205                        , HostAction        , MsgBox("Warning: Missing Localization Table")
+PCODE:Makra:IntlFixup:211                        , PartialEvaluation , Application.Match(<omitted>, rTable.Rows(1).Cells.Offset(0, 3, columnsize: (rTable.Columns.Count - 3)).Resize(Application.International(xlCountrySetting)), 0)
+PCODE:Makra:IntlFixup:211                        , PartialEvaluation , rTable.Rows(1).Cells.Offset(0, 3, columnsize: (rTable.Columns.Count - 3)).Resize(Application.International(xlCountrySetting))
+PCODE:Makra:IntlFixup:211                        , PartialEvaluation , rTable.Rows(1).Cells.Offset(0, 3, columnsize: (rTable.Columns.Count - 3))
+PCODE:Makra:IntlFixup:211                        , PartialEvaluation , rTable.Rows(1)
+PCODE:Makra:IntlFixup:211                        , PartialEvaluation , Application.International(xlCountrySetting)
+PCODE:Makra:IntlFixup:217                        , FullEvaluation    , rDestCell[Excel.Range] -> wbTemplate.Sheets(rCurCell.Value).Range(rCurCell.Offset(0, 1).Value)
+PCODE:Makra:IntlFixup:218                        , FullEvaluation    , rSrcCell[Excel.Range] -> rCurCell.Offset(0, (3 + iLocaleOffset))
+PCODE:Makra:IntlFixup:235                        , HostAction        , MsgBox("Warning: invalid action code entry in localization table")
+PCODE:Makra:IntlFixup:238                        , FullEvaluation    , rCurCell[Excel.Range] -> rCurCell.Offset(1, 0)
+PCODE:Makra:IntlFixup:243                        , HostAction        , wbTemplate[Excel.Workbook].Names.Add(Name: "__IntlFixup", RefersTo: "=True", Visible: false)
+PCODE:Makra:Auto_Close:250                       , CallEvaluation    , Unhide_Workbook("63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7")
+PCODE:Makra:Auto_Close:255                       , CallEvaluation    , ParentWorkbook("63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7")
+PCODE:Makra:Auto_Close:259                       , HostAction        , Toolbars("Objedn\u{e1}vka").Delete
+PCODE:Makra:Auto_Close:262                       , CallEvaluation    , SiblingWorkbooks(BookName, 1)
+PCODE:Makra:Auto_Close:287                       , CallEvaluation    , Specific_AutoStop()
+PCODE:Makra:CheckSheet:297                       , CallEvaluation    , ParentWorkbook("63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7")
+PCODE:Makra:CheckSheet:300                       , CallEvaluation    , Specific_CheckSheet()
+PCODE:Makra:CheckSheet:324                       , FullEvaluation    , i -> 1
+PCODE:Makra:CloakSheet:357                       , CallEvaluation    , Specific_AutoStart()
+PCODE:Makra:CheckWindow:395                      , CallEvaluation    , CheckSheet()
+PCODE:Makra:CheckEntry:412                       , CallEvaluation    , PreviewPane()
+PCODE:Makra:AutoScale:423                        , PartialEvaluation , ThisSheet.Activate
+PCODE:Makra:AutoScale:428                        , PartialEvaluation , ActiveWindow.ScrollWorkbookTabs(Position: xlFirst)
+PCODE:Makra:AutoScale:429                        , StringValue       , Content1 -> "Objedn\u{e1}vka"
+PCODE:Makra:AutoScale:429                        , HostAction        , Sheets("Objedn\u{e1}vka").Activate
+PCODE:Makra:PageZoom:453                         , FullEvaluation    , ThisCell[Excel.Range] -> ActiveCell
+PCODE:Makra:PageZoom:454                         , HostAction        , Range("Print_Area").Select
+PCODE:Makra:PageZoom:456                         , HostAction        , ThisCell[Excel.Range].Select
+PCODE:Makra:ToggleSample:479                     , PartialEvaluation , Selection.DataSeries
+PCODE:Makra:ToggleSample:482                     , FullEvaluation    , StartSheet[Excel.Worksheet] -> ActiveSheet
+PCODE:Makra:ToggleSample:492                     , PartialEvaluation , ThisSheet.Activate
+PCODE:Makra:ToggleSample:493                     , PartialEvaluation , ThisSheet.Range("A1").Select
+PCODE:Makra:ToggleSample:499                     , FullEvaluation    , SelCells[Excel.Worksheet] -> Sheets(PIndex).Scenarios(TName).ChangingCells
+PCODE:Makra:ToggleSample:500                     , PartialEvaluation , Right(TName, ((len TName) - 6))
+PCODE:Makra:ToggleSample:501                     , PartialEvaluation , Trim(ScenNo)
+PCODE:Makra:ToggleSample:505                     , PartialEvaluation , ThisSheet.Scenarios(ScenName).Delete
+PCODE:Makra:ToggleSample:508                     , HostAction        , Sheets(PIndex).Scenarios.Add(ScenName, SelCells)
+PCODE:Makra:ToggleSample:509                     , PartialEvaluation , ThisScen.Show
+PCODE:Makra:ToggleSample:511                     , PartialEvaluation , ThisSheet.Scenarios(ScenName).Show
+PCODE:Makra:ToggleSample:528                     , HostAction        , StartSheet[Excel.Worksheet].Activate
+PCODE:Makra:AssignNumbers:548                    , StringValue       , NumberingFilename -> "Objedn\u{e1}vka"
+PCODE:Makra:AssignNumbers:548                    , StringValue       , File_Number -> "TMPLTNUM"
+PCODE:Makra:AssignNumbers:548                    , HostAction        , Application.Run("TMPLTNUM.XLA!GetNextTemplateNumber", "Objedn\u{e1}vka", (not Range("SHR1").Value), Range("SHR2").Value, GenNumber)
+PCODE:Makra:AssignNumbers:552                    , StringValue       , Num_Prob -> "B\u{11b}hem pokusu o p\u{159}i\u{159}azen\u{ed} \u{10d}\u{ed}sla se objevila chyba. Ujist\u{11b}te se, \u{17e}e cesta zadan\u{e1} na listu \u{da}pravy objedn\u{e1}vky je platn\u{e1}, nebo zadejte \u{10d}\u{ed}slo ru\u{10d}n\u{11b}."
+PCODE:Makra:AssignNumbers:552                    , HostAction        , MsgBox("B\u{11b}hem pokusu o p\u{159}i\u{159}azen\u{ed} \u{10d}\u{ed}sla se objevila chyba. Ujist\u{11b}te se, \u{17e}e cesta zadan\u{e1} na listu \u{da}pravy objedn\u{e1}vky je platn\u{e1}, nebo zadejte \u{10d}\u{ed}slo ru\u{10d}n\u{11b}.", (vbOKOnly + vbExclamation), "Objedn\u{e1}vka")
+PCODE:Makra:AssignNumbers:558                    , HostAction        , MsgBox("Dopln\u{11b}k pro \u{10d}\u{ed}slov\u{e1}n\u{ed} mus\u{ed} b\u{fd}t otev\u{159}en, aby \u{10d}\u{ed}slov\u{e1}n\u{ed} a funkce panelu n\u{e1}stroj\u{16f} byla optim\u{e1}ln\u{ed}. Um\u{ed}st\u{11b}te pros\u{ed}m tento dopln\u{11b}k do slo\u{17e}ky Library.", (vbOKOnly + vbCritical), "Objedn\u{e1}vka")
+PCODE:Makra:LockSheet:596                        , StringValue       , Vital -> "\u{da}prava objedn\u{e1}vky"
+PCODE:Makra:LockSheet:596                        , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky", DrawingObjects: true, Contents: true).Protect(<omitted>, <omitted>)
+PCODE:Makra:LockSheet:605                        , EnvEmulation      , CurDir() -> "C:\\Users\\Public\\Documents"
+PCODE:Makra:LockSheet:607                        , HostAction        , ChDrive(Mid(TempDir, 1, 1))
+PCODE:Makra:LockSheet:608                        , HostAction        , ChDir(TempDir)
+PCODE:Makra:LockSheet:609                        , StringValue       , Save_Filter -> "\u{160}ablony,*.xlt"
+PCODE:Makra:LockSheet:609                        , StringValue       , Save_Title -> "Ulo\u{17e}it \u{161}ablonu"
+PCODE:Makra:LockSheet:609                        , HostAction        , Application.GetSaveAsFilename(FileFilter: "\u{160}ablony,*.xlt", Title: "Ulo\u{17e}it \u{161}ablonu")
+PCODE:Makra:LockSheet:613                        , PartialEvaluation , ActiveWindow.ScrollWorkbookTabs(Position: xlFirst)
+PCODE:Makra:LockSheet:614                        , HostAction        , Sheets("Objedn\u{e1}vka").Activate
+PCODE:Makra:LockSheet:617                        , HostAction        , ActiveWorkbook.SaveAs(Filename: FileNm, FileFormat: xlTemplate)
+PCODE:Makra:LockSheet:622                        , StringValue       , Save_Alrt -> "Upraven\u{e1} \u{161}ablona byla ulo\u{17e}ena do slo\u{17e}ky "
+PCODE:Makra:LockSheet:622                        , StringValue       , Save_Alrt2 -> ". Tuto \u{161}ablonu m\u{16f}\u{17e}ete pou\u{17e}\u{ed}t tak, \u{17e}e nejprve zvol\u{ed}te p\u{159}\u{ed}kaz Zav\u{159}\u{ed}t z nab\u{ed}dky Soubor a potom p\u{159}\u{ed}kaz Nov\u{fd}."
+PCODE:Makra:LockSheet:622                        , HostAction        , MsgBox((("Upraven\u{e1} \u{161}ablona byla ulo\u{17e}ena do slo\u{17e}ky " & PName) & ". Tuto \u{161}ablonu m\u{16f}\u{17e}ete pou\u{17e}\u{ed}t tak, \u{17e}e nejprve zvol\u{ed}te p\u{159}\u{ed}kaz Zav\u{159}\u{ed}t z nab\u{ed}dky Soubor a potom p\u{159}\u{ed}kaz Nov\u{fd}."), (vbOKOnly + vbInformation), "Objedn\u{e1}vka")
+PCODE:Makra:LockSheet:624                        , StringValue       , ThisDir -> "C:\\Users\\Public\\Documents"
+PCODE:Makra:LockSheet:624                        , HostAction        , ChDrive("C")
+PCODE:Makra:LockSheet:625                        , HostAction        , ChDir("C:\\Users\\Public\\Documents")
+PCODE:Makra:LockSheet:632                        , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Unprotect
+PCODE:Makra:Customize:653                        , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Select
+PCODE:Makra:Customize:654                        , CallEvaluation    , CheckSheet()
+PCODE:Makra:InsertLogo:678                       , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Activate
+PCODE:Makra:InsertLogo:679                       , FullEvaluation    , Mem[Excel.Range] -> ActiveCell
+PCODE:Makra:InsertLogo:694                       , HostAction        , ActiveSheet.DrawingObjects("LG").Delete
+PCODE:Makra:InsertLogo:706                       , HostAction        , Selection.Copy()
+PCODE:Makra:InsertLogo:709                       , HostAction        , Mem[Excel.Range].Select
+PCODE:Makra:InsertLogo:714                       , PartialEvaluation , ThisSheet.Activate
+PCODE:Makra:InsertLogo:715                       , FullEvaluation    , Mem[Excel.Range] -> ActiveCell
+PCODE:Makra:InsertLogo:716                       , HostAction        , ActiveSheet.DrawingObjects("LG").Select
+PCODE:Makra:InsertLogo:725                       , HostAction        , ActiveSheet.DrawingObjects("LG").Delete()
+PCODE:Makra:InsertLogo:728                       , HostAction        , ActiveSheet.Paste
+PCODE:Makra:InsertLogo:743                       , HostAction        , Mem[Excel.Range].Select
+PCODE:Makra:InsertLogo:747                       , HostAction        , Sheets(ShtMem).Activate
+PCODE:Makra:InsertLogo:752                       , StringValue       , Logo_Error -> "Logo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout."
+PCODE:Makra:InsertLogo:752                       , HostAction        , MsgBox("Logo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout.", vbCritical, "Objedn\u{e1}vka")
+PCODE:Makra:InsertLogo:762                       , HostAction        , MsgBox(Error(Err), (vbCritical + vbOKOnly), "Objedn\u{e1}vka")
+PCODE:Makra:InsertLogo:772                       , FullEvaluation    , Err -> 0
+PCODE:Makra:InsertLogo:772                       , PartialEvaluation , Error(0)
+PCODE:Makra:InsertLogo:773                       , HostAction        , MsgBox(Msg, vbCritical, "Objedn\u{e1}vka")
+PCODE:Makra:InsertLogo:781                       , HostAction        , Sheets(ShtMem).Activate
+PCODE:Makra:PreviewPane:798                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital1")
+PCODE:Makra:PreviewPane:798                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital1")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital2")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital5")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital4")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital8")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital9")
+PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
+PCODE:Makra:PreviewPane:856                      , PartialEvaluation , Str(Err)
+PCODE:Makra:PreviewPane:856                      , PartialEvaluation , Error(Err)
+PCODE:Makra:PreviewPane:857                      , HostAction        , MsgBox(Msg, vbCritical, "Objedn\u{e1}vka")
+PCODE:Makra:DatabaseLink:887                     , FullEvaluation    , CurrWorkbook[Excel.Workbook] -> ActiveWorkbook
+PCODE:Makra:DatabaseLink:889                     , HostAction        , CurrWorkbook[Excel.Workbook].Activate
+PCODE:Makra:DatabaseLink:892                     , StringValue       , File_ATW -> "WZTEMPLT"
+PCODE:Makra:DatabaseLink:892                     , HostAction        , Application.Run("WZTEMPLT.XLA!StartWizard")
+PCODE:Makra:DatabaseLink:894                     , HostAction        , Application.Run("WZTEMPLT.XLA!Commit")
+PCODE:Makra:DatabaseLink:904                     , StringValue       , ATW_NotThere -> "Tuto funkci lze pou\u{17e}\u{ed}t pouze pokud je nainstalov\u{e1}n Pr\u{16f}vodce \u{161}ablonou. Pokyny pro instalaci z\u{ed}sk\u{e1}te klepnut\u{ed}m na tla\u{10d}\u{ed}tko N\u{e1}pov\u{11b}da."
+PCODE:Makra:DatabaseLink:904                     , StringValue       , File_Help_To_Call -> "XLMAIN8.HLP"
+PCODE:Makra:DatabaseLink:904                     , HostAction        , MsgBox("Tuto funkci lze pou\u{17e}\u{ed}t pouze pokud je nainstalov\u{e1}n Pr\u{16f}vodce \u{161}ablonou. Pokyny pro instalaci z\u{ed}sk\u{e1}te klepnut\u{ed}m na tla\u{10d}\u{ed}tko N\u{e1}pov\u{11b}da.", ((vbOKOnly + vbCritical) + vbMsgBoxHelpButton), "Objedn\u{e1}vka", ((Application.Path & Application.PathSeparator) & "XLMAIN8.HLP"), 5117208)
+PCODE:Makra:VillageCredit:915                    , StringValue       , VIL_Dlg -> "Spole\u{10d}nost Village Software nab\u{ed}z\u{ed} r\u{16f}zn\u{e9} \u{159}e\u{161}en\u{e9} \u{fa}lohy pro oblast obchodu a financ\u{ed} ur\u{10d}en\u{e9} pro aplikaci Excel - jak pro obchodn\u{ed} tak i dom\u{e1}c\u{ed} pou\u{17e}it\u{ed}. Katalog z\u{ed}sk\u{e1}te zdarma na tel. \u{10d}\u{ed}sle 617-695-9332 nebo p\u{ed}semn\u{11b} na adrese Village Software, 186 Lincoln Street, Boston MA 02111, USA."
+PCODE:Makra:VillageCredit:915                    , HostAction        , MsgBox("Spole\u{10d}nost Village Software nab\u{ed}z\u{ed} r\u{16f}zn\u{e9} \u{159}e\u{161}en\u{e9} \u{fa}lohy pro oblast obchodu a financ\u{ed} ur\u{10d}en\u{e9} pro aplikaci Excel - jak pro obchodn\u{ed} tak i dom\u{e1}c\u{ed} pou\u{17e}it\u{ed}. Katalog z\u{ed}sk\u{e1}te zdarma na tel. \u{10d}\u{ed}sle 617-695-9332 nebo p\u{ed}semn\u{11b} na adrese Village Software, 186 Lincoln Street, Boston MA 02111, USA.")
+PCODE:Makra:ChangeFont:935                       , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Activate
+PCODE:Makra:ChangeFont:936                       , FullEvaluation    , Return_1[Excel.Range] -> ActiveCell
+PCODE:Makra:ChangeFont:938                       , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Range("LTR").Select
+PCODE:Makra:ChangeFont:947                       , CallEvaluation    , PreviewPane()
+PCODE:Makra:ChangeFont:951                       , HostAction        , Return_1[Excel.Range].Select
+PCODE:Makra:ChangeFont:952                       , HostAction        , Sheets(ShtMem).Activate
+PCODE:Makra:ChangeFont:955                       , StringValue       , LetterFont_Error -> "P\u{ed}smo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout."
+PCODE:Makra:ChangeFont:955                       , HostAction        , MsgBox("P\u{ed}smo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout.", vbCritical, "Objedn\u{e1}vka")
+PCODE:Makra:ParentWorkbook:987                   , PartialEvaluation , Left(WorkbookName, ((len WorkbookName) - 4))
+PCODE:Makra:ParentWorkbook:991                   , CallEvaluation    , ParentWorkbook(Left(WorkbookName, ((len WorkbookName) - 1)))
+PCODE:Makra:ParentWorkbook:991                   , PartialEvaluation , Left(WorkbookName, ((len WorkbookName) - 1))
+PCODE:Makra:CheckSheets:1028                     , PartialEvaluation , Workbooks(ThisBookName)
+PCODE:Makra:CheckSheets:1031                     , FullEvaluation    , ThisSheet[Excel.Worksheet] -> Workbooks(ThisBookName).Sheets(SheetName)
+PCODE:Makra:NameIndex:1047                       , FullEvaluation    , Loop1 -> 1
+PCODE:Makra:CheckBars:1061                       , PartialEvaluation , Toolbars(BarName)
+PCODE:Makra:CheckAddIns:1074                     , PartialEvaluation , Workbooks(AddInName)
+PCODE:Makra:CheckAddIns:1080                     , HostAction        , Workbooks.Open(((Application.LibraryPath & Application.PathSeparator) & AddInName))
+PCODE:Makra:CheckAddIns:1081                     , PartialEvaluation , Workbooks(AddInName)
+PCODE:Makra:Unhide_Workbook:1099                 , PartialEvaluation , Trim(ThisWindow.Caption)
+PCODE:Makra:Unhide_Workbook:1101                 , PartialEvaluation , Left(WWind, (Application.Find(":", WWind) - 1))
+PCODE:Makra:Unhide_Workbook:1101                 , PartialEvaluation , Application.Find(":", WWind)
+PCODE:Makra:FlName:1131                          , CallEvaluation    , FlName(Right(PathName, ((len PathName) - InStr(PathName, Application.PathSeparator))))
+PCODE:Makra:FlName:1131                          , PartialEvaluation , Right(PathName, ((len PathName) - InStr(PathName, Application.PathSeparator)))
+PCODE:Makra:Help:1152                            , StringValue       , File_Help_To_Call -> "XLTMPL8.HLP"
+PCODE:Makra:Help:1152                            , PartialEvaluation , Application.Help(((Application.Path & Application.PathSeparator) & "XLTMPL8.HLP"), 3)
+PCODE:ThisWorkbook                              , Decode          , compiled_size=1040, body_size=14, lines=2, instructions=0
+PCODE:List1                                     , Decode          , compiled_size=851, body_size=14, lines=2, instructions=0
+PCODE:List2                                     , Decode          , compiled_size=851, body_size=14, lines=2, instructions=0
+PCODE:List3                                     , Decode          , compiled_size=851, body_size=14, lines=2, instructions=0

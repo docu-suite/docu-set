@@ -1,0 +1,5 @@
+sha256: "7823da6dbfd4b0faafcef5bf710d1509512bdc1c29cc2c44ec230f770f38bb16"
+format: "xls"
+references:
+  - "https://www.talosintelligence.com/vulnerability_reports/TALOS-2019-0886"
+description: "Generated CVE-2019-1448 Excel HTML/XML sample based on Cisco Talos TALOS-2019-0886 PoC markup, with malformed WorksheetOptions child markup followed by an empty WorksheetOptions reuse block."

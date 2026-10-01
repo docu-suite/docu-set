@@ -1,0 +1,3 @@
+DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Auto_Open
+VBA:Module1.bas:5::Auto_Open                     , PartialEvaluation , a.AddCode(ActiveWorkbook.BuiltinDocumentProperties("Comments").Value)

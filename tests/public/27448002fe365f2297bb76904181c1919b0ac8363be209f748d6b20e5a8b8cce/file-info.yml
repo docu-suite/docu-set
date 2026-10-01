@@ -1,0 +1,54 @@
+file:
+  name: 27448002fe365f2297bb76904181c1919b0ac8363be209f748d6b20e5a8b8cce
+  sha256: 27448002fe365f2297bb76904181c1919b0ac8363be209f748d6b20e5a8b8cce
+  size: 22016
+  container: cfb
+  format: doc
+  office_family: word
+  encryption:
+    encrypted: true
+    scheme: Word 97-2003 RC4
+    password_provided: true
+  metadata:
+    codepage: 1252
+    author: user
+    last_saved_by: user
+    application: Microsoft Office Word
+    created: 17.10.2018 12:27:00 UTC
+    modified: 17.10.2018 12:27:00 UTC
+  cfb:
+    sector_size: 512
+    fat_sector_count: 1
+    first_directory_sector: 38
+    root_clsid: 00020906-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Word 97-2003 Document
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020906-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Word.Document.8'
+    stream_count: 5
+    storage_count: 1
+    entries:
+    - path: /
+      type: storage
+    - path: /1Table
+      type: stream
+      size: 6588
+      sha256: a665ffa7bc9413f44e6424fa5f3b26a37401cfa7d2ed08d760dd667e6be9e932
+    - path: "/\x01CompObj"
+      type: stream
+      size: 114
+      sha256: 83cdbde88aa6e02958203c21b71cf359c7564e5377a0ffb9a3c1d94baba49d14
+    - path: /WordDocument
+      type: stream
+      size: 4096
+      sha256: 40028dc71594d7be77dd4f8699a86553e446b2f195be5604fbd66af3960735a1
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 4096
+      sha256: fbfdd345896176ba6f399974ff07538807e9f0615bcd5001c99b938c412c6f52
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 4096
+      sha256: 6ffb1e65afc45487df3ca577d27b5a92e53bded5aea3b87f06fe6f6eb58212f7

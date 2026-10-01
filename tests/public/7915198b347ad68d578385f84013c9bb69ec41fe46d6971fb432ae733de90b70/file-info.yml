@@ -1,0 +1,35 @@
+file:
+  name: 7915198b347ad68d578385f84013c9bb69ec41fe46d6971fb432ae733de90b70
+  sha256: 7915198b347ad68d578385f84013c9bb69ec41fe46d6971fb432ae733de90b70
+  size: 685
+  container: text
+  format: internet_message
+  office_family: outlook
+  features:
+    exploit_indicators: true
+  inherited_features:
+    exploit_indicators: true
+  exploits:
+  - cve: CVE-2024-20670
+    location: mail/message
+    evidence:
+    - New Outlook email file:// executable hyperlink starts at text offset 0x15d
+    - 'file hyperlink target: file://C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe'
+  internet_message:
+    from: attacker@example.test
+    to: victim@example.test
+    subject: testing new CVE
+    date: Thu, 29 Feb 2024 15:55:37 -0600
+    mime_version: '1.0'
+    headers: 6
+    root:
+      content_type: multipart/alternative; boundary="000000000000eb78c706128c5131"
+      body_size: 474
+      body_sha256: 0b226fe39a7d8d50fef9d33d3c117c43886915e23bc87b0608f80d9805f292bb
+      parts:
+      - content_type: text/plain; charset="UTF-8"
+        body_size: 132
+        body_sha256: c643c4c8ae87ba4f08c58a8aa281e8be9eeee885cb39c66a21ea46b4d4973edf
+      - content_type: text/html; charset="UTF-8"
+        body_size: 164
+        body_sha256: cc72521a5398071dcb0a83b62e51ced91b0a46f5b71fd46702f6a1c914e43e16

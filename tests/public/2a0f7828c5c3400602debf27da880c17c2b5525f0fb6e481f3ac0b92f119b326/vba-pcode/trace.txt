@@ -1,0 +1,9 @@
+PCODE:project                                    , Decode          , project=1 source=xl/vbaProject.bin
+PCODE:ThisWorkbook                              , Decode          , compiled_size=821, body_size=14, lines=1, instructions=1
+PCODE:Sheet4                                    , Decode          , compiled_size=986, body_size=14, lines=1, instructions=1
+PCODE:Module1                                   , Decode          , compiled_size=1186, body_size=46, lines=5, instructions=4
+PCODE:Module1:ValidateData:0                    , Decompiled      , Sub ValidateData
+PCODE:Module1:ValidateData:2                    , Decompiled      , ActiveSheet.CircleInvalid
+PCODE:Module1:ValidateData:4                    , Decompiled      , End Sub
+PCODE:Module1:ValidateData:2                     , PartialEvaluation , ActiveSheet.CircleInvalid
+PCODE:Sheet3                                    , Decode          , compiled_size=994, body_size=14, lines=1, instructions=1

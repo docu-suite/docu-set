@@ -1,0 +1,5 @@
+sha256: "3758cb51dd75c4841a6c314fbb2b5ea39652c2510b40edf977723c9bd73a4354"
+format: "url"
+references:
+  - "https://github.com/ka7ana/CVE-2023-36025"
+description: "Public CVE-2023-36025 Internet Shortcut PoC whose URL value points over file:// to a script member inside a remote ZIP archive, matching the SmartScreen ZIP-member execution bypass shape documented in public research."

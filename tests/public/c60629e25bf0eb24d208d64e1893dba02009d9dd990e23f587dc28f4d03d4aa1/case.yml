@@ -1,0 +1,7 @@
+sha256: "c60629e25bf0eb24d208d64e1893dba02009d9dd990e23f587dc28f4d03d4aa1"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.xlsb"
+passwords:
+  c60629e25bf0eb24d208d64e1893dba02009d9dd990e23f587dc28f4d03d4aa1: "encrypted"
+description: "Encrypted XLSB package with an explicit password; covers OOXML wrapper decryption for Excel binary workbooks."

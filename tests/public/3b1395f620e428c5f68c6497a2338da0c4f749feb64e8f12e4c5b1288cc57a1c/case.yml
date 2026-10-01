@@ -1,0 +1,5 @@
+sha256: "3b1395f620e428c5f68c6497a2338da0c4f749feb64e8f12e4c5b1288cc57a1c"
+format: "cfb"
+references:
+  - "https://blog.talosintelligence.com/group-123-goes-wild/"
+description: "Standalone Flash ActiveX CFB carrier from the CVE-2018-4878 campaign, not an Excel workbook. Contents contains a SWF encrypted-stage loader; campaign attribution alone must not produce an exact exploit flag."

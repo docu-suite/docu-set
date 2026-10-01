@@ -1,0 +1,5 @@
+sha256: "c9f58d96ec809a75679ec3c7a61eaaf3adbbeb6613d667257517bdc41ecca9ae"
+format: "url"
+references:
+  - "https://research.checkpoint.com/2024/resurrecting-internet-explorer-threat-actors-using-zero-day-tricks-in-internet-shortcut-file-to-lure-victims-cve-2024-38112/"
+description: "In-the-wild Internet Shortcut from the reported CVE-2024-38112 chain. The local artifact proves MHTML/x-usc routing to MSHTML, but the HTA-extension spoofing occurred in the remote response and is not available here. Expect a routing warning rather than an exact CVE flag."

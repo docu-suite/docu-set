@@ -1,0 +1,7 @@
+sha256: "8af95ba9df66fcb2bbc60df2813dbb187629e30f33da11edbc94ae6fb1024022"
+format: "encrypted-ooxml"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.pptx"
+passwords:
+  8af95ba9df66fcb2bbc60df2813dbb187629e30f33da11edbc94ae6fb1024022: "encrypted"
+description: "Encrypted PPTX package with an explicit password; covers OOXML wrapper decryption for PowerPoint presentations."

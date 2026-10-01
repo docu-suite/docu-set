@@ -1,0 +1,41 @@
+file:
+  name: ec674e92a9d108d67d2cc0f1f2d20579a8ca8ba6e32af1fe0ed8a1067a426586
+  sha256: ec674e92a9d108d67d2cc0f1f2d20579a8ca8ba6e32af1fe0ed8a1067a426586
+  size: 64101
+  container: one_note
+  format: one_note_section
+  office_family: one_note
+  features:
+    embedded_objects: true
+  inherited_features:
+    embedded_objects: true
+  onenote:
+    file_data_store_objects:
+    - offset: 10088
+      data_offset: 10124
+      size: 28854
+      sha256: f7b1cc0c7fae33c61c0123f495ee2274446d5c67e7ea598cb57f9b37d952b3c8
+      payload_kind: gif
+    - guid: a17799f3-38c0-4234-8887-69efa6369fca
+      offset: 47552
+      data_offset: 47588
+      size: 679
+      sha256: cc97293401b033700c6ca626147931a8955262cf4203c0ecfa80a9d7d4b572d6
+      payload_kind: powershell
+      embedded_file_name: Open.Bat
+      source_path: Z:\build\onenote\Open.Bat
+      extension: .Bat
+      binding:
+        embedded_file_node_offset: 63255
+        file_data_declaration_offset: 63745
+        file_data_object_reference_offset: 39040
+    - offset: 48288
+      data_offset: 48324
+      size: 1354
+      sha256: 5e0a8f7d863dad057ac91fb888cfa7be1d30a6cf65a908ce90081c323a0858b7
+      payload_kind: png
+    - offset: 49696
+      data_offset: 49732
+      size: 13076
+      sha256: 968cac01fec5215fdb85ef41eb1b4bd3e9fc8082ecb3ca8ddead2d474ac02c4d
+      payload_kind: png

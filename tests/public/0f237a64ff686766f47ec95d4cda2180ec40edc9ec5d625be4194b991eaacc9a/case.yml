@@ -1,0 +1,7 @@
+sha256: "0f237a64ff686766f47ec95d4cda2180ec40edc9ec5d625be4194b991eaacc9a"
+format: "xls"
+references:
+  - "https://github.com/decalage2/oletools/blob/ec10260989dbc48b9109e3d05d22beee19cf2333/tests/test-data/encrypted/encrypted.xls"
+passwords:
+  0f237a64ff686766f47ec95d4cda2180ec40edc9ec5d625be4194b991eaacc9a: "encrypted"
+description: "Public encrypted XLS fixture covering RC4 workbook password recovery and decryption."
