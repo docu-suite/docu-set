@@ -1,108 +1,69 @@
-# Public Test Samples
+# Public test samples
 
-This collection stores public or article-backed sample bodies shared by the suite-level public harness and format-specific asset checks.
+Run the commands in this guide from the parent `docu/` checkout, not from `docu-set/`. Read the [handling warning](../README.md) before obtaining sample files.
 
-Every public case stores the original body in `sample.zip`. `file-info.yml` is the static document inventory and top-level summary, and `trace.txt` is the unified dynamic `docu-emul` trace. For XLM samples this means executed cells are rendered with the `XLM:<cell>` prefix, and cross-surface behavior can appear in one ordered trace. The trace schema is defined in `docu/proto/docu/trace.proto`; the text file is the review-friendly projection of that model.
+## Case layout
 
-Public `file-info.yml` snapshots are generated in detailed mode and keep byte locator fields such as object offsets, VBA source offsets, P-code table offsets, and OneNote binding offsets. Normal `docu-file` CLI output hides those fields unless `--offsets` is passed, because offsets are mostly useful for parser debugging and external-tool comparison. Normal `docu-emul` CLI output is trace-only.
+Each directory under `docu-set/tests/public/` is named for the SHA-256 of the original document.
 
-If a sample contains VBA, source-side assets live under `vba-macro/`: extracted modules in `vba-macro/scripts/`, parser snapshot `vba-macro/ast.yml`, and the isolated source VBA emulator trace in `vba-macro/trace.txt`. Compiled VBA P-code artifacts live under `vba-pcode/`. These side artifacts are checked by their format crates, but root `trace.txt` remains the unified whole-document trace.
+| Path inside the case | Contents |
+| --- | --- |
+| `case.yml` | Sample identity, reason for inclusion, provenance, and optional analysis settings. |
+| `sample.zip` | One entry named exactly for the SHA-256. The archive password is `infected`; this is separate from any password needed by the document. |
+| `file-info.yml` | Recursive static findings. Snapshots use compact YAML **with byte offsets** where available (like `docu-file --strict --offsets`, not `--full`). |
+| `trace.txt` | Unified whole-document emulation trace, including transitions between macro runtimes. |
+| `vba-macro/` | Optional extracted source in `scripts/`, parser snapshot in `ast.yml`, and isolated source trace in `trace.txt`. |
+| `vba-pcode/trace.txt` | Compiled VBA P-code trace, when applicable. The corpus harness checks this alongside the two root snapshots. |
 
-Layout:
+XLM execution appears in the root trace. `xlm-macro/` is reserved for optional side artifacts; the public XLM smoke check does not generate a per-case trace. Embedded objects are generally represented by their metadata and findings rather than additional raw files.
 
-```text
-docu-set/tests/public/<sha256>/
-  case.yml
-  sample.zip # encrypted archive containing exactly one <sha256> entry
-  file-info.yml # static parts/streams/projects/forms inventory
-  trace.txt  # unified dynamic docu-emul trace
-  vba-macro/ # source VBA assets, for VBA cases
-    scripts/
-    ast.yml
-    trace.txt
-  vba-pcode/ # compiled VBA P-code artifacts, for P-code cases
-    trace.txt
-  xlm-macro/ # reserved for XLM-specific side artifacts when needed
-```
+## Case metadata
 
-`sample.zip` contains one entry named exactly `<sha256>` and uses archive password `infected`. Public tests read and decrypt the entry in memory.
+- Set `sha256`, `format`, and a `description` that explains what the case demonstrates. Optional `references` identify this sample, its generator, or an article naming it. General vulnerability references belong with the detector.
+- For encrypted documents, map each raw document's SHA-256 to its password in `passwords`, including the root document when needed.
+- Set `vba_entrypoints` or `xlm_start_point` to override entry selection in the unified trace. `vba_execution_source` accepts `auto`, `source`, or `pcode`. The isolated source-VBA harness reads `emulator_entrypoints` instead.
+- Use `environment` or `day` for simulated host values. Available limits include `max_emulation_steps` for XLM, `max_vba_steps`, and `max_vba_loop_iterations`.
+- Public tests enable document `strict` mode for static parsing and emulation input. Incomplete P-code decoding fails strict processing; an unresolved runtime value is not a decoder error. The separate `strict_semantics` check defaults to true for XLM. Set it to false only when the description explains the malformed or unsupported behavior under review.
 
-`case.yml` should include:
+## Checking and regenerating snapshots
 
-- `sha256`: original body SHA-256 and directory name.
-- `format`: short source format label.
-- `description`: why the sample is useful for the suite.
-- Optional `references`: links to the concrete sample, its generator, or an article identifying it. Leave absent or empty when no public reference is available; do not invent provenance. General vulnerability references belong in the detector code, not every case.
-- Optional emulation controls such as `vba_entrypoints`, `xlm_start_point`, `passwords`, `environment`, `max_emulation_steps`, `max_vba_steps`, `vba_execution_source`, and `strict_semantics`. `vba_execution_source` may be `auto`, `source`, or `pcode`; use `pcode` only when the case should force compiled VBA P-code to drive the shared trace.
-- `passwords` is a SHA-256-to-password map. Store root document passwords under the root sample hash and embedded document passwords under the embedded raw object hash.
-- Public tests run document `strict` mode for both static `file-info.yml` generation and dynamic `trace.txt` generation. Strict mode fails when parser, extractor, structure, or runtime input-preparation code would otherwise guess, skip, or silently synthesize output for an unknown/unimplemented construct. Documented malware-tolerant recovery paths are allowed, but their warnings should remain visible in `file-info.yml` or `trace.txt`.
-- Incomplete P-code decoding also fails document `strict` processing and isolated P-code artifact generation, even if entrypoint selection would skip the affected procedure. Unresolved host state remains an explicit partial evaluation, not a decoder error.
-- `strict_semantics` is separate from document `strict` mode. It defaults to `true` and currently controls XLM evaluator semantic diagnostics. Set it to `false` only for a documented malformed or unsupported macro-semantics case that must stay in the corpus before the evaluator is complete.
-
-Run unified public cases:
+To compare existing snapshots without rewriting them:
 
 ```sh
-cargo test --manifest-path docu-set/Cargo.toml --test public
+cargo test --locked --manifest-path docu-set/Cargo.toml --test public
 ```
 
-Public corpus and snapshot tests run independent cases in parallel by default. Set `DOCU_TEST_JOBS=1` to force serial execution while debugging one suspicious failure, or set it to a smaller number when memory pressure is more important than wall-clock speed. Set `DOCU_TEST_CASE=<sha-prefix>` to select public document, VBA, or XLM cases. A missing corpus, missing selected sample, or empty selection is an error, not a successful check.
+After an intentional change, select the case first. Set `DOCU_TEST_CASE` to its SHA-256 (or a unique substring); an empty match fails. For example, in PowerShell use `$env:DOCU_TEST_CASE = '<sha256>'`. Set `DOCU_TEST_JOBS=1` for serial case processing.
 
-Regenerate unified public `file-info.yml` and `trace.txt` after intentional structure or emulation/reporting changes:
+Choose the writer for the affected artifact. For example, to regenerate only static output:
 
 ```sh
-cargo test --manifest-path docu-set/Cargo.toml --test public generate_public_document_snapshots -- --ignored --nocapture
+cargo test --locked --manifest-path docu-set/Cargo.toml --test public generate_public_file_info_snapshots -- --ignored --exact --nocapture
 ```
 
-Run VBA public parser asset checks:
+| Test name for the same command | What it writes |
+| --- | --- |
+| `generate_public_file_info_snapshots` | Root `file-info.yml` only. |
+| `generate_public_trace_snapshots` | Root `trace.txt` only. |
+| `generate_public_pcode_artifacts` | P-code artifacts only. |
+| `generate_public_document_snapshots` | Root static report, unified trace, and P-code artifacts. Does not regenerate source-VBA artifacts. |
+
+Never run all ignored tests together. Review the diff inside `docu-set`, then compare the selected case without running unrelated tests:
 
 ```sh
-cargo test -p vba-macro --test public public_parser_snapshots_match -- --ignored --exact
-cargo test -p vba-macro --test public public_emulator_traces_match -- --ignored --exact
+cargo test --locked --manifest-path docu-set/Cargo.toml --test public public_document_traces_match -- --exact
 ```
 
-Regenerate public VBA extracted scripts and parser snapshots after intentional extraction/parser changes:
+Keep `DOCU_TEST_CASE` set for this command. The filter applies to tests that enumerate the corpus, not to standalone regressions with fixed sample hashes. Unset it before a full run (PowerShell: `Remove-Item Env:DOCU_TEST_CASE`).
+
+For source-VBA scripts, ASTs, and isolated traces, use the exact check or regeneration command in the [VBA fixture guide](https://github.com/docu-suite/docu/blob/master/vba-macro/tests/README.md#rust-checks). The separate XLM check loads and analyzes public workbooks; it does not compare golden traces:
 
 ```sh
-cargo test -p vba-macro --test public generate_public_extracted_scripts -- --ignored --nocapture
-cargo test -p vba-macro --test public generate_public_parser_snapshots -- --ignored --nocapture
+cargo test --locked -p xlm-macro --test corpus public_xlm_cases_are_processable -- --ignored --exact
 ```
 
-Run the XLM public smoke check:
+## Reviewing a case
 
-```sh
-cargo test -p xlm-macro --test corpus public_xlm_cases_are_processable -- --ignored --exact
-```
+Start with the claim in `case.yml`. Find the object, field, or trace event that supports it. Check both additions and losses: a missing host action, a new warning, or an exact entrypoint becoming inferred can all matter even when regeneration succeeds. Preserve evidence of recovery and uncertainty. A matching snapshot alone does not prove the analysis is correct.
 
-## Candidate Workflow
-
-Triage output is only a queue, not a request to add every file. Work each candidate with errors, anomalies, timeouts, or unusually noisy output through this loop:
-
-1. Generate temporary output from the raw file or copied triage sample. Do not add it to the corpus yet.
-2. Inspect the output and document structure. Decide whether the file is valid enough to prove a real bug or distinct coverage value. If it is junk, unsupported non-Office data, an invalid document, or duplicate noise without a new mechanism, stop and leave it out of the corpus.
-3. If it proves a bug, add exactly one representative public case with a `description` explaining the parser/evaluator/format-trick value. Generate initial snapshots even if they still show the current failure, so the failing behavior is visible while fixing.
-4. Research the surrounding document flow before patching. Prefer fixing the deeper parser, loader, evaluator, or control-flow bug over adding a sample-shaped workaround.
-5. Regenerate the affected case and then the coherent public snapshot set. Review changed `file-info.yml` and `trace.txt` files; changed flags, warnings, and recovered structure are behavior changes.
-6. Add a generated fixture when the mechanism can be represented as synthetic XLM or VBA inputs. Use Rust unit tests for internal parser/loader pieces that cannot naturally live in a document fixture.
-7. Finish by running the relevant marker scans and targeted crate tests.
-
-Use `inspect_collection` for arbitrary directories of candidate files. It writes ranked TSV output for static structure, unified trace signals, CLSIDs, host actions, DDE indicators, embedded objects, warnings, and parser/runtime errors. Re-run collection inspection after fixes so already-covered samples fall out of the error/limit queue.
-
-## Reviewing Cases Processing Results
-
-Case outputs are the review surface for almost everything the suite can produce:
-
-1. Static structure and inventory in `file-info.yml`.
-2. Extracted side artifacts, such as:
-   - VBA Macro: raw source in `vba-macro/scripts/`, parsed AST in `vba-macro/ast.yml`, isolated source emulation in `vba-macro/trace.txt`.
-   - VBA P-code: compiled-code emulation in `vba-pcode/trace.txt`.
-   - XLM Macro: isolated XLM emulation in `xlm-macro/trace.txt`.
-3. Unified document dynamic execution in root `trace.txt`.
-
-The corpus intentionally does not unpack every embedded object as a raw file, to keep the repository as small as possible. Embedded object hashes, offsets, types, and ownership metadata should be visible in `file-info.yml`; extracted source code and p-code artifacts are stored only when they are useful review targets.
-
-When adding a case or changing processing code, review outputs for two classes of evidence:
-
-1. Expected evidence: the specific thing the case exists to prove, such as a payload action in `trace.txt`, a recovered VBA module, a DDE field, an OLE object, an exploit flag, or a precise parser warning.
-2. Wrong-looking evidence: markers that usually mean incomplete parsing, rendering, or emulation, such as `error`, `unknown`, `unsupported`, `SemanticViolation`, stale opcode/id forms, unexpected `RuntimeWarning`, or a final payload stuck inside low-fidelity `PartialEvaluation` text.
-
-Strict processing makes this less dependent on manual eye-checking, but it does not replace review. Public tests enable document `strict` mode by default for both static parsing (`file-info.yml`) and dynamic emulation (`trace.txt`). Public tests also enable macro `strict_semantics` by default for macro semantic diagnostics. A case should opt out only when its `description` explains why the malformed or unsupported behavior must stay visible.
+Add a case for a distinct finding, parser behavior, or regression, not for its position in a triage queue. Use a synthetic fixture in the owning crate when it can express the same mechanism. The [case investigation](../.agents/skills/investigate-case/SKILL.md) and [snapshot review](../.agents/skills/review-snapshots/SKILL.md) skills describe those workflows.

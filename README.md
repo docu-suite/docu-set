@@ -1,36 +1,38 @@
 # docu-set
 
-`docu-set` is the public corpus and corpus tooling companion for `docu`. It is intentionally kept outside the main repository history because samples and generated review artifacts are large and may trigger antivirus products.
+`docu-set` is the companion corpus for [docu](https://github.com/docu-suite/docu). Each [public case](tests/public/) pairs a document with saved analysis results. You can read its `case.yml`, `file-info.yml`, and `trace.txt` on GitHub without downloading the sample.
 
-This repository contains malicious samples and generated artifacts derived from them. Antivirus software will likely detect, quarantine, or block files in this tree. Use an isolated research environment; any necessary, narrowly scoped exclusions must be configured deliberately by its operator before cloning. Do not disable protection on a general-purpose workstation, and never execute corpus macros or payloads. The tools and agents must not change antivirus settings automatically.
+> [!CAUTION]
+> This repository contains real malware. Antivirus software may block or quarantine both samples and extracted artifacts. Use an isolated research environment. Any necessary, narrowly scoped exclusions are the operator's decision; never disable protection on a general-purpose workstation or let a tool change antivirus settings. Do not execute corpus macros, payloads, or commands shown in traces.
 
-Expected checkout layout for local development:
+## Local setup
 
-```text
-docu/
-  docu-set/
-    tests/public/
-```
-
-Use Rust 1.99 or newer and clone the [main suite](https://github.com/docu-suite/docu) first. Setup and self-contained checks are documented in its CONTRIBUTING.md; corpus metadata and regeneration commands are in [tests/README.md](tests/README.md).
-
-Code roles:
-
-- `docu` and sibling crates own parsers, emulators, report models, and reusable CLI/library APIs.
-- `docu-set` owns public case layout, `case.yml`, `sample.zip`, generated corpus artifacts, regeneration tests, and corpus inspection tools.
-- Synthetic generated fixtures stay in the language crates because they are parser/evaluator fixtures rather than public sample cases.
-
-Useful commands from the main `docu` checkout:
+Use Rust 1.99 or newer. The corpus tools depend on the local suite crates. Clone the repositories in this order:
 
 ```sh
-cargo run --manifest-path docu-set/Cargo.toml --bin inspect_case -- <sha256>
-cargo run --manifest-path docu-set/Cargo.toml --bin add_corpus_case -- <file>
-cargo run --manifest-path docu-set/Cargo.toml --bin corpus_function_inventory -- --interesting
-cargo run --manifest-path docu-set/Cargo.toml --bin inspect_collection -- <root>
-cargo run --manifest-path docu-set/Cargo.toml --bin pack_public_raw_samples
-cargo test --manifest-path docu-set/Cargo.toml --test public
+git clone https://github.com/docu-suite/docu.git
+cd docu
+git clone https://github.com/docu-suite/docu-set.git docu-set
 ```
 
-`inspect_case --summary-json` inspects any supported document without emulation. Add `--strict-static` to reject strict parsing failures, or `--include-sample` to include the original bytes as base64 for in-memory cross-runtime comparisons. That export contains the actual sample; do not publish it as a website fixture.
+Run the commands below from the parent `docu/` checkout. The parent ignores `docu-set/`; use `git -C docu-set status` to review corpus changes.
 
-The main repository ignores this directory. Run `git status` inside `docu-set` when reviewing corpus changes.
+## Inspecting cases
+
+For example, inspect the saved VBA stomping case in static mode, or run the corpus comparisons:
+
+```sh
+cargo run --locked --manifest-path docu-set/Cargo.toml --bin inspect_case -- e52c64d6ae0b0d46d3209697fac915754c5918577c5d1a15d814cc151b4ed121 --summary-json
+cargo test --locked --manifest-path docu-set/Cargo.toml --test public
+```
+
+`inspect_case` accepts a case hash, case directory, or file path. Use `--summary-json` for static analysis of any supported document; the default inspection is workbook-specific. With `--strict-static`, the JSON can contain a parse error rather than a summary. Do not share output produced with `--include-sample`: it includes the original bytes.
+
+| Tool | Role |
+| --- | --- |
+| `inspect_collection` | Rank candidate files from a directory and write TSV reports. |
+| `corpus_function_inventory` | Summarize XLM function usage; `--interesting` selects unknown, unhandled, or arity-mismatched functions. |
+| `add_corpus_case` | Create a case from a raw document. The initial report files are placeholders until you generate snapshots. |
+| `pack_public_raw_samples` | Maintenance only: replace each matching case's `sample.zip` with an archive of its loose hash-named file, then delete that loose file. Not part of normal setup or testing. |
+
+See the [case and snapshot guide](tests/README.md) for metadata, exact regeneration commands, and review criteria. The [suite contributor guide](https://github.com/docu-suite/docu/blob/master/CONTRIBUTING.md) covers engine builds and tests that do not require the corpus.
