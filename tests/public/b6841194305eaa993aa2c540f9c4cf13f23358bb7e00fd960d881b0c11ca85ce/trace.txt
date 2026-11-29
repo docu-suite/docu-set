@@ -30,7 +30,8 @@ VBA-PCode:Program:586::DTDuthau                  , HostAction        , Sheets("D
 VBA-PCode:Program:587::DTDuthau                  , HostAction        , Range("A7:AL1000").Select
 VBA-PCode:Program:588::DTDuthau                  , HostAction        , Selection.Delete(Shift: xlUp)
 VBA-PCode:Program:589::DTDuthau                  , HostAction        , Range("A7").Select
-VBA-PCode:Program:642::DTDuthau                  , FullEvaluation    , j -> 8
+VBA-PCode:Program:592::DTDuthau                  , FullEvaluation    , j -> 7
+VBA-PCode:Program:641::DTDuthau                  , UnresolvedValue   , j <- (j + 1); using symbolic expression
 VBA-PCode:Program:642::DTDuthau                  , HostAction        , Range(("E" & Trim(Str(j)))).Select
 VBA-PCode:Program:684::DTDuthau                  , HostAction        , Range(((("L" & Trim(Str(j))) & ":AL") & Trim(Str(j)))).Select
 VBA-PCode:Program:698::DTDuthau                  , HostAction        , Range(("A7:AL" & Trim(Str(j)))).Select
@@ -45,12 +46,13 @@ VBA-PCode:Program:552::FAn_DMTHEP                , PartialEvaluation , ActiveShe
 VBA-PCode:Program:563::FAn_DMTHEP                , UnresolvedValue   , SDONG <- ExecuteExcel4Macro("ROW(ACTIVE.CELL())"); using symbolic name
 VBA-PCode:Program:563::FAn_DMTHEP                , UnresolvedValue   , SCOT <- ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())"); using symbolic name
 VBA-PCode:Program:563::FAn_DMTHEP                , HostAction        , ExecuteExcel4Macro(((((("SELECT(\"R" & SDONG) & "C") & SCOT) & "\")")))
+VBA-PCode:Program:564::FAn_DMTHEP                , UnresolvedValue   , FAn_DMTHEP <- THUTUTHEP; using symbolic expression
 VBA-PCode:Program:455::Hien_DMTHEP               , HostAction        , ExecuteExcel4Macro("ECHO(FALSE)")
 XLM:inline                                       , PartialEvaluation , ECHO(false)
 VBA-PCode:Program:458::Hien_DMTHEP               , HostAction        , ExecuteExcel4Macro("COLUMN(ACTIVE.CELL())")
 XLM:inline                                       , FullEvaluation    , 1
 VBA-PCode:Program:460::Hien_DMTHEP               , HostAction        , ExecuteExcel4Macro("ROW(ACTIVE.CELL())")
-XLM:inline                                       , FullEvaluation    , 5
+XLM:inline                                       , FullEvaluation    , 3
 VBA-PCode:Program:469::Hien_DMTHEP               , HostAction        , ActiveSheet.ListBoxes.Add(0, 0, 120, 110).Select
 VBA-PCode:Program:480::Hien_DMTHEP               , PartialEvaluation , "5".Select
 VBA-PCode:Program:481::Hien_DMTHEP               , HostAction        , Range("A7").Select
@@ -58,14 +60,15 @@ VBA-PCode:Program:484::Hien_DMTHEP               , PartialEvaluation , "5".Selec
 VBA-PCode:Program:485::Hien_DMTHEP               , HostAction        , Range("A7").Select
 VBA-PCode:Program:489::Hien_DMTHEP               , HostAction        , ExecuteExcel4Macro("ECHO(FALSE)")
 XLM:inline                                       , PartialEvaluation , ECHO(false)
-VBA-PCode:Program:490::Hien_DMTHEP               , HostAction        , ExecuteExcel4Macro("SELECT(\"\"RC5\"\")")
-XLM:inline                                       , FullEvaluation    , SELECT(""RC5"")
+VBA-PCode:Program:490::Hien_DMTHEP               , HostAction        , ExecuteExcel4Macro("SELECT(\"RC5\")")
+XLM:inline                                       , FullEvaluation    , SELECT("RC5")
 VBA-PCode:Program:491::Hien_DMTHEP               , PartialEvaluation , ActiveSheet.ListBoxes("list Box")
 VBA-PCode:Program:492::Hien_DMTHEP               , PartialEvaluation , lbMenus.RemoveAllItems
 VBA-PCode:Program:493::Hien_DMTHEP               , HostAction        , Sheets("Config").Select
 VBA-PCode:Program:494::Hien_DMTHEP               , HostAction        , Range("G1").Select
-VBA-PCode:Program:497::Hien_DMTHEP               , FullEvaluation    , VLROW -> 1
+VBA-PCode:Program:495::Hien_DMTHEP               , FullEvaluation    , VLROW -> 1
 VBA-PCode:Program:497::Hien_DMTHEP               , PartialEvaluation , lbMenus.AddItem(ExecuteExcel4Macro((("GET.FORMULA(\"R" & 1) & "C7\")")))
+VBA-PCode:Program:498::Hien_DMTHEP               , FullEvaluation    , VLROW -> 2
 VBA-PCode:Program:501::Hien_DMTHEP               , HostAction        , Sheets("Du toan").Select
 VBA-PCode:Program:511::Hien_DMTHEP               , UnresolvedValue   , SDONG <- ExecuteExcel4Macro("ROW(ACTIVE.CELL())"); using symbolic name
 VBA-PCode:Program:511::Hien_DMTHEP               , HostAction        , Range(("E" & SDONG)).Select
@@ -86,7 +89,7 @@ VBA-PCode:Program:538::Hien_DMTHEP               , HostAction        , Selection
 VBA-PCode:Program:539::Hien_DMTHEP               , HostAction        , Range("A7").Select
 VBA-PCode:Program:541::Hien_DMTHEP               , HostAction        , Range(("E" & SDONG)).Select
 VBA-PCode:Program:572::Khoidong                  , HostAction        , Shell("C:\\DUTOAN97\\gioithieu", 1)
-VBA-PCode:Program:110::MainDutoanOpen082003      , HostAction        , MsgBox("Ch\u{b9}y CONTROLPANEL - REGIONAL SETTINGS PROPERTIES\r\u{a7}\u{c6}t l\u{b9}i c\u{b8}c ch\u{d5} \u{ae}\u{e9} :\rREGIONAL SETTINGS - ENGLISH (UNITED STATES)\rNUMBER - DECCIMAL SYMBOL l\u{b5} d\u{ca}u Ph\u{c8}y \", \"\rDIGIT GROUPING SYMBOL l\u{b5} d\u{ca}u Ch\u{ca}m \".\"\rLIST SEPARATOR l\u{b5} d\u{ca}u Ph\u{c8}y \", \"", 16, "Du Toan 2012")
+VBA-PCode:Program:110::MainDutoanOpen082003      , HostAction        , MsgBox("Ch\u{b9}y CONTROLPANEL - REGIONAL SETTINGS PROPERTIES\r\u{a7}\u{c6}t l\u{b9}i c\u{b8}c ch\u{d5} \u{ae}\u{e9} :\rREGIONAL SETTINGS - ENGLISH (UNITED STATES)\rNUMBER - DECCIMAL SYMBOL l\u{b5} d\u{ca}u Ph\u{c8}y \",\"\rDIGIT GROUPING SYMBOL l\u{b5} d\u{ca}u Ch\u{ca}m \".\"\rLIST SEPARATOR l\u{b5} d\u{ca}u Ph\u{c8}y \",\"", 16, "Du Toan 2012")
 VBA-PCode:Program:112::MainDutoanOpen082003      , HostAction        , Application.Run(Macro: "dt972000.xla!MainDutoan")
 VBA-PCode:Program:763::PhantichCM                , HostAction        , Application.Run("DT97.xla!Phantichcamay")
 VBA-PCode:Program:2::thongbao                    , HostAction        , MsgBox(ltb, loaibt, "Du Toan ACITT")

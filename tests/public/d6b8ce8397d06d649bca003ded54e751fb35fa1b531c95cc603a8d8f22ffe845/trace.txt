@@ -1,6 +1,6 @@
 DOC:document                                     , Load              , opened Word 97-2003 document (.doc); container: CFB compound file
 DOC:document                                     , RuntimeWarning    , summary warning: CFB strict reader rejected input; using tolerant directory recovery: Malformed FAT (FAT has 81 entries, but file has only 80 sectors)
-DOC:document                                     , RuntimeWarning    , VBA project warning: recovered VBA project from orphaned CFB directory streams
+DOC:document                                     , RuntimeWarning    , VBA project warning: recovered VBA project from orphaned CFB directory streams; normal storage traversal did not establish a reachable VBA project
 DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoints: AutoOpen, Auto_Open
 VBA:NewMacros.bas:33::C0rlinge34                 , FullEvaluation    , On Error ResumeNext
 VBA:NewMacros.bas:39::C0rlinge34                 , EnvEmulation      , Environ("TEMP") -> "C:\\Users\\Public\\Temp"

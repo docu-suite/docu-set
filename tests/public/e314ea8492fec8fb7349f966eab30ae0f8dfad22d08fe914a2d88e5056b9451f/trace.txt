@@ -1,7 +1,5 @@
 DOC:document                                     , Load              , opened Excel 97-2003 workbook (.xls); container: CFB compound file
-DOC:document                                     , RuntimeWarning    , VBA project warning: module "NT Reg Code" recovered from PROJECT entry without dir MODULEOFFSET using orphan compressed source at offset 8815
 DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
-DOC:document                                     , RuntimeWarning    , VBA P-code module NT Reg Code warning: module recovered from PROJECT entry without dir MODULEOFFSET; recovered orphan compressed source at offset 8815
 DOC:document                                     , EmulationFlow     , VBA P-code flow: preview
 DOC:document                                     , RuntimeWarning    , VBA P-code project 1 entry point unknown; emitting full project preview
 VBA-PCode:NT Reg Code:31                         , StringValue       , SZREGPATH -> "Software\\Microsoft\\Office\\8.0\\Excel\\"

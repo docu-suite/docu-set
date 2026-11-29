@@ -104,21 +104,6 @@ file:
       path: C:\Program Files\Common Files\Microsoft Shared\OFFICE16\MSO.DLL
       description: Microsoft Office 16.0 Object Library
     modules:
-    - name: ورقة1
-      kind: document_or_class
-      stream: ورقة1
-      sha256: b8c159b5fea2bcfb894bc2677045da1aef7625c85b8913b29b2f62d6b962bdc8
-      stream_size: 1178
-      stream_sha256: ca88b87354ddc6f09d83175d16d5bffcd5fc3f66ceb7e948f6ca7f22bed8f8db
-      source_offset: 1008
-      pcode:
-        compiled_sha256: 0b84ae1b75a759e5f2f7f8607d10857f320345c05d8b5ada613550e56a27cbd7
-        version: 181
-        vba_version: 7
-        is_64bit: true
-        line_count: 0
-        line_table_offset: 978
-        pcode_start: 994
     - name: ThisWorkbook
       kind: document_or_class
       stream: ThisWorkbook
@@ -134,7 +119,18 @@ file:
         line_count: 1318
         line_table_offset: 4235
         pcode_start: 20067
-        warnings:
-        - module recovered from PROJECT entry without dir MODULEOFFSET; recovered orphan compressed source at offset 94313
-    warnings:
-    - module "ThisWorkbook" recovered from PROJECT entry without dir MODULEOFFSET using orphan compressed source at offset 94313
+    - name: ورقة1
+      kind: document_or_class
+      stream: ورقة1
+      sha256: b8c159b5fea2bcfb894bc2677045da1aef7625c85b8913b29b2f62d6b962bdc8
+      stream_size: 1178
+      stream_sha256: ca88b87354ddc6f09d83175d16d5bffcd5fc3f66ceb7e948f6ca7f22bed8f8db
+      source_offset: 1008
+      pcode:
+        compiled_sha256: 0b84ae1b75a759e5f2f7f8607d10857f320345c05d8b5ada613550e56a27cbd7
+        version: 181
+        vba_version: 7
+        is_64bit: true
+        line_count: 0
+        line_table_offset: 978
+        pcode_start: 994

@@ -948,6 +948,7 @@ PCODE:Makra:IntlFixup:238                        , FullEvaluation    , rCurCell[
 PCODE:Makra:IntlFixup:243                        , HostAction        , wbTemplate[Excel.Workbook].Names.Add(Name: "__IntlFixup", RefersTo: "=True", Visible: false)
 PCODE:Makra:Auto_Close:250                       , CallEvaluation    , Unhide_Workbook("63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7")
 PCODE:Makra:Auto_Close:255                       , CallEvaluation    , ParentWorkbook("63bacd873beeca6692142df432520614a1641ea395adaabc705152c55ab8c1d7")
+PCODE:Makra:Auto_Close:259                       , StringValue       , SheetBar -> "Objedn\u{e1}vka"
 PCODE:Makra:Auto_Close:259                       , HostAction        , Toolbars("Objedn\u{e1}vka").Delete
 PCODE:Makra:Auto_Close:262                       , CallEvaluation    , SiblingWorkbooks(BookName, 1)
 PCODE:Makra:Auto_Close:287                       , CallEvaluation    , Specific_AutoStop()
@@ -979,8 +980,10 @@ PCODE:Makra:ToggleSample:528                     , HostAction        , StartShee
 PCODE:Makra:AssignNumbers:548                    , StringValue       , NumberingFilename -> "Objedn\u{e1}vka"
 PCODE:Makra:AssignNumbers:548                    , StringValue       , File_Number -> "TMPLTNUM"
 PCODE:Makra:AssignNumbers:548                    , HostAction        , Application.Run("TMPLTNUM.XLA!GetNextTemplateNumber", "Objedn\u{e1}vka", (not Range("SHR1").Value), Range("SHR2").Value, GenNumber)
+PCODE:Makra:AssignNumbers:552                    , StringValue       , SheetBar -> "Objedn\u{e1}vka"
 PCODE:Makra:AssignNumbers:552                    , StringValue       , Num_Prob -> "B\u{11b}hem pokusu o p\u{159}i\u{159}azen\u{ed} \u{10d}\u{ed}sla se objevila chyba. Ujist\u{11b}te se, \u{17e}e cesta zadan\u{e1} na listu \u{da}pravy objedn\u{e1}vky je platn\u{e1}, nebo zadejte \u{10d}\u{ed}slo ru\u{10d}n\u{11b}."
 PCODE:Makra:AssignNumbers:552                    , HostAction        , MsgBox("B\u{11b}hem pokusu o p\u{159}i\u{159}azen\u{ed} \u{10d}\u{ed}sla se objevila chyba. Ujist\u{11b}te se, \u{17e}e cesta zadan\u{e1} na listu \u{da}pravy objedn\u{e1}vky je platn\u{e1}, nebo zadejte \u{10d}\u{ed}slo ru\u{10d}n\u{11b}.", (vbOKOnly + vbExclamation), "Objedn\u{e1}vka")
+PCODE:Makra:AssignNumbers:558                    , StringValue       , NUM_NotThere -> "Dopln\u{11b}k pro \u{10d}\u{ed}slov\u{e1}n\u{ed} mus\u{ed} b\u{fd}t otev\u{159}en, aby \u{10d}\u{ed}slov\u{e1}n\u{ed} a funkce panelu n\u{e1}stroj\u{16f} byla optim\u{e1}ln\u{ed}. Um\u{ed}st\u{11b}te pros\u{ed}m tento dopln\u{11b}k do slo\u{17e}ky Library."
 PCODE:Makra:AssignNumbers:558                    , HostAction        , MsgBox("Dopln\u{11b}k pro \u{10d}\u{ed}slov\u{e1}n\u{ed} mus\u{ed} b\u{fd}t otev\u{159}en, aby \u{10d}\u{ed}slov\u{e1}n\u{ed} a funkce panelu n\u{e1}stroj\u{16f} byla optim\u{e1}ln\u{ed}. Um\u{ed}st\u{11b}te pros\u{ed}m tento dopln\u{11b}k do slo\u{17e}ky Library.", (vbOKOnly + vbCritical), "Objedn\u{e1}vka")
 PCODE:Makra:LockSheet:596                        , StringValue       , Vital -> "\u{da}prava objedn\u{e1}vky"
 PCODE:Makra:LockSheet:596                        , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky", DrawingObjects: true, Contents: true).Protect(<omitted>, <omitted>)
@@ -991,8 +994,10 @@ PCODE:Makra:LockSheet:609                        , StringValue       , Save_Filt
 PCODE:Makra:LockSheet:609                        , StringValue       , Save_Title -> "Ulo\u{17e}it \u{161}ablonu"
 PCODE:Makra:LockSheet:609                        , HostAction        , Application.GetSaveAsFilename(FileFilter: "\u{160}ablony,*.xlt", Title: "Ulo\u{17e}it \u{161}ablonu")
 PCODE:Makra:LockSheet:613                        , PartialEvaluation , ActiveWindow.ScrollWorkbookTabs(Position: xlFirst)
+PCODE:Makra:LockSheet:614                        , StringValue       , Content1 -> "Objedn\u{e1}vka"
 PCODE:Makra:LockSheet:614                        , HostAction        , Sheets("Objedn\u{e1}vka").Activate
 PCODE:Makra:LockSheet:617                        , HostAction        , ActiveWorkbook.SaveAs(Filename: FileNm, FileFormat: xlTemplate)
+PCODE:Makra:LockSheet:622                        , StringValue       , SheetBar -> "Objedn\u{e1}vka"
 PCODE:Makra:LockSheet:622                        , StringValue       , Save_Alrt -> "Upraven\u{e1} \u{161}ablona byla ulo\u{17e}ena do slo\u{17e}ky "
 PCODE:Makra:LockSheet:622                        , StringValue       , Save_Alrt2 -> ". Tuto \u{161}ablonu m\u{16f}\u{17e}ete pou\u{17e}\u{ed}t tak, \u{17e}e nejprve zvol\u{ed}te p\u{159}\u{ed}kaz Zav\u{159}\u{ed}t z nab\u{ed}dky Soubor a potom p\u{159}\u{ed}kaz Nov\u{fd}."
 PCODE:Makra:LockSheet:622                        , HostAction        , MsgBox((("Upraven\u{e1} \u{161}ablona byla ulo\u{17e}ena do slo\u{17e}ky " & PName) & ". Tuto \u{161}ablonu m\u{16f}\u{17e}ete pou\u{17e}\u{ed}t tak, \u{17e}e nejprve zvol\u{ed}te p\u{159}\u{ed}kaz Zav\u{159}\u{ed}t z nab\u{ed}dky Soubor a potom p\u{159}\u{ed}kaz Nov\u{fd}."), (vbOKOnly + vbInformation), "Objedn\u{e1}vka")
@@ -1000,8 +1005,10 @@ PCODE:Makra:LockSheet:624                        , StringValue       , ThisDir -
 PCODE:Makra:LockSheet:624                        , HostAction        , ChDrive("C")
 PCODE:Makra:LockSheet:625                        , HostAction        , ChDir("C:\\Users\\Public\\Documents")
 PCODE:Makra:LockSheet:632                        , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Unprotect
+PCODE:Makra:Customize:653                        , StringValue       , Vital -> "\u{da}prava objedn\u{e1}vky"
 PCODE:Makra:Customize:653                        , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Select
 PCODE:Makra:Customize:654                        , CallEvaluation    , CheckSheet()
+PCODE:Makra:InsertLogo:678                       , StringValue       , Vital -> "\u{da}prava objedn\u{e1}vky"
 PCODE:Makra:InsertLogo:678                       , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Activate
 PCODE:Makra:InsertLogo:679                       , FullEvaluation    , Mem[Excel.Range] -> ActiveCell
 PCODE:Makra:InsertLogo:694                       , HostAction        , ActiveSheet.DrawingObjects("LG").Delete
@@ -1014,6 +1021,7 @@ PCODE:Makra:InsertLogo:725                       , HostAction        , ActiveShe
 PCODE:Makra:InsertLogo:728                       , HostAction        , ActiveSheet.Paste
 PCODE:Makra:InsertLogo:743                       , HostAction        , Mem[Excel.Range].Select
 PCODE:Makra:InsertLogo:747                       , HostAction        , Sheets(ShtMem).Activate
+PCODE:Makra:InsertLogo:752                       , StringValue       , SheetBar -> "Objedn\u{e1}vka"
 PCODE:Makra:InsertLogo:752                       , StringValue       , Logo_Error -> "Logo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout."
 PCODE:Makra:InsertLogo:752                       , HostAction        , MsgBox("Logo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout.", vbCritical, "Objedn\u{e1}vka")
 PCODE:Makra:InsertLogo:762                       , HostAction        , MsgBox(Error(Err), (vbCritical + vbOKOnly), "Objedn\u{e1}vka")
@@ -1021,6 +1029,7 @@ PCODE:Makra:InsertLogo:772                       , FullEvaluation    , Err -> 0
 PCODE:Makra:InsertLogo:772                       , PartialEvaluation , Error(0)
 PCODE:Makra:InsertLogo:773                       , HostAction        , MsgBox(Msg, vbCritical, "Objedn\u{e1}vka")
 PCODE:Makra:InsertLogo:781                       , HostAction        , Sheets(ShtMem).Activate
+PCODE:Makra:PreviewPane:798                      , StringValue       , Vital -> "\u{da}prava objedn\u{e1}vky"
 PCODE:Makra:PreviewPane:798                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital1")
 PCODE:Makra:PreviewPane:798                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
 PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky").Range("vital1")
@@ -1037,23 +1046,27 @@ PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\
 PCODE:Makra:PreviewPane:815                      , PartialEvaluation , Sheets("\u{da}prava objedn\u{e1}vky")
 PCODE:Makra:PreviewPane:856                      , PartialEvaluation , Str(Err)
 PCODE:Makra:PreviewPane:856                      , PartialEvaluation , Error(Err)
+PCODE:Makra:PreviewPane:857                      , StringValue       , SheetBar -> "Objedn\u{e1}vka"
 PCODE:Makra:PreviewPane:857                      , HostAction        , MsgBox(Msg, vbCritical, "Objedn\u{e1}vka")
 PCODE:Makra:DatabaseLink:887                     , FullEvaluation    , CurrWorkbook[Excel.Workbook] -> ActiveWorkbook
 PCODE:Makra:DatabaseLink:889                     , HostAction        , CurrWorkbook[Excel.Workbook].Activate
 PCODE:Makra:DatabaseLink:892                     , StringValue       , File_ATW -> "WZTEMPLT"
 PCODE:Makra:DatabaseLink:892                     , HostAction        , Application.Run("WZTEMPLT.XLA!StartWizard")
 PCODE:Makra:DatabaseLink:894                     , HostAction        , Application.Run("WZTEMPLT.XLA!Commit")
+PCODE:Makra:DatabaseLink:904                     , StringValue       , SheetBar -> "Objedn\u{e1}vka"
 PCODE:Makra:DatabaseLink:904                     , StringValue       , ATW_NotThere -> "Tuto funkci lze pou\u{17e}\u{ed}t pouze pokud je nainstalov\u{e1}n Pr\u{16f}vodce \u{161}ablonou. Pokyny pro instalaci z\u{ed}sk\u{e1}te klepnut\u{ed}m na tla\u{10d}\u{ed}tko N\u{e1}pov\u{11b}da."
 PCODE:Makra:DatabaseLink:904                     , StringValue       , File_Help_To_Call -> "XLMAIN8.HLP"
 PCODE:Makra:DatabaseLink:904                     , HostAction        , MsgBox("Tuto funkci lze pou\u{17e}\u{ed}t pouze pokud je nainstalov\u{e1}n Pr\u{16f}vodce \u{161}ablonou. Pokyny pro instalaci z\u{ed}sk\u{e1}te klepnut\u{ed}m na tla\u{10d}\u{ed}tko N\u{e1}pov\u{11b}da.", ((vbOKOnly + vbCritical) + vbMsgBoxHelpButton), "Objedn\u{e1}vka", ((Application.Path & Application.PathSeparator) & "XLMAIN8.HLP"), 5117208)
 PCODE:Makra:VillageCredit:915                    , StringValue       , VIL_Dlg -> "Spole\u{10d}nost Village Software nab\u{ed}z\u{ed} r\u{16f}zn\u{e9} \u{159}e\u{161}en\u{e9} \u{fa}lohy pro oblast obchodu a financ\u{ed} ur\u{10d}en\u{e9} pro aplikaci Excel - jak pro obchodn\u{ed} tak i dom\u{e1}c\u{ed} pou\u{17e}it\u{ed}. Katalog z\u{ed}sk\u{e1}te zdarma na tel. \u{10d}\u{ed}sle 617-695-9332 nebo p\u{ed}semn\u{11b} na adrese Village Software, 186 Lincoln Street, Boston MA 02111, USA."
 PCODE:Makra:VillageCredit:915                    , HostAction        , MsgBox("Spole\u{10d}nost Village Software nab\u{ed}z\u{ed} r\u{16f}zn\u{e9} \u{159}e\u{161}en\u{e9} \u{fa}lohy pro oblast obchodu a financ\u{ed} ur\u{10d}en\u{e9} pro aplikaci Excel - jak pro obchodn\u{ed} tak i dom\u{e1}c\u{ed} pou\u{17e}it\u{ed}. Katalog z\u{ed}sk\u{e1}te zdarma na tel. \u{10d}\u{ed}sle 617-695-9332 nebo p\u{ed}semn\u{11b} na adrese Village Software, 186 Lincoln Street, Boston MA 02111, USA.")
+PCODE:Makra:ChangeFont:935                       , StringValue       , Vital -> "\u{da}prava objedn\u{e1}vky"
 PCODE:Makra:ChangeFont:935                       , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Activate
 PCODE:Makra:ChangeFont:936                       , FullEvaluation    , Return_1[Excel.Range] -> ActiveCell
 PCODE:Makra:ChangeFont:938                       , HostAction        , Sheets("\u{da}prava objedn\u{e1}vky").Range("LTR").Select
 PCODE:Makra:ChangeFont:947                       , CallEvaluation    , PreviewPane()
 PCODE:Makra:ChangeFont:951                       , HostAction        , Return_1[Excel.Range].Select
 PCODE:Makra:ChangeFont:952                       , HostAction        , Sheets(ShtMem).Activate
+PCODE:Makra:ChangeFont:955                       , StringValue       , SheetBar -> "Objedn\u{e1}vka"
 PCODE:Makra:ChangeFont:955                       , StringValue       , LetterFont_Error -> "P\u{ed}smo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout."
 PCODE:Makra:ChangeFont:955                       , HostAction        , MsgBox("P\u{ed}smo \u{161}ablony nelze zm\u{11b}nit. List mus\u{ed}te nejprve odemknout.", vbCritical, "Objedn\u{e1}vka")
 PCODE:Makra:ParentWorkbook:987                   , PartialEvaluation , Left(WorkbookName, ((len WorkbookName) - 4))

@@ -1,0 +1,555 @@
+PCODE:project                                    , Decode          , project=1 source=42300acb4972577dfb6d584b93342cb4780aae79fef522c5219be5154879ac70
+PCODE:VBA Functions and Subs                    , Decode          , compiled_size=197379, body_size=9928, lines=571, instructions=1615
+PCODE:VBA Functions and Subs:1                  , Decompiled      , comment " ANALYSIS TOOLPAK  -  Excel 5.0 AddIn"
+PCODE:VBA Functions and Subs:2                  , Decompiled      , comment " The following function declarations provide interface between VBA and ATP XLL."
+PCODE:VBA Functions and Subs:4                  , Decompiled      , comment " Get the path to the REG sheet"
+PCODE:VBA Functions and Subs:GetMacroRegId:6    , Decompiled      , Function GetMacroRegId(FuncText As String) As String
+PCODE:VBA Functions and Subs:GetMacroRegId:7    , Decompiled      , GetMacroRegId = ((ThisWorkbook.Sheets("REG").Range("ThisBook") & "!reg_") & FuncText)
+PCODE:VBA Functions and Subs:GetMacroRegId:8    , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Bin2Hex:11         , Decompiled      , Function Bin2Hex(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Bin2Hex:12         , Decompiled      , Bin2Hex = Application.Run(GetMacroRegId("BIN2HEX"), number, places)
+PCODE:VBA Functions and Subs:Bin2Hex:13         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Bin2Oct:15         , Decompiled      , Function Bin2Oct(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Bin2Oct:16         , Decompiled      , Bin2Oct = Application.Run(GetMacroRegId("BIN2OCT"), number, places)
+PCODE:VBA Functions and Subs:Bin2Oct:17         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Bin2Dec:19         , Decompiled      , Function Bin2Dec(number As Variant) As Variant
+PCODE:VBA Functions and Subs:Bin2Dec:20         , Decompiled      , Bin2Dec = Application.Run(GetMacroRegId("BIN2DEC"), number)
+PCODE:VBA Functions and Subs:Bin2Dec:21         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Dec2Bin:23         , Decompiled      , Function Dec2Bin(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Dec2Bin:24         , Decompiled      , Dec2Bin = Application.Run(GetMacroRegId("DEC2BIN"), number, places)
+PCODE:VBA Functions and Subs:Dec2Bin:25         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Dec2Oct:27         , Decompiled      , Function Dec2Oct(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Dec2Oct:28         , Decompiled      , Dec2Oct = Application.Run(GetMacroRegId("DEC2OCT"), number, places)
+PCODE:VBA Functions and Subs:Dec2Oct:29         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Dec2Hex:31         , Decompiled      , Function Dec2Hex(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Dec2Hex:32         , Decompiled      , Dec2Hex = Application.Run(GetMacroRegId("DEC2HEX"), number, places)
+PCODE:VBA Functions and Subs:Dec2Hex:33         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Hex2Bin:35         , Decompiled      , Function Hex2Bin(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Hex2Bin:36         , Decompiled      , Hex2Bin = Application.Run(GetMacroRegId("HEX2BIN"), number, places)
+PCODE:VBA Functions and Subs:Hex2Bin:37         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Hex2Dec:39         , Decompiled      , Function Hex2Dec(number As Variant) As Variant
+PCODE:VBA Functions and Subs:Hex2Dec:40         , Decompiled      , Hex2Dec = Application.Run(GetMacroRegId("HEX2DEC"), number)
+PCODE:VBA Functions and Subs:Hex2Dec:41         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Hex2Oct:43         , Decompiled      , Function Hex2Oct(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Hex2Oct:44         , Decompiled      , Hex2Oct = Application.Run(GetMacroRegId("HEX2OCT"), number, places)
+PCODE:VBA Functions and Subs:Hex2Oct:45         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Oct2Dec:47         , Decompiled      , Function Oct2Dec(number As Variant) As Variant
+PCODE:VBA Functions and Subs:Oct2Dec:48         , Decompiled      , Oct2Dec = Application.Run(GetMacroRegId("OCT2DEC"), number)
+PCODE:VBA Functions and Subs:Oct2Dec:49         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Oct2Bin:51         , Decompiled      , Function Oct2Bin(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Oct2Bin:52         , Decompiled      , Oct2Bin = Application.Run(GetMacroRegId("OCT2BIN"), number, places)
+PCODE:VBA Functions and Subs:Oct2Bin:53         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Oct2Hex:55         , Decompiled      , Function Oct2Hex(number As Variant, Optional places As Variant) As Variant
+PCODE:VBA Functions and Subs:Oct2Hex:56         , Decompiled      , Oct2Hex = Application.Run(GetMacroRegId("OCT2HEX"), number, places)
+PCODE:VBA Functions and Subs:Oct2Hex:57         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:60                 , Decompiled      , comment "Engineering functions"
+PCODE:VBA Functions and Subs:Erf:62             , Decompiled      , Function Erf(lower_limit As Variant, Optional upper_limit As Variant) As Variant
+PCODE:VBA Functions and Subs:Erf:63             , Decompiled      , Erf = Application.Run(GetMacroRegId("ERF"), lower_limit, upper_limit)
+PCODE:VBA Functions and Subs:Erf:64             , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Erfc:66            , Decompiled      , Function Erfc(x As Variant) As Variant
+PCODE:VBA Functions and Subs:Erfc:67            , Decompiled      , Erfc = Application.Run(GetMacroRegId("ERFC"), x)
+PCODE:VBA Functions and Subs:Erfc:68            , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Factdouble:70      , Decompiled      , Function Factdouble(number As Variant) As Variant
+PCODE:VBA Functions and Subs:Factdouble:71      , Decompiled      , Factdouble = Application.Run(GetMacroRegId("FACTDOUBLE"), number)
+PCODE:VBA Functions and Subs:Factdouble:72      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:IsOdd:74           , Decompiled      , Function IsOdd(number As Variant) As Variant
+PCODE:VBA Functions and Subs:IsOdd:75           , Decompiled      , IsOdd = Application.Run(GetMacroRegId("ISODD"), number)
+PCODE:VBA Functions and Subs:IsOdd:76           , Decompiled      , End Function
+PCODE:VBA Functions and Subs:IsEven:78          , Decompiled      , Function IsEven(number As Variant) As Variant
+PCODE:VBA Functions and Subs:IsEven:79          , Decompiled      , IsEven = Application.Run(GetMacroRegId("ISEVEN"), number)
+PCODE:VBA Functions and Subs:IsEven:80          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:SqrtPI:82          , Decompiled      , Function SqrtPI(number As Variant) As Variant
+PCODE:VBA Functions and Subs:SqrtPI:83          , Decompiled      , SqrtPI = Application.Run(GetMacroRegId("SQRTPI"), number)
+PCODE:VBA Functions and Subs:SqrtPI:84          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Quotient:86        , Decompiled      , Function Quotient(numerator As Variant, denominator As Variant) As Variant
+PCODE:VBA Functions and Subs:Quotient:87        , Decompiled      , Quotient = Application.Run(GetMacroRegId("QUOTIENT"), numerator, denominator)
+PCODE:VBA Functions and Subs:Quotient:88        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:MRound:90          , Decompiled      , Function MRound(number As Variant, multiple As Variant) As Variant
+PCODE:VBA Functions and Subs:MRound:91          , Decompiled      , MRound = Application.Run(GetMacroRegId("MROUND"), number, multiple)
+PCODE:VBA Functions and Subs:MRound:92          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Delta:94           , Decompiled      , Function Delta(number1 As Variant, Optional number2 As Variant) As Variant
+PCODE:VBA Functions and Subs:Delta:95           , Decompiled      , Delta = Application.Run(GetMacroRegId("DELTA"), number1, number2)
+PCODE:VBA Functions and Subs:Delta:96           , Decompiled      , End Function
+PCODE:VBA Functions and Subs:GeStep:98          , Decompiled      , Function GeStep(number As Variant, Optional Step As Variant) As Variant
+PCODE:VBA Functions and Subs:GeStep:99          , Decompiled      , GeStep = Application.Run(GetMacroRegId("GESTEP"), number, Step)
+PCODE:VBA Functions and Subs:GeStep:100         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:BesselI:102        , Decompiled      , Function BesselI(x As Variant, n As Variant) As Variant
+PCODE:VBA Functions and Subs:BesselI:103        , Decompiled      , BesselI = Application.Run(GetMacroRegId("BESSELI"), x, n)
+PCODE:VBA Functions and Subs:BesselI:104        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:BesselJ:106        , Decompiled      , Function BesselJ(x As Variant, n As Variant) As Variant
+PCODE:VBA Functions and Subs:BesselJ:107        , Decompiled      , BesselJ = Application.Run(GetMacroRegId("BESSELJ"), x, n)
+PCODE:VBA Functions and Subs:BesselJ:108        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:BesselY:110        , Decompiled      , Function BesselY(x As Variant, n As Variant) As Variant
+PCODE:VBA Functions and Subs:BesselY:111        , Decompiled      , BesselY = Application.Run(GetMacroRegId("BESSELY"), x, n)
+PCODE:VBA Functions and Subs:BesselY:112        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:BesselK:114        , Decompiled      , Function BesselK(x As Variant, n As Variant) As Variant
+PCODE:VBA Functions and Subs:BesselK:115        , Decompiled      , BesselK = Application.Run(GetMacroRegId("BESSELK"), x, n)
+PCODE:VBA Functions and Subs:BesselK:116        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Convert:118        , Decompiled      , Function Convert(number As Variant, from_unit As Variant, to_unit As Variant) As Variant
+PCODE:VBA Functions and Subs:Convert:119        , Decompiled      , Convert = Application.Run(GetMacroRegId("CONVERT"), number, from_unit, to_unit)
+PCODE:VBA Functions and Subs:Convert:120        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:123                , Decompiled      , comment "Complex functions"
+PCODE:VBA Functions and Subs:ImSub:125          , Decompiled      , Function ImSub(inumber1 As Variant, inumber2 As Variant) As Variant
+PCODE:VBA Functions and Subs:ImSub:126          , Decompiled      , ImSub = Application.Run(GetMacroRegId("IMSUB"), inumber1, inumber2)
+PCODE:VBA Functions and Subs:ImSub:127          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImDiv:129          , Decompiled      , Function ImDiv(inumber1 As Variant, inumber2 As Variant) As Variant
+PCODE:VBA Functions and Subs:ImDiv:130          , Decompiled      , ImDiv = Application.Run(GetMacroRegId("IMDIV"), inumber1, inumber2)
+PCODE:VBA Functions and Subs:ImDiv:131          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImConjugate:133    , Decompiled      , Function ImConjugate(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImConjugate:134    , Decompiled      , ImConjugate = Application.Run(GetMacroRegId("IMCONJUGATE"), inumber)
+PCODE:VBA Functions and Subs:ImConjugate:135    , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImSin:137          , Decompiled      , Function ImSin(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImSin:138          , Decompiled      , ImSin = Application.Run(GetMacroRegId("IMSIN"), inumber)
+PCODE:VBA Functions and Subs:ImSin:139          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImCos:141          , Decompiled      , Function ImCos(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImCos:142          , Decompiled      , ImCos = Application.Run(GetMacroRegId("IMCOS"), inumber)
+PCODE:VBA Functions and Subs:ImCos:143          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImExp:145          , Decompiled      , Function ImExp(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImExp:146          , Decompiled      , ImExp = Application.Run(GetMacroRegId("IMEXP"), inumber)
+PCODE:VBA Functions and Subs:ImExp:147          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImLog10:149        , Decompiled      , Function ImLog10(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImLog10:150        , Decompiled      , ImLog10 = Application.Run(GetMacroRegId("IMLOG10"), inumber)
+PCODE:VBA Functions and Subs:ImLog10:151        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImLog2:153         , Decompiled      , Function ImLog2(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImLog2:154         , Decompiled      , ImLog2 = Application.Run(GetMacroRegId("IMLOG2"), inumber)
+PCODE:VBA Functions and Subs:ImLog2:155         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImLn:157           , Decompiled      , Function ImLn(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImLn:158           , Decompiled      , ImLn = Application.Run(GetMacroRegId("IMLN"), inumber)
+PCODE:VBA Functions and Subs:ImLn:159           , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImSqrt:161         , Decompiled      , Function ImSqrt(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImSqrt:162         , Decompiled      , ImSqrt = Application.Run(GetMacroRegId("IMSQRT"), inumber)
+PCODE:VBA Functions and Subs:ImSqrt:163         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImAbs:165          , Decompiled      , Function ImAbs(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImAbs:166          , Decompiled      , ImAbs = Application.Run(GetMacroRegId("IMABS"), inumber)
+PCODE:VBA Functions and Subs:ImAbs:167          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImArgument:169     , Decompiled      , Function ImArgument(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImArgument:170     , Decompiled      , ImArgument = Application.Run(GetMacroRegId("IMARGUMENT"), inumber)
+PCODE:VBA Functions and Subs:ImArgument:171     , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImReal:173         , Decompiled      , Function ImReal(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:ImReal:174         , Decompiled      , ImReal = Application.Run(GetMacroRegId("IMREAL"), inumber)
+PCODE:VBA Functions and Subs:ImReal:175         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Imaginary:177      , Decompiled      , Function Imaginary(inumber As Variant) As Variant
+PCODE:VBA Functions and Subs:Imaginary:178      , Decompiled      , Imaginary = Application.Run(GetMacroRegId("IMAGINARY"), inumber)
+PCODE:VBA Functions and Subs:Imaginary:179      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImPower:181        , Decompiled      , Function ImPower(inumber As Variant, number As Variant) As Variant
+PCODE:VBA Functions and Subs:ImPower:182        , Decompiled      , ImPower = Application.Run(GetMacroRegId("IMPOWER"), inumber, number)
+PCODE:VBA Functions and Subs:ImPower:183        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Complex:185        , Decompiled      , Function Complex(real_num As Variant, i_num As Variant, Optional suffix As Variant) As Variant
+PCODE:VBA Functions and Subs:Complex:186        , Decompiled      , Complex = Application.Run(GetMacroRegId("COMPLEX"), real_num, i_num, suffix)
+PCODE:VBA Functions and Subs:Complex:187        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:189                , Decompiled      , comment "Functions with 1..29 arguments"
+PCODE:VBA Functions and Subs:SeriesSum:191      , Decompiled      , Function SeriesSum(x As Variant, n As Variant, m As Variant, coefficients As Variant) As Variant
+PCODE:VBA Functions and Subs:SeriesSum:192      , Decompiled      , SeriesSum = Application.Run(GetMacroRegId("SERIESSUM"), x, n, m, coefficients)
+PCODE:VBA Functions and Subs:SeriesSum:193      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImSum:195          , Decompiled      , Function ImSum(inumber1 As Variant, Optional inumber2 As Variant, Optional inumber3 As Variant, Optional inumber4 As Variant, Optional inumber5 As Variant, Optional inumber6 As Variant, Optional inumber7 As Variant, Optional inumber8 As Variant, Optional inumber9 As Variant, Optional inumber10 As Variant, Optional inumber11 As Variant, Optional inumber12 As Variant, Optional inumber13 As Variant, Optional inumber14 As Variant, Optional inumber15 As Variant, Optional inumber16 As Variant, Optional inumber17 As Variant, Optional inumber18 As Variant, Optional inumber19 As Variant, Optional inumber20 As Variant, Optional inumber21 As Variant, Optional inumber22 As Variant, Optional inumber23 As Variant, Optional inumber24 As Variant, Optional inumber25 As Variant, Optional inumber26 As Variant, Optional inumber27 As Variant, Optional inumber28 As Variant, Optional inumber29 As Variant) As Variant
+PCODE:VBA Functions and Subs:ImSum:196          , Decompiled      , ImSum = Application.Run(GetMacroRegId("IMSUM"), inumber1, inumber2, inumber3, inumber4, inumber5, inumber6, inumber7, inumber8, inumber9, inumber10, inumber11, inumber12, inumber13, inumber14, inumber15, inumber16, inumber17, inumber18, inumber19, inumber20, inumber21, inumber22, inumber23, inumber24, inumber25, inumber26, inumber27, inumber28, inumber29)
+PCODE:VBA Functions and Subs:ImSum:197          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:ImProduct:199      , Decompiled      , Function ImProduct(inumber1 As Variant, Optional inumber2 As Variant, Optional inumber3 As Variant, Optional inumber4 As Variant, Optional inumber5 As Variant, Optional inumber6 As Variant, Optional inumber7 As Variant, Optional inumber8 As Variant, Optional inumber9 As Variant, Optional inumber10 As Variant, Optional inumber11 As Variant, Optional inumber12 As Variant, Optional inumber13 As Variant, Optional inumber14 As Variant, Optional inumber15 As Variant, Optional inumber16 As Variant, Optional inumber17 As Variant, Optional inumber18 As Variant, Optional inumber19 As Variant, Optional inumber20 As Variant, Optional inumber21 As Variant, Optional inumber22 As Variant, Optional inumber23 As Variant, Optional inumber24 As Variant, Optional inumber25 As Variant, Optional inumber26 As Variant, Optional inumber27 As Variant, Optional inumber28 As Variant, Optional inumber29 As Variant) As Variant
+PCODE:VBA Functions and Subs:ImProduct:200      , Decompiled      , ImProduct = Application.Run(GetMacroRegId("IMPRODUCT"), inumber1, inumber2, inumber3, inumber4, inumber5, inumber6, inumber7, inumber8, inumber9, inumber10, inumber11, inumber12, inumber13, inumber14, inumber15, inumber16, inumber17, inumber18, inumber19, inumber20, inumber21, inumber22, inumber23, inumber24, inumber25, inumber26, inumber27, inumber28, inumber29)
+PCODE:VBA Functions and Subs:ImProduct:201      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Lcm:203            , Decompiled      , Function Lcm(number1 As Variant, Optional number2 As Variant, Optional number3 As Variant, Optional number4 As Variant, Optional number5 As Variant, Optional number6 As Variant, Optional number7 As Variant, Optional number8 As Variant, Optional number9 As Variant, Optional number10 As Variant, Optional number11 As Variant, Optional number12 As Variant, Optional number13 As Variant, Optional number14 As Variant, Optional number15 As Variant, Optional number16 As Variant, Optional number17 As Variant, Optional number18 As Variant, Optional number19 As Variant, Optional number20 As Variant, Optional number21 As Variant, Optional number22 As Variant, Optional number23 As Variant, Optional number24 As Variant, Optional number25 As Variant, Optional number26 As Variant, Optional number27 As Variant, Optional number28 As Variant, Optional number29 As Variant) As Variant
+PCODE:VBA Functions and Subs:Lcm:204            , Decompiled      , Lcm = Application.Run(GetMacroRegId("LCM"), number1, number2, number3, number4, number5, number6, number7, number8, number9, number10, number11, number12, number13, number14, number15, number16, number17, number18, number19, number20, number21, number22, number23, number24, number25, number26, number27, number28, number29)
+PCODE:VBA Functions and Subs:Lcm:205            , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Gcd:207            , Decompiled      , Function Gcd(number1 As Variant, Optional number2 As Variant, Optional number3 As Variant, Optional number4 As Variant, Optional number5 As Variant, Optional number6 As Variant, Optional number7 As Variant, Optional number8 As Variant, Optional number9 As Variant, Optional number10 As Variant, Optional number11 As Variant, Optional number12 As Variant, Optional number13 As Variant, Optional number14 As Variant, Optional number15 As Variant, Optional number16 As Variant, Optional number17 As Variant, Optional number18 As Variant, Optional number19 As Variant, Optional number20 As Variant, Optional number21 As Variant, Optional number22 As Variant, Optional number23 As Variant, Optional number24 As Variant, Optional number25 As Variant, Optional number26 As Variant, Optional number27 As Variant, Optional number28 As Variant, Optional number29 As Variant) As Variant
+PCODE:VBA Functions and Subs:Gcd:208            , Decompiled      , Gcd = Application.Run(GetMacroRegId("GCD"), number1, number2, number3, number4, number5, number6, number7, number8, number9, number10, number11, number12, number13, number14, number15, number16, number17, number18, number19, number20, number21, number22, number23, number24, number25, number26, number27, number28, number29)
+PCODE:VBA Functions and Subs:Gcd:209            , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Multinomial:211    , Decompiled      , Function Multinomial(number1 As Variant, Optional number2 As Variant, Optional number3 As Variant, Optional number4 As Variant, Optional number5 As Variant, Optional number6 As Variant, Optional number7 As Variant, Optional number8 As Variant, Optional number9 As Variant, Optional number10 As Variant, Optional number11 As Variant, Optional number12 As Variant, Optional number13 As Variant, Optional number14 As Variant, Optional number15 As Variant, Optional number16 As Variant, Optional number17 As Variant, Optional number18 As Variant, Optional number19 As Variant, Optional number20 As Variant, Optional number21 As Variant, Optional number22 As Variant, Optional number23 As Variant, Optional number24 As Variant, Optional number25 As Variant, Optional number26 As Variant, Optional number27 As Variant, Optional number28 As Variant, Optional number29 As Variant) As Variant
+PCODE:VBA Functions and Subs:Multinomial:212    , Decompiled      , Multinomial = Application.Run(GetMacroRegId("MULTINOMIAL"), number1, number2, number3, number4, number5, number6, number7, number8, number9, number10, number11, number12, number13, number14, number15, number16, number17, number18, number19, number20, number21, number22, number23, number24, number25, number26, number27, number28, number29)
+PCODE:VBA Functions and Subs:Multinomial:213    , Decompiled      , End Function
+PCODE:VBA Functions and Subs:215                , Decompiled      , comment "Date manipulation functions"
+PCODE:VBA Functions and Subs:Weeknum:217        , Decompiled      , Function Weeknum(serial_number As Variant, Optional return_type As Variant) As Variant
+PCODE:VBA Functions and Subs:Weeknum:218        , Decompiled      , Weeknum = Application.Run(GetMacroRegId("WEEKNUM"), serial_number, return_type)
+PCODE:VBA Functions and Subs:Weeknum:219        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:EoMonth:221        , Decompiled      , Function EoMonth(start_date As Variant, months As Variant) As Variant
+PCODE:VBA Functions and Subs:EoMonth:222        , Decompiled      , EoMonth = Application.Run(GetMacroRegId("EOMONTH"), start_date, months)
+PCODE:VBA Functions and Subs:EoMonth:223        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Workday:225        , Decompiled      , Function Workday(start_date As Variant, days As Variant, Optional holidays As Variant) As Variant
+PCODE:VBA Functions and Subs:Workday:226        , Decompiled      , Workday = Application.Run(GetMacroRegId("WORKDAY"), start_date, days, holidays)
+PCODE:VBA Functions and Subs:Workday:227        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Networkdays:229    , Decompiled      , Function Networkdays(start_date As Variant, end_date As Variant, Optional holidays As Variant) As Variant
+PCODE:VBA Functions and Subs:Networkdays:230    , Decompiled      , Networkdays = Application.Run(GetMacroRegId("NETWORKDAYS"), start_date, end_date, holidays)
+PCODE:VBA Functions and Subs:Networkdays:231    , Decompiled      , End Function
+PCODE:VBA Functions and Subs:233                , Decompiled      , comment "Financial date functions"
+PCODE:VBA Functions and Subs:Edate:235          , Decompiled      , Function Edate(start_date As Variant, months As Variant) As Variant
+PCODE:VBA Functions and Subs:Edate:236          , Decompiled      , Edate = Application.Run(GetMacroRegId("EDATE"), start_date, months)
+PCODE:VBA Functions and Subs:Edate:237          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Yearfrac:239       , Decompiled      , Function Yearfrac(start_date As Variant, end_date As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Yearfrac:240       , Decompiled      , Yearfrac = Application.Run(GetMacroRegId("YEARFRAC"), start_date, end_date, basis)
+PCODE:VBA Functions and Subs:Yearfrac:241       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:243                , Decompiled      , comment "Coupons ..."
+PCODE:VBA Functions and Subs:Coupdaybs:245      , Decompiled      , Function Coupdaybs(settlement As Variant, maturity As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Coupdaybs:246      , Decompiled      , Coupdaybs = Application.Run(GetMacroRegId("COUPDAYBS"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupdaybs:247      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Coupdays:249       , Decompiled      , Function Coupdays(settlement As Variant, maturity As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Coupdays:250       , Decompiled      , Coupdays = Application.Run(GetMacroRegId("COUPDAYS"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupdays:251       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Coupdaysnc:253     , Decompiled      , Function Coupdaysnc(settlement As Variant, maturity As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Coupdaysnc:254     , Decompiled      , Coupdaysnc = Application.Run(GetMacroRegId("COUPDAYSNC"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupdaysnc:255     , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Coupncd:257        , Decompiled      , Function Coupncd(settlement As Variant, maturity As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Coupncd:258        , Decompiled      , Coupncd = Application.Run(GetMacroRegId("COUPNCD"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupncd:259        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Coupnum:261        , Decompiled      , Function Coupnum(settlement As Variant, maturity As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Coupnum:262        , Decompiled      , Coupnum = Application.Run(GetMacroRegId("COUPNUM"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupnum:263        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Couppcd:265        , Decompiled      , Function Couppcd(settlement As Variant, maturity As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Couppcd:266        , Decompiled      , Couppcd = Application.Run(GetMacroRegId("COUPPCD"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Couppcd:267        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:269                , Decompiled      , comment " Extended Excel financial functions"
+PCODE:VBA Functions and Subs:Cumipmt:271        , Decompiled      , Function Cumipmt(rate As Variant, nper As Variant, pv As Variant, start_period As Variant, end_period As Variant, type_payment As Variant) As Variant
+PCODE:VBA Functions and Subs:Cumipmt:272        , Decompiled      , Cumipmt = Application.Run(GetMacroRegId("CUMIPMT"), rate, nper, pv, start_period, end_period, type_payment)
+PCODE:VBA Functions and Subs:Cumipmt:273        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Cumprinc:275       , Decompiled      , Function Cumprinc(rate As Variant, nper As Variant, pv As Variant, start_period As Variant, end_period As Variant, type_payment As Variant) As Variant
+PCODE:VBA Functions and Subs:Cumprinc:276       , Decompiled      , Cumprinc = Application.Run(GetMacroRegId("CUMPRINC"), rate, nper, pv, start_period, end_period, type_payment)
+PCODE:VBA Functions and Subs:Cumprinc:277       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:FvSchedule:279     , Decompiled      , Function FvSchedule(principal As Variant, schedule As Variant) As Variant
+PCODE:VBA Functions and Subs:FvSchedule:280     , Decompiled      , FvSchedule = Application.Run(GetMacroRegId("FVSCHEDULE"), principal, schedule)
+PCODE:VBA Functions and Subs:FvSchedule:281     , Decompiled      , End Function
+PCODE:VBA Functions and Subs:XNpv:283           , Decompiled      , Function XNpv(rate As Variant, values As Variant, dates As Variant) As Variant
+PCODE:VBA Functions and Subs:XNpv:284           , Decompiled      , XNpv = Application.Run(GetMacroRegId("XNPV"), rate, values, dates)
+PCODE:VBA Functions and Subs:XNpv:285           , Decompiled      , End Function
+PCODE:VBA Functions and Subs:XIrr:287           , Decompiled      , Function XIrr(values As Variant, dates As Variant, Optional guess As Variant) As Variant
+PCODE:VBA Functions and Subs:XIrr:288           , Decompiled      , XIrr = Application.Run(GetMacroRegId("XIRR"), values, dates, guess)
+PCODE:VBA Functions and Subs:XIrr:289           , Decompiled      , End Function
+PCODE:VBA Functions and Subs:291                , Decompiled      , comment "Add-in functions"
+PCODE:VBA Functions and Subs:Randbetween:293    , Decompiled      , Function Randbetween(bottom As Variant, top As Variant) As Variant
+PCODE:VBA Functions and Subs:Randbetween:294    , Decompiled      , Randbetween = Application.Run(GetMacroRegId("RANDBETWEEN"), bottom, top)
+PCODE:VBA Functions and Subs:Randbetween:295    , Decompiled      , End Function
+PCODE:VBA Functions and Subs:IsShared:297       , Decompiled      , Function IsShared(OutputBook As String) As Boolean
+PCODE:VBA Functions and Subs:IsShared:298       , Decompiled      , If (OutputBook = "") Then
+PCODE:VBA Functions and Subs:IsShared:299       , Decompiled      , IsShared = Application.ActiveWorkbook.MultiUserEditing
+PCODE:VBA Functions and Subs:IsShared:300       , Decompiled      , Else
+PCODE:VBA Functions and Subs:IsShared:301       , Decompiled      , IsShared = Application.Workbooks(OutputBook).MultiUserEditing
+PCODE:VBA Functions and Subs:IsShared:302       , Decompiled      , End If
+PCODE:VBA Functions and Subs:IsShared:303       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:305                , Decompiled      , comment " French financial functions"
+PCODE:VBA Functions and Subs:Amorlinc:307       , Decompiled      , Function Amorlinc(cost As Variant, date_purchased As Variant, first_period As Variant, salvage As Variant, period As Variant, rate As Variant, Optional year_basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Amorlinc:308       , Decompiled      , Amorlinc = Application.Run(GetMacroRegId("AMORLINC"), cost, date_purchased, first_period, salvage, period, rate, year_basis)
+PCODE:VBA Functions and Subs:Amorlinc:309       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Amordegrc:311      , Decompiled      , Function Amordegrc(cost As Variant, date_purchased As Variant, first_period As Variant, salvage As Variant, period As Variant, rate As Variant, Optional year_basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Amordegrc:312      , Decompiled      , Amordegrc = Application.Run(GetMacroRegId("AMORDEGRC"), cost, date_purchased, first_period, salvage, period, rate, year_basis)
+PCODE:VBA Functions and Subs:Amordegrc:313      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:315                , Decompiled      , comment "Compount interest"
+PCODE:VBA Functions and Subs:Effect:317         , Decompiled      , Function Effect(nominal_rate As Variant, npery As Variant) As Variant
+PCODE:VBA Functions and Subs:Effect:318         , Decompiled      , Effect = Application.Run(GetMacroRegId("EFFECT"), nominal_rate, npery)
+PCODE:VBA Functions and Subs:Effect:319         , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Nominal:321        , Decompiled      , Function Nominal(effect_rate As Variant, npery As Variant) As Variant
+PCODE:VBA Functions and Subs:Nominal:322        , Decompiled      , Nominal = Application.Run(GetMacroRegId("NOMINAL"), effect_rate, npery)
+PCODE:VBA Functions and Subs:Nominal:323        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:325                , Decompiled      , comment "Fractional quotation"
+PCODE:VBA Functions and Subs:Dollarde:327       , Decompiled      , Function Dollarde(fractional_dollar As Variant, fraction As Variant) As Variant
+PCODE:VBA Functions and Subs:Dollarde:328       , Decompiled      , Dollarde = Application.Run(GetMacroRegId("DOLLARDE"), fractional_dollar, fraction)
+PCODE:VBA Functions and Subs:Dollarde:329       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Dollarfr:331       , Decompiled      , Function Dollarfr(decimal_dollar As Variant, fraction As Variant) As Variant
+PCODE:VBA Functions and Subs:Dollarfr:332       , Decompiled      , Dollarfr = Application.Run(GetMacroRegId("DOLLARFR"), decimal_dollar, fraction)
+PCODE:VBA Functions and Subs:Dollarfr:333       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:335                , Decompiled      , comment "Fix income securities"
+PCODE:VBA Functions and Subs:Accrint:337        , Decompiled      , Function Accrint(issue As Variant, first_interest As Variant, settlement As Variant, rate As Variant, par As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Accrint:338        , Decompiled      , Accrint = Application.Run(GetMacroRegId("ACCRINT"), issue, first_interest, settlement, rate, par, frequency, basis)
+PCODE:VBA Functions and Subs:Accrint:339        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Accrintm:341       , Decompiled      , Function Accrintm(issue As Variant, settlement As Variant, rate As Variant, Optional par As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Accrintm:342       , Decompiled      , Accrintm = Application.Run(GetMacroRegId("ACCRINTM"), issue, settlement, rate, par, basis)
+PCODE:VBA Functions and Subs:Accrintm:343       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Price:345          , Decompiled      , Function Price(settlement As Variant, maturity As Variant, rate As Variant, yld As Variant, redemption As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Price:346          , Decompiled      , Price = Application.Run(GetMacroRegId("PRICE"), settlement, maturity, rate, yld, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:Price:347          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Yield:349          , Decompiled      , Function Yield(settlement As Variant, maturity As Variant, rate As Variant, par As Variant, redemption As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Yield:350          , Decompiled      , Yield = Application.Run(GetMacroRegId("YIELD"), settlement, maturity, rate, par, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:Yield:351          , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Pricemat:353       , Decompiled      , Function Pricemat(settlement As Variant, maturity As Variant, issue As Variant, rate As Variant, yld As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Pricemat:354       , Decompiled      , Pricemat = Application.Run(GetMacroRegId("PRICEMAT"), settlement, maturity, issue, rate, yld, basis)
+PCODE:VBA Functions and Subs:Pricemat:355       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Yieldmat:357       , Decompiled      , Function Yieldmat(settlement As Variant, maturity As Variant, issue As Variant, rate As Variant, pr As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Yieldmat:358       , Decompiled      , Yieldmat = Application.Run(GetMacroRegId("YIELDMAT"), settlement, maturity, issue, rate, pr, basis)
+PCODE:VBA Functions and Subs:Yieldmat:359       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Pricedisc:361      , Decompiled      , Function Pricedisc(settlement As Variant, maturity As Variant, discount As Variant, redemption As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Pricedisc:362      , Decompiled      , Pricedisc = Application.Run(GetMacroRegId("PRICEDISC"), settlement, maturity, discount, redemption, basis)
+PCODE:VBA Functions and Subs:Pricedisc:363      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Yielddisc:365      , Decompiled      , Function Yielddisc(settlement As Variant, maturity As Variant, pr As Variant, redemption As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Yielddisc:366      , Decompiled      , Yielddisc = Application.Run(GetMacroRegId("YIELDDISC"), settlement, maturity, pr, redemption, basis)
+PCODE:VBA Functions and Subs:Yielddisc:367      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Disc:369           , Decompiled      , Function Disc(settlement As Variant, maturity As Variant, pr As Variant, redemption As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Disc:370           , Decompiled      , Disc = Application.Run(GetMacroRegId("DISC"), settlement, maturity, pr, redemption, basis)
+PCODE:VBA Functions and Subs:Disc:371           , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Received:373       , Decompiled      , Function Received(settlement As Variant, maturity As Variant, investment As Variant, discount As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Received:374       , Decompiled      , Received = Application.Run(GetMacroRegId("RECEIVED"), settlement, maturity, investment, discount, basis)
+PCODE:VBA Functions and Subs:Received:375       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Intrate:377        , Decompiled      , Function Intrate(settlement As Variant, maturity As Variant, investment As Variant, redemption As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Intrate:378        , Decompiled      , Intrate = Application.Run(GetMacroRegId("INTRATE"), settlement, maturity, investment, redemption, basis)
+PCODE:VBA Functions and Subs:Intrate:379        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Tbillprice:381     , Decompiled      , Function Tbillprice(settlement As Variant, maturity As Variant, discount As Variant) As Variant
+PCODE:VBA Functions and Subs:Tbillprice:382     , Decompiled      , Tbillprice = Application.Run(GetMacroRegId("TBILLPRICE"), settlement, maturity, discount)
+PCODE:VBA Functions and Subs:Tbillprice:383     , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Tbillyield:385     , Decompiled      , Function Tbillyield(settlement As Variant, maturity As Variant, pr As Variant) As Variant
+PCODE:VBA Functions and Subs:Tbillyield:386     , Decompiled      , Tbillyield = Application.Run(GetMacroRegId("TBILLYIELD"), settlement, maturity, pr)
+PCODE:VBA Functions and Subs:Tbillyield:387     , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Tbilleq:389        , Decompiled      , Function Tbilleq(settlement As Variant, maturity As Variant, discount As Variant) As Variant
+PCODE:VBA Functions and Subs:Tbilleq:390        , Decompiled      , Tbilleq = Application.Run(GetMacroRegId("TBILLEQ"), settlement, maturity, discount)
+PCODE:VBA Functions and Subs:Tbilleq:391        , Decompiled      , End Function
+PCODE:VBA Functions and Subs:Duration:393       , Decompiled      , Function Duration(settlement As Variant, maturity As Variant, coupon As Variant, yld As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:Duration:394       , Decompiled      , Duration = Application.Run(GetMacroRegId("DURATION"), settlement, maturity, coupon, yld, frequency, basis)
+PCODE:VBA Functions and Subs:Duration:395       , Decompiled      , End Function
+PCODE:VBA Functions and Subs:MDuration:397      , Decompiled      , Function MDuration(settlement As Variant, maturity As Variant, coupon As Variant, yld As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:MDuration:398      , Decompiled      , MDuration = Application.Run(GetMacroRegId("MDURATION"), settlement, maturity, coupon, yld, frequency, basis)
+PCODE:VBA Functions and Subs:MDuration:399      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:OddFPrice:401      , Decompiled      , Function OddFPrice(settlement As Variant, maturity As Variant, issue As Variant, first_coupon As Variant, rate As Variant, yld As Variant, redemption As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:OddFPrice:402      , Decompiled      , OddFPrice = Application.Run(GetMacroRegId("ODDFPRICE"), settlement, maturity, issue, first_coupon, rate, yld, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:OddFPrice:403      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:OddFYield:405      , Decompiled      , Function OddFYield(settlement As Variant, maturity As Variant, issue As Variant, first_coupon As Variant, rate As Variant, pr As Variant, redemption As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:OddFYield:406      , Decompiled      , OddFYield = Application.Run(GetMacroRegId("ODDFYIELD"), settlement, maturity, issue, first_coupon, rate, pr, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:OddFYield:407      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:OddLPrice:409      , Decompiled      , Function OddLPrice(settlement As Variant, maturity As Variant, last_interest As Variant, rate As Variant, yld As Variant, redemption As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:OddLPrice:410      , Decompiled      , OddLPrice = Application.Run(GetMacroRegId("ODDLPRICE"), settlement, maturity, last_interest, rate, yld, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:OddLPrice:411      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:OddLYield:413      , Decompiled      , Function OddLYield(settlement As Variant, maturity As Variant, last_interest As Variant, rate As Variant, pr As Variant, redemption As Variant, frequency As Variant, Optional basis As Variant) As Variant
+PCODE:VBA Functions and Subs:OddLYield:414      , Decompiled      , OddLYield = Application.Run(GetMacroRegId("ODDLYIELD"), settlement, maturity, last_interest, rate, pr, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:OddLYield:415      , Decompiled      , End Function
+PCODE:VBA Functions and Subs:417                , Decompiled      , comment "Procedures"
+PCODE:VBA Functions and Subs:Anova1:419         , Decompiled      , Sub Anova1(inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:Anova1:420         , Decompiled      , xAnova1 = Application.Run(GetMacroRegId("ANOVA1"), inprng, outrng, grouped, labels, alpha)
+PCODE:VBA Functions and Subs:Anova1:421         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Anova1Q:423        , Decompiled      , Sub Anova1Q(Optional inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:Anova1Q:424        , Decompiled      , xAnova1Q = Application.Run(GetMacroRegId("ANOVA1?"), inprng, outrng, grouped, labels, alpha)
+PCODE:VBA Functions and Subs:Anova1Q:425        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Anova2:427         , Decompiled      , Sub Anova2(inprng As Variant, Optional outrng As Variant, Optional sample_rows As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:Anova2:428         , Decompiled      , xAnova2 = Application.Run(GetMacroRegId("ANOVA2"), inprng, outrng, sample_rows, alpha)
+PCODE:VBA Functions and Subs:Anova2:429         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Anova2Q:431        , Decompiled      , Sub Anova2Q(Optional inprng As Variant, Optional outrng As Variant, Optional sample_rows As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:Anova2Q:432        , Decompiled      , xAnova2Q = Application.Run(GetMacroRegId("ANOVA2?"), inprng, outrng, sample_rows, alpha)
+PCODE:VBA Functions and Subs:Anova2Q:433        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Anova3:435         , Decompiled      , Sub Anova3(inprng As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:Anova3:436         , Decompiled      , xAnova3 = Application.Run(GetMacroRegId("ANOVA3"), inprng, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:Anova3:437         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Anova3Q:439        , Decompiled      , Sub Anova3Q(Optional inprng As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:Anova3Q:440        , Decompiled      , xAnova3Q = Application.Run(GetMacroRegId("ANOVA3?"), inprng, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:Anova3Q:441        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Descr:443          , Decompiled      , Sub Descr(inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant, Optional summary As Variant, Optional ds_large As Variant, Optional ds_small As Variant, Optional confid As Variant)
+PCODE:VBA Functions and Subs:Descr:444          , Decompiled      , xDescr = Application.Run(GetMacroRegId("DESCR"), inprng, outrng, grouped, labels, summary, ds_large, ds_small, confid)
+PCODE:VBA Functions and Subs:Descr:445          , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:DescrQ:447         , Decompiled      , Sub DescrQ(Optional inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant, Optional summary As Variant, Optional ds_large As Variant, Optional ds_small As Variant, Optional confid As Variant)
+PCODE:VBA Functions and Subs:DescrQ:448         , Decompiled      , xDescrQ = Application.Run(GetMacroRegId("DESCR?"), inprng, outrng, grouped, labels, summary, ds_large, ds_small, confid)
+PCODE:VBA Functions and Subs:DescrQ:449         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Expon:451          , Decompiled      , Sub Expon(inprng As Variant, Optional outrng As Variant, Optional damp As Variant, Optional stderrs As Variant, Optional chart As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:Expon:452          , Decompiled      , xExpon = Application.Run(GetMacroRegId("EXPON"), inprng, outrng, damp, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:Expon:453          , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:ExponQ:455         , Decompiled      , Sub ExponQ(Optional inprng As Variant, Optional outrng As Variant, Optional damp As Variant, Optional stderrs As Variant, Optional chart As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:ExponQ:456         , Decompiled      , xExponQ = Application.Run(GetMacroRegId("EXPON?"), inprng, outrng, damp, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:ExponQ:457         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Fourier:459        , Decompiled      , Sub Fourier(inprng As Variant, Optional outrng As Variant, Optional inverse As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:Fourier:460        , Decompiled      , xFourier = Application.Run(GetMacroRegId("FOURIER"), inprng, outrng, inverse, labels)
+PCODE:VBA Functions and Subs:Fourier:461        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:FourierQ:463       , Decompiled      , Sub FourierQ(Optional inprng As Variant, Optional outrng As Variant, Optional inverse As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:FourierQ:464       , Decompiled      , xFourierQ = Application.Run(GetMacroRegId("FOURIER?"), inprng, outrng, inverse, labels)
+PCODE:VBA Functions and Subs:FourierQ:465       , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Ftestv:467         , Decompiled      , Sub Ftestv(inprng1 As Variant, inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:Ftestv:468         , Decompiled      , xFtestv = Application.Run(GetMacroRegId("FTESTV"), inprng1, inprng2, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:Ftestv:469         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:FtestvQ:471        , Decompiled      , Sub FtestvQ(Optional inprng1 As Variant, Optional inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant)
+PCODE:VBA Functions and Subs:FtestvQ:472        , Decompiled      , xFtestvQ = Application.Run(GetMacroRegId("FTESTV?"), inprng1, inprng2, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:FtestvQ:473        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Histogram:475      , Decompiled      , Sub Histogram(inprng As Variant, Optional outrng As Variant, Optional binrng As Variant, Optional pareto As Variant, Optional chartc As Variant, Optional chart As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:Histogram:476      , Decompiled      , xHistogram = Application.Run(GetMacroRegId("HISTOGRAM"), inprng, outrng, binrng, pareto, chartc, chart, labels)
+PCODE:VBA Functions and Subs:Histogram:477      , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:HistogramQ:479     , Decompiled      , Sub HistogramQ(Optional inprng As Variant, Optional outrng As Variant, Optional binrng As Variant, Optional pareto As Variant, Optional chartc As Variant, Optional chart As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:HistogramQ:480     , Decompiled      , xHistogramQ = Application.Run(GetMacroRegId("HISTOGRAM?"), inprng, outrng, binrng, pareto, chartc, chart, labels)
+PCODE:VBA Functions and Subs:HistogramQ:481     , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Mcorrel:484        , Decompiled      , Sub Mcorrel(inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:Mcorrel:485        , Decompiled      , xMcorrel = Application.Run(GetMacroRegId("MCORREL"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:Mcorrel:486        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:McorrelQ:488       , Decompiled      , Sub McorrelQ(Optional inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:McorrelQ:489       , Decompiled      , xMcorrelQ = Application.Run(GetMacroRegId("MCORREL?"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:McorrelQ:490       , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Mcovar:492         , Decompiled      , Sub Mcovar(inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:Mcovar:493         , Decompiled      , xMcovar = Application.Run(GetMacroRegId("MCOVAR"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:Mcovar:494         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:McovarQ:496        , Decompiled      , Sub McovarQ(Optional inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:McovarQ:497        , Decompiled      , xMcovarQ = Application.Run(GetMacroRegId("MCOVAR?"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:McovarQ:498        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Moveavg:500        , Decompiled      , Sub Moveavg(inprng As Variant, Optional outrng As Variant, Optional interval As Variant, Optional stderrs As Variant, Optional chart As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:Moveavg:501        , Decompiled      , xMoveavg = Application.Run(GetMacroRegId("MOVEAVG"), inprng, outrng, interval, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:Moveavg:502        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:MoveavgQ:504       , Decompiled      , Sub MoveavgQ(Optional inprng As Variant, Optional outrng As Variant, Optional interval As Variant, Optional stderrs As Variant, Optional chart As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:MoveavgQ:505       , Decompiled      , xMoveavgQ = Application.Run(GetMacroRegId("MOVEAVG?"), inprng, outrng, interval, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:MoveavgQ:506       , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Pttestm:508        , Decompiled      , Sub Pttestm(inprng1 As Variant, inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant)
+PCODE:VBA Functions and Subs:Pttestm:509        , Decompiled      , xPttestm = Application.Run(GetMacroRegId("PTTESTM"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:Pttestm:510        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:PttestmQ:512       , Decompiled      , Sub PttestmQ(Optional inprng1 As Variant, Optional inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant)
+PCODE:VBA Functions and Subs:PttestmQ:513       , Decompiled      , xPttestmQ = Application.Run(GetMacroRegId("PTTESTM?"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:PttestmQ:514       , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Pttestv:516        , Decompiled      , Sub Pttestv(inprng1 As Variant, inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant)
+PCODE:VBA Functions and Subs:Pttestv:517        , Decompiled      , xPttestv = Application.Run(GetMacroRegId("PTTESTV"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:Pttestv:518        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:PttestvQ:520       , Decompiled      , Sub PttestvQ(Optional inprng1 As Variant, Optional inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant)
+PCODE:VBA Functions and Subs:PttestvQ:521       , Decompiled      , xPttestvQ = Application.Run(GetMacroRegId("PTTESTV?"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:PttestvQ:522       , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Ttestm:524         , Decompiled      , Sub Ttestm(inprng1 As Variant, inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant)
+PCODE:VBA Functions and Subs:Ttestm:525         , Decompiled      , xTtestm = Application.Run(GetMacroRegId("TTESTM"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:Ttestm:526         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:TtestmQ:528        , Decompiled      , Sub TtestmQ(Optional inprng1 As Variant, Optional inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant)
+PCODE:VBA Functions and Subs:TtestmQ:529        , Decompiled      , xTtestmQ = Application.Run(GetMacroRegId("TTESTM?"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:TtestmQ:530        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:zTestm:532         , Decompiled      , Sub zTestm(inprng1 As Variant, inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant, Optional var1 As Variant, Optional var2 As Variant)
+PCODE:VBA Functions and Subs:zTestm:533         , Decompiled      , xzTestm = Application.Run(GetMacroRegId("ZTESTM"), inprng1, inprng2, outrng, labels, alpha, difference, var1, var2)
+PCODE:VBA Functions and Subs:zTestm:534         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:zTestmQ:536        , Decompiled      , Sub zTestmQ(Optional inprng1 As Variant, Optional inprng2 As Variant, Optional outrng As Variant, Optional labels As Variant, Optional alpha As Variant, Optional difference As Variant, Optional var1 As Variant, Optional var2 As Variant)
+PCODE:VBA Functions and Subs:zTestmQ:537        , Decompiled      , xzTestmQ = Application.Run(GetMacroRegId("ZTESTM?"), inprng1, inprng2, outrng, labels, alpha, difference, var1, var2)
+PCODE:VBA Functions and Subs:zTestmQ:538        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Random:540         , Decompiled      , Sub Random(Optional outrng As Variant, Optional variables As Variant, Optional points As Variant, Optional distribution As Variant, Optional seed As Variant, Optional randarg1 As Variant, Optional randarg2 As Variant, Optional randarg3 As Variant, Optional randarg4 As Variant, Optional randarg5 As Variant)
+PCODE:VBA Functions and Subs:Random:541         , Decompiled      , xRandom = Application.Run(GetMacroRegId("RANDOM"), outrng, variables, points, distribution, seed, randarg1, randarg2, randarg3, randarg4, randarg5)
+PCODE:VBA Functions and Subs:Random:542         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:RandomQ:544        , Decompiled      , Sub RandomQ(Optional outrng As Variant, Optional variables As Variant, Optional points As Variant, Optional distribution As Variant, Optional seed As Variant, Optional randarg1 As Variant, Optional randarg2 As Variant, Optional randarg3 As Variant, Optional randarg4 As Variant, Optional randarg5 As Variant)
+PCODE:VBA Functions and Subs:RandomQ:545        , Decompiled      , xRandomQ = Application.Run(GetMacroRegId("RANDOM?"), outrng, variables, points, distribution, seed, randarg1, randarg2, randarg3, randarg4, randarg5)
+PCODE:VBA Functions and Subs:RandomQ:546        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:RankPerc:548       , Decompiled      , Sub RankPerc(inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:RankPerc:549       , Decompiled      , xRankPerc = Application.Run(GetMacroRegId("RANKPERC"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:RankPerc:550       , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:RankPercQ:552      , Decompiled      , Sub RankPercQ(Optional inprng As Variant, Optional outrng As Variant, Optional grouped As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:RankPercQ:553      , Decompiled      , xRankPercQ = Application.Run(GetMacroRegId("RANKPERC?"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:RankPercQ:554      , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Regress:556        , Decompiled      , Sub Regress(inpyrng As Variant, Optional inpxrng As Variant, Optional constant As Variant, Optional labels As Variant, Optional confid As Variant, Optional soutrng As Variant, Optional residuals As Variant, Optional sresiduals As Variant, Optional rplots As Variant, Optional lplots As Variant, Optional routrng As Variant, Optional nplots As Variant, Optional poutrng As Variant)
+PCODE:VBA Functions and Subs:Regress:557        , Decompiled      , xRegress = Application.Run(GetMacroRegId("REGRESS"), inpyrng, inpxrng, constant, labels, confid, soutrng, residuals, sresiduals, rplots, lplots, routrng, nplots, poutrng)
+PCODE:VBA Functions and Subs:Regress:558        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:RegressQ:560       , Decompiled      , Sub RegressQ(Optional inpyrng As Variant, Optional inpxrng As Variant, Optional constant As Variant, Optional labels As Variant, Optional confid As Variant, Optional soutrng As Variant, Optional residuals As Variant, Optional sresiduals As Variant, Optional rplots As Variant, Optional lplots As Variant, Optional routrng As Variant, Optional nplots As Variant, Optional poutrng As Variant)
+PCODE:VBA Functions and Subs:RegressQ:561       , Decompiled      , xRegressQ = Application.Run(GetMacroRegId("REGRESS?"), inpyrng, inpxrng, constant, labels, confid, soutrng, residuals, sresiduals, rplots, lplots, routrng, nplots, poutrng)
+PCODE:VBA Functions and Subs:RegressQ:562       , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:Sample:564         , Decompiled      , Sub Sample(inprng As Variant, Optional outrng As Variant, Optional method As Variant, Optional rate As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:Sample:565         , Decompiled      , xSample = Application.Run(GetMacroRegId("SAMPLE"), inprng, outrng, method, rate, labels)
+PCODE:VBA Functions and Subs:Sample:566         , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:SampleQ:568        , Decompiled      , Sub SampleQ(Optional inprng As Variant, Optional outrng As Variant, Optional method As Variant, Optional rate As Variant, Optional labels As Variant)
+PCODE:VBA Functions and Subs:SampleQ:569        , Decompiled      , xSampleQ = Application.Run(GetMacroRegId("SAMPLE?"), inprng, outrng, method, rate, labels)
+PCODE:VBA Functions and Subs:SampleQ:570        , Decompiled      , End Sub
+PCODE:VBA Functions and Subs:GetMacroRegId:7     , PartialEvaluation , ThisWorkbook.Sheets("REG").Range("ThisBook")
+PCODE:VBA Functions and Subs:GetMacroRegId:7     , PartialEvaluation , ThisWorkbook.Sheets("REG")
+PCODE:VBA Functions and Subs:Bin2Hex:12          , HostAction        , Application.Run(GetMacroRegId("BIN2HEX"), number, places)
+PCODE:VBA Functions and Subs:Bin2Oct:16          , HostAction        , Application.Run(GetMacroRegId("BIN2OCT"), number, places)
+PCODE:VBA Functions and Subs:Bin2Dec:20          , HostAction        , Application.Run(GetMacroRegId("BIN2DEC"), number)
+PCODE:VBA Functions and Subs:Dec2Bin:24          , HostAction        , Application.Run(GetMacroRegId("DEC2BIN"), number, places)
+PCODE:VBA Functions and Subs:Dec2Oct:28          , HostAction        , Application.Run(GetMacroRegId("DEC2OCT"), number, places)
+PCODE:VBA Functions and Subs:Dec2Hex:32          , HostAction        , Application.Run(GetMacroRegId("DEC2HEX"), number, places)
+PCODE:VBA Functions and Subs:Hex2Bin:36          , HostAction        , Application.Run(GetMacroRegId("HEX2BIN"), number, places)
+PCODE:VBA Functions and Subs:Hex2Dec:40          , HostAction        , Application.Run(GetMacroRegId("HEX2DEC"), number)
+PCODE:VBA Functions and Subs:Hex2Oct:44          , HostAction        , Application.Run(GetMacroRegId("HEX2OCT"), number, places)
+PCODE:VBA Functions and Subs:Oct2Dec:48          , HostAction        , Application.Run(GetMacroRegId("OCT2DEC"), number)
+PCODE:VBA Functions and Subs:Oct2Bin:52          , HostAction        , Application.Run(GetMacroRegId("OCT2BIN"), number, places)
+PCODE:VBA Functions and Subs:Oct2Hex:56          , HostAction        , Application.Run(GetMacroRegId("OCT2HEX"), number, places)
+PCODE:VBA Functions and Subs:Erf:63              , HostAction        , Application.Run(GetMacroRegId("ERF"), lower_limit, upper_limit)
+PCODE:VBA Functions and Subs:Erfc:67             , HostAction        , Application.Run(GetMacroRegId("ERFC"), x)
+PCODE:VBA Functions and Subs:Factdouble:71       , HostAction        , Application.Run(GetMacroRegId("FACTDOUBLE"), number)
+PCODE:VBA Functions and Subs:IsOdd:75            , HostAction        , Application.Run(GetMacroRegId("ISODD"), number)
+PCODE:VBA Functions and Subs:IsEven:79           , HostAction        , Application.Run(GetMacroRegId("ISEVEN"), number)
+PCODE:VBA Functions and Subs:SqrtPI:83           , HostAction        , Application.Run(GetMacroRegId("SQRTPI"), number)
+PCODE:VBA Functions and Subs:Quotient:87         , HostAction        , Application.Run(GetMacroRegId("QUOTIENT"), numerator, denominator)
+PCODE:VBA Functions and Subs:MRound:91           , HostAction        , Application.Run(GetMacroRegId("MROUND"), number, multiple)
+PCODE:VBA Functions and Subs:Delta:95            , HostAction        , Application.Run(GetMacroRegId("DELTA"), number1, number2)
+PCODE:VBA Functions and Subs:GeStep:99           , HostAction        , Application.Run(GetMacroRegId("GESTEP"), number, Step)
+PCODE:VBA Functions and Subs:BesselI:103         , HostAction        , Application.Run(GetMacroRegId("BESSELI"), x, n)
+PCODE:VBA Functions and Subs:BesselJ:107         , HostAction        , Application.Run(GetMacroRegId("BESSELJ"), x, n)
+PCODE:VBA Functions and Subs:BesselY:111         , HostAction        , Application.Run(GetMacroRegId("BESSELY"), x, n)
+PCODE:VBA Functions and Subs:BesselK:115         , HostAction        , Application.Run(GetMacroRegId("BESSELK"), x, n)
+PCODE:VBA Functions and Subs:Convert:119         , HostAction        , Application.Run(GetMacroRegId("CONVERT"), number, from_unit, to_unit)
+PCODE:VBA Functions and Subs:ImSub:126           , HostAction        , Application.Run(GetMacroRegId("IMSUB"), inumber1, inumber2)
+PCODE:VBA Functions and Subs:ImDiv:130           , HostAction        , Application.Run(GetMacroRegId("IMDIV"), inumber1, inumber2)
+PCODE:VBA Functions and Subs:ImConjugate:134     , HostAction        , Application.Run(GetMacroRegId("IMCONJUGATE"), inumber)
+PCODE:VBA Functions and Subs:ImSin:138           , HostAction        , Application.Run(GetMacroRegId("IMSIN"), inumber)
+PCODE:VBA Functions and Subs:ImCos:142           , HostAction        , Application.Run(GetMacroRegId("IMCOS"), inumber)
+PCODE:VBA Functions and Subs:ImExp:146           , HostAction        , Application.Run(GetMacroRegId("IMEXP"), inumber)
+PCODE:VBA Functions and Subs:ImLog10:150         , HostAction        , Application.Run(GetMacroRegId("IMLOG10"), inumber)
+PCODE:VBA Functions and Subs:ImLog2:154          , HostAction        , Application.Run(GetMacroRegId("IMLOG2"), inumber)
+PCODE:VBA Functions and Subs:ImLn:158            , HostAction        , Application.Run(GetMacroRegId("IMLN"), inumber)
+PCODE:VBA Functions and Subs:ImSqrt:162          , HostAction        , Application.Run(GetMacroRegId("IMSQRT"), inumber)
+PCODE:VBA Functions and Subs:ImAbs:166           , HostAction        , Application.Run(GetMacroRegId("IMABS"), inumber)
+PCODE:VBA Functions and Subs:ImArgument:170      , HostAction        , Application.Run(GetMacroRegId("IMARGUMENT"), inumber)
+PCODE:VBA Functions and Subs:ImReal:174          , HostAction        , Application.Run(GetMacroRegId("IMREAL"), inumber)
+PCODE:VBA Functions and Subs:Imaginary:178       , HostAction        , Application.Run(GetMacroRegId("IMAGINARY"), inumber)
+PCODE:VBA Functions and Subs:ImPower:182         , HostAction        , Application.Run(GetMacroRegId("IMPOWER"), inumber, number)
+PCODE:VBA Functions and Subs:Complex:186         , HostAction        , Application.Run(GetMacroRegId("COMPLEX"), real_num, i_num, suffix)
+PCODE:VBA Functions and Subs:SeriesSum:192       , HostAction        , Application.Run(GetMacroRegId("SERIESSUM"), x, n, m, coefficients)
+PCODE:VBA Functions and Subs:ImSum:196           , HostAction        , Application.Run(GetMacroRegId("IMSUM"), inumber1, inumber2, inumber3, inumber4, inumber5, inumber6, inumber7, inumber8, inumber9, inumber10, inumber11, inumber12, inumber13, inumber14, inumber15, inumber16, inumber17, inumber18, inumber19, inumber20, inumber21, inumber22, inumber23, inumber24, inumber25, inumber26, inumber27, inumber28, inumber29)
+PCODE:VBA Functions and Subs:ImProduct:200       , HostAction        , Application.Run(GetMacroRegId("IMPRODUCT"), inumber1, inumber2, inumber3, inumber4, inumber5, inumber6, inumber7, inumber8, inumber9, inumber10, inumber11, inumber12, inumber13, inumber14, inumber15, inumber16, inumber17, inumber18, inumber19, inumber20, inumber21, inumber22, inumber23, inumber24, inumber25, inumber26, inumber27, inumber28, inumber29)
+PCODE:VBA Functions and Subs:Lcm:204             , HostAction        , Application.Run(GetMacroRegId("LCM"), number1, number2, number3, number4, number5, number6, number7, number8, number9, number10, number11, number12, number13, number14, number15, number16, number17, number18, number19, number20, number21, number22, number23, number24, number25, number26, number27, number28, number29)
+PCODE:VBA Functions and Subs:Gcd:208             , HostAction        , Application.Run(GetMacroRegId("GCD"), number1, number2, number3, number4, number5, number6, number7, number8, number9, number10, number11, number12, number13, number14, number15, number16, number17, number18, number19, number20, number21, number22, number23, number24, number25, number26, number27, number28, number29)
+PCODE:VBA Functions and Subs:Multinomial:212     , HostAction        , Application.Run(GetMacroRegId("MULTINOMIAL"), number1, number2, number3, number4, number5, number6, number7, number8, number9, number10, number11, number12, number13, number14, number15, number16, number17, number18, number19, number20, number21, number22, number23, number24, number25, number26, number27, number28, number29)
+PCODE:VBA Functions and Subs:Weeknum:218         , HostAction        , Application.Run(GetMacroRegId("WEEKNUM"), serial_number, return_type)
+PCODE:VBA Functions and Subs:EoMonth:222         , HostAction        , Application.Run(GetMacroRegId("EOMONTH"), start_date, months)
+PCODE:VBA Functions and Subs:Workday:226         , HostAction        , Application.Run(GetMacroRegId("WORKDAY"), start_date, days, holidays)
+PCODE:VBA Functions and Subs:Networkdays:230     , HostAction        , Application.Run(GetMacroRegId("NETWORKDAYS"), start_date, end_date, holidays)
+PCODE:VBA Functions and Subs:Edate:236           , HostAction        , Application.Run(GetMacroRegId("EDATE"), start_date, months)
+PCODE:VBA Functions and Subs:Yearfrac:240        , HostAction        , Application.Run(GetMacroRegId("YEARFRAC"), start_date, end_date, basis)
+PCODE:VBA Functions and Subs:Coupdaybs:246       , HostAction        , Application.Run(GetMacroRegId("COUPDAYBS"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupdays:250        , HostAction        , Application.Run(GetMacroRegId("COUPDAYS"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupdaysnc:254      , HostAction        , Application.Run(GetMacroRegId("COUPDAYSNC"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupncd:258         , HostAction        , Application.Run(GetMacroRegId("COUPNCD"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Coupnum:262         , HostAction        , Application.Run(GetMacroRegId("COUPNUM"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Couppcd:266         , HostAction        , Application.Run(GetMacroRegId("COUPPCD"), settlement, maturity, frequency, basis)
+PCODE:VBA Functions and Subs:Cumipmt:272         , HostAction        , Application.Run(GetMacroRegId("CUMIPMT"), rate, nper, pv, start_period, end_period, type_payment)
+PCODE:VBA Functions and Subs:Cumprinc:276        , HostAction        , Application.Run(GetMacroRegId("CUMPRINC"), rate, nper, pv, start_period, end_period, type_payment)
+PCODE:VBA Functions and Subs:FvSchedule:280      , HostAction        , Application.Run(GetMacroRegId("FVSCHEDULE"), principal, schedule)
+PCODE:VBA Functions and Subs:XNpv:284            , HostAction        , Application.Run(GetMacroRegId("XNPV"), rate, values, dates)
+PCODE:VBA Functions and Subs:XIrr:288            , HostAction        , Application.Run(GetMacroRegId("XIRR"), values, dates, guess)
+PCODE:VBA Functions and Subs:Randbetween:294     , HostAction        , Application.Run(GetMacroRegId("RANDBETWEEN"), bottom, top)
+PCODE:VBA Functions and Subs:IsShared:301        , PartialEvaluation , Application.Workbooks(OutputBook)
+PCODE:VBA Functions and Subs:Amorlinc:308        , HostAction        , Application.Run(GetMacroRegId("AMORLINC"), cost, date_purchased, first_period, salvage, period, rate, year_basis)
+PCODE:VBA Functions and Subs:Amordegrc:312       , HostAction        , Application.Run(GetMacroRegId("AMORDEGRC"), cost, date_purchased, first_period, salvage, period, rate, year_basis)
+PCODE:VBA Functions and Subs:Effect:318          , HostAction        , Application.Run(GetMacroRegId("EFFECT"), nominal_rate, npery)
+PCODE:VBA Functions and Subs:Nominal:322         , HostAction        , Application.Run(GetMacroRegId("NOMINAL"), effect_rate, npery)
+PCODE:VBA Functions and Subs:Dollarde:328        , HostAction        , Application.Run(GetMacroRegId("DOLLARDE"), fractional_dollar, fraction)
+PCODE:VBA Functions and Subs:Dollarfr:332        , HostAction        , Application.Run(GetMacroRegId("DOLLARFR"), decimal_dollar, fraction)
+PCODE:VBA Functions and Subs:Accrint:338         , HostAction        , Application.Run(GetMacroRegId("ACCRINT"), issue, first_interest, settlement, rate, par, frequency, basis)
+PCODE:VBA Functions and Subs:Accrintm:342        , HostAction        , Application.Run(GetMacroRegId("ACCRINTM"), issue, settlement, rate, par, basis)
+PCODE:VBA Functions and Subs:Price:346           , HostAction        , Application.Run(GetMacroRegId("PRICE"), settlement, maturity, rate, yld, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:Yield:350           , HostAction        , Application.Run(GetMacroRegId("YIELD"), settlement, maturity, rate, par, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:Pricemat:354        , HostAction        , Application.Run(GetMacroRegId("PRICEMAT"), settlement, maturity, issue, rate, yld, basis)
+PCODE:VBA Functions and Subs:Yieldmat:358        , HostAction        , Application.Run(GetMacroRegId("YIELDMAT"), settlement, maturity, issue, rate, pr, basis)
+PCODE:VBA Functions and Subs:Pricedisc:362       , HostAction        , Application.Run(GetMacroRegId("PRICEDISC"), settlement, maturity, discount, redemption, basis)
+PCODE:VBA Functions and Subs:Yielddisc:366       , HostAction        , Application.Run(GetMacroRegId("YIELDDISC"), settlement, maturity, pr, redemption, basis)
+PCODE:VBA Functions and Subs:Disc:370            , HostAction        , Application.Run(GetMacroRegId("DISC"), settlement, maturity, pr, redemption, basis)
+PCODE:VBA Functions and Subs:Received:374        , HostAction        , Application.Run(GetMacroRegId("RECEIVED"), settlement, maturity, investment, discount, basis)
+PCODE:VBA Functions and Subs:Intrate:378         , HostAction        , Application.Run(GetMacroRegId("INTRATE"), settlement, maturity, investment, redemption, basis)
+PCODE:VBA Functions and Subs:Tbillprice:382      , HostAction        , Application.Run(GetMacroRegId("TBILLPRICE"), settlement, maturity, discount)
+PCODE:VBA Functions and Subs:Tbillyield:386      , HostAction        , Application.Run(GetMacroRegId("TBILLYIELD"), settlement, maturity, pr)
+PCODE:VBA Functions and Subs:Tbilleq:390         , HostAction        , Application.Run(GetMacroRegId("TBILLEQ"), settlement, maturity, discount)
+PCODE:VBA Functions and Subs:Duration:394        , HostAction        , Application.Run(GetMacroRegId("DURATION"), settlement, maturity, coupon, yld, frequency, basis)
+PCODE:VBA Functions and Subs:MDuration:398       , HostAction        , Application.Run(GetMacroRegId("MDURATION"), settlement, maturity, coupon, yld, frequency, basis)
+PCODE:VBA Functions and Subs:OddFPrice:402       , HostAction        , Application.Run(GetMacroRegId("ODDFPRICE"), settlement, maturity, issue, first_coupon, rate, yld, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:OddFYield:406       , HostAction        , Application.Run(GetMacroRegId("ODDFYIELD"), settlement, maturity, issue, first_coupon, rate, pr, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:OddLPrice:410       , HostAction        , Application.Run(GetMacroRegId("ODDLPRICE"), settlement, maturity, last_interest, rate, yld, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:OddLYield:414       , HostAction        , Application.Run(GetMacroRegId("ODDLYIELD"), settlement, maturity, last_interest, rate, pr, redemption, frequency, basis)
+PCODE:VBA Functions and Subs:Anova1:420          , HostAction        , Application.Run(GetMacroRegId("ANOVA1"), inprng, outrng, grouped, labels, alpha)
+PCODE:VBA Functions and Subs:Anova1Q:424         , HostAction        , Application.Run(GetMacroRegId("ANOVA1?"), inprng, outrng, grouped, labels, alpha)
+PCODE:VBA Functions and Subs:Anova2:428          , HostAction        , Application.Run(GetMacroRegId("ANOVA2"), inprng, outrng, sample_rows, alpha)
+PCODE:VBA Functions and Subs:Anova2Q:432         , HostAction        , Application.Run(GetMacroRegId("ANOVA2?"), inprng, outrng, sample_rows, alpha)
+PCODE:VBA Functions and Subs:Anova3:436          , HostAction        , Application.Run(GetMacroRegId("ANOVA3"), inprng, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:Anova3Q:440         , HostAction        , Application.Run(GetMacroRegId("ANOVA3?"), inprng, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:Descr:444           , HostAction        , Application.Run(GetMacroRegId("DESCR"), inprng, outrng, grouped, labels, summary, ds_large, ds_small, confid)
+PCODE:VBA Functions and Subs:DescrQ:448          , HostAction        , Application.Run(GetMacroRegId("DESCR?"), inprng, outrng, grouped, labels, summary, ds_large, ds_small, confid)
+PCODE:VBA Functions and Subs:Expon:452           , HostAction        , Application.Run(GetMacroRegId("EXPON"), inprng, outrng, damp, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:ExponQ:456          , HostAction        , Application.Run(GetMacroRegId("EXPON?"), inprng, outrng, damp, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:Fourier:460         , HostAction        , Application.Run(GetMacroRegId("FOURIER"), inprng, outrng, inverse, labels)
+PCODE:VBA Functions and Subs:FourierQ:464        , HostAction        , Application.Run(GetMacroRegId("FOURIER?"), inprng, outrng, inverse, labels)
+PCODE:VBA Functions and Subs:Ftestv:468          , HostAction        , Application.Run(GetMacroRegId("FTESTV"), inprng1, inprng2, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:FtestvQ:472         , HostAction        , Application.Run(GetMacroRegId("FTESTV?"), inprng1, inprng2, outrng, labels, alpha)
+PCODE:VBA Functions and Subs:Histogram:476       , HostAction        , Application.Run(GetMacroRegId("HISTOGRAM"), inprng, outrng, binrng, pareto, chartc, chart, labels)
+PCODE:VBA Functions and Subs:HistogramQ:480      , HostAction        , Application.Run(GetMacroRegId("HISTOGRAM?"), inprng, outrng, binrng, pareto, chartc, chart, labels)
+PCODE:VBA Functions and Subs:Mcorrel:485         , HostAction        , Application.Run(GetMacroRegId("MCORREL"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:McorrelQ:489        , HostAction        , Application.Run(GetMacroRegId("MCORREL?"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:Mcovar:493          , HostAction        , Application.Run(GetMacroRegId("MCOVAR"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:McovarQ:497         , HostAction        , Application.Run(GetMacroRegId("MCOVAR?"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:Moveavg:501         , HostAction        , Application.Run(GetMacroRegId("MOVEAVG"), inprng, outrng, interval, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:MoveavgQ:505        , HostAction        , Application.Run(GetMacroRegId("MOVEAVG?"), inprng, outrng, interval, stderrs, chart, labels)
+PCODE:VBA Functions and Subs:Pttestm:509         , HostAction        , Application.Run(GetMacroRegId("PTTESTM"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:PttestmQ:513        , HostAction        , Application.Run(GetMacroRegId("PTTESTM?"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:Pttestv:517         , HostAction        , Application.Run(GetMacroRegId("PTTESTV"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:PttestvQ:521        , HostAction        , Application.Run(GetMacroRegId("PTTESTV?"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:Ttestm:525          , HostAction        , Application.Run(GetMacroRegId("TTESTM"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:TtestmQ:529         , HostAction        , Application.Run(GetMacroRegId("TTESTM?"), inprng1, inprng2, outrng, labels, alpha, difference)
+PCODE:VBA Functions and Subs:zTestm:533          , HostAction        , Application.Run(GetMacroRegId("ZTESTM"), inprng1, inprng2, outrng, labels, alpha, difference, var1, var2)
+PCODE:VBA Functions and Subs:zTestmQ:537         , HostAction        , Application.Run(GetMacroRegId("ZTESTM?"), inprng1, inprng2, outrng, labels, alpha, difference, var1, var2)
+PCODE:VBA Functions and Subs:Random:541          , HostAction        , Application.Run(GetMacroRegId("RANDOM"), outrng, variables, points, distribution, seed, randarg1, randarg2, randarg3, randarg4, randarg5)
+PCODE:VBA Functions and Subs:RandomQ:545         , HostAction        , Application.Run(GetMacroRegId("RANDOM?"), outrng, variables, points, distribution, seed, randarg1, randarg2, randarg3, randarg4, randarg5)
+PCODE:VBA Functions and Subs:RankPerc:549        , HostAction        , Application.Run(GetMacroRegId("RANKPERC"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:RankPercQ:553       , HostAction        , Application.Run(GetMacroRegId("RANKPERC?"), inprng, outrng, grouped, labels)
+PCODE:VBA Functions and Subs:Regress:557         , HostAction        , Application.Run(GetMacroRegId("REGRESS"), inpyrng, inpxrng, constant, labels, confid, soutrng, residuals, sresiduals, rplots, lplots, routrng, nplots, poutrng)
+PCODE:VBA Functions and Subs:RegressQ:561        , HostAction        , Application.Run(GetMacroRegId("REGRESS?"), inpyrng, inpxrng, constant, labels, confid, soutrng, residuals, sresiduals, rplots, lplots, routrng, nplots, poutrng)
+PCODE:VBA Functions and Subs:Sample:565          , HostAction        , Application.Run(GetMacroRegId("SAMPLE"), inprng, outrng, method, rate, labels)
+PCODE:VBA Functions and Subs:SampleQ:569         , HostAction        , Application.Run(GetMacroRegId("SAMPLE?"), inprng, outrng, method, rate, labels)

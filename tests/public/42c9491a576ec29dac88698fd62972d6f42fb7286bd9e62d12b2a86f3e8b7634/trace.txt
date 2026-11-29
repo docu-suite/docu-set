@@ -1,5 +1,5 @@
 DOC:document                                     , Load              , opened Word macro-enabled document (.docm); container: OPC/OOXML ZIP package
-DOC:document                                     , RuntimeWarning    , VBA project warning: recovered VBA project from orphaned CFB directory streams
+DOC:document                                     , RuntimeWarning    , VBA project warning: recovered VBA project from orphaned CFB directory streams; normal storage traversal did not establish a reachable VBA project
 DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Document_Open
 VBA:ThisDocument.cls:28::ChangeNumbers           , StringValue       , text1 -> "filetest.EXE"
 VBA:ThisDocument.cls:29::ChangeNumbers           , EnvEmulation      , Environ("AppData") -> "C:\\Users\\Public\\AppData\\Roaming"

@@ -1,4 +1,4 @@
 sha256: "b0b472740b65d95b58fb9f5d559e6e3db57f45a461abcea4595541d59274b5b7"
 format: "cfb"
-description: "Standalone VBA project CFB where PROJECT lists ThisWorkbook but dir omits its module block; useful for compiled-only P-code module recovery and Workbook_Open emulation."
+description: "Standalone VBA project CFB with source and compiled P-code for ThisWorkbook. Its dir stream records the source offset and identifies a worksheet module whose ANSI name is lossy. The case exercises Workbook_Open emulation."
 references: []

@@ -40,7 +40,6 @@ PCODE:NewMacros:Auto_Open:19                     , HostAction        , kernel32!
 PCODE:NewMacros:Auto_Open:19                     , FullEvaluation    , Csv -> 4096
 PCODE:NewMacros:Auto_Open:20                     , FullEvaluation    , Nmyj -> 0
 PCODE:NewMacros:Auto_Open:22                     , FullEvaluation    , Loym -> 72
-PCODE:NewMacros:Auto_Open:22                     , FullEvaluation    , Csv -> 4096
 PCODE:NewMacros:Auto_Open:22                     , HostAction        , kernel32!RtlMoveMemory(4096, BYTES[1](48), 1)
 PCODE:NewMacros:Auto_Open:20                     , FullEvaluation    , Nmyj -> 1
 PCODE:NewMacros:Auto_Open:22                     , FullEvaluation    , Loym -> 131

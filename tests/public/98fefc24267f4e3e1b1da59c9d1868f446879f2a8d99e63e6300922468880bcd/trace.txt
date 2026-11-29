@@ -1,6 +1,6 @@
 DOC:document                                     , Load              , opened Word 97-2003 document (.doc); container: CFB compound file
 DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
-DOC:document                                     , EmulationFlow     , VBA P-code flow: exact; entrypoints: NewMacros::AutoOpen, NewMacros::Auto_Open, NewMacros::Workbook_Open
+DOC:document                                     , EmulationFlow     , VBA P-code flow: exact; entrypoint: NewMacros::AutoOpen
 VBA-PCode:NewMacros:69::AutoOpen                 , CallEvaluation    , Auto_Open()
 VBA-PCode:NewMacros:54::Auto_Open                , EnvEmulation      , Environ("windir") -> "C:\\Windows"
 VBA-PCode:NewMacros:59::Auto_Open                , StringValue       , sProc -> "C:\\Windows\\\\SysWOW64\\\\rundll32.exe"
@@ -16,7 +16,6 @@ WINRT                                            , CallDLL           , kernel32.
 VBA-PCode:NewMacros:61::Auto_Open                , FullEvaluation    , rwxpage -> 4096
 VBA-PCode:NewMacros:62::Auto_Open                , FullEvaluation    , offset -> 0
 VBA-PCode:NewMacros:64::Auto_Open                , FullEvaluation    , myByte -> -4
-VBA-PCode:NewMacros:64::Auto_Open                , FullEvaluation    , rwxpage -> 4096
 VBA-PCode:NewMacros:64::Auto_Open                , HostAction        , kernel32!WriteProcessMemory(1, 4096, -4, 1, 0)
 WINRT                                            , CallDLL           , kernel32.WriteProcessMemory(hProcess=1,lpBaseAddress=0x1000,lpBuffer=BYTES[1](FC),nSize=1,lpNumberOfBytesWritten=0x0) -> TRUE [FullEvaluation]
 VBA-PCode:NewMacros:62::Auto_Open                , FullEvaluation    , offset -> 1
@@ -3362,5 +3361,3 @@ WINRT                                            , CallDLL           , kernel32.
 VBA-PCode:NewMacros:66::Auto_Open                , HostAction        , kernel32!CreateRemoteThread(1, 0, 0, 4096, 0, 0, 0)
 WINRT                                            , CallDLL           , kernel32.CreateRemoteThread(hProcess=1,lpThreadAttributes=0x0,dwStackSize=0,lpStartAddress=0x1000,lpParameter=0x0,dwCreationFlags=0x0,lpThreadId=0x0) -> 0x1 [FullEvaluation]
 VBA-PCode:NewMacros:66::Auto_Open                , FullEvaluation    , res -> 1
-VBA-PCode:NewMacros:72::Workbook_Open            , CallEvaluation    , Auto_Open()
-VBA-PCode:NewMacros:69::AutoOpen                 , CallEvaluation    , Auto_Open()

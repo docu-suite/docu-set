@@ -1565,7 +1565,6 @@ PCODE:NewMacros:Test:1517                        , FullEvaluation    , sngFuncti
 PCODE:NewMacros:Test:1517                        , FullEvaluation    , blnFile -> 1
 PCODE:NewMacros:Test:1518                        , HostAction        , kernel32!VirtualAllocEx(1, 0, bytString, 4096, 4)
 PCODE:NewMacros:Test:1518                        , FullEvaluation    , gsngChecksum -> 4096
-PCODE:NewMacros:Test:1519                        , FullEvaluation    , gsngChecksum -> 4096
 PCODE:NewMacros:Test:1519                        , HostAction        , kernel32!WriteProcessMemory(1, 4096, data, bytString, 0)
 PCODE:NewMacros:Test:1519                        , FullEvaluation    , blnFile -> 1
 PCODE:NewMacros:Test:1520                        , HostAction        , kernel32!WriteProcessMemory(1, 4096, bytString, 32, strFound)

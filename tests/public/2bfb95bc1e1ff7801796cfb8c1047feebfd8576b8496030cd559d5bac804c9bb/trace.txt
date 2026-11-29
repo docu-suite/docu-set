@@ -24,7 +24,6 @@ VBA-PCode:NewMacros:1517::Test                   , FullEvaluation    , blnFile -
 VBA-PCode:NewMacros:1518::Test                   , HostAction        , kernel32!VirtualAllocEx(1, 0, bytString, 4096, 4)
 WINRT                                            , CallDLL           , kernel32.VirtualAllocEx(hProcess=1,lpAddress=0x0,dwSize=bytString,flAllocationType=0x1000,flProtect=0x4) -> 0x1000 [FullEvaluation]
 VBA-PCode:NewMacros:1518::Test                   , FullEvaluation    , gsngChecksum -> 4096
-VBA-PCode:NewMacros:1519::Test                   , FullEvaluation    , gsngChecksum -> 4096
 VBA-PCode:NewMacros:1519::Test                   , HostAction        , kernel32!WriteProcessMemory(1, 4096, data, bytString, 0)
 WINRT                                            , CallDLL           , kernel32.WriteProcessMemory(hProcess=1,lpBaseAddress=0x1000,lpBuffer=data,nSize=bytString,lpNumberOfBytesWritten=0x0) -> TRUE [FullEvaluation]
 VBA-PCode:NewMacros:1519::Test                   , FullEvaluation    , blnFile -> 1

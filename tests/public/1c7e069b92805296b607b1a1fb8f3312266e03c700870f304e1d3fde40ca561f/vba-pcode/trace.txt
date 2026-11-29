@@ -1588,7 +1588,7 @@ PCODE:frmImmissione:CommandButton_OK_Click:41    , HostAction        , Applicati
 PCODE:frmImmissione:CommandButton_OK_Click:43    , HostAction        , Unload(Me)
 PCODE:frmImmissione:Text_DataUltimoContatto_BeforeUpdate:48 , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
 PCODE:frmImmissione:Text_DataPrimoContatto_BeforeUpdate:53 , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
-PCODE:frmImmissione:Text_DataRichiamare_BeforeUpdate:58 , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa oppure \"\"NR\"\" se non c\'\u{e8} bisogno di richiamare")
+PCODE:frmImmissione:Text_DataRichiamare_BeforeUpdate:58 , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa oppure \"NR\" se non c\'\u{e8} bisogno di richiamare")
 PCODE:frmImmissione:Text_Data_Ordine_BeforeUpdate:63 , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
 PCODE:frmImmissione:Text_chiamato_non_risp_BeforeUpdate:68 , HostAction        , MsgBox("Immettere solo valori in formato data: gg/mm/aaaa")
 PCODE:frmImmissione:UserForm_Initialize:73       , PartialEvaluation , Cells(ActiveCell.Row, Range("Col_Cognome").Column)
@@ -3892,7 +3892,7 @@ PCODE:Macro_su_CC:Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard:61
 PCODE:Macro_su_CC:Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard:620 , HostAction        , Cells(currentRow, Col_P_Pieno).ClearContents
 PCODE:Macro_su_CC:Rendi_Modificabile_Cod_Descr_Prezzo_di_un_Prodotto_Standard:621 , HostAction        , Application.Run(Range("Macro.xls!Proteggi_Foglio"))
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:637 , FullEvaluation    , rng[Excel.Range] -> Range("Area_Descrizioni")
-PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:640 , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"\"Area_Descrizioni\"\", quindi non sar\u{e0} fatta la verifica sulla dicitura dei Parapetti")
+PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:640 , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"Area_Descrizioni\", quindi non sar\u{e0} fatta la verifica sulla dicitura dei Parapetti")
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:689 , FullEvaluation    , areaDescrizione[Excel.Range] -> Range("Area_Descrizioni")
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:711 , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(parola, LookAt: xlPart, LookIn: xlValues, MatchCase: false)
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:732 , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(parola, LookIn: xlValues, LookAt: xlPart, MatchCase: false)
@@ -3901,7 +3901,7 @@ PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:759 , PartialEvaluation , areaDe
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:777 , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(Nota, LookIn: xlValues, LookAt: xlPart, MatchCase: false)
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Parapetto:795 , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(Nota, LookIn: xlValues, LookAt: xlPart, MatchCase: false)
 PCODE:Macro_su_CC:Controlla_Scritta_Soppalco_senza_Letto:891 , FullEvaluation    , rng[Excel.Range] -> Range("Area_Descrizioni")
-PCODE:Macro_su_CC:Controlla_Scritta_Soppalco_senza_Letto:894 , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"\"Area_Descrizioni\"\", quindi non sar\u{e0} fatta la verifica se la scritta \"\"soppalco\"\" \u{e8} preceduta dalla scritta \"\"Letto\"\" ")
+PCODE:Macro_su_CC:Controlla_Scritta_Soppalco_senza_Letto:894 , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"Area_Descrizioni\", quindi non sar\u{e0} fatta la verifica se la scritta \"soppalco\" \u{e8} preceduta dalla scritta \"Letto\" ")
 PCODE:Macro_su_CC:Controlla_Scritta_Soppalco_senza_Letto:916 , PartialEvaluation , UCase(cella.Value)
 PCODE:Macro_su_CC:Controlla_Scritta_Soppalco_senza_Letto:917 , FullEvaluation    , i -> 1
 PCODE:Macro_su_CC:Controlla_Scritta_Soppalco_senza_Letto:922 , HostAction        , MsgBox("Trovato \'SOPPALCO\' senza \'LETTO\' nella cella selezionata")
@@ -3912,7 +3912,7 @@ PCODE:Macro_su_CC:Pulsante_Preventivo_Clic:954   , HostAction        , Range(Cam
 PCODE:Macro_su_CC:Pulsante_Preventivo_Clic:962   , HostAction        , MsgBox("Passando da preventivo a ordine \u{e8} necessario inserire una nuova data d\'ordine")
 PCODE:Macro_su_CC:Pulsante_Preventivo_Clic:963   , HostAction        , Range("Data_ordine").Select
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Prezzo_Parapetto:981 , FullEvaluation    , rng[Excel.Range] -> Range("Area_Descrizioni")
-PCODE:Macro_su_CC:Trova_se_manca_Nota_Prezzo_Parapetto:984 , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"\"Area_Descrizioni\"\", quindi non sar\u{e0} fatta la verifica sulla frase per i Parapetti prezzati")
+PCODE:Macro_su_CC:Trova_se_manca_Nota_Prezzo_Parapetto:984 , HostAction        , MsgBox("Questo file con contiene la definizione dell\' \"Area_Descrizioni\", quindi non sar\u{e0} fatta la verifica sulla frase per i Parapetti prezzati")
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Prezzo_Parapetto:1007 , FullEvaluation    , areaDescrizione[Excel.Range] -> Range("Area_Descrizioni")
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Prezzo_Parapetto:1018 , PartialEvaluation , Range("[Macro.xls]Macro1!Col_P_Tot_Prod_Conf")
 PCODE:Macro_su_CC:Trova_se_manca_Nota_Prezzo_Parapetto:1060 , FullEvaluation    , cellaTrovata[Excel.Range] -> areaDescrizione.Find(Nota, LookIn: xlValues, LookAt: xlPart, MatchCase: false)

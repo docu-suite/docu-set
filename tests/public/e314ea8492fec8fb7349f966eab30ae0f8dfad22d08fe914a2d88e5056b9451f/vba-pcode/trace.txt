@@ -1,5 +1,4 @@
 PCODE:project                                    , Decode          , project=1 source=e314ea8492fec8fb7349f966eab30ae0f8dfad22d08fe914a2d88e5056b9451f
-PCODE:ThisWorkbook                              , Decode          , compiled_size=978, body_size=14, lines=1, instructions=1
 PCODE:NT Reg Code                               , Decode          , compiled_size=8815, body_size=1686, lines=117, instructions=293
 PCODE:NT Reg Code:3                             , Declaration     , SZREGPATH As String = "Software\\Microsoft\\Office\\8.0\\Excel\\"
 PCODE:NT Reg Code:5                             , Declaration     , HKEY_CLASSES_ROOT As Long = 2147483648
@@ -121,3 +120,4 @@ PCODE:NT Reg Code:94                             , FullEvaluation    , lType -> 
 PCODE:NT Reg Code:94                             , PartialEvaluation , VC839NBmC(hkeyXL5, szKey, 0, 1, CStr(Value), lcbValue)
 PCODE:NT Reg Code:103                            , PartialEvaluation , XX348HJKL(hkeyXL5)
 PCODE:NT Reg Code:112                            , CallEvaluation    , X39f0392vv(szSection, szKey, vDefaultValue)
+PCODE:ThisWorkbook                              , Decode          , compiled_size=978, body_size=14, lines=1, instructions=1

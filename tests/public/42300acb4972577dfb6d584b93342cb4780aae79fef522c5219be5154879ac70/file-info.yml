@@ -1,0 +1,161 @@
+file:
+  name: 42300acb4972577dfb6d584b93342cb4780aae79fef522c5219be5154879ac70
+  sha256: 42300acb4972577dfb6d584b93342cb4780aae79fef522c5219be5154879ac70
+  size: 446976
+  container: cfb
+  format: xls
+  office_family: excel
+  metadata:
+    codepage: 1252
+    title: Analysis ToolPak - VBA
+    author: Microsoft Corporation
+    application: Microsoft Excel
+    created: 10.07.1996 23:29:04 UTC
+  features:
+    vba_project: true
+    xlm_macros: true
+  inherited_features:
+    vba_project: true
+    xlm_macros: true
+  cfb:
+    sector_size: 512
+    fat_sector_count: 7
+    first_directory_sector: 1
+    root_clsid: 00020820-0000-0000-C000-000000000046
+    root_clsid_info:
+      name: Microsoft Excel 97-2003 Worksheet
+      references:
+      - https://strontic.github.io/xcyclopedia/library/clsid_00020820-0000-0000-C000-000000000046.html
+      notes:
+      - 'ProgID: Excel.Sheet.8'
+    stream_count: 16
+    storage_count: 3
+    entries:
+    - path: /
+      type: storage
+    - path: "/\x01CompObj"
+      type: stream
+      size: 102
+      sha256: 6127333ed6158ab2307d66450bf25d8104d511c0f93b47e4decd86ab4476a9cc
+    - path: /Workbook
+      type: stream
+      size: 34869
+      sha256: 5257bba35579838e725c0e059a9f5d19c124c220aa127d10d8778b5e10e08c76
+    - path: /_VBA_PROJECT_CUR
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA
+      type: storage
+    - path: /_VBA_PROJECT_CUR/VBA/dir
+      type: stream
+      size: 593
+      sha256: 4d57263e137675d6e9e52f50043de31d8f1ae8736167a0072f40e99600a6d068
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_0
+      type: stream
+      size: 7792
+      sha256: 07c61aec4a97ec9dcfd1854fee9fcb7b5132cb696d9539559718f07d57a4dcb1
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_1
+      type: stream
+      size: 11268
+      sha256: b9885992d5b4e89f76d1fb22a3ea1f153fce82632bb2b21c75f1ca94ddef754f
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_2
+      type: stream
+      size: 62180
+      sha256: 3e7dc1f37b96ccb137cf5a6cb10e397ec8b7e4bb771820dad0eb8f06ba51ee62
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_3
+      type: stream
+      size: 11899
+      sha256: 747fd4674829dfba82278ce882cc4b7913f9a84f88cd4d37dd976648c651682a
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_4
+      type: stream
+      size: 274
+      sha256: cd253b6a64c7b0c013b21a59a25b0dc3b67a08ca79d0d67425986fdd8997fae8
+    - path: /_VBA_PROJECT_CUR/VBA/__SRP_5
+      type: stream
+      size: 72
+      sha256: 3b6890cf572c5d42b477a0ffe6ce09a7b87ba9bff1a5bea2ad1b89414c50eeb1
+    - path: /_VBA_PROJECT_CUR/VBA/ThisWorkbook
+      type: stream
+      size: 1134
+      sha256: f8d29930fa57bedb54d04e5d63758072fe950112a4616bf79f5b305e589c4e57
+    - path: /_VBA_PROJECT_CUR/VBA/_VBA_PROJECT
+      type: stream
+      size: 90678
+      sha256: 8dc05d5db60026df705e3cb11c0994a2e7e9bc5e2a5100698cca964e5e3b8bce
+    - path: /_VBA_PROJECT_CUR/VBA/VBA Functions and Subs
+      type: stream
+      size: 214264
+      sha256: f6f0017964a18eadbd97715ed6022c4c763a3a1b221919553c3ca9420b1dba4a
+    - path: /_VBA_PROJECT_CUR/PROJECT
+      type: stream
+      size: 443
+      sha256: c616fe338bacd6b710bcbd1a9e8bf6e737b3eb008aa0a1962dca845dac118f01
+    - path: /_VBA_PROJECT_CUR/PROJECTwm
+      type: stream
+      size: 110
+      sha256: a6db6cc7a99caa36723749e2d643961361f566bc58d9ee76ddc429ea3623a0db
+    - path: "/\x05SummaryInformation"
+      type: stream
+      size: 292
+      sha256: 32c9baf8323df959f266663089eedb230306297db5e12dad77cab43fdb4cb7f2
+    - path: "/\x05DocumentSummaryInformation"
+      type: stream
+      size: 412
+      sha256: 46be392df687c3827e6607625ddb1e09a9f8fe43fc12947b0bbbd4b2ab06c403
+  vba_projects:
+  - source: 42300acb4972577dfb6d584b93342cb4780aae79fef522c5219be5154879ac70
+    source_sha256: 42300acb4972577dfb6d584b93342cb4780aae79fef522c5219be5154879ac70
+    codepage: 1252
+    name: atpvbaen.xls
+    id: '{985467A5-2EC0-11D0-889F-00A0C90A90BF}'
+    protected: true
+    protection:
+      cmg_len: 26
+      dpb_len: 42
+      gc_len: 18
+    entries:
+    - kind: module
+      name: VBA Functions and Subs
+      raw_value: VBA Functions and Subs
+    - kind: document
+      name: ThisWorkbook
+      raw_value: ThisWorkbook/&H00000000
+    references:
+    - kind: registered
+      name: stdole
+      raw_value: '*\G{00020430-0000-0000-C000-000000000046}#2.0#0#c:\excel96\stdole2.tlb#OLE Automation'
+      guid: 00020430-0000-0000-C000-000000000046
+      version: '2.0'
+      lcid: '0'
+      path: c:\excel96\stdole2.tlb
+      description: OLE Automation
+    - kind: control
+      name: MSForms
+      raw_value: '*\G{5775BEC6-2C2A-11D0-889F-00A0C90A90BF}#2.0#0#C:\TEMP\VBE\MSForms.EXD#Microsoft Forms 2.0 Object Library'
+      guid: 5775BEC6-2C2A-11D0-889F-00A0C90A90BF
+      version: '2.0'
+      lcid: '0'
+      cookie: '1'
+      path: C:\TEMP\VBE\MSForms.EXD
+      description: Microsoft Forms 2.0 Object Library
+    modules:
+    - name: VBA Functions and Subs
+      kind: procedural
+      stream: VBA Functions and Subs
+      sha256: 2416fd01c36d5f8ba380d727e094d5369fa9161b1d1aa586317ed5f91b1e734a
+      stream_size: 214264
+      stream_sha256: f6f0017964a18eadbd97715ed6022c4c763a3a1b221919553c3ca9420b1dba4a
+      source_offset: 197379
+      pcode:
+        compiled_sha256: 33fd2cfe8d79b6dc6857bc458ff7bef738f84a19ad9734b65cac0b62958f5d0e
+        version: 94
+        vba_version: 5
+        line_count: 571
+        line_table_offset: 180583
+        pcode_start: 187451
+    - name: ThisWorkbook
+      kind: document_or_class
+      stream: ThisWorkbook
+      sha256: 88addaab07cf4a9be0cb0bea6b458e0b0bf13e0ab78fa001ea901329c5076704
+      stream_size: 1134
+      stream_sha256: f8d29930fa57bedb54d04e5d63758072fe950112a4616bf79f5b305e589c4e57
+      source_offset: 968

@@ -85,7 +85,6 @@ PCODE:NewMacros:Auto_Open:61                     , HostAction        , kernel32!
 PCODE:NewMacros:Auto_Open:61                     , FullEvaluation    , rwxpage -> 4096
 PCODE:NewMacros:Auto_Open:62                     , FullEvaluation    , offset -> 0
 PCODE:NewMacros:Auto_Open:64                     , FullEvaluation    , myByte -> -4
-PCODE:NewMacros:Auto_Open:64                     , FullEvaluation    , rwxpage -> 4096
 PCODE:NewMacros:Auto_Open:64                     , HostAction        , kernel32!WriteProcessMemory(1, 4096, -4, 1, 0)
 PCODE:NewMacros:Auto_Open:62                     , FullEvaluation    , offset -> 1
 PCODE:NewMacros:Auto_Open:64                     , FullEvaluation    , myByte -> -24

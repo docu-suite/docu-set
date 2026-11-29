@@ -719,7 +719,7 @@ PCODE:Program:Tool_Dutoan2000:65                 , HostAction        , Toolbars(
 PCODE:Program:Tool_Dutoan2000:67                 , HostAction        , Toolbars("Du Toan 2012", Button: 211, Before: 22).ToolbarButtons.Add(<omitted>, <omitted>)
 PCODE:Program:Tool_Dutoan2000:69                 , HostAction        , Toolbars("Du Toan 2012", Button: 22, Before: 23).ToolbarButtons.Add(<omitted>, <omitted>)
 PCODE:Program:AnOK:101                           , HostAction        , Columns("K:K").Select
-PCODE:Program:MainDutoanOpen082003:110           , HostAction        , MsgBox("Ch\u{b9}y CONTROLPANEL - REGIONAL SETTINGS PROPERTIES\r\u{a7}\u{c6}t l\u{b9}i c\u{b8}c ch\u{d5} \u{ae}\u{e9} :\rREGIONAL SETTINGS - ENGLISH (UNITED STATES)\rNUMBER - DECCIMAL SYMBOL l\u{b5} d\u{ca}u Ph\u{c8}y \", \"\rDIGIT GROUPING SYMBOL l\u{b5} d\u{ca}u Ch\u{ca}m \".\"\rLIST SEPARATOR l\u{b5} d\u{ca}u Ph\u{c8}y \", \"", 16, "Du Toan 2012")
+PCODE:Program:MainDutoanOpen082003:110           , HostAction        , MsgBox("Ch\u{b9}y CONTROLPANEL - REGIONAL SETTINGS PROPERTIES\r\u{a7}\u{c6}t l\u{b9}i c\u{b8}c ch\u{d5} \u{ae}\u{e9} :\rREGIONAL SETTINGS - ENGLISH (UNITED STATES)\rNUMBER - DECCIMAL SYMBOL l\u{b5} d\u{ca}u Ph\u{c8}y \",\"\rDIGIT GROUPING SYMBOL l\u{b5} d\u{ca}u Ch\u{ca}m \".\"\rLIST SEPARATOR l\u{b5} d\u{ca}u Ph\u{c8}y \",\"", 16, "Du Toan 2012")
 PCODE:Program:MainDutoanOpen082003:112           , HostAction        , Application.Run(Macro: "dt972000.xla!MainDutoan")
 PCODE:Program:Auto_Close:117                     , HostAction        , Toolbars("Du Toan 2012").Delete
 PCODE:Program:Auto_Close:118                     , HostAction        , Application.Run(Macro: "dt972000.xla!ExitDutoan")
@@ -805,7 +805,7 @@ PCODE:Program:Hien_DMTHEP:481                    , HostAction        , Range("A7
 PCODE:Program:Hien_DMTHEP:484                    , PartialEvaluation , "5".Select
 PCODE:Program:Hien_DMTHEP:485                    , HostAction        , Range("A7").Select
 PCODE:Program:Hien_DMTHEP:489                    , HostAction        , ExecuteExcel4Macro("ECHO(FALSE)")
-PCODE:Program:Hien_DMTHEP:490                    , HostAction        , ExecuteExcel4Macro("SELECT(\"\"RC5\"\")")
+PCODE:Program:Hien_DMTHEP:490                    , HostAction        , ExecuteExcel4Macro("SELECT(\"RC5\")")
 PCODE:Program:Hien_DMTHEP:491                    , PartialEvaluation , ActiveSheet.ListBoxes("list Box")
 PCODE:Program:Hien_DMTHEP:492                    , PartialEvaluation , lbMenus.RemoveAllItems
 PCODE:Program:Hien_DMTHEP:493                    , HostAction        , Sheets("Config").Select
@@ -1015,9 +1015,9 @@ PCODE:Module1:7                                  , PartialEvaluation , GetMeID("
 PCODE:Module1:18                                 , PartialEvaluation , GetActiveWindow()
 PCODE:Module1:22                                 , PartialEvaluation , Application.Help("C:\\DUTOAN97\\DT2001.HLP")
 PCODE:Module1:28                                 , HostAction        , Application.GetOpenFilename("Du lieu DBF (*.dbf),*.dbf,All Files (*.*),*.*", 1, "Open DBF", "Open")
-PCODE:Module1:30                                 , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du lieu DBF, *.dbf, All Files, *.*\",\"Open\",\"Open DBF\",1)")
+PCODE:Module1:30                                 , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du lieu DBF,*.dbf,All Files,*.*\",\"Open\",\"Open DBF\",1)")
 PCODE:Module1:36                                 , HostAction        , Application.GetOpenFilename("Du toan 97 - Phien ban 2012 (*.xls),*.xls,Du toan 97 - VKT (*.vkt),*.vkt,All Files (*.*),*.*", 1, "Open Du toan 2012", "Open")
-PCODE:Module1:38                                 , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du toan 97 - Phien ban 2012, *.xls, Du toan 97 - VKT, *.vkt, All Files, *.*\",\"Open\",\"Open Du toan 2012\",1)")
+PCODE:Module1:38                                 , HostAction        , ExecuteExcel4Macro("OPEN.DIALOG(\"Du toan 97 - Phien ban 2012,*.xls,Du toan 97 - VKT,*.vkt,All Files,*.*\",\"Open\",\"Open Du toan 2012\",1)")
 PCODE:Module1:45                                 , HostAction        , Shell("C:\\DUTOAN97\\Progress", 1)
 PCODE:Module1:52                                 , CallEvaluation    , StrDecode(s, key, salt)
 PCODE:Module1:58                                 , CallEvaluation    , StrEncode(s, key, salt)

@@ -2,6 +2,8 @@
 
 `docu-set` is the companion corpus for [docu](https://github.com/docu-suite/docu). Each [public case](tests/public/) pairs a document with saved analysis results. You can read its `case.yml`, `file-info.yml`, and `trace.txt` on GitHub without downloading the sample.
 
+To reproduce the current snapshots, use [docu commit `f1197b7`](https://github.com/docu-suite/docu/commit/f1197b7503db4b8a89a65f3a4103b18871a51351).
+
 > [!CAUTION]
 > This repository contains real malware. Antivirus software may block or quarantine both samples and extracted artifacts. Use an isolated research environment. Any necessary, narrowly scoped exclusions are the operator's decision; never disable protection on a general-purpose workstation or let a tool change antivirus settings. Do not execute corpus macros, payloads, or commands shown in traces.
 

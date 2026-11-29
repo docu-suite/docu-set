@@ -1,6 +1,6 @@
 DOC:document                                     , Load              , opened Word macro-enabled document (.docm); container: OPC/OOXML ZIP package
 DOC:document                                     , RuntimeWarning    , VBA project 1 selected P-code execution because source/P-code mismatch or protected source without a standard auto-entrypoint was detected
-DOC:document                                     , EmulationFlow     , VBA P-code flow: exact; entrypoints: ThisDocument::AutoOpen, ThisDocument::Auto_Open, ThisDocument::Workbook_Open
+DOC:document                                     , EmulationFlow     , VBA P-code flow: exact; entrypoint: ThisDocument::AutoOpen
 VBA-PCode:ThisDocument:27::AutoOpen              , CallEvaluation    , Auto_Open()
 VBA-PCode:ThisDocument:19::Auto_Open             , FullEvaluation    , Gurodjp -> BYTES[282](E8 82 00 00 00 60 89 E5 31 C0 64 8B 50 30 8B 52 0C 8B 52 14 8B 72 28 0F B7 4A 26 31 FF AC 3C 61 7C 02 2C 20 C1 CF 0D 01 C7 E2 F2 52 57 8B 52 10 8B 4A 3C 8B 4C 11 78 E3 48 01 D1 51 8B 59 20 01 D3 8B 49 18 E3 3A 49 8B 34 8B 01 D6 31 FF AC C1 CF 0D 01 C7 38 E0 75 F6 03 7D F8 3B 7D 24 75 E4 58 8B 58 24 01 D3 66 8B 0C 4B 8B 58 1C 01 D3 8B 04 8B 01 D0 89 44 24 24 5B 5B 61 59 5A 51 FF E0 5F 5F 5A 8B 12 EB 8D 5D 68 33 32 00 00 68 77 73 32 5F 54 68 4C 77 26 07 89 E8 FF D0 B8 90 01 00 00 29 C4 54 50 68 29 80 6B 00 FF D5 6A 0A 68 C0 A8 4B 80 68 02 00 01 BB 89 E6 50 50 50 50 40 50 40 50 68 EA 0F DF E0 FF D5 97 6A 10 56 57 68 99 A5 74 61 FF D5 85 C0 74 0C FF 4E 08 75 EC 68 F0 B5 A2 56 FF D5 6A 00 6A 04 56 57 68 02 D9 C8 5F FF D5 8B 36 6A 40 68 00 10 00 00 56 6A 00 68 58 A4 53 E5 FF D5 93 53 6A 00 56 53 57 68 02 D9 C8 5F FF D5 01 C3 29 C6 75 EE C3)
 VBA-PCode:ThisDocument:19::Auto_Open             , HostAction        , kernel32!VirtualAlloc(0, 281, 4096, 64)
@@ -8,7 +8,6 @@ WINRT                                            , CallDLL           , kernel32.
 VBA-PCode:ThisDocument:19::Auto_Open             , FullEvaluation    , Hejiyj -> 4096
 VBA-PCode:ThisDocument:20::Auto_Open             , FullEvaluation    , Plnn -> 0
 VBA-PCode:ThisDocument:22::Auto_Open             , FullEvaluation    , Ejkjy -> 232
-VBA-PCode:ThisDocument:22::Auto_Open             , FullEvaluation    , Hejiyj -> 4096
 VBA-PCode:ThisDocument:22::Auto_Open             , HostAction        , kernel32!RtlMoveMemory(4096, BYTES[1](E8), 1)
 WINRT                                            , CallDLL           , kernel32.RtlMoveMemory(Destination=0x1000,Source=BYTES[1](E8),Length=1) -> void [FullEvaluation]
 VBA-PCode:ThisDocument:20::Auto_Open             , FullEvaluation    , Plnn -> 1
@@ -1138,5 +1137,3 @@ WINRT                                            , CallDLL           , kernel32.
 VBA-PCode:ThisDocument:24::Auto_Open             , HostAction        , kernel32!CreateThread(0, 0, 4096, 0, 0, 0)
 WINRT                                            , CallDLL           , kernel32.CreateThread(lpThreadAttributes=0x0,dwStackSize=0,lpStartAddress=0x1000,lpParameter=0x0,dwCreationFlags=0x0,lpThreadId=0x0) -> 0x1 [FullEvaluation]
 VBA-PCode:ThisDocument:24::Auto_Open             , FullEvaluation    , Hzst -> 1
-VBA-PCode:ThisDocument:30::Workbook_Open         , CallEvaluation    , Auto_Open()
-VBA-PCode:ThisDocument:27::AutoOpen              , CallEvaluation    , Auto_Open()

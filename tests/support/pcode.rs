@@ -4,6 +4,58 @@ use docu::{
 };
 
 #[test]
+fn excel97_runtime_and_decompilation_use_the_compiled_procedure_name() {
+    let hash = "42300acb4972577dfb6d584b93342cb4780aae79fef522c5219be5154879ac70";
+    let case = super::load_case(super::public_root().join(hash), hash.into());
+    let bytes = super::read_sample_bytes(&case);
+    let projects = docu_core::vba::extract_vba_projects_bytes(hash, &bytes).unwrap();
+    let project = &projects[0];
+    let mut module = project
+        .modules
+        .iter()
+        .find(|m| m.name == "VBA Functions and Subs")
+        .unwrap()
+        .clone();
+    let pcode = module.pcode.as_ref().unwrap();
+    // Change only the advisory source label; leave the compiled workbook untouched.
+    let start = module
+        .source
+        .to_ascii_lowercase()
+        .find("function accrint(")
+        .unwrap()
+        + "function ".len();
+    module
+        .source
+        .replace_range(start..start + "Accrint".len(), "AdvisoryName");
+    let prepared = prepare_module_pcode_artifacts(project, &module, pcode, None).unwrap();
+    prepared.validate_decoding().unwrap();
+    let runtime = prepared.standalone_runtime_trace_text();
+    assert!(
+        runtime
+            .lines()
+            .any(|row| row.contains(":Accrint:338") && row.contains("HostAction"))
+    );
+    let decompiled = prepared.render_decompiled_trace();
+    assert!(decompiled.contains("Function Accrint(issue As Variant"));
+    assert!(!runtime.contains("AdvisoryName"));
+    assert!(!decompiled.contains("AdvisoryName"));
+    assert!(!prepared.source_labels_trusted());
+    assert_eq!(module.source_offset, 197379);
+    assert!(
+        !pcode
+            .warnings
+            .iter()
+            .any(|w| w.contains("without dir MODULEOFFSET"))
+    );
+    assert!(
+        !project
+            .warnings
+            .iter()
+            .any(|w| w.contains("without dir MODULEOFFSET"))
+    );
+}
+
+#[test]
 fn dvb_data_extractor_decodes_and_emulates_both_indexed_object_stores() {
     let hash = "dad6325e53197ebc6702c62ef00a90a55a1ce9a9df510c9a06e5750eb63c903f";
     let case = super::load_case(super::public_root().join(hash), hash.into());

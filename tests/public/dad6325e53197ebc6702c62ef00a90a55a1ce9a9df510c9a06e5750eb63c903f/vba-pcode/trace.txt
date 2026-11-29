@@ -315,7 +315,7 @@ PCODE:ReportWriter:WriteReportHeader:51          , PartialEvaluation , WriteUser
 PCODE:ReportWriter:WriteReportHeader:54          , PartialEvaluation , DateTime.Month(DateTime.Date)
 PCODE:ReportWriter:WriteReportHeader:54          , PartialEvaluation , DateTime.Day(DateTime.Date)
 PCODE:ReportWriter:WriteReportHeader:54          , PartialEvaluation , DateTime.Year(DateTime.Date)
-PCODE:ReportWriter:WriteReportHeader:55          , HostAction        , ts[Scripting.TextStream].WriteLine("<H1>Corridor Slope Stake Report</H1>")
+PCODE:ReportWriter:WriteReportHeader:55          , HostAction        , ts[Scripting.TextStream].WriteLine((str))
 PCODE:ReportWriter:WriteReportHeader:57          , HostAction        , ts[Scripting.TextStream].WriteLine("<HR/>")
 PCODE:ReportWriter:WriteReportHeader:58          , HostAction        , ts[Scripting.TextStream].Close
 PCODE:ReportWriter:WriteReportFooter:74          , FullEvaluation    , fs -> CreateObject("Scripting.FileSystemObject")
@@ -328,7 +328,7 @@ PCODE:ReportWriter:AppendReport:102              , FullEvaluation    , ts[Script
 PCODE:ReportWriter:AppendReport:104              , PartialEvaluation , oCorridor.Baselines(0)
 PCODE:ReportWriter:AppendReport:111              , PartialEvaluation , oBaseAlignment.GetStationStringWithEquations(stationStart)
 PCODE:ReportWriter:AppendReport:111              , PartialEvaluation , oBaseAlignment.GetStationStringWithEquations(stationEnd)
-PCODE:ReportWriter:AppendReport:113              , HostAction        , ts[Scripting.TextStream].WriteLine("</Body></HTML>")
+PCODE:ReportWriter:AppendReport:113              , HostAction        , ts[Scripting.TextStream].WriteLine((str))
 PCODE:ReportWriter:AppendReport:117              , PartialEvaluation , ExtractData(oCorridor, oBaseline, oSampleLineGroup, stationStart, stationEnd, sCodeName)
 PCODE:ReportWriter:AppendReport:120              , FullEvaluation    , i -> 0
 PCODE:ReportWriter:AppendReport:121              , PartialEvaluation , Stations(0)
@@ -344,7 +344,7 @@ PCODE:ReportWriter:AppendSingleTable:154         , HostAction        , ts[Script
 PCODE:ReportWriter:AppendSingleTable:155         , PartialEvaluation , oCorridor.Baselines(0)
 PCODE:ReportWriter:AppendSingleTable:156         , PartialEvaluation , oCorridor.Baselines(0).Alignment.GetStationStringWithEquations(dStation)
 PCODE:ReportWriter:AppendSingleTable:156         , PartialEvaluation , oCorridor.Baselines(0)
-PCODE:ReportWriter:AppendSingleTable:157         , HostAction        , ts[Scripting.TextStream].WriteLine("</Body></HTML>")
+PCODE:ReportWriter:AppendSingleTable:157         , HostAction        , ts[Scripting.TextStream].WriteLine((str))
 PCODE:ReportWriter:AppendSingleTable:159         , HostAction        , ts[Scripting.TextStream].WriteLine("</center>")
 PCODE:ReportWriter:AppendSingleTable:161         , StringValue       , str -> "<br><table border=\'1\' width=\'100%\' id=\'table1\'>"
 PCODE:ReportWriter:AppendSingleTable:161         , HostAction        , ts[Scripting.TextStream].WriteLine("<br><table border=\'1\' width=\'100%\' id=\'table1\'>")
@@ -357,7 +357,7 @@ PCODE:ReportWriter:AppendSingleTable:198         , CallEvaluation    , WriteOneT
 PCODE:ReportWriter:AppendSingleTable:202         , CallEvaluation    , WriteOneTableRow(arrBlank, ts)
 PCODE:ReportWriter:AppendSingleTable:206         , HostAction        , ts[Scripting.TextStream].WriteLine("</Table>")
 PCODE:ReportWriter:WriteOneTableRow:218          , PartialEvaluation , arrData(i)
-PCODE:ReportWriter:WriteOneTableRow:222          , HostAction        , ts[Scripting.TextStream].WriteLine("<br><table border=\'1\' width=\'100%\' id=\'table1\'>")
+PCODE:ReportWriter:WriteOneTableRow:222          , HostAction        , ts[Scripting.TextStream].WriteLine((str))
 PCODE:CFileDialog                               , Decode          , compiled_size=16054, body_size=6670, lines=388, instructions=535
 PCODE:CFileDialog:0                             , Decompiled      , comment "\'//"
 PCODE:CFileDialog:1                             , Decompiled      , comment "\'// (C) Copyright 2008 by Autodesk, Inc."

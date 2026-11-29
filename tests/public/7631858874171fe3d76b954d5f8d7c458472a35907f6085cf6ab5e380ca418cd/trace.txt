@@ -49,9 +49,9 @@ VBA-PCode:NewMacros:347::AutoOpen                , EnvEmulation      , Environ("
 VBA-PCode:NewMacros:349::AutoOpen                , EnvEmulation      , Environ("tmp") -> "C:\\Users\\Public\\Temp"
 VBA-PCode:NewMacros:349::AutoOpen                , StringValue       , try -> "\\testing.exe"
 VBA-PCode:NewMacros:349::AutoOpen                , CallEvaluation    , RenameFileOrDir("C:\\Users\\Public\\Temp\\testing.txt", "C:\\Users\\Public\\Temp\\testing.exe")
-VBA-PCode:NewMacros:349::RenameFileOrDir         , StringValue       , strSource -> "C:\\\\Users\\\\Public\\\\Temp\\\\testing.txt"
-VBA-PCode:NewMacros:349::RenameFileOrDir         , StringValue       , strTarget -> "C:\\\\Users\\\\Public\\\\Temp\\\\testing.exe"
-VBA-PCode:NewMacros:387::RenameFileOrDir         , HostAction        , Kill("C:\\\\Users\\\\Public\\\\Temp\\\\testing.exe")
+VBA-PCode:NewMacros:349::RenameFileOrDir         , StringValue       , strSource -> "C:\\Users\\Public\\Temp\\testing.txt"
+VBA-PCode:NewMacros:349::RenameFileOrDir         , StringValue       , strTarget -> "C:\\Users\\Public\\Temp\\testing.exe"
+VBA-PCode:NewMacros:387::RenameFileOrDir         , HostAction        , Kill("C:\\Users\\Public\\Temp\\testing.exe")
 VBA-PCode:NewMacros:390::RenameFileOrDir         , HostAction        , MsgBox("Cannot overwrite a directory", vbOKOnly, "Cannot perform operation")
 VBA-PCode:NewMacros:398::RenameFileOrDir         , PartialEvaluation , Left(strSource, InStr(strSource, ":\\"))
 VBA-PCode:NewMacros:399::RenameFileOrDir         , PartialEvaluation , Left(strTarget, InStr(strTarget, ":\\"))
