@@ -109,6 +109,13 @@ file:
       stream_size: 924
       stream_sha256: 511fd4e30982459e343e90f2133a322b7f356c446996c78ab0e509969d6effc1
       source_offset: 767
+      pcode:
+        compiled_sha256: 70775681b73059d142699f46c4fc077b688b4eeed1ffe76f6e5e8d8a8f8dbbc1
+        version: 151
+        vba_version: 7
+        line_count: 0
+        line_table_offset: 737
+        pcode_start: 753
     - name: NewMacros
       kind: procedural
       stream: NewMacros
@@ -116,5 +123,14 @@ file:
       stream_size: 3644
       stream_sha256: 8a9da7afeeeb8f07cdf4d543eb50743119b65bcb731cdf208d474c89f55a264e
       source_offset: 2933
+      pcode:
+        compiled_sha256: c6fd52ae67b103faa50d7ca5286c08c1d9bfe736f021983a55df520af9094db5
+        version: 151
+        vba_version: 7
+        line_count: 52
+        line_table_offset: 1703
+        pcode_start: 2343
+        warnings:
+        - _VBA_PROJECT identifier table could not be read; project identifiers remain numeric
     warnings:
     - recovered VBA project from orphaned CFB directory streams; normal storage traversal did not establish a reachable VBA project

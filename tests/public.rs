@@ -1,4 +1,4 @@
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::io::{Cursor, Read};
 use std::path::{Path, PathBuf};
@@ -46,6 +46,8 @@ struct CaseMetadata {
     max_vba_steps: Option<usize>,
     max_vba_loop_iterations: Option<usize>,
     vba_execution_source: Option<String>,
+    #[serde(default)]
+    pcode_disassembly_modules: BTreeSet<String>,
     strict_semantics: Option<bool>,
 }
 
@@ -601,16 +603,22 @@ fn build_case_pcode_artifacts(case: &Case, include_debug: bool) -> BTreeMap<Stri
     let vba_options = docu_core::vba::VbaExtractionOptions {
         project_codepage_hint,
     };
-    let projects = match docu_core::vba::extract_vba_projects_bytes_with_options(
+    let projects = docu_core::vba::extract_vba_projects_bytes_with_options(
         &case.metadata.sha256,
         &sample,
         &vba_options,
-    ) {
-        Ok(projects) => projects,
-        Err(_) => return BTreeMap::new(),
-    };
+    )
+    .unwrap_or_else(|error| {
+        assert!(
+            case.metadata.pcode_disassembly_modules.is_empty(),
+            "cannot extract requested P-code modules for {}: {error}",
+            case.metadata.sha256
+        );
+        Vec::new()
+    });
     let mut files = BTreeMap::new();
     let mut pcode_trace = String::new();
+    let mut missing_modules = case.metadata.pcode_disassembly_modules.clone();
     for (project_index, project) in projects.iter().enumerate() {
         let mut project_has_pcode = false;
         for (module_index, module) in project.modules.iter().enumerate() {
@@ -642,7 +650,25 @@ fn build_case_pcode_artifacts(case: &Case, include_debug: bool) -> BTreeMap<Stri
             });
             let source_procedures = source_procedure_artifacts(&module.source);
             let source_labels_trusted = prepared.source_labels_trusted();
-            pcode_trace.push_str(&prepared.render_decompiled_trace());
+            if case
+                .metadata
+                .pcode_disassembly_modules
+                .contains(&pcode.compiled_sha256)
+            {
+                missing_modules.remove(&pcode.compiled_sha256);
+                assert!(
+                    !pcode.identifier_table_readable,
+                    "identifier table is now readable for {}",
+                    module.name
+                );
+                pcode_trace.push_str(&format!(
+                    "PCODE:{}: project identifier names unavailable; disassembly follows\n",
+                    module.name
+                ));
+                pcode_trace.push_str(&prepared.render_disassembly());
+            } else {
+                pcode_trace.push_str(&prepared.render_decompiled_trace());
+            }
             let runtime_trace = prepared.standalone_runtime_trace_text();
             if !runtime_trace.is_empty() {
                 pcode_trace.push_str(&runtime_trace);
@@ -741,6 +767,10 @@ fn build_case_pcode_artifacts(case: &Case, include_debug: bool) -> BTreeMap<Stri
             }
         }
     }
+    assert!(
+        missing_modules.is_empty(),
+        "requested P-code module was not found: {missing_modules:?}"
+    );
     if !pcode_trace.is_empty() {
         files.insert("trace.txt".to_string(), pcode_trace.into_bytes());
     }

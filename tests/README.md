@@ -22,6 +22,7 @@ XLM execution appears in the root trace. `xlm-macro/` is reserved for optional s
 - Set `sha256`, `format`, and a `description` that explains what the case demonstrates. Optional `references` identify this sample, its generator, or an article naming it. General vulnerability references belong with the detector.
 - For encrypted documents, map each raw document's SHA-256 to its password in `passwords`, including the root document when needed.
 - Set `vba_entrypoints` or `xlm_start_point` to override entry selection in the unified trace. `vba_execution_source` accepts `auto`, `source`, or `pcode`. The isolated source-VBA harness reads `emulator_entrypoints` instead.
+- When a recovered module has no project identifier names, `pcode_disassembly_modules` can select its compiled SHA-256 for an instruction listing instead of pseudocode. Document the missing evidence in the case description. Strict instruction validation and snapshot comparison still apply.
 - Use `environment` or `day` for simulated host values. Available limits include `max_emulation_steps` for XLM, `max_vba_steps`, and `max_vba_loop_iterations`.
 - Public tests enable document `strict` mode for static parsing and emulation input. Incomplete P-code decoding fails strict processing; an unresolved runtime value is not a decoder error. The separate `strict_semantics` check defaults to true for XLM. Set it to false only when the description explains the malformed or unsupported behavior under review.
 

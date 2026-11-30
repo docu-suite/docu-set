@@ -110,6 +110,8 @@ file:
       stream_size: 3628
       stream_sha256: e0bc964569182ba446ab504146a56ccd3ddcbd6e546db593917f5a705aa7108d
       source_offset: 3471
+      warnings:
+      - 'P-code inspection skipped: no recognized P-code line table'
     - name: utfUYGHbasdddc
       kind: document_or_class
       stream: utfUYGHbasdddc
@@ -117,5 +119,12 @@ file:
       stream_size: 1166
       stream_sha256: f40c853ace7cc9925201d8dd36c96afd189c5c295f951bf9f708fb5074b9f766
       source_offset: 929
+      pcode:
+        compiled_sha256: ce7ba96eb2a9564f17d789924dd2d1c47f3f0c245678cbc8939bbade91a0af40
+        version: 121
+        vba_version: 6
+        line_count: 0
+        line_table_offset: 899
+        pcode_start: 915
     warnings:
     - recovered VBA project from orphaned CFB directory streams; normal storage traversal did not establish a reachable VBA project

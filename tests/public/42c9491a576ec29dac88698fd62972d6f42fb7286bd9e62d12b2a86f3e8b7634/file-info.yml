@@ -209,5 +209,12 @@ file:
       stream_size: 3353
       stream_sha256: dcec9520b956744e18ce068cfb02afc9a47cdfde000ac155ecb67178d136cb39
       source_offset: 2607
+      pcode:
+        compiled_sha256: 37f49ef9b869858c5412a43889bc3d97f2f6825425487c45c95ae835910beba1
+        version: 133
+        vba_version: 6
+        line_count: 45
+        line_table_offset: 1653
+        pcode_start: 2209
     warnings:
     - recovered VBA project from orphaned CFB directory streams; normal storage traversal did not establish a reachable VBA project

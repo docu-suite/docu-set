@@ -159,6 +159,8 @@ file:
       stream_size: 113596
       stream_sha256: c68cac5efb0f4bf398afe14ef21f795567574d1208c02c9b4b8fe358d0cab3e9
       source_offset: 78532
+      warnings:
+      - 'P-code inspection skipped: unreadable dir stream; project platform is unknown'
     warnings:
     - 'dir stream decompression failed: invalid input: VBA copy token points before current chunk'
     - recovered orphan VBA source from "/Macros/VBA/ThisDocument" at offset 78532

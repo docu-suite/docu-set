@@ -4,6 +4,33 @@ use docu::{
 };
 
 #[test]
+fn orphaned_word_module_keeps_its_cache_without_an_identifier_table() {
+    let hash = "d6b8ce8397d06d649bca003ded54e751fb35fa1b531c95cc603a8d8f22ffe845";
+    let case = super::load_case(super::public_root().join(hash), hash.into());
+    let raw = super::read_sample_bytes(&case);
+    let projects = docu_core::vba::extract_vba_projects_bytes(hash, &raw).unwrap();
+    let project = &projects[0];
+    let module = project
+        .modules
+        .iter()
+        .find(|m| m.name == "NewMacros")
+        .unwrap();
+    let cache = module.pcode.as_ref().unwrap();
+    assert_eq!(cache.version, Some(0x97));
+    assert_eq!(cache.line_count, Some(52));
+    assert!(!cache.identifier_table_readable);
+    assert_eq!(cache.compiled_size, module.source_offset);
+    assert!(cache.identifiers.is_empty());
+    assert!(!module.source_bytes.is_empty());
+    assert!(
+        project
+            .warnings
+            .iter()
+            .any(|w| w.contains("did not establish a reachable VBA project"))
+    );
+}
+
+#[test]
 fn excel97_runtime_and_decompilation_use_the_compiled_procedure_name() {
     let hash = "42300acb4972577dfb6d584b93342cb4780aae79fef522c5219be5154879ac70";
     let case = super::load_case(super::public_root().join(hash), hash.into());

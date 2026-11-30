@@ -144,6 +144,8 @@ file:
       stream_size: 1647
       stream_sha256: 30efdebbed86617131471ff7f15159dae56a8f42fadc81f8aacf291098538a42
       source_offset: 1377
+      warnings:
+      - 'P-code inspection skipped: unreadable dir stream; project platform is unknown'
     - name: Module2
       kind: procedural
       stream: Module2
@@ -151,6 +153,8 @@ file:
       stream_size: 15981
       stream_sha256: d923f4e7066f8a58ccaca2362fbd496008bc647c3537796bf8f382c0b61f112a
       source_offset: 13452
+      warnings:
+      - 'P-code inspection skipped: unreadable dir stream; project platform is unknown'
     warnings:
     - 'dir stream decompression failed: invalid input: invalid VBA compression chunk signature in header 0x0000'
     - recovered orphan VBA source from "/_VBA_PROJECT_CUR/VBA/ЭтаКнига" at offset 1377
